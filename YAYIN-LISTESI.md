@@ -4,18 +4,6 @@ Günde **3 gönderi · 3 hikaye · 1 reels**. Hikaye, gönderiden 40 dakika sonr
 
 Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.json` içinde.
 
-## 2026-11-29 · Pazar
-
-| Saat | Tür | Slot | Klasör | Kare |
-|---|---|---|---|---|
-| 11:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/vidali-kulak-cubugu-seyahat-kabi-silk-parlak-3d-baski` | 8 |
-| 11:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/vidali-kulak-cubugu-seyahat-kabi-silk-parlak-3d-baski/hikaye.jpg` | 1 |
-| 13:20 | Gönderi | BASKI ÜRÜNLERİ | `urun/desteksiz-yilbasi-agaci-3d-baski-yilbasi-dekoru` | 4 |
-| 14:00 | Hikaye | BASKI ÜRÜNLERİ | `urun/desteksiz-yilbasi-agaci-3d-baski-yilbasi-dekoru/hikaye.jpg` | 1 |
-| 17:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/cocuk-oklavasi-desenli-oyun-hamuru-merdanesi` | 3 |
-| 17:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/cocuk-oklavasi-desenli-oyun-hamuru-merdanesi/hikaye.jpg` | 1 |
-| 19:50 | **Reels** | — | _boş — üretilecek_ | — |
-
 ## 2026-11-30 · Pazartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
@@ -2562,7 +2550,6 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 
 Bu slotlar için içerik henüz üretilmedi:
 
-- 2026-11-29 · REELS
 - 2026-11-30 · REELS
 - 2026-12-01 · REELS
 - 2026-12-02 · REELS
