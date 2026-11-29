@@ -34,7 +34,7 @@ Altı bölmeli çiçek formlu çerezlik; ortadaki kasesiyle çerez, kuruyemiş v
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 679,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/cicek-formlu-cerezlik-sunum-tabagi-6-bolmeli-orta-kaseli
 
@@ -56,7 +56,7 @@ Dekoratif Kozalak Figürü - Yılbaşı ve Kış Dekoru, 12 cm
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 289,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dekoratif-kozalak-figuru-yilbasi-ve-kis-dekoru-12-cm
 
@@ -93,7 +93,7 @@ Japandi Ayaklı Havlu Peçetelik - Kulplu
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 809,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-ayakli-havlu-pecetelik-kulplu
 
@@ -115,7 +115,7 @@ Sade hatlı, ayakta duran minimal geyik figürü.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 219,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-geyik-figuru-yilbasi-dekoru-17-5-cm
 
@@ -152,7 +152,7 @@ Dört ayak üzerinde duran, ince nervürlü silindir saksı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 799,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ayakli-nervurlu-saksi-tabakli
 
@@ -174,7 +174,7 @@ Toprağa batırılan, bitkiyi yavaşça sulayan küre hazneli sulama aparatı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 389,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/bitki-sulama-kuresi-yavas-sulama-aparati
 
@@ -211,7 +211,7 @@ Ağırlıkla kilitlenen, havluyu düşürmeyen nervürlü duvar askısı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kendinden-kilitli-havlu-askisi-nervurlu-duvar-kancasi
 
@@ -233,7 +233,7 @@ Eğimli tabanı ve akıtma ucuyla suyu lavaboya veren sabunluk.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 239,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kendinden-suzgecli-sabunluk-akitmali
 
@@ -270,7 +270,7 @@ TV kumandaları ve telefonlar için eğimli bölmeli masa standı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 449,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kumanda-standi-egimli-bolmeli
 
@@ -292,7 +292,7 @@ Monitörü yükseltip altına klavye alanı açan modüler masa rafı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.360,00 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/moduler-masa-rafi-monitor-yukseltici
 
@@ -329,7 +329,7 @@ Nervürlü iki bardak ve uyumlu tepsiden oluşan banyo seti.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 459,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-dis-fircaligi-seti-2-bardak-ve-tepsi
 
@@ -351,7 +351,7 @@ Nervürlü Modern Kalemlik - Silindir
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 339,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-modern-kalemlik-silindir
 
@@ -388,7 +388,7 @@ Dikey nervür dokulu, modern yuvarlak saksı / vazo.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 379,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-saksi-ve-vazo-modern-masaustu-saksi
 
@@ -410,7 +410,7 @@ Düz geniş tablalı, pilili ayaklı tek katlı pasta standı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 789,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/pilili-ayakli-dekoratif-pasta-standi-23-cm
 
@@ -447,7 +447,7 @@ Nervürlü gövdeli, konik ayaklı, 22,5 cm kase uyumlu yükseltilmiş mama stan
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 2.229,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ayakli-kopek-mama-kabi-standi-japandi-isim-plakali
 
@@ -469,7 +469,7 @@ Geniş ön bölmesi, üst rafı ve 5 anahtar askısıyla kapı önü düzenleyic
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 949,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/bolmeli-antre-duzenleyici-rafli-5-askili-anahtarlik
 
@@ -506,7 +506,7 @@ Büzgü ipli kese görünümlü, rustik tarzda dekoratif vazo.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 389,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/buzgulu-kese-vazo-dekoratif-kuru-cicek-vazosu
 
@@ -528,7 +528,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.529,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/cicek-formlu-raf-cocuk-odasi-masaustu-ve-duvar-rafi
 
@@ -554,7 +554,7 @@ Dalgalı İsimli Mama Kabı Tutucu - Kedi ve Köpek
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.769,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalgali-isimli-mama-kabi-tutucu-kedi-ve-kopek
 
@@ -576,7 +576,7 @@ Pati motifli, isim yazılabilen, 3 kancalı tasma ve gezdirme askısı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 289,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/isimli-kopek-tasma-askisi-pati-motifli-duvar-askisi
 
@@ -598,7 +598,7 @@ Nervürlü taban plakasından çıkan iki kıvrık kancalı minimal askı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-cift-duvar-askisi-minimal-kanca
 
@@ -624,7 +624,7 @@ Yıldız desenli kenarlı, ayaklı pasta ve tatlı sunum standı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 679,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/yildiz-kenarli-ayakli-pasta-standi-25-cm
 
@@ -646,7 +646,7 @@ Ağaç Silüetli Duvar Tablosu - 3 Parça Dekoratif Pano
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 389,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/agac-siluetli-duvar-tablosu-3-parca-dekoratif-pano
 
@@ -668,7 +668,7 @@ Balon Köpek Biblo - Modern Pop Art Dekor
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/balon-kopek-biblo-modern-pop-art-dekor
 
@@ -694,7 +694,7 @@ Ağ örgü desenli gövdeli, topuz kapaklı modern dekoratif kase.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 589,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/filte-kapakli-dekoratif-kase-ag-dokulu
 
@@ -716,7 +716,7 @@ Fiyonk detaylı, asılabilen ve masada ayakta durabilen yılbaşı çelengi.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 319,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/fiyonklu-yilbasi-celengi-kapi-ve-masa-susu-17-cm
 
@@ -738,7 +738,7 @@ Geyikli Dekoratif Şamdan - 4 Mumluk İskandinav Tarzı
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 599,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/geyikli-dekoratif-samdan-4-mumluk-iskandinav-tarzi
 
@@ -764,7 +764,7 @@ Delik desenli gövdesinden ışık süzülen, çiçek tabanlı yılbaşı ağac�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 329,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/isikli-iskandinav-yilbasi-agaci-delik-desenli-led-mumluk
 
@@ -786,7 +786,7 @@ Sivri şapkalı, minimal Japandi tarzı cüce figürü.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 289,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-cuce-figuru-yilbasi-gnome-dekoru-12-cm
 
@@ -808,7 +808,7 @@ Yumuşak kenarlı, sade oval Japandi tepsi.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 289,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-oval-tepsi-minimal-duzenleyici
 
@@ -834,7 +834,7 @@ Elleriyle kalp yapan sevimli karakter formunda mini saksı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 299,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kalp-elli-saksi-sevimli-bitki-saksisi
 
@@ -856,7 +856,7 @@ Katmanlı halka formlu, içine LED mum konan 2'li yılbaşı ağacı seti.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 429,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/katmanli-yilbasi-agaci-led-mumluk-2-li
 
@@ -878,7 +878,7 @@ Su haznesi ve seviye göstergesi olan nervürlü kendinden sulamalı saksı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 599,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kendinden-sulamali-saksi-su-seviye-gostergeli
 
@@ -904,7 +904,7 @@ Kozalak Ev Tealight Mumluk - Işıklı Yılbaşı Dekoru
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 309,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kozalak-ev-tealight-mumluk-isikli-yilbasi-dekoru
 
@@ -926,7 +926,7 @@ Yumuşak hatlı, alçak kenarlı dikdörtgen anahtar tepsisi.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 259,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/modern-anahtar-tepsisi-yuvarlak-koseli
 
@@ -948,7 +948,7 @@ Dışı ince nervürlü, tek bölmeli dikdörtgen düzenleyici kutu.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 389,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-duzenleyici-kutu-masaustu-organizer
 
@@ -974,7 +974,7 @@ Kapağında gül bulunan, örgü dokulu kalp şeklinde hediye kutusu.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 259,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/orgu-desenli-kalp-kutu-gul-detayli
 
@@ -996,7 +996,7 @@ Ortasındaki spiral çekirdeği dönen, halkalı şık anahtarlık.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/spiral-anahtarlik-donen-cekirdekli
 
@@ -1018,7 +1018,7 @@ Anahtarlıklı Duvar Rafı – 4 Askılı Gökkuşağı Desenli Dekoratif Anahta
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 759,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/anahtarlikli-duvar-rafi-4-askili-gokkusagi-desenli-dekoratif-anahtar-askisi
 
@@ -1044,7 +1044,7 @@ Atkılı Kahverengi Ayıcık Anahtarlık – Örgü Görünümlü 3D Baskı Çan
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/atkili-kahverengi-ayicik-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu
 
@@ -1066,7 +1066,7 @@ Atkılı Mavi Penguen Anahtarlık – Örgü Görünümlü 3D Baskı Çanta Süs
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/atkili-mavi-penguen-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu
 
@@ -1088,7 +1088,7 @@ Bambulu Beyaz Ayıcık Anahtarlık – Örgü Görünümlü 3D Baskı Çanta Sü
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/bambulu-beyaz-ayicik-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu
 
@@ -1114,7 +1114,7 @@ Gülen Yeşil Kurbağa Anahtarlık – Örgü Görünümlü 3D Baskı Çanta Sü
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/gulen-yesil-kurbaga-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu
 
@@ -1136,7 +1136,7 @@ Gülümseyen Mor Kedi Anahtarlık – Örgü Görünümlü 3D Baskı Çanta Süs
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/gulumseyen-mor-kedi-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu
 
@@ -1158,7 +1158,7 @@ Gülümseyen Turuncu Tilki Anahtarlık – Örgü Görünümlü 3D Baskı Çanta
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/gulumseyen-turuncu-tilki-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu
 
@@ -1184,7 +1184,7 @@ Havuçlu Pembe Tavşan Anahtarlık – Örgü Görünümlü 3D Baskı Çanta Sü
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/havuclu-pembe-tavsan-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu
 
@@ -1206,7 +1206,7 @@ Kemer desenli, ince ve yatay formlu anahtar askısı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 419,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ince-anahtar-askisi-kemer-desenli-5-askili-duvara-monte-dekoratif-anahtarlik-ask
 
@@ -1228,7 +1228,7 @@ Kemer Desenli Anahtarlıklı Duvar Rafı – 3 Askılı Duvara Monte Dekoratif A
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 529,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kemer-desenli-anahtarlikli-duvar-rafi-3-askili-duvara-monte-dekoratif-anahtar-as
 
@@ -1254,7 +1254,7 @@ Kıvırcık Kuzu Anahtarlık – Örgü Görünümlü 3D Baskı Çanta Süsü
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kivircik-kuzu-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu
 
@@ -1276,7 +1276,7 @@ Dalga desenli arka paneli, açılı mektup cebi ve 4 askısı olan mektupluklu a
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 679,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/mektupluklu-anahtar-askisi-dalga-desenli-4-askili-duvara-monte-posta-rafi-ve-ana
 
@@ -1298,7 +1298,7 @@ Güneş ışını desenli kemer formlu panel, üst raf ve 3 kancadan oluşan min
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 489,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/mini-rafli-askilik-gunes-desenli-4-kancali-duvara-monte-anahtar-ve-canta-askisi
 
@@ -1324,7 +1324,7 @@ Güneş ve tepe çizgileriyle kabartmalı arka paneli olan raflı anahtar askıs
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 639,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/rafli-anahtar-askisi-gunes-ve-tepe-desenli-4-kancali-duvara-monte-dekoratif-anah
 
@@ -1346,7 +1346,7 @@ Dalga desenli arka paneli ve üst rafı olan çanta ve şapka askısı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 569,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/rafli-canta-ve-sapka-askisi-dalga-desenli-3-kancali-duvara-monte-askilik
 
@@ -1368,7 +1368,7 @@ Sevimli Gri Fil Anahtarlık – Örgü Görünümlü 3D Baskı Çanta Süsü
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/sevimli-gri-fil-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu
 
@@ -1394,7 +1394,7 @@ Yeleli Sarı Aslan Anahtarlık – Örgü Görünümlü 3D Baskı Çanta Süsü
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/yeleli-sari-aslan-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu
 
@@ -1416,7 +1416,7 @@ Yeşil Koala Anahtarlık – Örgü Görünümlü 3D Baskı Çanta Süsü
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/yesil-koala-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu
 
@@ -1438,7 +1438,7 @@ Minimal Duvar Askısı - Kavisli Kanca
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/minimal-duvar-askisi-kavisli-kanca
 
@@ -1464,7 +1464,7 @@ Dikey kolon üzerinde istiflenen delikli raflı ayakkabılık.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 2.259,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/istiflenebilir-ayakkabilik-delikli-rafli
 
@@ -1486,7 +1486,7 @@ Kullanılmadığında katlanan, üç kademeli basamaklı baharat rafı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 699,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/katlanir-baharatlik-3-kademeli-basamakli-baharat-rafi
 
@@ -1508,7 +1508,7 @@ Pamuk ve kulak çubuğu için iki bölmeli nervürlü banyo düzenleyici.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 369,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-pamuk-ve-kulak-cubugu-kabi
 
@@ -1534,7 +1534,7 @@ Pamuk ve Kulak Çubuğu Seti - Nervürlü Banyo Düzenleyici
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 419,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/pamuk-ve-kulak-cubugu-seti-nervurlu-banyo-duzenleyici
 
@@ -1556,7 +1556,7 @@ Eski disket görünümlü 8 bardak altlığı ve basınca çıkaran sürücü ku
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 549,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/retro-disket-bardak-altligi-seti-8-li-suruculu
 
@@ -1578,7 +1578,7 @@ Aktivite Tahtası, altı farklı oyunu tek tahtada toplayan eğitici bir oyuncak
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.319,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/aktivite-tahtasi-6-bolmeli-mesgul-tahtasi-disli-saat-vida-somun-egitici-oyuncak
 
@@ -1604,7 +1604,7 @@ Alyan Anahtarlı Vida Takma Oyuncağı, çocukların vidaları doğru deliğe ye
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 959,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/alyan-anahtarli-vida-takma-oyuncagi-renk-ve-boy-eslestirme-egitici-set
 
@@ -1626,7 +1626,7 @@ Boncuk Dizme Seti, çocukların iri ve şekilli boncukları ipe dizerek oynadı�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 759,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/boncuk-dizme-seti-kasali-iri-sekilli-boncuk-egitici-ip-gecirme-oyuncagi
 
@@ -1648,7 +1648,7 @@ Küçük çocuğu olan bir arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 569,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ciftlik-hayvani-damgalari-oyun-hamuru-kalip-seti
 
@@ -1674,7 +1674,7 @@ Demlik, fincan-tabak, şekerlik ve kaşıklardan oluşan çocuk çay takımı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 789,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/cocuk-cay-takimi-evcilik-oyuncak-cay-seti
 
@@ -1696,7 +1696,7 @@ Farklı yüz ifadeleri basan saplı oyun hamuru damgaları; oyunla duygu öğren
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 439,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/duygu-damgalari-oyun-hamuru-kalip-seti
 
@@ -1718,7 +1718,7 @@ Montessori Geometrik Sıralama ve Dizme Oyuncağı Çocukların şekil, renk ve 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 669,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/geometrik-sekil-siralama-oyuncagi
 
@@ -1744,7 +1744,7 @@ Geometrik Şekil ve Çark Sıralama Oyuncağı, çocukların renkleri, şekiller
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 879,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/geometrik-sekil-ve-cark-siralama-oyuncagi-egitici-renk-sekil-eslestirme-seti
 
@@ -1766,7 +1766,7 @@ Halka Dizme Kulesi, çocukların renkli halkaları çubuğa dizerek oynadığı 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 669,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/halka-dizme-kulesi-dokulu-renkli-istif-oyuncagi-egitici-sekil-tanima
 
@@ -1788,7 +1788,7 @@ Potalı, fırlatıcılı masaüstü mini basketbol oyunu.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.269,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/masaustu-mini-basketbol-firlatmali-atari-oyunu
 
@@ -1814,7 +1814,7 @@ Paletli, tamponlu ve fırlatıcılı masaüstü mini langırt.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.329,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/masaustu-mini-langirt-paletli-atari-oyuncagi
 
@@ -1836,7 +1836,7 @@ Rampa ve engelli parçalarla kurulan, sopalı ve toplu ev içi mini golf seti.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 2.329,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/moduler-mini-golf-seti-ev-ici-golf-oyunu
 
@@ -1858,7 +1858,7 @@ Oyuncak Alet Seti - Çocuk Tamir Takımı
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 439,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/oyuncak-alet-seti-cocuk-tamir-takimi
 
@@ -1884,7 +1884,7 @@ Kahve Seti — 6 Renk, Tabaklı Çocukların çay partisi ve mutfak oyunlarıyla
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 729,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/oyuncak-cay-kahve-seti-6-renk-tabakli
 
@@ -1906,7 +1906,7 @@ Oyuncak Market Kasa Seti — Yazarkasalı Çocukların market/manav oyunu oynaya
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 3.469,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/oyuncak-market-kasa-seti-yazarkasali-egitici-rol-yapma-oyunu
 
@@ -1928,7 +1928,7 @@ Oyuncak Meyve ve Sebze Seti — Sandıklı Çocukların market/manav ve mutfak o
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.019,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/oyuncak-meyve-sebze-seti-sandikli-egitici-market-manav-oyunu
 
@@ -1954,7 +1954,7 @@ Hafif uçağı lastik mekanizmayla fırlatan açık hava oyuncağı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 329,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/planor-firlatici-lastikli-ucak-firlatma-oyuncagi
 
@@ -1976,7 +1976,7 @@ Sihirli İksir Yapma Seti - Rol Yapma Oyuncağı
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.389,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/sihirli-iksir-yapma-seti-rol-yapma-oyuncagi
 
@@ -1998,7 +1998,7 @@ Arena kasesi, iki topaç ve fırlatıcılı topaç savaş seti.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 729,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/topac-savas-arenasi-2-topacli-arena-seti
 
@@ -2024,7 +2024,7 @@ Vidalı Kepçe, çocukların kendi iş makinesini parça parça kurduğu eğitic
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.109,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/vidali-kepce-oyuncak-tornavidali-sokup-tak-is-makinesi-yapim-seti
 
@@ -2046,7 +2046,7 @@ Vidalı Söküp Tak Oyuncak Tren, çocukların hem eğlenip hem öğrendiği eğ
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.129,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/vidali-sokup-tak-oyuncak-tren-tornavidali-egitici-yapim-seti
 
@@ -2068,7 +2068,7 @@ Sırtına basıldığında alttan küçük çikolata yumurta bırakan eğlenceli
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 339,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/yumurtlayan-tavuk-basmali-cikolata-yumurta-dagitici
 
@@ -2094,7 +2094,7 @@ Hayvan ve nesne figürlü çizim şablonları; çiz, boya, öğren.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 309,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/cocuk-cizim-sablonlari-hayvan-ve-sekil-sablon-seti
 
@@ -2116,7 +2116,7 @@ T-Rex, triceratops, stegosaurus ve brakiyozor desenli çizim şablon kartları.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 399,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dinozor-cizim-sablon-kartlari-cocuk-boyama-seti
 
@@ -2138,7 +2138,7 @@ Dişli halka ve disklerle renkli spiral desenler oluşturan çizim seti.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 309,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/spiral-cizim-seti-disli-desen-cizim-oyuncagi
 
@@ -2164,7 +2164,7 @@ Buzdolabı rafına uygun, çekmeceli ve istiflenebilir 16 bölmeli yumurtalık.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.349,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/cekmeceli-buzdolabi-yumurtaligi-16-bolmeli-istiflenebilir
 
@@ -2186,7 +2186,7 @@ Deterjan şişesine takılan, ölçü kapağını süzen tutucu.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/deterjan-kapagi-tutucu-damla-toplayici
 
@@ -2208,7 +2208,7 @@ Menteşeli kapaklı, nervürlü gövdeli büyük kare çöp kovası.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 3.499,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kapakli-cop-kovasi-nervurlu-buyuk-hacimli
 
@@ -2234,7 +2234,7 @@ Yuvarlak hatlı, kapaklı kompakt masa üstü çöp kovası.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 839,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/masa-ustu-cop-kovasi-kapakli-mini-cop-kutusu
 
@@ -2256,7 +2256,7 @@ Yılbaşı ağacı formlu, yıldızlı 3 katlı kurabiye ve cupcake standı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.539,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/3-katli-kurabiye-standi-yilbasi-agaci-formlu-yildizli-servis-standi-sunumluk
 
@@ -2278,7 +2278,7 @@ Bilyeli yatağı sayesinde kendi ekseninde dönen, damla kenarlı pasta standı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 769,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/doner-pasta-standi-bilyeli-donen-tablali-25-cm
 
@@ -2304,7 +2304,7 @@ Limon Ayaklı Pasta Standı - Cupcake Sunum Standı
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 739,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/limon-ayakli-pasta-standi-cupcake-sunum-standi
 
@@ -2326,7 +2326,7 @@ Duvara monte edilen, 8 parçalı büyük boy kıta silüetli dünya haritası.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.389,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/buyuk-dunya-haritasi-duvar-dekoru-50-x-100-cm
 
@@ -2348,7 +2348,7 @@ Pençesiyle kitap sırasını tutan kanatlı ejderha figürlü kitap desteği.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 699,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ejderhali-kitap-destegi-kanatli-ejderha-kitaplik-ayraci
 
@@ -2374,7 +2374,7 @@ Kıvrımlı taç yaprakları ve uzun yapraklarıyla solmayan dekoratif çiçek.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 479,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/gala-zambagi-cicek-biblo-sapli-dekoratif-cicek
 
@@ -2396,7 +2396,7 @@ Vitray pencereli, LED mumla aydınlanan ve çekmeceli gotik şato dekoru.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 749,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/gotik-sato-okuma-takipcisi-isikli-kitaplik-dekoru
 
@@ -2418,7 +2418,7 @@ Kitapların arasında duran, pencereleri içten aydınlanan ince gotik katedral.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 419,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/isikli-katedral-kitap-arasi-gotik-kitaplik-dekoru
 
@@ -2444,7 +2444,7 @@ Kalp çerçevesi içinde saplı gül bulunan dekoratif biblo.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 299,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kalpli-gul-biblo-solmayan-gul-hediye
 
@@ -2466,7 +2466,7 @@ Raf kenarına uzanmış, kuyruğu sarkan ve kitap okuyan ejderha figürü.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 479,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kitap-okuyan-ejderha-raf-kenari-biblo
 
@@ -2488,7 +2488,7 @@ Kanatlarını kapatmış, açık kitap okuyan gargoyle figürü.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 649,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kitap-okuyan-gargoyle-kitaplik-bekcisi-biblo
 
@@ -2514,7 +2514,7 @@ Uzun kulaklı, nervürlü gövdeli minimal tavşan figürü.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 279,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/minimal-tavsan-biblo-nervurlu
 
@@ -2536,7 +2536,7 @@ Anne, baba ve çocuk figürlerinden oluşan, birbirine geçen modern aile heykel
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 659,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/modern-aile-heykeli-anne-baba-ve-cocuklar-biblo
 
@@ -2558,7 +2558,7 @@ Kemer, ay ve daire motifli üç parçalı minimal duvar sanatı seti.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 539,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/modern-geometrik-duvar-cerceve-seti-3-lu
 
@@ -2584,7 +2584,7 @@ Kitapların arasından çıkıyormuş gibi görünen ejderha başı ve kuyruğu 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 649,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/raftan-cikan-ejderha-kitaplik-dekoru-2-li
 
@@ -2606,7 +2606,7 @@ Güller arasında sinek kuşu motifli, ince işçilikli dairesel duvar süsü.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/sinek-kusu-ve-gul-duvar-susu-dairesel-duvar-dekoru
 
@@ -2628,7 +2628,7 @@ Ağaç formlu anahtarlık kasesi, zen desenli taban, kıvrımlı ağaç gövde v
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.089,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/agac-formlu-anahtarlik-kasesi-antre-ve-masa-icin-dekoratif-anahtar-ve-taki-kabi
 
@@ -2654,7 +2654,7 @@ Boncuklu dekoratif tepsi, iki sıra dokulu boncuk kenarı ve düz, geniş taban�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 679,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/boncuklu-dekoratif-tepsi-taki-mum-ve-aksesuar-icin-yuvarlak-duzenleyici-sehpa-te
 
@@ -2676,7 +2676,7 @@ Deniz temalı takı kasesi, mercan, deniz yıldızı ve sarmal deniz kabuğundan
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 429,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/deniz-temali-taki-kasesi-mercan-ve-deniz-kabuklu-dekoratif-yuzukluk-ve-taki-taba
 
@@ -2698,7 +2698,7 @@ Kapaklı file desenli dekoratif kase, açık file desenli gövdesi ve tutamaklı
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 619,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kapakli-file-desenli-dekoratif-kase-anahtar-taki-ve-aksesuar-icin-saklama-kabi
 
@@ -2724,7 +2724,7 @@ Kumaş dokulu düzenleyici tepsi, kumaş gibi kıvrımlı görünen özgün kena
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 359,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kumas-dokulu-duzenleyici-tepsi-taki-anahtar-ve-aksesuar-icin-dekoratif-organizer
 
@@ -2746,7 +2746,7 @@ Nervürlü ayaklı dekoratif kase, ince dikey nervür dokusu ve zarif ayaklı fo
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 989,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-ayakli-dekoratif-kase-meyvelik-orta-sehpa-ve-mutfak-dekorasyonu-icin-mo
 
@@ -2768,7 +2768,7 @@ Nervürlü ayaklı sunum standı, ince nervürlü tabla kenarı ve konik nervür
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 789,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-ayakli-sunum-standi-mum-bitki-ve-parfum-icin-dekoratif-yukseltici-tabla
 
@@ -2794,7 +2794,7 @@ Nervürlü oval dekoratif tepsi, ince dikey nervürlü kenarı ve modern oval fo
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 529,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-oval-dekoratif-tepsi-mum-taki-ve-aksesuar-icin-modern-duzenleyici-sehpa
 
@@ -2816,7 +2816,7 @@ Zikzak kenarlı dekoratif tepsi, ince lamellerin zikzak dizilimiyle oluşan mode
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 709,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/zikzak-kenarli-dekoratif-tepsi-orta-sehpa-ve-sunum-icin-yuvarlak-modern-servis-t
 
@@ -2838,7 +2838,7 @@ Lambri panel görünümlü gövde ve iki raftan oluşan duvar düzenleyicisi.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 969,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ahsap-panel-gorunumlu-duvar-rafi-2-rafli-duzenleyici
 
@@ -2864,7 +2864,7 @@ Yedi anahtar askılı ve iki ön bölmeli modern antre rafı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 979,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/anahtarlikli-duvar-rafi-7-askili-2-bolmeli
 
@@ -2886,7 +2886,7 @@ Dalga Formlu Parametrik Duvar Rafı - Heykelsi Büyük Raf
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 4.929,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalga-formlu-parametrik-duvar-rafi-heykelsi-buyuk-raf
 
@@ -2908,7 +2908,7 @@ Yuvarlak köşeli bölmelerden oluşan dalgalı duvar rafı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.059,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalgali-duvar-rafi-ayakkabilik-ve-dekor-rafi
 
@@ -2934,7 +2934,7 @@ Elmas Formlu Duvar Rafı - Geometrik Bitki Rafı
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 359,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/elmas-formlu-duvar-rafi-geometrik-bitki-rafi
 
@@ -2956,7 +2956,7 @@ Açılır garaj kapılı bölmeleri ve anahtar kancaları olan duvar askısı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 419,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/garaj-kapili-anahtarlik-duvar-anahtar-askisi
 
@@ -2978,7 +2978,7 @@ Katmanlı kemer panelli, yarım ay raflı minimal duvar rafı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 569,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kemerli-duvar-rafi-katmanli-minimal-raf
 
@@ -3004,7 +3004,7 @@ Oda köşelerine uygun, altında LED şerit kanalı bulunan çeyrek daire raf.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 779,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/led-kanalli-kose-duvar-rafi-nervurlu-kenarli
 
@@ -3026,7 +3026,7 @@ Papatya çiçekli, raflı ve dört askılı duvar organizeri.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 579,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/papatyali-duvar-duzenleyici-rafli-ve-4-askili
 
@@ -3048,7 +3048,7 @@ Altıgen petek panel ve takılabilir kanca, raf ve tutucu aparatlarından oluşa
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.919,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/petek-duvar-duzenleyici-moduler-panel-ve-aparatlar
 
@@ -3074,7 +3074,7 @@ Home yazılı nervürlü panel, küçük raf ve 5 anahtar askısından oluşan a
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 759,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/rafli-home-anahtarlik-nervurlu-5-askili-duvar-duzenleyici
 
@@ -3096,7 +3096,7 @@ Nervürlü iç yüzeyli, üstünde cam tüp yuvası bulunan minimal duvar rafı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 349,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/tuplu-duvar-rafi-nervurlu-mini-bitki-rafi
 
@@ -3118,7 +3118,7 @@ Renkli altıgen parçaları tablaya sığdırmaya dayalı mantık bulmacası.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 389,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/altigen-mantik-bulmacasi-kutulu-zeka-oyunu
 
@@ -3144,7 +3144,7 @@ Petek şekilli 10 parçayı altıgen tabana yerleştirme bulmacası.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 309,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ari-petegi-bulmacasi-altigen-zeka-oyunu
 
@@ -3166,7 +3166,7 @@ Ayakkabı formunda, gerçek bağcıklı bağcık bağlama eğitim aparatı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 309,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/bagcik-baglama-egiticisi-ayakkabi-baglama-ogrenme-oyuncagi
 
@@ -3188,7 +3188,7 @@ Balonun havasıyla ilerleyen hafif oyuncak araba.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 309,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/balonla-giden-araba-bilim-deney-oyuncagi
 
@@ -3214,7 +3214,7 @@ Sayı ızgaralı, işaretli çarpım tablosu öğrenme tablası.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 569,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/carpim-tablosu-tablasi-egitici-matematik-oyuncagi
 
@@ -3236,7 +3236,7 @@ Yuvarlak uçlu, esnek çocuk cımbızı; pon pon, boncuk ve küçük nesneleri t
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 309,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/cocuk-cimbizi-3-lu-set-ince-motor-beceri-oyuncagi
 
@@ -3258,7 +3258,7 @@ Farklı dokulu topları renk ve dokusuna göre kaplara ayıran, istiflenebilir d
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 699,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/doku-ve-renk-ayirma-seti-duyusal-egitici-oyuncak
 
@@ -3284,7 +3284,7 @@ Mutlu, üzgün, kızgın, şaşkın yüz ifadeli pulları renkli yuvalara yerle�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.499,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/duygu-eslestirme-seti-egitici-duygu-karti-oyuncagi
 
@@ -3306,7 +3306,7 @@ Duyusal kutu, kum ve pirinç oyunları için farklı boyutlarda çocuk kepçeler
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 379,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/duyusal-oyun-kepce-seti-kum-ve-pirinc-oyun-aparati
 
@@ -3328,7 +3328,7 @@ Dönerken gizli mesajı ortaya çıkaran optik topaç.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 489,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/gizli-mesaj-topaci-optik-bilim-oyuncagi
 
@@ -3354,7 +3354,7 @@ Kanal içinde kayan renkli boncukları gruplara ayıran el bulmacası.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 359,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kaydirmali-renk-bulmacasi-cep-boy-zeka-oyunu
 
@@ -3376,7 +3376,7 @@ Numaralı taşları kaydırarak sıraya dizme bulmacası, iki seviye.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 409,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kaydirmali-sayi-bulmacasi-3x3-ve-4x4-zeka-oyunu
 
@@ -3398,7 +3398,7 @@ Kitap kapağı üzerinde dik duran ızgarasıyla dört taşı sıralama oyunu.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.689,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kitap-dort-tas-oyunu-dortlu-siralama-akil-oyunu
 
@@ -3424,7 +3424,7 @@ Kitap Kapat Kutusu Oyunu - Zarlı Sayı Oyunu
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 949,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kitap-kapat-kutusu-oyunu-zarli-sayi-oyunu
 
@@ -3446,7 +3446,7 @@ Kitap kapağı üzerinde duran renkli tahtası ve piyon bölmesiyle kızma birad
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 999,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kitap-kizma-birader-oyunu-kitap-gorunumlu-aile-oyunu
 
@@ -3468,7 +3468,7 @@ Kitap gibi kapanan, açılınca satranç tahtasına dönüşen ve taşlarını i
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.719,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kitap-satranc-takimi-kitap-gorunumlu-katlanir-satranc-tahtasi
 
@@ -3494,7 +3494,7 @@ Kartlık yuvalı ve kalem yerli kum yazı tepsisi; parmakla harf yazma çalışm
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 559,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kum-yazi-tepsisi-harf-karti-yuvali-yaziya-hazirlik-seti
 
@@ -3516,7 +3516,7 @@ On'u Tamamla Sayı Blokları - Toplama Öğrenme Oyuncağı
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 899,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/on-u-tamamla-sayi-bloklari-toplama-ogrenme-oyuncagi
 
@@ -3538,7 +3538,7 @@ Suşi görünümlü bloklar ve çubuklarla oynanan denge kulesi oyunu.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 849,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/susi-denge-kulesi-cubuklu-blok-cekme-oyunu
 
@@ -3564,7 +3564,7 @@ Kırmızı arabayı otoparktan çıkarmaya dayalı kaydırmalı mantık oyunu.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.329,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/trafik-sikismasi-oyunu-arabali-mantik-bulmacasi
 
@@ -3586,7 +3586,7 @@ Uçan Top Oyuncağı - Üflemeli Bilim Oyuncağı
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 309,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ucan-top-oyuncagi-uflemeli-bilim-oyuncagi
 
@@ -3608,7 +3608,7 @@ Renkli parçaları kare tablaya yerleştirmeye dayalı kompakt zeka oyunu.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 509,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/zeka-bulmacasi-cep-boy-parca-yerlestirme-oyunu
 
@@ -3634,7 +3634,7 @@ Anı Müzesi Fotoğraf Çerçevesi 8 Mini Çerçeveli Figürlü Kişiye Özel He
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.089,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ani-muzesi-fotograf-cercevesi-8-mini-cerceveli-figurlu-kisiye-ozel-hediye
 
@@ -3656,7 +3656,7 @@ Mıknatıslı balkabağı fotoğraf tutucu, Cadılar Bayramı buzdolabı magneti
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 219,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/balkabagi-miknatisli-fotograf-tutucu-cadilar-bayrami-buzdolabi-magneti
 
@@ -3678,7 +3678,7 @@ Boncuk desenli, dikey ve yatay kullanılabilen masaüstü fotoğraf çerçevesi.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 419,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/boncuk-desenli-fotograf-cercevesi-masaustu-dekoratif-cerceve-dikey-yatay
 
@@ -3704,7 +3704,7 @@ Kumaş görünümlü büzgülü dekoratif masaüstü fotoğraf çerçevesi.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 459,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/buzgulu-fotograf-cercevesi-kumas-gorunumlu-dekoratif-masaustu-cerceve
 
@@ -3726,7 +3726,7 @@ Japandi Fotoğraf Çerçevesi Çizgili Dokulu Kişiye Özel Yazılı Masaüstü 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 399,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-fotograf-cercevesi-cizgili-dokulu-kisiye-ozel-yazili-masaustu-cerceve
 
@@ -3748,7 +3748,7 @@ Menteşeli kapaklı, sürgülü sayfalı ve mıknatıslı kilitli mini fotoğraf
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 299,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kisiye-ozel-fotograf-kitabi-miknatisli-mini-album
 
@@ -3774,7 +3774,7 @@ Bilgisayar klasörü formunda, akordeon sayfalı mini fotoğraf albümü.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 259,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/klasor-fotograf-albumu-akordeon-sayfali-masa-albumu
 
@@ -3796,7 +3796,7 @@ Instax Mini uyumlu, 12 fotoğraflık kişiye özel klasör fotoğraf albümü.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 599,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/klasor-fotograf-albumu-instax-mini-uyumlu-12-fotograflik-kisiye-ozel-masaustu
 
@@ -3818,7 +3818,7 @@ Minik taşınma kolisi görünümünde, klasör ayraçlı fotoğraf saklama kutu
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 469,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/koli-fotograf-kutusu-klasor-ayracli-saklama-kutusu
 
@@ -3844,7 +3844,7 @@ Açıldığında akordeon fotoğraf sayfalarına dönüşen mıknatıslı küp.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 319,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/manyetik-fotograf-kupu-acilir-akordeon-fotograf-kutusu
 
@@ -3866,7 +3866,7 @@ Mıknatıslı kapaklı, kişiye özel mini fotoğraf albümü anahtarlık.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 329,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/mini-fotograf-albumu-anahtarlik-kisiye-ozel-miknatisli-kapakli-mini-album
 
@@ -3888,7 +3888,7 @@ Masa kenarına takılan, şarj kablolarını yuvalarında tutan düzenleyici.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 329,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/masa-kablo-duzenleyici-kiskacli
 
@@ -3914,7 +3914,7 @@ Japandi Kalemlik Seti - 3'lü Dokulu
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.129,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-kalemlik-seti-3-lu-dokulu
 
@@ -3936,7 +3936,7 @@ Kama formlu, altıgen petek desenli kaymaz kapı tutucu.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/petek-desenli-kapi-stoperi-2-renkli
 
@@ -3958,7 +3958,7 @@ Kürk kenarlı, kemer tokalı Noel Baba botu şeklinde çatal bıçaklık.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 459,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/noel-baba-botu-catal-bicaklik-yilbasi-sofrasi
 
@@ -3984,7 +3984,7 @@ Kap boşaldıkça yer çekimiyle dolan, 3 parçalı vidasız kuru mama haznesi.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.379,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/otomatik-kuru-mama-haznesi-kedi-ve-kopek-mama-dagitici
 
@@ -4006,7 +4006,7 @@ Yuvarlak tabanlı, kavisli askılı masaüstü kulaklık standı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 359,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/tasarim-kulaklik-standi-agir-tabanli
 
@@ -4028,7 +4028,7 @@ Tahterevalli üzerinde iki penguenli, para attıkça dengesi değişen kumbara.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 549,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/penguenli-kumbara-tahterevalli-para-biriktirme-kumbarasi
 
@@ -4054,7 +4054,7 @@ Esnek balıklar ve mini oltalarla oynanan balık tutma oyunu.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 709,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/balik-tutma-oyunu-oltali-cocuk-masa-oyunu
 
@@ -4076,7 +4076,7 @@ Dikey tablalı, kasa temalı iki kişilik strateji oyunu.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.029,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/banka-soygunu-oyunu-iki-kisilik-strateji-oyunu
 
@@ -4098,7 +4098,7 @@ Katlanır tablalı, gemi ve işaret çivili klasik deniz savaşı oyunu.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.429,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/deniz-savasi-oyunu-iki-kisilik-strateji-oyunu
 
@@ -4124,7 +4124,7 @@ Belirgin noktalı 28 taşlı, saklama kutulu modern domino seti.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.029,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/domino-seti-modern-tasarim-kutulu-domino
 
@@ -4146,7 +4146,7 @@ Havuçların altındaki renkleri hatırlamaya dayalı aile hafıza oyunu.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/havuc-hafiza-oyunu-cocuk-kutu-oyunu
 
@@ -4168,7 +4168,7 @@ Döner harf taşlı, adım sayaçlı klasik kelime tahmin oyunu.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.569,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kelime-bulma-oyunu-harf-tahmin-kutu-oyunu
 
@@ -4194,7 +4194,7 @@ Spiral kanallı, taşları renklerine göre kendiliğinden ayıran dörtlü bağ
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.529,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kendinden-ayiran-4-lu-bagla-strateji-kutu-oyunu
 
@@ -4216,7 +4216,7 @@ Nilüfer yaprağı tablalı, kurbağa ve çiçek taşlı XOX oyunu.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 569,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kurbagali-xox-oyunu-sevimli-tic-tac-toe
 
@@ -4238,7 +4238,7 @@ Kale, top ve parmak oyunculu masa üstü futbol seti.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 499,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/parmak-futbolu-masa-ustu-futbol-oyunu
 
@@ -4264,7 +4264,7 @@ Gizli renk sırasını bulmaya dayalı hızlı renk eşleştirme oyunu.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 459,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/renk-eslestirme-yarisi-hizli-aile-oyunu
 
@@ -4286,7 +4286,7 @@ Saklama bölmeli kutu-tabla ve klasik taşlardan oluşan seyahat satranç seti.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 609,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/seyahat-satranc-seti-kutulu-mini-satranc
 
@@ -4308,7 +4308,7 @@ Oyun gecesi kurduğun arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 599,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/cizgili-makyaj-duzenleyici-4-bolmeli-fircalikli-masaustu-kozmetik-organizer
 
@@ -4334,7 +4334,7 @@ Fiyonk detaylı makyaj organizeri; rujları, fırçaları ve takıları ayrı b�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 769,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/fiyonk-makyaj-organizeri-rujluk-fircalik-taki-bolmeli-masaustu-duzenleyici
 
@@ -4356,7 +4356,7 @@ Nervürlü yan panelli, yuvarlak köşeli iki katlı parfüm ve makyaj rafı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 599,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kose-parfum-rafi-nervurlu-2-katli-makyaj-duzenleyici
 
@@ -4378,7 +4378,7 @@ Makyaj Organizeri 10 Bölmeli Fırçalıklı Masaüstü Kozmetik Düzenleyici
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 809,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/makyaj-organizeri-10-bolmeli-fircalikli-masaustu-kozmetik-duzenleyici
 
@@ -4404,7 +4404,7 @@ Saç lastiği, toka ve pensleri bir arada tutan kemer formlu stand.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 299,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/toka-ve-sac-lastigi-standi-kemer-formlu-sac-aksesuari-duzenleyici
 
@@ -4426,7 +4426,7 @@ Gerçekçi krater dokusuyla dolunay görünümlü dekoratif lamba.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 499,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ay-lambasi-krater-dokulu-gece-lambasi
 
@@ -4448,7 +4448,7 @@ Burgu çizgili yumurta formlu abajur ve üçayaklı tabandan oluşan lamba.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 819,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgu-desenli-masa-lambasi-ucayakli
 
@@ -4474,7 +4474,7 @@ A5 ajanda yuvası, çekmecesi ve kalem bölmeleri bulunan masa düzenleyici.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 849,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/a5-ajandalik-masa-duzenleyici-cekmeceli-kalemlik
 
@@ -4496,7 +4496,7 @@ Masası dağınık olan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 999,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/istiflenebilir-cekmece-seti-3-lu-renkli-cekmeceli-duzenleyici
 
@@ -4518,7 +4518,7 @@ Farklı yüksekliklerde beş silindir ve tepsiden oluşan kademeli kalemlik seti
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 829,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kademeli-kalemlik-seti-5-silindirli-masa-duzenleyici
 
@@ -4544,7 +4544,7 @@ Yapıştırma gerektirmeden istiflenen yuvarlak tutamaklı 4'lü çekmece kulesi
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.099,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/modern-cekmece-kulesi-4-lu-istiflenebilir-cekmece
 
@@ -4566,7 +4566,7 @@ Etiket yuvalı küp çekmecelerden oluşan, birbirine geçen modüler düzenleyi
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 899,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/moduler-parca-cekmecesi-etiketli-kup-duzenleyici
 
@@ -4588,7 +4588,7 @@ Sırtında not kağıdı taşıyan, kalem ve şablon bölmeli sevimli su aygır�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 379,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/su-aygiri-masa-duzenleyici-not-kagidi-ve-kalem-tutucu
 
@@ -4614,7 +4614,7 @@ Mutfak dolabının altına monte edilen, çoklu rulo tutucu.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 419,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dolap-alti-strec-film-ve-folyo-tutucu
 
@@ -4636,7 +4636,7 @@ Haftanın günleri için yedi gözlü, her basışta bir adet bırakan tıklamal
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 359,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/gunluk-tiklamali-dagitici-7-gozlu-haftalik-duzenleyici
 
@@ -4658,7 +4658,7 @@ Nilüfer yaprağı formunda, kupaları güvenle üst üste istifleyen 4'lü apar
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 379,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nilufer-kupa-duzenleyici-kupa-istifleme-aparati-4-lu
 
@@ -4684,7 +4684,7 @@ Minimal Laptop Standı - Açılı Yükseltici
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 379,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/minimal-laptop-standi-acili-yukseltici
 
@@ -4706,7 +4706,7 @@ Dört kedi ıstakası, 106 taş ve sepet görünümlü saklama kutusundan oluşa
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 2.849,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kedili-okey-takimi-kedi-istakali-komple-set
 
@@ -4728,7 +4728,7 @@ Dört sosis köpek ıstakası, 106 taş ve örgü desenli saklama kutusundan olu
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 2.849,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kopekli-okey-takimi-sosis-kopek-istakali-komple-set
 
@@ -4754,7 +4754,7 @@ Lastik motorla ilerleyen cep boy yarış arabası.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 319,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/cep-yaris-arabasi-lastik-motorlu-oyuncak-araba
 
@@ -4776,7 +4776,7 @@ Yay mekanizmalı, dört çeker pilsiz oyuncak araba.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 479,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kurmali-4x4-oyuncak-araba-yayli-mekanizmali
 
@@ -4798,7 +4798,7 @@ Dikey peçetelik, nervürlü dik gövdesi, yan çerçevesi ve tepsi tabanıyla m
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 989,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dikey-pecetelik-nervurlu-mendil-kutusu-tepsi-tabanli-dekoratif-kagit-mendil-kutu
 
@@ -4824,7 +4824,7 @@ Tepesinde kurabiye adam figürü bulunan, karlı tabanlı yılbaşı havluluğu.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.949,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kurabiye-adam-kagit-havluluk-yilbasi-temali
 
@@ -4846,7 +4846,7 @@ Nervürlü dekoratif mendil kutusu, dikey çizgili modern gövdesi ve çıkarıl
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 749,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-mendil-kutusu-kapakli-dekoratif-pecetelik-banyo-ve-salon-icin-kagit-men
 
@@ -4868,7 +4868,7 @@ Nervürlü mendil kutusu kılıfı, derin dikey nervürleri, yuvarlatılmış k�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 769,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-mendil-kutusu-kilifi-dekoratif-pecetelik-salon-ve-banyo-icin-kagit-mend
 
@@ -4894,7 +4894,7 @@ Katmanlı parçaların birleşerek ayakta duran fil figürüne dönüştüğü 3
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 429,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/3d-fil-yapbozu-gecmeli-katmanli-egitici-oyuncak
 
@@ -4916,7 +4916,7 @@ A'dan Z'ye kabartma harflerin kendi yuvasına oturduğu alfabe yapbozu.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 539,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/alfabe-yapbozu-harfleri-yerine-yerlestirme-oyuncagi
 
@@ -4938,7 +4938,7 @@ Kalın hayvan parçalarının kare tablada yerine oturduğu şekil yapbozu.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 549,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/hayvan-sekil-yapbozu-sekil-eslestirme-oyuncagi
 
@@ -4964,7 +4964,7 @@ Kemik parçalarının birleşerek ayakta duran triceratops iskeletine dönüşt�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 359,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/triceratops-iskelet-yapbozu-dinozor-3d-maket
 
@@ -4986,7 +4986,7 @@ Damar kanallarıyla suyu tahliye eden yaprak şekilli sabunluk.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 249,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/yaprak-formlu-sabunluk-suzgecli
 
@@ -5008,7 +5008,7 @@ Mutfak dolabının altına monte edilen kavisli tek parça kağıt havlu tutucu.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 419,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kagit-havluluk-dolap-alti-tek-parca-rulo-tutucu
 
@@ -5034,7 +5034,7 @@ Burgu fasetli yüzeyli, geniş ağızlı ve su tabaklı modern saksı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 339,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgu-desenli-saksi-su-tabakli-modern-saksi
 
@@ -5056,7 +5056,7 @@ Pürüzsüz gövdeli, çevirerek çıkarılan tabaklı büyük saksı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.099,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/buyuk-tabakli-saksi-cikarilabilir-tabakli-genis-saksi
 
@@ -5078,7 +5078,7 @@ Saplı çerçeve içinde asılı dokulu saksıdan oluşan masa saksısı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 649,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/cerceveli-masa-saksisi-sapli-tasinabilir-saksi
 
@@ -5104,7 +5104,7 @@ Akışkan dikey dalga desenli, su tabaklı dekoratif saksı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 379,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalga-desenli-saksi-su-tabakli-dekoratif-saksi
 
@@ -5126,7 +5126,7 @@ Nilüfer yaprakları formunda, tabanında bas-aç gizli çekmecesi olan saksı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 549,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/gizli-bolmeli-saksi-nilufer-formlu-saksi
 
@@ -5148,7 +5148,7 @@ Halka çerçeve içinde su hazneli, ayaklı masa üstü saksı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 419,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/halka-masa-saksisi-ayakli-kendinden-sulamali-saksi
 
@@ -5174,7 +5174,7 @@ Bambu formlu, su haznesi ve yüzen seviye göstergesi olan kendinden sulamalı s
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 669,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kendinden-sulamali-saksi-bambu-formlu-su-gostergeli
 
@@ -5196,7 +5196,7 @@ Mini Sera Saksı - Klasik Sera Görünümlü Dekoratif Saksı
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 549,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/mini-sera-saksi-klasik-sera-gorunumlu-dekoratif-saksi
 
@@ -5218,7 +5218,7 @@ Nervürlü gövdesi kontrast renkli tabağıyla bütünleşik modern saksı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 469,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-tabakli-saksi-iki-renkli-modern-saksi
 
@@ -5244,7 +5244,7 @@ Poligon dokulu gövdesi ve sarmal tabağıyla modern saksı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 519,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/poligon-desenli-saksi-tabakli
 
@@ -5266,7 +5266,7 @@ Dalgalı dokulu üç saksı ve ayaklı standlarından oluşan set.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.309,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/respiro-dalgali-saksi-seti-3-lu-ayakli-stand
 
@@ -5288,7 +5288,7 @@ Gövdesinde kabartma kış manzarası bulunan, ışıkla canlanan ayaklı fener.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 389,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kis-manzarali-fener-ayakli-led-mumluk
 
@@ -5314,7 +5314,7 @@ Kremalı mumlar, şeker kamışları ve kurabiye adamla yılbaşı mum dekoru.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.479,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kurabiye-temali-mum-dekoru-led-isikli-yilbasi-susu
 
@@ -5336,7 +5336,7 @@ Dantel desenli kanatları ve delikli gövdesiyle ışık saçan melek fener.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 339,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/melek-figurlu-led-fener-dantel-kanatli
 
@@ -5358,7 +5358,7 @@ Işınsal nervürlü, yuvarlak formlu LED tealight mumluk.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 239,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-led-mumluk-deniz-kabugu-formlu
 
@@ -5384,7 +5384,7 @@ Zikzak Profilli Tablet Standı - Tepsili
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 799,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/zikzak-profilli-tablet-standi-tepsili
 
@@ -5406,7 +5406,7 @@ Ciltli kitap gibi kapanan, açılınca tavla tahtasına dönüşen tavla takım�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.199,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kitap-tavla-takimi-kitap-gorunumlu-katlanir-tavla
 
@@ -5428,7 +5428,7 @@ Dış kenarı ince nervürlü, sade oval tepsi.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 349,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-oval-tepsi-anahtar-ve-taki-tepsisi
 
@@ -5454,7 +5454,7 @@ Altıgen çerçeveli, petek düzeninde birleştirilebilen duvar saksısı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 289,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/altigen-duvar-saksisi-petek-dizilimli-askili-saksi
 
@@ -5476,7 +5476,7 @@ Duvara monte ray üzerinde kayarak konumlanan nervürlü 3'lü saksı seti.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.009,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/duvar-ray-saksi-seti-kayar-askili-3-lu-saksi
 
@@ -5498,7 +5498,7 @@ Işıklı Ev Yılbaşı Takvimi - 25 Çekmeceli Geri Sayım
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.499,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/isikli-ev-yilbasi-takvimi-25-cekmeceli-geri-sayim
 
@@ -5524,7 +5524,7 @@ Katlı ağaç formunda, 24 numaralı çekmeceli ve yıldızlı yılbaşı takvim
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.439,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/yilbasi-agaci-takvim-24-cekmeceli-yilbasi-geri-sayim
 
@@ -5546,7 +5546,7 @@ Halka çerçevenin alt yarısında saksısı bulunan yuvarlak duvar saksısı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 299,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/yuvarlak-duvar-saksisi-halka-cerceveli-askili-saksi
 
@@ -5568,7 +5568,7 @@ Bulut Halkalı Vazo - Modern Dekoratif Vazo
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 419,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/bulut-halkali-vazo-modern-dekoratif-vazo
 
@@ -5594,7 +5594,7 @@ Akışkan dalga desenli, silindir formlu modern vazo.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 449,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalga-desenli-dekoratif-vazo-20-cm
 
@@ -5616,7 +5616,7 @@ Nervürlü tepsi, damla vazo, iki kemer dekor ve mumluktan oluşan 5 parçalı s
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.119,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dekoratif-vazo-ve-mumluk-seti-tepsili-5-parca
 
@@ -5638,7 +5638,7 @@ Akıcı spiral nervürleri ve dar boynuyla zarif dekoratif vazo.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 409,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/felicia-vazo-spiral-nervurlu-dekoratif-vazo
 
@@ -5664,7 +5664,7 @@ Birbirini tamamlayan iki minimal formlu İskandinav tarzı vazo.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 959,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/iskandinav-vazo-seti-2-li-minimal-dekoratif-vazo
 
@@ -5686,7 +5686,7 @@ Japandi Mini Vazo Seti - 3'lü Nervürlü
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 519,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-mini-vazo-seti-3-lu-nervurlu
 
@@ -5708,7 +5708,7 @@ Biri büyük biri küçük, ince nervürlü Japandi tarzı vazo ikilisi.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.519,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-vazo-seti-2-li-nervurlu
 
@@ -5734,7 +5734,7 @@ Nervürlü Amfora Vazo Seti - 3'lü
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.099,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-vazo-seti-3-lu-nervurlu
 
@@ -5756,7 +5756,7 @@ Lino Oluklu Vazo - İki Renkli Minimal Dekoratif Vazo
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 549,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/lino-oluklu-vazo-iki-renkli-minimal-dekoratif-vazo
 
@@ -5778,7 +5778,7 @@ Fasetli geniş gövdesi ve ince uzun boynuyla retro tarz vazo.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 589,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/mcm-retro-vazo-fasetli
 
@@ -5804,7 +5804,7 @@ Biri uzun biri kısa, ince nervürlü 2'li silindir vazo seti.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 269,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-ince-vazo-seti-2-li-uzun-ve-kisa
 
@@ -5826,7 +5826,7 @@ Geniş tabanlı damla formu ve ince çizgileriyle Japandi vazo.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 499,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/shizu-japandi-vazo-damla-formlu
 
@@ -5848,7 +5848,7 @@ Yoğun çapraz kafes dokulu, yuvarlak gövdeli modern vazo.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 579,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/vanta-kafes-desenli-vazo
 
@@ -5874,7 +5874,7 @@ Açık kafes dokulu, içinden ışık geçen katmanlı yılbaşı ağacı.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 349,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kafes-desenli-isikli-yilbasi-agaci
 
@@ -5896,7 +5896,7 @@ Spiral, pul dokulu ve burgu formlu üç farklı yılbaşı ağacından oluşan s
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.619,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/modern-yilbasi-agaci-seti-3-lu-yildizli
 
@@ -5918,7 +5918,7 @@ Yıldızlı masaüstü çam ağacı biblo, dekoratif yılbaşı süsü.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 299,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dekoratif-yilbasi-agaci-yildizli-masaustu-cam-agaci-biblo-yilbasi-susu
 
@@ -5944,7 +5944,7 @@ Işıklı Kardan Adam - LED Mumlu Yılbaşı Dekoru
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 379,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/isikli-kardan-adam-led-mumlu-yilbasi-dekoru
 
@@ -5966,7 +5966,7 @@ Dantel detaylı altı farklı kar tanesinden oluşan asılabilir süs seti.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 249,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kar-tanesi-yilbasi-susu-seti-6-li
 
@@ -5988,7 +5988,7 @@ Kedili Yılbaşı Ağacı Süsü - Üst Üste Kediler
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 319,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kedili-yilbasi-agaci-susu-ust-uste-kediler
 
@@ -6014,7 +6014,7 @@ Kurabiye ev, kurabiye adamlar ve şeker kamışlarıyla renkli yılbaşı çelen
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 659,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kurabiye-ev-yilbasi-celengi-kapi-susu
 
@@ -6036,7 +6036,7 @@ Meryem, Yusuf ve bebeği tek kompozisyonda birleştiren minimal Noel figürü.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.199,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/minimal-kutsal-aile-figuru-noel-dekoru-15-cm
 
@@ -6058,7 +6058,7 @@ Nervürlü gövdeli, uzun şapkalı minimal fındıkkıran asker figürü.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 399,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/modern-findikkiran-asker-biblo-japandi
 
@@ -6084,7 +6084,7 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 299,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/orgu-desenli-fiyonk-yilbasi-susu
 
@@ -6106,7 +6106,7 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 879,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/orgu-desenli-kardan-adam-biblo-bereli-ve-atkili
 
@@ -6128,7 +6128,7 @@ Saç örgüsü desenli, asma halkalı 3'lü yılbaşı ağacı topu seti.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 329,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/orgu-desenli-yilbasi-topu-seti-3-lu
 
@@ -6154,7 +6154,7 @@ Yıldızlı ve süs toplu, 3'lü masaüstü dekoratif yılbaşı ağacı seti.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 649,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/yilbasi-agaci-3-lu-set-yildizli-sus-toplu-masaustu-dekoratif-cam-agaci
 
@@ -6176,7 +6176,7 @@ Kıvrımlı kurdeleli, asılabilir küçük fiyonk süslerinden oluşan set.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/yilbasi-fiyonk-sus-seti
 
@@ -6198,7 +6198,7 @@ Kar detaylı, fiyonklu kapaklı dekoratif yılbaşı hediye kutusu.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 819,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/yilbasi-hediye-kutusu-kapakli-kar-detayli-fiyonklu-dekoratif-kutu
 
@@ -6224,7 +6224,7 @@ Kırmızı desenli 7 adet kırılmaz yılbaşı ağacı top süsü.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.879,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/yilbasi-top-sus-seti-7-adet-kirmizi-desenli-yilbasi-agaci-susu-kirilmaz
 
@@ -6246,7 +6246,7 @@ Desenli, askılı 6 adet yıldız yılbaşı ağacı süsü.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 279,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/yilbasi-yildiz-sus-seti-6-adet-askili-yilbasi-agaci-susu-desenli-yildiz
 
@@ -6268,7 +6268,7 @@ Alttan Tablalı Kulak Çubuğu Dispenseri, pamuk, kulak çubuğu ve bakım ürü
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 469,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/alttan-tablali-kulak-cubugu-dispenseri-silk-parlak-banyo-duzenleyici
 
@@ -6294,7 +6294,7 @@ Banyo Pamuk ve Kulak Çubuğu Düzenleyici, pamuk, kulak çubuğu ve bakım ür�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 899,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/banyo-pamuk-ve-kulak-cubugu-duzenleyici-silk-parlak-3d-baski
 
@@ -6316,7 +6316,7 @@ Banyosunu toplamak isteyen birine yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/cicekli-pamuk-seyahat-kutusu-silk-parlak-seyahat-kabi
 
@@ -6338,7 +6338,7 @@ Cilt Bakım Standı, pamuk, kulak çubuğu ve bakım ürünlerini banyoda düzen
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 309,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/cilt-bakim-standi-silk-parlak-banyo-duzenleyici
 
@@ -6364,7 +6364,7 @@ Duvar Tipi Fitilli Banyo Düzenleyici, pamuk, kulak çubuğu ve bakım ürünler
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 489,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/duvar-tipi-fitilli-banyo-duzenleyici-silk-parlak-3d-baski
 
@@ -6386,7 +6386,7 @@ Duvar Tipi Fön Askısı, saç kurutma makinesini duvarda güvenle tutan, banyod
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 249,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/duvar-tipi-fon-askisi-silk-parlak-3d-baski
 
@@ -6408,7 +6408,7 @@ Fitilli Kulak Çubuğu Dispenseri, pamuk, kulak çubuğu ve bakım ürünlerini 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 229,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/fitilli-kulak-cubugu-dispenseri-silk-parlak-banyo-duzenleyici
 
@@ -6434,7 +6434,7 @@ Fitilli Vanity Düzenleyici, pamuk, kulak çubuğu ve bakım ürünlerini banyod
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 2.349,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/fitilli-vanity-duzenleyici-silk-parlak-3d-baski
 
@@ -6456,7 +6456,7 @@ Geometrik Kulak Çubuğu Dispenseri, pamuk, kulak çubuğu ve bakım ürünlerin
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/geometrik-kulak-cubugu-dispenseri-silk-parlak-banyo-duzenleyici
 
@@ -6478,7 +6478,7 @@ Japandi Banyo Seti, pamuk, kulak çubuğu ve bakım ürünlerini banyoda düzenl
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 949,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-banyo-seti-silk-parlak-banyo-duzenleyici
 
@@ -6504,7 +6504,7 @@ Kapaklı Çok Amaçlı Kap, pamuk, kulak çubuğu ve bakım ürünlerini banyoda
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 549,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kapakli-cok-amacli-kap-silk-parlak-banyo-duzenleyici
 
@@ -6526,7 +6526,7 @@ Kapitone Banyo Sepeti, pamuk, kulak çubuğu ve bakım ürünlerini banyoda düz
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 309,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kapitone-banyo-sepeti-silk-parlak-banyo-duzenleyici
 
@@ -6548,7 +6548,7 @@ Kulak Çubuğu Kabı, pamuk, kulak çubuğu ve bakım ürünlerini banyoda düze
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 369,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kulak-cubugu-kabi-silk-parlak-banyo-duzenleyici
 
@@ -6574,7 +6574,7 @@ Kulak Çubuğu Seyahat Kabı, pamuk, kulak çubuğu ve küçük bakım ürünler
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kulak-cubugu-seyahat-kabi-silk-parlak-3d-baski
 
@@ -6596,7 +6596,7 @@ Minimal Banyo Taşıma Düzenleyici, pamuk, kulak çubuğu ve bakım ürünlerin
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.049,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/minimal-banyo-tasima-duzenleyici-silk-parlak-3d-baski
 
@@ -6618,7 +6618,7 @@ Modern Banyo Taşıma Düzenleyici, pamuk, kulak çubuğu ve bakım ürünlerini
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 649,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/modern-banyo-tasima-duzenleyici-silk-parlak-3d-baski
 
@@ -6644,7 +6644,7 @@ Banyosunu toplamak isteyen birine yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 379,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/onden-tablali-kulak-cubugu-dispenseri-silk-parlak-banyo-duzenleyici
 
@@ -6666,7 +6666,7 @@ Pamuk Seyahat Kabı, pamuk, kulak çubuğu ve küçük bakım ürünlerini çant
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/pamuk-seyahat-kabi-silk-parlak-3d-baski
 
@@ -6688,7 +6688,7 @@ Pamuk ve Kulak Çubuğu Kabı, pamuk, kulak çubuğu ve bakım ürünlerini bany
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/pamuk-ve-kulak-cubugu-kabi-silk-parlak-banyo-duzenleyici
 
@@ -6714,7 +6714,7 @@ Pamuk ve Kulak Çubuğu Tutucu, pamuk, kulak çubuğu ve bakım ürünlerini ban
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 599,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/pamuk-ve-kulak-cubugu-tutucu-silk-parlak-banyo-duzenleyici
 
@@ -6736,7 +6736,7 @@ Vidalı Kapaklı Kozmetik Kap Seti, pamuk, kulak çubuğu ve küçük bakım ür
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/vidali-kapakli-kozmetik-kap-seti-silk-parlak-seyahat-kabi
 
@@ -6758,7 +6758,7 @@ Bulut Kalemlik, kalem, makas ve masa gereçlerini bir arada tutan dekoratif kale
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 349,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/bulut-kalemlik-silk-parlak-3d-baski
 
@@ -6784,7 +6784,7 @@ Buruşuk Silk Kalemlik, makyaj fırçalarınızı ve kalemlerinizi dik ve düzen
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burusuk-silk-kalemlik-silk-parlak-makyaj-fircaligi
 
@@ -6806,7 +6806,7 @@ Fermuarlı Şişme Mont Kalemlik, kalem, makas ve masa gereçlerini bir arada tu
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 239,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/fermuarli-sisme-mont-kalemlik-silk-parlak-3d-baski
 
@@ -6828,7 +6828,7 @@ Fırça ve Kalemlik, makyaj fırçalarınızı ve kalemlerinizi dik ve düzenli 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 329,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/firca-ve-kalemlik-silk-parlak-makyaj-fircaligi
 
@@ -6854,7 +6854,7 @@ Geniş Ağızlı Şişme Mont Kalemlik, kalem, makas ve masa gereçlerini bir ar
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 239,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/genis-agizli-sisme-mont-kalemlik-silk-parlak-3d-baski
 
@@ -6876,7 +6876,7 @@ Kalp Kalemlik, kalem, makas ve masa gereçlerini bir arada tutan dekoratif kalem
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 309,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kalp-kalemlik-silk-parlak-3d-baski
 
@@ -6898,7 +6898,7 @@ Kapitone Kalp Kalemlik, kalem, makas ve masa gereçlerini bir arada tutan dekora
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kapitone-kalp-kalemlik-silk-parlak-3d-baski
 
@@ -6924,7 +6924,7 @@ Kapüşonlu Şişme Mont Kalemlik, kalem, makas ve masa gereçlerini bir arada t
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 339,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kapusonlu-sisme-mont-kalemlik-silk-parlak-3d-baski
 
@@ -6946,7 +6946,7 @@ Kese Kalemlik, makyaj fırçalarınızı ve kalemlerinizi dik ve düzenli tutan 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kese-kalemlik-silk-parlak-makyaj-fircaligi
 
@@ -6968,7 +6968,7 @@ Marshmallow Silk Kalemlik, makyaj fırçalarınızı ve kalemlerinizi dik ve dü
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 439,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/marshmallow-silk-kalemlik-silk-parlak-makyaj-fircaligi
 
@@ -6994,7 +6994,7 @@ Silk Fiyonklu Kalemlik, makyaj fırçalarınızı ve kalemlerinizi dik ve düzen
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 309,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/silk-fiyonklu-kalemlik-silk-parlak-makyaj-fircaligi
 
@@ -7016,7 +7016,7 @@ Masası dağınık olan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 219,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/sisme-mont-kalemlik-silk-parlak-3d-baski
 
@@ -7038,7 +7038,7 @@ Bulut Kademeli Stand, parfüm ve cilt bakım ürünlerinizi kademeli olarak serg
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 359,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/bulut-kademeli-stand-silk-parlak-parfum-ve-bakim-standi
 
@@ -7064,7 +7064,7 @@ Döner Makyaj Kabı, makyaj ürünlerinizi, fırçalarınızı ve bakım ürünl
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 499,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/doner-makyaj-kabi-silk-parlak-makyaj-organizeri
 
@@ -7086,7 +7086,7 @@ Fitilli Çekmeceli Düzenleyici, makyaj ürünlerinizi, fırçalarınızı ve ba
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.149,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/fitilli-cekmeceli-duzenleyici-silk-parlak-makyaj-organizeri
 
@@ -7108,7 +7108,7 @@ Fitilli Dikdörtgen Fırçalık, makyaj fırçalarınızı ve kalemlerinizi dik 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 419,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/fitilli-dikdortgen-fircalik-silk-parlak-makyaj-fircaligi
 
@@ -7134,7 +7134,7 @@ Geniş Bölmeli Kozmetik Organizeri, makyaj ürünlerinizi, fırçalarınızı v
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.199,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/genis-bolmeli-kozmetik-organizeri-silk-parlak-3d-baski
 
@@ -7156,7 +7156,7 @@ Makyaj masası dağınık olan birine yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 549,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/iskandinav-fitilli-coklu-duzenleyici-silk-parlak-makyaj-organizeri
 
@@ -7178,7 +7178,7 @@ Makyaj masası dağınık olan birine yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 2.749,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/iskandinav-uclu-makyaj-organizeri-silk-parlak-3d-baski
 
@@ -7204,7 +7204,7 @@ Kademeli Sergi Rafı, parfüm ve cilt bakım ürünlerinizi kademeli olarak serg
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 489,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kademeli-sergi-rafi-silk-parlak-parfum-ve-bakim-standi
 
@@ -7226,7 +7226,7 @@ Kalp Toka Düzenleyici, toka, saç lastiği ve saç aksesuarlarını bir arada v
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 229,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kalp-toka-duzenleyici-silk-parlak-3d-baski
 
@@ -7248,7 +7248,7 @@ Kalpli Ruj ve Balm Standı, ruj ve dudak balmlarınızı düzenli ve kolay ulaş
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kalpli-ruj-ve-balm-standi-silk-parlak-ruj-ve-balm-tutucu
 
@@ -7274,7 +7274,7 @@ Kapitone Çanta Formlu Fırçalık, makyaj fırçalarınızı ve kalemlerinizi d
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 359,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kapitone-canta-formlu-fircalik-silk-parlak-makyaj-fircaligi
 
@@ -7296,7 +7296,7 @@ Kapitone Fırçalık Düzenleyici, makyaj fırçalarınızı ve kalemlerinizi di
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 329,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kapitone-fircalik-duzenleyici-silk-parlak-makyaj-fircaligi
 
@@ -7318,7 +7318,7 @@ Kozmetik Kutusu ve Kalemlik, makyaj ürünlerinizi, fırçalarınızı ve bakım
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 289,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kozmetik-kutusu-ve-kalemlik-silk-parlak-makyaj-organizeri
 
@@ -7344,7 +7344,7 @@ Kozmetik Organizer Seti, makyaj ürünlerinizi, fırçalarınızı ve bakım ür
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 799,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kozmetik-organizer-seti-silk-parlak-makyaj-organizeri
 
@@ -7366,7 +7366,7 @@ Makyaj ve Parfüm Organizeri, parfüm ve cilt bakım ürünlerinizi kademeli ola
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 699,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/makyaj-ve-parfum-organizeri-silk-parlak-parfum-ve-bakim-standi
 
@@ -7388,7 +7388,7 @@ Manikür İstasyonu Büyük, evde manikür ve oje uygulamasını rahatlatan ergo
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/manikur-istasyonu-buyuk-silk-parlak-3d-baski
 
@@ -7414,7 +7414,7 @@ Modern Kademeli Raf, parfüm ve cilt bakım ürünlerinizi kademeli olarak sergi
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 599,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/modern-kademeli-raf-silk-parlak-parfum-ve-bakim-standi
 
@@ -7436,7 +7436,7 @@ Modüler Düzenleyici, makyaj ürünlerinizi, fırçalarınızı ve bakım ürü
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 749,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/moduler-duzenleyici-silk-parlak-makyaj-organizeri
 
@@ -7458,7 +7458,7 @@ Peri Figürlü Fırçalık, makyaj fırçalarınızı ve kalemlerinizi dik ve d�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 469,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/peri-figurlu-fircalik-silk-parlak-makyaj-fircaligi
 
@@ -7484,7 +7484,7 @@ Saten Büzgülü Fırçalık, makyaj fırçalarınızı ve kalemlerinizi dik ve 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 339,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/saten-buzgulu-fircalik-silk-parlak-makyaj-fircaligi
 
@@ -7506,7 +7506,7 @@ Vanity Kozmetik Organizeri, makyaj ürünlerinizi, fırçalarınızı ve bakım 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 949,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/vanity-kozmetik-organizeri-silk-parlak-3d-baski
 
@@ -7528,7 +7528,7 @@ Yuvarlak Köşeli Masa Düzenleyici, kalem, makas ve masa gereçlerini bir arada
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 2.099,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/yuvarlak-koseli-masa-duzenleyici-silk-parlak-kalemlik
 
@@ -7554,7 +7554,7 @@ Yaprak formunda, damar kanallı ve uçtan damlatmalı büyük sabunluk. Yüksek 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 399,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/buyuk-yaprak-sabunluk-suzgecli-damlalikli-yuksek-ayakli
 
@@ -7576,7 +7576,7 @@ Akışkan Kendinden Sulamalı Saksı, hazneli yapısı sayesinde bitkinin suyu k
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 359,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/akiskan-kendinden-sulamali-saksi-hazneli-dekoratif-saksi
 
@@ -7598,7 +7598,7 @@ Akustik Panel İçin Duvar Vazosu, duvara monte edilen dekoratif saksıdır. At�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 329,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/akustik-panel-icin-duvar-vazosu-dekoratif-duvar-saksisi
 
@@ -7624,7 +7624,7 @@ Ay Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölyemizde 3D bask
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 319,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ay-saksi-ic-mekan-bitki-saksisi
 
@@ -7646,7 +7646,7 @@ Ayaklı Yuvarlak Nervürlü Saksı, iç mekân bitkileri için dekoratif saksıd
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 339,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ayakli-yuvarlak-nervurlu-saksi-ic-mekan-bitki-saksisi
 
@@ -7668,7 +7668,7 @@ Bonsai Saksısı, iç mekân bitkileri için dekoratif saksıdır. Atölyemizde 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 699,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/bonsai-saksisi-ic-mekan-bitki-saksisi
 
@@ -7694,7 +7694,7 @@ Dalgalı Saksı ve Sarmal Tabak, iç mekân bitkileri için dekoratif saksıdır
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 379,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalgali-saksi-ve-sarmal-tabak-ic-mekan-bitki-saksisi
 
@@ -7716,7 +7716,7 @@ Gizli Tabaklı Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölyem
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 409,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/gizli-tabakli-saksi-ic-mekan-bitki-saksisi
 
@@ -7738,7 +7738,7 @@ Kabarcık Küp Saksı, sukulent, kaktüs ve küçük bitkiler için tasarlanmı�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 289,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kabarcik-kup-saksi-ic-mekan-bitki-saksisi
 
@@ -7764,7 +7764,7 @@ Minimal Yuvarlak Saksı, iç mekân bitkileri için dekoratif saksıdır. Atöly
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 319,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/minimal-yuvarlak-saksi-ic-mekan-bitki-saksisi
 
@@ -7786,7 +7786,7 @@ Nervürlü Drenajlı Saksı, iç mekân bitkileri için dekoratif saksıdır. At
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 599,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-drenajli-saksi-ic-mekan-bitki-saksisi
 
@@ -7808,7 +7808,7 @@ Organik Geometrik Saksılar, iç mekân bitkileri için dekoratif saksıdır. At
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 389,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/organik-geometrik-saksilar-ic-mekan-bitki-saksisi
 
@@ -7834,7 +7834,7 @@ Origami Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölyemizde 3D
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/origami-saksi-ic-mekan-bitki-saksisi
 
@@ -7856,7 +7856,7 @@ Parametrik İç Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölye
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/parametrik-ic-saksi-ic-mekan-bitki-saksisi
 
@@ -7878,7 +7878,7 @@ Poligon Orkide Saksısı, iç mekân bitkileri için dekoratif saksıdır. Atöl
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 409,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/poligon-orkide-saksisi-ic-mekan-bitki-saksisi
 
@@ -7904,7 +7904,7 @@ Retro Drenajlı Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölye
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 2.299,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/retro-drenajli-saksi-ic-mekan-bitki-saksisi
 
@@ -7926,7 +7926,7 @@ Retro Gizli Tabaklı Saksı, iç mekân bitkileri için dekoratif saksıdır. At
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 549,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/retro-gizli-tabakli-saksi-ic-mekan-bitki-saksisi
 
@@ -7948,7 +7948,7 @@ Sulamalı Saksı Koleksiyonu, hazneli yapısı sayesinde bitkinin suyu kendi ken
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 749,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/sulamali-saksi-koleksiyonu-hazneli-dekoratif-saksi
 
@@ -7974,7 +7974,7 @@ Sulamalı Sukulent Saksısı, hazneli yapısı sayesinde bitkinin suyu kendi ken
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 439,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/sulamali-sukulent-saksisi-hazneli-dekoratif-saksi
 
@@ -7996,7 +7996,7 @@ Taş Dokulu Mini Saksı, sukulent, kaktüs ve küçük bitkiler için tasarlanm�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 229,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/tas-dokulu-mini-saksi-ic-mekan-bitki-saksisi
 
@@ -8018,7 +8018,7 @@ Taş Görünümlü Sulamalı Saksı, hazneli yapısı sayesinde bitkinin suyu ke
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 699,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/tas-gorunumlu-sulamali-saksi-hazneli-dekoratif-saksi
 
@@ -8044,7 +8044,7 @@ Toprak Formlu Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölyemi
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 549,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/toprak-formlu-saksi-ic-mekan-bitki-saksisi
 
@@ -8066,7 +8066,7 @@ Yükseltilmiş Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölyem
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.599,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/yukseltilmis-saksi-ic-mekan-bitki-saksisi
 
@@ -8088,7 +8088,7 @@ Zen Akış Sulamalı Saksı, hazneli yapısı sayesinde bitkinin suyu kendi kend
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 389,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/zen-akis-sulamali-saksi-hazneli-dekoratif-saksi
 
@@ -8114,7 +8114,7 @@ Kozalak Ev Mumluk, içine yerleştirilen LED mum ile sıcak ve yumuşak bir ış
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 219,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kozalak-ev-mumluk-3d-baski-yilbasi-dekoru
 
@@ -8136,7 +8136,7 @@ LED Mumluk Ağaçlar, içine yerleştirilen LED mum ile sıcak ve yumuşak bir �
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 219,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/led-mumluk-agaclar-3d-baski-yilbasi-dekoru
 
@@ -8158,7 +8158,7 @@ LED Mumluk Kardan Adam, içine yerleştirilen LED mum ile sıcak ve yumuşak bir
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 289,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/led-mumluk-kardan-adam-3d-baski-yilbasi-dekoru
 
@@ -8184,7 +8184,7 @@ Mumluk Yılbaşı Ağacı, içine yerleştirilen LED mum ile sıcak ve yumuşak 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 379,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/mumluk-yilbasi-agaci-3d-baski-yilbasi-dekoru
 
@@ -8206,7 +8206,7 @@ Noel Baba Fener, içine yerleştirilen LED mum ile sıcak ve yumuşak bir ışı
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 549,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/noel-baba-fener-led-mumluk-yilbasi-dekoru
 
@@ -8228,7 +8228,7 @@ Yıldız Mumluk Seti, içine yerleştirilen LED mum ile sıcak ve yumuşak bir �
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 339,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/yildiz-mumluk-seti-3d-baski-yilbasi-dekoru
 
@@ -8254,7 +8254,7 @@ Dalgalı Oval Vanity Tepsisi, makyaj ürünlerinizi, fırçalarınızı ve bakı
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalgali-oval-vanity-tepsisi-silk-parlak-makyaj-organizeri
 
@@ -8276,7 +8276,7 @@ Japandi Fitilli Tepsi, makyaj ürünlerinizi, fırçalarınızı ve bakım ürü
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-fitilli-tepsi-silk-parlak-makyaj-organizeri
 
@@ -8298,7 +8298,7 @@ Kapitone Vanity Tepsisi, makyaj ürünlerinizi, fırçalarınızı ve bakım ür
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 239,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kapitone-vanity-tepsisi-silk-parlak-makyaj-organizeri
 
@@ -8324,7 +8324,7 @@ Kulplu Kapitone Vanity Tepsisi, makyaj ürünlerinizi, fırçalarınızı ve bak
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 339,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kulplu-kapitone-vanity-tepsisi-silk-parlak-makyaj-organizeri
 
@@ -8346,7 +8346,7 @@ Akışkan Heykel Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/akiskan-heykel-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -8368,7 +8368,7 @@ Dalga Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için tasarlanm�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 359,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalga-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -8394,7 +8394,7 @@ Drapeli Modern Vazo, kuru çiçek ve pampas aranjmanları için parlak silk yüz
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 999,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/drapeli-modern-vazo-silk-parlak-3d-baski
 
@@ -8416,7 +8416,7 @@ Fiyonklu Vazo, kuru çiçek ve pampas aranjmanları için parlak silk yüzeyli d
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 379,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/fiyonklu-vazo-silk-parlak-3d-baski
 
@@ -8438,7 +8438,7 @@ Halat Dokulu Vazo, kuru çiçek ve pampas aranjmanları için parlak silk yüzey
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 459,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/halat-dokulu-vazo-silk-parlak-3d-baski
 
@@ -8464,7 +8464,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 299,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/iki-parcali-heykel-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -8486,7 +8486,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 299,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ikili-zarif-vazo-seti-dekoratif-vazo-seti
 
@@ -8508,7 +8508,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 239,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ince-spiral-modern-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -8534,7 +8534,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ince-zarif-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -8556,7 +8556,7 @@ Japandi Vazo Üçlüsü, kuru çiçek, pampas ve yapay çiçek aranjmanları iç
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-vazo-uclusu-kuru-cicek-ve-pampas-vazosu
 
@@ -8578,7 +8578,7 @@ Kabarcık Vazo, kuru çiçek ve pampas aranjmanları için parlak silk yüzeyli 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 249,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kabarcik-vazo-silk-parlak-3d-baski
 
@@ -8604,7 +8604,7 @@ Kağıt Torba Vazo, kuru çiçek ve pampas aranjmanları için parlak silk yüze
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 369,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kagit-torba-vazo-silk-parlak-3d-baski
 
@@ -8626,7 +8626,7 @@ Kapitone Fiyonklu Vazo, kuru çiçek ve pampas aranjmanları için parlak silk y
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 479,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kapitone-fiyonklu-vazo-silk-parlak-3d-baski
 
@@ -8648,7 +8648,7 @@ Kelebek Fiyonklu Vazo, kuru çiçek ve pampas aranjmanları için parlak silk y�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 349,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kelebek-fiyonklu-vazo-silk-parlak-3d-baski
 
@@ -8674,7 +8674,7 @@ Klasik Kıvrım Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/klasik-kivrim-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -8696,7 +8696,7 @@ Kumaş Kese Görünümlü Vazo, kuru çiçek ve pampas aranjmanları için parla
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kumas-kese-gorunumlu-vazo-silk-parlak-3d-baski
 
@@ -8718,7 +8718,7 @@ Kurdele Vazo, kuru çiçek ve pampas aranjmanları için parlak silk yüzeyli de
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 249,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kurdele-vazo-silk-parlak-3d-baski
 
@@ -8744,7 +8744,7 @@ Nervürlü Modern Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları içi
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 219,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-modern-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -8766,7 +8766,7 @@ Nilüfer Spiral Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 349,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nilufer-spiral-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -8788,7 +8788,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 459,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/orgu-dokulu-fiyonklu-vazo-silk-parlak-3d-baski
 
@@ -8814,7 +8814,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 389,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/orgu-dokulu-vazo-silk-parlak-3d-baski
 
@@ -8836,7 +8836,7 @@ Zarif Spiral Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için tas
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/zarif-spiral-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -8858,7 +8858,7 @@ Zeytin Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için tasarlanm
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/zeytin-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -8884,7 +8884,7 @@ Burgu Yılbaşı Ağacı, konsol, şömine önü, raf ya da çalışma masasınd
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 419,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgu-yilbasi-agaci-3d-baski-yilbasi-dekoru
 
@@ -8906,7 +8906,7 @@ Japandi Desteksiz Ağaç, konsol, şömine önü, raf ya da çalışma masasınd
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-desteksiz-agac-masaustu-yilbasi-dekoru
 
@@ -8928,7 +8928,7 @@ Spiral Yılbaşı Ağacı, konsol, şömine önü, raf ya da çalışma masasın
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/spiral-yilbasi-agaci-3d-baski-yilbasi-dekoru
 
@@ -8954,7 +8954,7 @@ Yılbaşı Ağaçları Seti, konsol, şömine önü, raf ya da çalışma masas�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 699,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/yilbasi-agaclari-seti-3d-baski-yilbasi-dekoru
 
@@ -8976,7 +8976,7 @@ Açılır Yılbaşı Ağacı Mini, çocukların ve yetişkinlerin keyifle oynaya
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/acilir-yilbasi-agaci-mini-3d-baski-yilbasi-dekoru
 
@@ -8998,7 +8998,7 @@ Ağaçlı Kapı Köşesi, kapı kasasının üst köşesine vida ya da yapışt�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 229,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/agacli-kapi-kosesi-3d-baski-yilbasi-dekoru
 
@@ -9024,7 +9024,7 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/celenk-fotograf-susu-3d-baski-yilbasi-dekoru
 
@@ -9046,7 +9046,7 @@ Cüceli Kapı Köşesi, kapı kasasının üst köşesine vida ya da yapıştır
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/cuceli-kapi-kosesi-3d-baski-yilbasi-dekoru
 
@@ -9068,7 +9068,7 @@ Dönen Yılbaşı Ağacı, çocukların ve yetişkinlerin keyifle oynayabileceğ
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 649,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/donen-yilbasi-agaci-3d-baski-yilbasi-dekoru
 
@@ -9094,7 +9094,7 @@ Geyik Başlı Şişe Tıpası, yılbaşı sofranıza ve ikramlarınıza neşeli 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/geyik-basli-sise-tipasi-yilbasi-sofra-dekoru
 
@@ -9116,7 +9116,7 @@ Japandi Yılbaşı Topu, yılbaşı ağacınıza zarif ve modern bir dokunuş ka
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 249,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-yilbasi-topu-3d-baski-yilbasi-dekoru
 
@@ -9138,7 +9138,7 @@ Kar Tanesi Geyik, raflarınıza, yılbaşı masanıza ve çocuk odasına sevimli
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 329,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kar-tanesi-geyik-yilbasi-biblosu
 
@@ -9164,7 +9164,7 @@ Kar Tanesi Süs Seti, yılbaşı ağacınıza zarif ve modern bir dokunuş katar
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kar-tanesi-sus-seti-yilbasi-agaci-susu
 
@@ -9186,7 +9186,7 @@ Kış Kurabiye Kalıpları, yılbaşı sofranıza ve ikramlarınıza neşeli bir
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 379,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kis-kurabiye-kaliplari-yilbasi-sofra-dekoru
 
@@ -9208,7 +9208,7 @@ Kış Treni Kar Küresi, pencere önü, raf ve konsollarda kış masalı havası
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 289,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kis-treni-kar-kuresi-3d-baski-yilbasi-dekoru
 
@@ -9234,7 +9234,7 @@ Kurabiye Ejderha, raflarınıza, yılbaşı masanıza ve çocuk odasına sevimli
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 849,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kurabiye-ejderha-yilbasi-biblosu
 
@@ -9256,7 +9256,7 @@ LED Işıklı Yılbaşı Köyü, pencere önü, raf ve konsollarda kış masalı
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 899,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/led-isikli-yilbasi-koyu-3d-baski-yilbasi-dekoru
 
@@ -9278,7 +9278,7 @@ Modern Yılbaşı Topları, yılbaşı ağacınıza zarif ve modern bir dokunuş
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 2.099,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/modern-yilbasi-toplari-3d-baski-yilbasi-dekoru
 
@@ -9304,7 +9304,7 @@ Noel Baba Ayaklı Kâse, yılbaşı sofranıza ve ikramlarınıza neşeli bir do
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 259,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/noel-baba-ayakli-kase-yilbasi-sofra-dekoru
 
@@ -9326,7 +9326,7 @@ Noel Baba Kapı Köşesi, kapı kasasının üst köşesine vida ya da yapışt�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/noel-baba-kapi-kosesi-3d-baski-yilbasi-dekoru
 
@@ -9348,7 +9348,7 @@ Noel Baba Şişe Şapkası, yılbaşı sofranıza ve ikramlarınıza neşeli bir
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/noel-baba-sise-sapkasi-yilbasi-sofra-dekoru
 
@@ -9374,7 +9374,7 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 649,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/orgu-hediye-kutusu-3d-baski-yilbasi-dekoru
 
@@ -9396,7 +9396,7 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 399,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/orgu-kardan-adam-biblo-yilbasi-biblosu
 
@@ -9418,7 +9418,7 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/orgu-kurabiye-adam-yilbasi-biblosu
 
@@ -9444,7 +9444,7 @@ Spiral Yılbaşı Topu, yılbaşı ağacınıza zarif ve modern bir dokunuş kat
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/spiral-yilbasi-topu-3d-baski-yilbasi-dekoru
 
@@ -9466,7 +9466,7 @@ Büzgülü Kese Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 309,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/buzgulu-kese-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -9488,7 +9488,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 239,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/cubuklu-bitki-sulama-kuresi-yavas-sulama-aparati
 
@@ -9514,7 +9514,7 @@ Uçları yumuşakça kıvrılan, vidası görünmeyen 90 cm uzunluğunda sade y�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.449,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/gizli-montajli-minimal-duvar-rafi-90-cm-yuvarlak-uclu-uzun-raf
 
@@ -9536,7 +9536,7 @@ Kutulu, istiflenebilir akrobat figürlü denge ve kule kurma oyunu.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 819,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/akrobat-denge-oyunu-istiflenebilir-figur-kule-kurma-oyuncagi-kutulu
 
@@ -9558,7 +9558,7 @@ Küçük çocuğu olan bir arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.709,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/cubuklu-sayma-seti-1-9-rakam-kartli-egitici-matematik-oyuncagi-kutulu
 
@@ -9584,7 +9584,7 @@ Kesir Daireleri, çocukların kesir kavramını görerek ve dokunarak öğrendi�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 729,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kesir-daireleri-egitici-matematik-seti-kesir-ogrenme-yapbozu-21-parca
 
@@ -9606,7 +9606,7 @@ Rakam Yapbozu ve Sayma Tahtası, çocukların 1'den 10'a kadar rakamları tanıy
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 789,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/rakam-yapbozu-ve-sayma-tahtasi-1-10-rakam-ogrenme-egitici-oyuncak-seti
 
@@ -9628,7 +9628,7 @@ Zigzag Araba Pisti 4 Katlı Rampa 4 Arabalı Aktivite Oyuncağı
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.169,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/zigzag-araba-pisti-4-katli-rampa-4-arabali-aktivite-oyuncagi
 
@@ -9654,7 +9654,7 @@ Küçük çocuğu olan bir arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 599,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/360-doner-makyaj-organizeri-silk-parlak-3d-baski
 
@@ -9676,7 +9676,7 @@ Makyaj masası dağınık olan birine yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 599,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/360-fircalik-ve-organizer-silk-parlak-makyaj-organizeri
 
@@ -9698,7 +9698,7 @@ Ağaç Formlu Takı Kutusu, takılarınızı ve küçük eşyalarınızı koruya
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 489,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/agac-formlu-taki-kutusu-silk-parlak-3d-baski
 
@@ -9724,7 +9724,7 @@ Ayaklı Deniz Kabuğu Takı Tabağı, yüzük, küpe, kolye ve küçük aksesuar
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 289,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ayakli-deniz-kabugu-taki-tabagi-silk-parlak-taki-duzenleyici
 
@@ -9746,7 +9746,7 @@ Bölmeli Kozmetik Organizeri, makyaj ürünlerinizi, fırçalarınızı ve bakı
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 949,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/bolmeli-kozmetik-organizeri-silk-parlak-3d-baski
 
@@ -9768,7 +9768,7 @@ Bölmeli Makyaj Organizeri, makyaj ürünlerinizi, fırçalarınızı ve bakım 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 699,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/bolmeli-makyaj-organizeri-silk-parlak-3d-baski
 
@@ -9794,7 +9794,7 @@ Büyük Fiyonk Takı Kutusu, takılarınızı ve küçük eşyalarınızı koruy
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 289,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/buyuk-fiyonk-taki-kutusu-silk-parlak-3d-baski
 
@@ -9816,7 +9816,7 @@ Büyük Fiyonklu Fırçalık, makyaj fırçalarınızı ve kalemlerinizi dik ve 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 459,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/buyuk-fiyonklu-fircalik-silk-parlak-makyaj-fircaligi
 
@@ -9838,7 +9838,7 @@ Büzgülü Kese Fırçalık, makyaj fırçalarınızı ve kalemlerinizi dik ve d
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 349,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/buzgulu-kese-fircalik-silk-parlak-makyaj-fircaligi
 
@@ -9864,7 +9864,7 @@ Makyaj masası dağınık olan birine yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 449,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/cicekli-masa-ve-makyaj-organizeri-silk-parlak-kalemlik
 
@@ -9886,7 +9886,7 @@ Makyaj masası dağınık olan birine yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 359,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/cift-bolmeli-fiyonklu-fircalik-silk-parlak-makyaj-fircaligi
 
@@ -9908,7 +9908,7 @@ Dalga Desenli Takı Kutusu, takılarınızı ve küçük eşyalarınızı koruya
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 349,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalga-desenli-taki-kutusu-silk-parlak-3d-baski
 
@@ -9934,7 +9934,7 @@ Dalgalı Fiyonk Takı Tepsisi, yüzük, küpe, kolye ve küçük aksesuarların�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalgali-fiyonk-taki-tepsisi-silk-parlak-taki-duzenleyici
 
@@ -9956,7 +9956,7 @@ Deniz Kabuğu Takı Tabağı, yüzük, küpe, kolye ve küçük aksesuarlarını
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 259,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/deniz-kabugu-taki-tabagi-silk-parlak-taki-duzenleyici
 
@@ -9978,7 +9978,7 @@ Döner Makyaj ve Saklama Organizeri, makyaj ürünlerinizi, fırçalarınızı v
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 949,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/doner-makyaj-ve-saklama-organizeri-silk-parlak-3d-baski
 
@@ -10004,7 +10004,7 @@ El Formlu Takı Standı, yüzük, küpe, kolye ve küçük aksesuarlarınızı �
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 339,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/el-formlu-taki-standi-silk-parlak-taki-duzenleyici
 
@@ -10026,7 +10026,7 @@ Fistolu Vanity Tepsisi, makyaj ürünlerinizi, fırçalarınızı ve bakım ür�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 249,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/fistolu-vanity-tepsisi-silk-parlak-makyaj-organizeri
 
@@ -10048,7 +10048,7 @@ Fitilli Makyaj Fırçalığı, makyaj fırçalarınızı ve kalemlerinizi dik ve
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 369,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/fitilli-makyaj-fircaligi-silk-parlak-3d-baski
 
@@ -10074,7 +10074,7 @@ Fitilli Makyaj Kabı, makyaj ürünlerinizi, fırçalarınızı ve bakım ürün
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 549,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/fitilli-makyaj-kabi-silk-parlak-makyaj-organizeri
 
@@ -10096,7 +10096,7 @@ Fiyonk Desenli Seyahat Kutu Seti, pamuk, kulak çubuğu ve küçük bakım ürü
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 599,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/fiyonk-desenli-seyahat-kutu-seti-silk-parlak-seyahat-kabi
 
@@ -10118,7 +10118,7 @@ Fiyonk Takı Tabağı, yüzük, küpe, kolye ve küçük aksesuarlarınızı ş�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/fiyonk-taki-tabagi-silk-parlak-taki-duzenleyici
 
@@ -10144,7 +10144,7 @@ Fiyonk Takı Tepsisi, yüzük, küpe, kolye ve küçük aksesuarlarınızı şı
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/fiyonk-taki-tepsisi-silk-parlak-taki-duzenleyici
 
@@ -10166,7 +10166,7 @@ Fiyonklu Çok Bölmeli Kumanda Kutusu, kalem, makas ve masa gereçlerini bir ara
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 379,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/fiyonklu-cok-bolmeli-kumanda-kutusu-silk-parlak-kalemlik
 
@@ -10188,7 +10188,7 @@ Fiyonklu Fırçalık Organizeri, makyaj fırçalarınızı ve kalemlerinizi dik 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 329,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/fiyonklu-fircalik-organizeri-silk-parlak-makyaj-fircaligi
 
@@ -10214,7 +10214,7 @@ Fiyonklu Fırçalık, makyaj fırçalarınızı ve kalemlerinizi dik ve düzenli
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 229,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/fiyonklu-fircalik-silk-parlak-makyaj-fircaligi
 
@@ -10236,7 +10236,7 @@ Fiyonklu Kolye Standı ve Takı Tabağı, yüzük, küpe, kolye ve küçük akse
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 349,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/fiyonklu-kolye-standi-ve-taki-tabagi-silk-parlak-taki-duzenleyici
 
@@ -10258,7 +10258,7 @@ Fiyonklu Makyaj Fırçalığı, makyaj fırçalarınızı ve kalemlerinizi dik v
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 379,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/fiyonklu-makyaj-fircaligi-silk-parlak-3d-baski
 
@@ -10284,7 +10284,7 @@ Fiyonklu Masa Düzenleyici, kalem, makas ve masa gereçlerini bir arada tutan de
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 239,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/fiyonklu-masa-duzenleyici-silk-parlak-kalemlik
 
@@ -10306,7 +10306,7 @@ Fiyonklu Parfüm ve Makyaj Sepeti, makyaj ürünlerinizi, fırçalarınızı ve 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 469,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/fiyonklu-parfum-ve-makyaj-sepeti-silk-parlak-makyaj-organizeri
 
@@ -10328,7 +10328,7 @@ Fiyonklu Saklama Kutusu, makyaj ürünlerinizi, fırçalarınızı ve bakım ür
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/fiyonklu-saklama-kutusu-silk-parlak-makyaj-organizeri
 
@@ -10354,7 +10354,7 @@ Fiyonklu Takı Kasesi, yüzük, küpe, kolye ve küçük aksesuarlarınızı ş�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 239,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/fiyonklu-taki-kasesi-silk-parlak-taki-duzenleyici
 
@@ -10376,7 +10376,7 @@ Fiyonklu Takı Tepsisi, yüzük, küpe, kolye ve küçük aksesuarlarınızı ş
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/fiyonklu-taki-tepsisi-silk-parlak-taki-duzenleyici
 
@@ -10398,7 +10398,7 @@ Fiyonklu Takı ve Anahtar Kasesi, yüzük, küpe, kolye ve küçük aksesuarlar�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 279,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/fiyonklu-taki-ve-anahtar-kasesi-silk-parlak-taki-duzenleyici
 
@@ -10424,7 +10424,7 @@ Makyaj masası dağınık olan birine yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 219,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/istiflenebilir-cicek-fiyonk-taki-kutusu-silk-parlak-3d-baski
 
@@ -10446,7 +10446,7 @@ Makyaj masası dağınık olan birine yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.849,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/istiflenebilir-moduler-organizer-silk-parlak-makyaj-organizeri
 
@@ -10468,7 +10468,7 @@ Kabarcık Kozmetik Kabı, makyaj fırçalarınızı ve kalemlerinizi dik ve düz
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 219,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kabarcik-kozmetik-kabi-silk-parlak-makyaj-fircaligi
 
@@ -10494,7 +10494,7 @@ Kabarık Silk Fırçalık, makyaj fırçalarınızı ve kalemlerinizi dik ve dü
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 329,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kabarik-silk-fircalik-silk-parlak-makyaj-fircaligi
 
@@ -10516,7 +10516,7 @@ Kabarık Yüzük Tabağı, yüzük, küpe, kolye ve küçük aksesuarlarınızı
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 229,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kabarik-yuzuk-tabagi-silk-parlak-taki-duzenleyici
 
@@ -10538,7 +10538,7 @@ Kalp Desenli Kapaklı Kutu, takılarınızı ve küçük eşyalarınızı koruya
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 279,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kalp-desenli-kapakli-kutu-silk-parlak-taki-kutusu
 
@@ -10564,7 +10564,7 @@ Kalp Formlu Çekmeceli Takı Kutusu, takılarınızı ve küçük eşyalarınız
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.799,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kalp-formlu-cekmeceli-taki-kutusu-silk-parlak-3d-baski
 
@@ -10586,7 +10586,7 @@ Kalp Formlu Fırça Temizleme Altlığı, makyaj ürünlerinizi, fırçalarını
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kalp-formlu-firca-temizleme-altligi-silk-parlak-makyaj-organizeri
 
@@ -10608,7 +10608,7 @@ Kalp Formlu Makyaj ve Masa Düzenleyici, makyaj ürünlerinizi, fırçalarınız
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 349,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kalp-formlu-makyaj-ve-masa-duzenleyici-silk-parlak-makyaj-organizeri
 
@@ -10634,7 +10634,7 @@ Kalp Formlu Masa ve Makyaj İstasyonu, makyaj ürünlerinizi, fırçalarınızı
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 479,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kalp-formlu-masa-ve-makyaj-istasyonu-silk-parlak-makyaj-organizeri
 
@@ -10656,7 +10656,7 @@ Kalp Hediye Kutusu, takılarınızı ve küçük eşyalarınızı koruyarak sakl
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kalp-hediye-kutusu-silk-parlak-3d-baski
 
@@ -10678,7 +10678,7 @@ Kalp Kutu, takılarınızı ve küçük eşyalarınızı koruyarak saklayan deko
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 599,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kalp-kutu-silk-parlak-taki-kutusu
 
@@ -10704,7 +10704,7 @@ Kapitone Fiyonk Takı Tepsisi, yüzük, küpe, kolye ve küçük aksesuarların�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 299,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kapitone-fiyonk-taki-tepsisi-silk-parlak-taki-duzenleyici
 
@@ -10726,7 +10726,7 @@ Kapitone Fiyonklu Makyaj Fırçalığı, makyaj fırçalarınızı ve kalemlerin
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 649,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kapitone-fiyonklu-makyaj-fircaligi-silk-parlak-3d-baski
 
@@ -10748,7 +10748,7 @@ Kapitone Fiyonklu Takı Kutusu, takılarınızı ve küçük eşyalarınızı ko
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 229,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kapitone-fiyonklu-taki-kutusu-silk-parlak-3d-baski
 
@@ -10774,7 +10774,7 @@ Kapitone Makyaj Tepsisi, makyaj ürünlerinizi, fırçalarınızı ve bakım ür
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 279,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kapitone-makyaj-tepsisi-silk-parlak-makyaj-organizeri
 
@@ -10796,7 +10796,7 @@ Korse Fırçalık Organizeri, makyaj fırçalarınızı ve kalemlerinizi dik ve 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 479,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/korse-fircalik-organizeri-silk-parlak-makyaj-fircaligi
 
@@ -10818,7 +10818,7 @@ Korse Formlu Fırçalık, makyaj fırçalarınızı ve kalemlerinizi dik ve düz
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 309,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/korse-formlu-fircalik-silk-parlak-makyaj-fircaligi
 
@@ -10844,7 +10844,7 @@ Kozmetik Raf Modülü, makyaj ürünlerinizi, fırçalarınızı ve bakım ürü
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 649,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kozmetik-raf-modulu-silk-parlak-makyaj-organizeri
 
@@ -10866,7 +10866,7 @@ Küpe Bölmeli Seyahat Takı Kutusu, takılarınızı ve küçük eşyalarınız
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 299,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kupe-bolmeli-seyahat-taki-kutusu-silk-parlak-3d-baski
 
@@ -10888,7 +10888,7 @@ Kurdele Fiyonk Takı Düzenleyici, yüzük, küpe, kolye ve küçük aksesuarlar
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 279,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kurdele-fiyonk-taki-duzenleyici-silk-parlak-3d-baski
 
@@ -10914,7 +10914,7 @@ Kurdeleli Fiyonk Takı Tabağı, yüzük, küpe, kolye ve küçük aksesuarları
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 419,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kurdeleli-fiyonk-taki-tabagi-silk-parlak-taki-duzenleyici
 
@@ -10936,7 +10936,7 @@ Makyaj Fırçalığı, makyaj fırçalarınızı ve kalemlerinizi dik ve düzenl
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 499,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/makyaj-fircaligi-silk-parlak-3d-baski
 
@@ -10958,7 +10958,7 @@ Melek Kanadı Takı Tabağı, yüzük, küpe, kolye ve küçük aksesuarlarını
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 369,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/melek-kanadi-taki-tabagi-silk-parlak-taki-duzenleyici
 
@@ -10984,7 +10984,7 @@ Modüler Kozmetik Organizeri, makyaj ürünlerinizi, fırçalarınızı ve bakı
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 699,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/moduler-kozmetik-organizeri-silk-parlak-3d-baski
 
@@ -11006,7 +11006,7 @@ Modüler Makyaj Organizeri, makyaj ürünlerinizi, fırçalarınızı ve bakım 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.399,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/moduler-makyaj-organizeri-silk-parlak-3d-baski
 
@@ -11028,7 +11028,7 @@ Modüler Makyaj ve Banyo Düzenleyici, makyaj ürünlerinizi, fırçalarınızı
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.599,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/moduler-makyaj-ve-banyo-duzenleyici-silk-parlak-makyaj-organizeri
 
@@ -11054,7 +11054,7 @@ Pliseli Vanity Sepeti, makyaj ürünlerinizi, fırçalarınızı ve bakım ürü
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 289,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/pliseli-vanity-sepeti-silk-parlak-makyaj-organizeri
 
@@ -11076,7 +11076,7 @@ Sevimli Banyo Düzenleyicileri, pamuk, kulak çubuğu ve bakım ürünlerini ban
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 399,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/sevimli-banyo-duzenleyicileri-silk-parlak-3d-baski
 
@@ -11098,7 +11098,7 @@ Silindir Fırçalık Seti, makyaj fırçalarınızı ve kalemlerinizi dik ve dü
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 309,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/silindir-fircalik-seti-silk-parlak-makyaj-fircaligi
 
@@ -11124,7 +11124,7 @@ Silk Deniz Kabuğu Kutu, takılarınızı ve küçük eşyalarınızı koruyarak
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/silk-deniz-kabugu-kutu-silk-parlak-taki-kutusu
 
@@ -11146,7 +11146,7 @@ Silk Fiyonklu Makyaj Fırçalığı, makyaj fırçalarınızı ve kalemlerinizi 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 349,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/silk-fiyonklu-makyaj-fircaligi-silk-parlak-3d-baski
 
@@ -11168,7 +11168,7 @@ Silk Fiyonklu Saklama Kabı, makyaj fırçalarınızı ve kalemlerinizi dik ve d
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 349,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/silk-fiyonklu-saklama-kabi-silk-parlak-makyaj-fircaligi
 
@@ -11194,7 +11194,7 @@ Silk Kalp Takı Kutusu, yüzük, küpe, kolye ve küçük aksesuarlarınızı ş
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/silk-kalp-taki-kutusu-silk-parlak-taki-duzenleyici
 
@@ -11216,7 +11216,7 @@ Sürgülü Kapaklı Kozmetik Kutusu, takılarınızı ve küçük eşyalarınız
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 649,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/surgulu-kapakli-kozmetik-kutusu-silk-parlak-3d-baski
 
@@ -11238,7 +11238,7 @@ Süzgeçli Banyo Tezgâh Düzenleyici, pamuk, kulak çubuğu ve bakım ürünler
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 999,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/suzgecli-banyo-tezgah-duzenleyici-silk-parlak-3d-baski
 
@@ -11264,7 +11264,7 @@ Taç Formlu Yüzüklük Tepsi, yüzük, küpe, kolye ve küçük aksesuarların�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/tac-formlu-yuzukluk-tepsi-silk-parlak-taki-duzenleyici
 
@@ -11286,7 +11286,7 @@ Telefon Standlı Fiyonklu Düzenleyici, kalem, makas ve masa gereçlerini bir ar
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 409,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/telefon-standli-fiyonklu-duzenleyici-silk-parlak-kalemlik
 
@@ -11308,7 +11308,7 @@ Tuğla Duvar Desenli Fırçalık, makyaj fırçalarınızı ve kalemlerinizi dik
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 249,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/tugla-duvar-desenli-fircalik-silk-parlak-makyaj-fircaligi
 
@@ -11334,7 +11334,7 @@ Vanity Organizeri, makyaj ürünlerinizi, fırçalarınızı ve bakım ürünler
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 479,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/vanity-organizeri-silk-parlak-3d-baski
 
@@ -11356,7 +11356,7 @@ Zarif Fiyonklu Fırçalık, makyaj fırçalarınızı ve kalemlerinizi dik ve d�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 249,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/zarif-fiyonklu-fircalik-silk-parlak-makyaj-fircaligi
 
@@ -11378,7 +11378,7 @@ Akantus Yaprağı Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları içi
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 379,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/akantus-yapragi-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -11404,7 +11404,7 @@ Akış Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölyemizde 3D 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 649,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/akis-saksi-ic-mekan-bitki-saksisi
 
@@ -11426,7 +11426,7 @@ Akışkan Damla Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölye
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 699,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/akiskan-damla-saksi-ic-mekan-bitki-saksisi
 
@@ -11448,7 +11448,7 @@ Akışkan Dilimli Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları içi
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 749,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/akiskan-dilimli-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -11474,7 +11474,7 @@ Altıgen Damlamalı Duvar/Masa Saksısı, duvara monte edilen dekoratif saksıd�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 949,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/altigen-damlamali-duvar-masa-saksisi-dekoratif-duvar-saksisi
 
@@ -11496,7 +11496,7 @@ Altıgen Retro Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölyem
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 359,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/altigen-retro-saksi-ic-mekan-bitki-saksisi
 
@@ -11518,7 +11518,7 @@ Ay Formlu Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için tasarl
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 749,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ay-formlu-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -11544,7 +11544,7 @@ Ayaklı Kare Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölyemiz
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 949,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ayakli-kare-saksi-ic-mekan-bitki-saksisi
 
@@ -11566,7 +11566,7 @@ Ayaklı Retro Saksı, sukulent, kaktüs ve küçük bitkiler için tasarlanmış
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 429,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ayakli-retro-saksi-ic-mekan-bitki-saksisi
 
@@ -11588,7 +11588,7 @@ Ayaklı Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölyemizde 3D
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 699,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ayakli-saksi-ic-mekan-bitki-saksisi
 
@@ -11614,7 +11614,7 @@ Bohem Halka Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için tasa
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/bohem-halka-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -11636,7 +11636,7 @@ Bohem Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölyemizde 3D b
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 459,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/bohem-saksi-ic-mekan-bitki-saksisi
 
@@ -11658,7 +11658,7 @@ Boşluklu Nordik Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 599,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/bosluklu-nordik-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -11684,7 +11684,7 @@ Burgulu Akışkan Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları içi
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 259,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgulu-akiskan-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -11706,7 +11706,7 @@ Burgulu İnce Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için ta
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 279,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgulu-ince-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -11728,7 +11728,7 @@ Burgulu Modern Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için t
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 389,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgulu-modern-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -11754,7 +11754,7 @@ Burgulu Spiral Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için t
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgulu-spiral-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -11776,7 +11776,7 @@ Büyük Boy Yer Saksısı, iç mekân bitkileri için dekoratif saksıdır. Atö
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.649,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/buyuk-boy-yer-saksisi-ic-mekan-bitki-saksisi
 
@@ -11798,7 +11798,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 649,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/cakil-halka-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -11824,7 +11824,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 399,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/can-formlu-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -11846,7 +11846,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 699,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/cicek-pusulasi-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -11868,7 +11868,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 449,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/cift-dokulu-saksi-ic-mekan-bitki-saksisi
 
@@ -11894,7 +11894,7 @@ Dalgalı Çiçek Saksısı, iç mekân bitkileri için dekoratif saksıdır. At�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 599,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalgali-cicek-saksisi-ic-mekan-bitki-saksisi
 
@@ -11916,7 +11916,7 @@ Dalgalı Heykel Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 599,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalgali-heykel-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -11938,7 +11938,7 @@ Dalgalı Nervürlü Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları i�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.899,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalgali-nervurlu-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -11964,7 +11964,7 @@ Dalgalı Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için tasarla
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 349,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalgali-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -11986,7 +11986,7 @@ Damla Formlu Japandi Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları i
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 399,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/damla-formlu-japandi-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -12008,7 +12008,7 @@ Dekoratif Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için tasarl
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 699,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dekoratif-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -12034,7 +12034,7 @@ Deniz Kabuğu Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için ta
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 299,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/deniz-kabugu-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -12056,7 +12056,7 @@ Desenli Modern Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölyem
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 499,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/desenli-modern-saksi-ic-mekan-bitki-saksisi
 
@@ -12078,7 +12078,7 @@ Desenli Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölyemizde 3D
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 399,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/desenli-saksi-ic-mekan-bitki-saksisi
 
@@ -12104,7 +12104,7 @@ Desenli Silindir Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 649,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/desenli-silindir-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -12126,7 +12126,7 @@ Dilimli Zeytin Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için t
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 479,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dilimli-zeytin-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -12148,7 +12148,7 @@ Dokulu Sade Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için tasa
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 899,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dokulu-sade-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -12174,7 +12174,7 @@ Drenajlı Tabaklı Saksı, iç mekân bitkileri için dekoratif saksıdır. Atö
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 3.649,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/drenajli-tabakli-saksi-ic-mekan-bitki-saksisi
 
@@ -12196,7 +12196,7 @@ Durgun Su Saksı Seti, hazneli yapısı sayesinde bitkinin suyu kendi kendine al
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 549,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/durgun-su-saksi-seti-dekoratif-saksi-seti
 
@@ -12218,7 +12218,7 @@ Elmas Desenli Duvar Saksısı, duvara monte edilen dekoratif saksıdır. Atölye
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.149,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/elmas-desenli-duvar-saksisi-dekoratif-duvar-saksisi
 
@@ -12244,7 +12244,7 @@ Ev Formlu Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için tasarl
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 279,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ev-formlu-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -12266,7 +12266,7 @@ Fraktal Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için tasarlan
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 599,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/fraktal-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -12288,7 +12288,7 @@ Geometrik Modern Saksı, iç mekân bitkileri için dekoratif saksıdır. Atöly
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 379,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/geometrik-modern-saksi-ic-mekan-bitki-saksisi
 
@@ -12314,7 +12314,7 @@ Halat Desenli Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölyemi
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 329,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/halat-desenli-saksi-ic-mekan-bitki-saksisi
 
@@ -12336,7 +12336,7 @@ Halkalı İkiz Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için t
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 449,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/halkali-ikiz-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -12358,7 +12358,7 @@ Heykelsi Akış Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 299,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/heykelsi-akis-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -12384,7 +12384,7 @@ Hilal Dekor Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için tasa
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 259,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/hilal-dekor-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -12406,7 +12406,7 @@ Hücre Desenli Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölyem
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 389,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/hucre-desenli-saksi-ic-mekan-bitki-saksisi
 
@@ -12428,7 +12428,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 439,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/iki-parcali-drenajli-saksi-ic-mekan-bitki-saksisi
 
@@ -12454,7 +12454,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.399,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ince-kendinden-sulamali-saksi-hazneli-dekoratif-saksi
 
@@ -12476,7 +12476,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ince-nervurlu-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -12498,7 +12498,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ince-uzun-burgu-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -12524,7 +12524,7 @@ Işınsal Dokulu Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.099,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/isinsal-dokulu-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -12546,7 +12546,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 549,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/iskandinav-dokulu-saksi-ic-mekan-bitki-saksisi
 
@@ -12568,7 +12568,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 419,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/iskandinav-zarif-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -12594,7 +12594,7 @@ Japandi Amfora Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için t
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 599,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-amfora-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -12616,7 +12616,7 @@ Japandi Boyun Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için ta
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 699,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-boyun-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -12638,7 +12638,7 @@ Japandi İkili Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için t
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.299,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-ikili-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -12664,7 +12664,7 @@ Japandi Küre Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için ta
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.699,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-kure-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -12686,7 +12686,7 @@ Japandi Saksı, hazneli yapısı sayesinde bitkinin suyu kendi kendine almasın�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.899,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-saksi-kendinden-sulamali-saksi
 
@@ -12708,7 +12708,7 @@ Japandi Vazo No.2, kuru çiçek, pampas ve yapay çiçek aranjmanları için tas
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 549,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-vazo-no-2-kuru-cicek-ve-pampas-vazosu
 
@@ -12734,7 +12734,7 @@ Kabarcık Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölyemizde 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.399,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kabarcik-saksi-ic-mekan-bitki-saksisi
 
@@ -12756,7 +12756,7 @@ Kademeli Spiral Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kademeli-spiral-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -12778,7 +12778,7 @@ Kafes Desenli Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için ta
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 849,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kafes-desenli-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -12804,7 +12804,7 @@ Kafes Dokulu Uzun Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları içi
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.199,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kafes-dokulu-uzun-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -12826,7 +12826,7 @@ Kare Halka Nervürlü Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 599,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kare-halka-nervurlu-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -12848,7 +12848,7 @@ Kare Modern Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölyemizd
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 749,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kare-modern-saksi-ic-mekan-bitki-saksisi
 
@@ -12874,7 +12874,7 @@ Kare Tabaklı Dekor Saksı, iç mekân bitkileri için dekoratif saksıdır. At�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 849,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kare-tabakli-dekor-saksi-ic-mekan-bitki-saksisi
 
@@ -12896,7 +12896,7 @@ Karo Desenli Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için tas
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 409,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/karo-desenli-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -12918,7 +12918,7 @@ Kedi Saksı, sukulent, kaktüs ve küçük bitkiler için tasarlanmış dekorati
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kedi-saksi-ic-mekan-bitki-saksisi
 
@@ -12944,7 +12944,7 @@ Kemer Desenli Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölyemi
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 489,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kemer-desenli-saksi-ic-mekan-bitki-saksisi
 
@@ -12966,7 +12966,7 @@ Kilitli Tabaklı Saksı, iç mekân bitkileri için dekoratif saksıdır. Atöly
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 379,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kilitli-tabakli-saksi-ic-mekan-bitki-saksisi
 
@@ -12988,7 +12988,7 @@ Kinetik Desenli Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölye
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 699,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kinetik-desenli-saksi-ic-mekan-bitki-saksisi
 
@@ -13014,7 +13014,7 @@ Kırık Yüzeyli Saksı, iç mekân bitkileri için dekoratif saksıdır. Atöly
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 549,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kirik-yuzeyli-saksi-ic-mekan-bitki-saksisi
 
@@ -13036,7 +13036,7 @@ Kıvrımlı Çiçek Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları i�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kivrimli-cicek-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -13058,7 +13058,7 @@ Kıvrımlı Saksı Seti, iç mekân bitkileri için dekoratif saksıdır. Atöly
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.299,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kivrimli-saksi-seti-dekoratif-saksi-seti
 
@@ -13084,7 +13084,7 @@ Kristal Dokulu Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölyem
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 399,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kristal-dokulu-saksi-ic-mekan-bitki-saksisi
 
@@ -13106,7 +13106,7 @@ Kristal Kesim Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için ta
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 219,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kristal-kesim-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -13128,7 +13128,7 @@ Lale Yaprağı Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için t
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 229,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/lale-yapragi-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -13154,7 +13154,7 @@ Low-Poly Vorteks Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/low-poly-vorteks-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -13176,7 +13176,7 @@ Mini Tüylü Vazo Seti, kuru çiçek, pampas ve yapay çiçek aranjmanları içi
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/mini-tuylu-vazo-seti-dekoratif-vazo-seti
 
@@ -13198,7 +13198,7 @@ Minimal 2'si 1 Arada Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları i
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 649,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/minimal-2-si-1-arada-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -13224,7 +13224,7 @@ Minimal Duvar Saksısı, duvara monte edilen dekoratif saksıdır. Atölyemizde 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 319,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/minimal-duvar-saksisi-dekoratif-duvar-saksisi
 
@@ -13246,7 +13246,7 @@ Modern Japandi Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için t
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 949,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/modern-japandi-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -13268,7 +13268,7 @@ Modern Kıvrım Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 399,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/modern-kivrim-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -13294,7 +13294,7 @@ Modern Saksı-Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için ta
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 439,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/modern-saksi-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -13316,7 +13316,7 @@ Nervürlü İkili Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları içi
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 849,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-ikili-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -13338,7 +13338,7 @@ Nervürlü Japandi Saksı, iç mekân bitkileri için dekoratif saksıdır. Atö
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 229,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-japandi-saksi-ic-mekan-bitki-saksisi
 
@@ -13364,7 +13364,7 @@ Nervürlü Kemer Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 459,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-kemer-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -13386,7 +13386,7 @@ Nervürlü Minimal Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları iç
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 289,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-minimal-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -13408,7 +13408,7 @@ Nervürlü Oval Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 479,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-oval-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -13434,7 +13434,7 @@ Nervürlü Retro Saksı, iç mekân bitkileri için dekoratif saksıdır. Atöly
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 549,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-retro-saksi-ic-mekan-bitki-saksisi
 
@@ -13456,7 +13456,7 @@ Nervürlü Saksı Serisi 5, iç mekân bitkileri için dekoratif saksıdır. At�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-saksi-serisi-5-ic-mekan-bitki-saksisi
 
@@ -13478,7 +13478,7 @@ Nervürlü Saksı-Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları içi
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 299,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-saksi-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -13504,7 +13504,7 @@ Nervürlü Sütun Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları içi
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 799,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-sutun-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -13526,7 +13526,7 @@ Nervürlü Yuvarlak Kendinden Sulamalı Saksı, hazneli yapısı sayesinde bitki
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 749,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-yuvarlak-kendinden-sulamali-saksi-hazneli-dekoratif-saksi
 
@@ -13548,7 +13548,7 @@ Nordik Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için tasarlanm
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 549,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nordik-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -13574,7 +13574,7 @@ Oluklu Modern Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölyemi
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 549,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/oluklu-modern-saksi-ic-mekan-bitki-saksisi
 
@@ -13596,7 +13596,7 @@ Oluklu Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için tasarlanm
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 389,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/oluklu-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -13618,7 +13618,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 389,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/orgu-desenli-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -13644,7 +13644,7 @@ Orkide Saksısı, iç mekân bitkileri için dekoratif saksıdır. Atölyemizde 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 549,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/orkide-saksisi-ic-mekan-bitki-saksisi
 
@@ -13666,7 +13666,7 @@ Parametrik Dalga Saksı, iç mekân bitkileri için dekoratif saksıdır. Atöly
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 319,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/parametrik-dalga-saksi-ic-mekan-bitki-saksisi
 
@@ -13688,7 +13688,7 @@ Petek Desenli Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölyemi
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 549,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/petek-desenli-saksi-ic-mekan-bitki-saksisi
 
@@ -13714,7 +13714,7 @@ Petek Izgara Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölyemiz
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/petek-izgara-saksi-ic-mekan-bitki-saksisi
 
@@ -13736,7 +13736,7 @@ Poligon Saksı ve Sarmal Tabak, iç mekân bitkileri için dekoratif saksıdır.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 429,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/poligon-saksi-ve-sarmal-tabak-ic-mekan-bitki-saksisi
 
@@ -13758,7 +13758,7 @@ Pul Desenli Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölyemizd
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 499,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/pul-desenli-saksi-ic-mekan-bitki-saksisi
 
@@ -13784,7 +13784,7 @@ Ramen Kâsesi Saksı, sukulent, kaktüs ve küçük bitkiler için tasarlanmış
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 949,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ramen-kasesi-saksi-ic-mekan-bitki-saksisi
 
@@ -13806,7 +13806,7 @@ Retro Ayaklı Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölyemi
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 749,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/retro-ayakli-saksi-ic-mekan-bitki-saksisi
 
@@ -13828,7 +13828,7 @@ Retro Mini Saksı Seti ve Tepsi, iç mekân bitkileri için dekoratif saksıdır
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 599,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/retro-mini-saksi-seti-ve-tepsi-ic-mekan-bitki-saksisi
 
@@ -13854,7 +13854,7 @@ Sade Form Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için tasarl
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 379,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/sade-form-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -13876,7 +13876,7 @@ Sade Silindir Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölyemi
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 479,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/sade-silindir-saksi-ic-mekan-bitki-saksisi
 
@@ -13898,7 +13898,7 @@ Sade Vazo Koleksiyonu, kuru çiçek, pampas ve yapay çiçek aranjmanları için
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 749,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/sade-vazo-koleksiyonu-kuru-cicek-ve-pampas-vazosu
 
@@ -13924,7 +13924,7 @@ Seramik Görünümlü Dalga Vazo, kuru çiçek, pampas ve yapay çiçek aranjman
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 699,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/seramik-gorunumlu-dalga-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -13946,7 +13946,7 @@ Sonsuz Dalga Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için tas
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 479,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/sonsuz-dalga-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -13968,7 +13968,7 @@ Sonsuzluk Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için tasarl
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 999,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/sonsuzluk-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -13994,7 +13994,7 @@ Spiral Çiçek Vazosu, kuru çiçek, pampas ve yapay çiçek aranjmanları için
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 379,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/spiral-cicek-vazosu-kuru-cicek-ve-pampas-vazosu
 
@@ -14016,7 +14016,7 @@ Spiral Nervürlü Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları içi
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 339,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/spiral-nervurlu-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -14038,7 +14038,7 @@ Standlı Dalga Saksı Seti, iç mekân bitkileri için dekoratif saksıdır. At�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 489,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/standli-dalga-saksi-seti-dekoratif-saksi-seti
 
@@ -14064,7 +14064,7 @@ Su Tablalı Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölyemizd
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 799,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/su-tablali-saksi-ic-mekan-bitki-saksisi
 
@@ -14086,7 +14086,7 @@ Tabaklı Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölyemizde 3
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 549,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/tabakli-saksi-ic-mekan-bitki-saksisi
 
@@ -14108,7 +14108,7 @@ Tasarım Vazo No.10, kuru çiçek, pampas ve yapay çiçek aranjmanları için t
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 599,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/tasarim-vazo-no-10-kuru-cicek-ve-pampas-vazosu
 
@@ -14134,7 +14134,7 @@ Tasarım Vazo No.18, kuru çiçek, pampas ve yapay çiçek aranjmanları için t
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 269,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/tasarim-vazo-no-18-kuru-cicek-ve-pampas-vazosu
 
@@ -14156,7 +14156,7 @@ Tavus Kuşu Desenli Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları i�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 309,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/tavus-kusu-desenli-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -14178,7 +14178,7 @@ Tığ Örgü Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için tas
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 499,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/tig-orgu-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -14204,7 +14204,7 @@ Tüylü Doku Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölyemiz
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 409,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/tuylu-doku-saksi-ic-mekan-bitki-saksisi
 
@@ -14226,7 +14226,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 269,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/uclu-kure-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -14248,7 +14248,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/uclu-spiral-tabakli-saksi-ic-mekan-bitki-saksisi
 
@@ -14274,7 +14274,7 @@ Ufuk Burgu Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için tasar
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 329,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ufuk-burgu-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -14296,7 +14296,7 @@ Voronoi Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için tasarlan
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 369,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/voronoi-vazo-kuru-cicek-ve-pampas-vazosu
 
@@ -14318,7 +14318,7 @@ Vorteks Masa Vazosu, kuru çiçek, pampas ve yapay çiçek aranjmanları için t
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 229,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/vorteks-masa-vazosu-kuru-cicek-ve-pampas-vazosu
 
@@ -14344,7 +14344,7 @@ Wabi-Sabi Kendinden Sulamalı Saksı, hazneli yapısı sayesinde bitkinin suyu k
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 399,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/wabi-sabi-kendinden-sulamali-saksi-hazneli-dekoratif-saksi
 
@@ -14366,7 +14366,7 @@ Yankı Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölyemizde 3D 
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 749,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/yanki-saksi-ic-mekan-bitki-saksisi
 
@@ -14388,7 +14388,7 @@ Yaprak Dokulu Duvar Saksısı, duvara monte edilen dekoratif saksıdır. Atölye
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 419,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/yaprak-dokulu-duvar-saksisi-dekoratif-duvar-saksisi
 
@@ -14414,7 +14414,7 @@ Yuvarlak Modern Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölye
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 599,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/yuvarlak-modern-saksi-ic-mekan-bitki-saksisi
 
@@ -14436,7 +14436,7 @@ Zen Ayaklı Saksı, iç mekân bitkileri için dekoratif saksıdır. Atölyemizd
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 1.099,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/zen-ayakli-saksi-ic-mekan-bitki-saksisi
 
@@ -14458,7 +14458,7 @@ Açılır Yılbaşı Ağacı, çocukların ve yetişkinlerin keyifle oynayabilec
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/acilir-yilbasi-agaci-3d-baski-yilbasi-dekoru
 
@@ -14484,7 +14484,7 @@ Eklemli Kardan Adam, raflarınıza, yılbaşı masanıza ve çocuk odasına sevi
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 449,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/eklemli-kardan-adam-yilbasi-biblosu
 
@@ -14506,7 +14506,7 @@ Japandi Fındıkkıran Asker, raflarınıza, yılbaşı masanıza ve çocuk odas
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 309,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-findikkiran-asker-yilbasi-biblosu
 
@@ -14528,7 +14528,7 @@ Japandi Geyik, raflarınıza, yılbaşı masanıza ve çocuk odasına sevimli bi
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-geyik-yilbasi-biblosu
 
@@ -14554,7 +14554,7 @@ Kar Tanesi Süsleri, yılbaşı ağacınıza zarif ve modern bir dokunuş katar;
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 549,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kar-tanesi-susleri-yilbasi-agaci-susu
 
@@ -14576,7 +14576,7 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/orgu-geyik-yilbasi-biblosu
 
@@ -14598,7 +14598,7 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/orgu-kardan-adam-yilbasi-biblosu
 
@@ -14624,7 +14624,7 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/orgu-noel-baba-yilbasi-biblosu
 
@@ -14646,7 +14646,7 @@ Sevimli Cüce, raflarınıza, yılbaşı masanıza ve çocuk odasına sevimli bi
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/sevimli-cuce-yilbasi-biblosu
 
@@ -14668,7 +14668,7 @@ Tığ Örgü Geyik, raflarınıza, yılbaşı masanıza ve çocuk odasına sevim
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 379,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/tig-orgu-geyik-yilbasi-biblosu
 
@@ -14694,7 +14694,7 @@ Yaylı Noel Baba Şapkası, çocukların ve yetişkinlerin keyifle oynayabilece�
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
-Faturalı satış, Samsun'dan kargo. 209,90 ₺.
+Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/yayli-noel-baba-sapkasi-yilbasi-oyuncagi
 
