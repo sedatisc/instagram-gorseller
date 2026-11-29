@@ -185,10 +185,12 @@ def metin(klasor):
     p = [k.get("ad", "")]
     if k.get("aciklama"):
         p.append(k["aciklama"])
-    f = fiyat(klasor)
     p.append("Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D "
              "baskının kendi dokusu; renk seçenekleri için yazabilirsin.")
-    p.append("Faturalı satış, Samsun'dan kargo." + (" %s." % f if f else ""))
+    # Gönderi metnine fiyat yazılmıyor. Güncel fiyat ürün sayfasında
+    # duruyor; metne yazılınca site fiyatı değişse de gönderide eski
+    # rakam kalıyor.
+    p.append("Faturalı satış, Samsun'dan kargo.")
     p.append("Ürün sayfası: " + sayfa(klasor).replace("https://", ""))
     p.append(YOLLA.get(kat, YOLLA_GENEL))
     et = ["#sermenkreatif", "#3dbaski"] + \
