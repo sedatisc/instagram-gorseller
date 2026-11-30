@@ -2542,9 +2542,297 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 |---|---|---|---|---|
 | 09:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/yayli-noel-baba-sapkasi-yilbasi-oyuncagi` | 3 |
 | 09:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/yayli-noel-baba-sapkasi-yilbasi-oyuncagi/hikaye.jpg` | 1 |
-| 12:38 | — | **boş** | _boş — üretilecek_ | — |
-| 17:24 | — | **boş** | _boş — üretilecek_ | — |
+| 12:38 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalga-desenli-masa-lambasi-fitilli-abajurlu-gece-lambasi` | 3 |
+| 13:18 | Hikaye | BASKI ÜRÜNLERİ | `urun/dalga-desenli-masa-lambasi-fitilli-abajurlu-gece-lambasi/hikaye.jpg` | 1 |
+| 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/dokulu-govde-masa-lambasi-fitilli-abajurlu-gece-lambasi` | 3 |
+| 18:04 | Hikaye | BASKI ÜRÜNLERİ | `urun/dokulu-govde-masa-lambasi-fitilli-abajurlu-gece-lambasi/hikaye.jpg` | 1 |
 | 19:40 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-06-30 · Çarşamba
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/fotograf-saklama-kutusu-miknatisli-kitap-formlu-kutu` | 3 |
+| 09:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/fotograf-saklama-kutusu-miknatisli-kitap-formlu-kutu/hikaye.jpg` | 1 |
+| 12:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/spiral-govdeli-masa-lambasi-fitilli-abajurlu-gece-lambasi` | 3 |
+| 12:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/spiral-govdeli-masa-lambasi-fitilli-abajurlu-gece-lambasi/hikaye.jpg` | 1 |
+| 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/voronoi-kure-3-adet-dekoratif-obje-seti` | 3 |
+| 18:04 | Hikaye | BASKI ÜRÜNLERİ | `urun/voronoi-kure-3-adet-dekoratif-obje-seti/hikaye.jpg` | 1 |
+| 19:40 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-07-01 · Perşembe
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:05 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalga-desenli-kapakli-kutu-dekoratif-saklama-kutusu` | 3 |
+| 09:45 | Hikaye | BASKI ÜRÜNLERİ | `urun/dalga-desenli-kapakli-kutu-dekoratif-saklama-kutusu/hikaye.jpg` | 1 |
+| 12:38 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-saklama-kabi-kapakli-dokulu-kap` | 3 |
+| 13:18 | Hikaye | BASKI ÜRÜNLERİ | `urun/dalgali-saklama-kabi-kapakli-dokulu-kap/hikaye.jpg` | 1 |
+| 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/dokulu-kapakli-kap-banyo-ve-mutfak-saklama-kabi` | 3 |
+| 18:04 | Hikaye | BASKI ÜRÜNLERİ | `urun/dokulu-kapakli-kap-banyo-ve-mutfak-saklama-kabi/hikaye.jpg` | 1 |
+| 19:40 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-07-02 · Cuma
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/dokulu-kapakli-kutu-miknatisli-kapakli-saklama-kutusu` | 3 |
+| 09:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/dokulu-kapakli-kutu-miknatisli-kapakli-saklama-kutusu/hikaye.jpg` | 1 |
+| 12:38 | Gönderi | BASKI ÜRÜNLERİ | `urun/elmas-desenli-kapakli-kap-cevirmeli-kapakli-saklama-kabi` | 3 |
+| 13:18 | Hikaye | BASKI ÜRÜNLERİ | `urun/elmas-desenli-kapakli-kap-cevirmeli-kapakli-saklama-kabi/hikaye.jpg` | 1 |
+| 16:40 | Gönderi | BASKI ÜRÜNLERİ | `urun/istiflenebilir-saklama-kutusu-kapakli-duzenleyici-kutu` | 3 |
+| 17:20 | Hikaye | BASKI ÜRÜNLERİ | `urun/istiflenebilir-saklama-kutusu-kapakli-duzenleyici-kutu/hikaye.jpg` | 1 |
+| 19:20 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-07-03 · Cumartesi
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 11:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/kapakli-dekoratif-kutu-dokulu-saklama-kutusu` | 3 |
+| 11:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/kapakli-dekoratif-kutu-dokulu-saklama-kutusu/hikaye.jpg` | 1 |
+| 13:20 | Gönderi | BASKI ÜRÜNLERİ | `urun/kumandalik-3-bolmeli-tv-kumanda-tutucu` | 3 |
+| 14:00 | Hikaye | BASKI ÜRÜNLERİ | `urun/kumandalik-3-bolmeli-tv-kumanda-tutucu/hikaye.jpg` | 1 |
+| 17:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/miknatisli-istiflenebilir-kutu-bolmeli-duzenleyici` | 3 |
+| 17:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/miknatisli-istiflenebilir-kutu-bolmeli-duzenleyici/hikaye.jpg` | 1 |
+| 19:20 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-07-04 · Pazar
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 11:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/yuvarlak-saklama-kabi-dokulu-kapakli-kap` | 3 |
+| 11:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/yuvarlak-saklama-kabi-dokulu-kapakli-kap/hikaye.jpg` | 1 |
+| 13:20 | Gönderi | BASKI ÜRÜNLERİ | `urun/akvaryum-cati-kapagi-ev-formlu-kare-akvaryum-kapagi` | 3 |
+| 14:00 | Hikaye | BASKI ÜRÜNLERİ | `urun/akvaryum-cati-kapagi-ev-formlu-kare-akvaryum-kapagi/hikaye.jpg` | 1 |
+| 17:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/kumandali-forklift-montajli-tam-set-uzaktan-kumandali-oyuncak` | 3 |
+| 17:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/kumandali-forklift-montajli-tam-set-uzaktan-kumandali-oyuncak/hikaye.jpg` | 1 |
+| 19:50 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-07-05 · Pazartesi
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/kumandali-futbol-robotu-montajli-tam-set-uzaktan-kumandali-oyuncak` | 3 |
+| 09:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/kumandali-futbol-robotu-montajli-tam-set-uzaktan-kumandali-oyuncak/hikaye.jpg` | 1 |
+| 12:38 | Gönderi | BASKI ÜRÜNLERİ | `urun/kumandali-kamyon-montajli-tam-set-uzaktan-kumandali-oyuncak` | 3 |
+| 13:18 | Hikaye | BASKI ÜRÜNLERİ | `urun/kumandali-kamyon-montajli-tam-set-uzaktan-kumandali-oyuncak/hikaye.jpg` | 1 |
+| 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/kumandali-mini-arazi-araci-montajli-tam-set-uzaktan-kumandali-oyuncak` | 3 |
+| 18:04 | Hikaye | BASKI ÜRÜNLERİ | `urun/kumandali-mini-arazi-araci-montajli-tam-set-uzaktan-kumandali-oyuncak/hikaye.jpg` | 1 |
+| 19:40 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-07-06 · Salı
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/kumandali-mini-tank-montajli-tam-set-uzaktan-kumandali-oyuncak` | 3 |
+| 09:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/kumandali-mini-tank-montajli-tam-set-uzaktan-kumandali-oyuncak/hikaye.jpg` | 1 |
+| 12:38 | Gönderi | BASKI ÜRÜNLERİ | `urun/kumandali-yaris-arabasi-montajli-tam-set-uzaktan-kumandali-oyuncak` | 3 |
+| 13:18 | Hikaye | BASKI ÜRÜNLERİ | `urun/kumandali-yaris-arabasi-montajli-tam-set-uzaktan-kumandali-oyuncak/hikaye.jpg` | 1 |
+| 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/ay-guveli-topuz-cubugu-dekoratif-sac-cubugu` | 3 |
+| 18:04 | Hikaye | BASKI ÜRÜNLERİ | `urun/ay-guveli-topuz-cubugu-dekoratif-sac-cubugu/hikaye.jpg` | 1 |
+| 19:40 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-07-07 · Çarşamba
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/guve-desenli-tarot-kutusu-kabartmali-kart-kutusu` | 3 |
+| 09:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/guve-desenli-tarot-kutusu-kabartmali-kart-kutusu/hikaye.jpg` | 1 |
+| 12:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/hilal-ay-taki-tabagi-kabartmali-taki-tepsisi` | 3 |
+| 12:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/hilal-ay-taki-tabagi-kabartmali-taki-tepsisi/hikaye.jpg` | 1 |
+| 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/tepsili-duzenleyici-seti-bolmeli-taki-ve-makyaj-organizeri` | 3 |
+| 18:04 | Hikaye | BASKI ÜRÜNLERİ | `urun/tepsili-duzenleyici-seti-bolmeli-taki-ve-makyaj-organizeri/hikaye.jpg` | 1 |
+| 19:40 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-07-08 · Perşembe
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:05 | Gönderi | BASKI ÜRÜNLERİ | `urun/iskambil-karti-kutusu-miknatisli-kart-saklama-kutusu` | 3 |
+| 09:45 | Hikaye | BASKI ÜRÜNLERİ | `urun/iskambil-karti-kutusu-miknatisli-kart-saklama-kutusu/hikaye.jpg` | 1 |
+| 12:38 | Gönderi | BASKI ÜRÜNLERİ | `urun/acili-laptop-standi-dizustu-bilgisayar-yukseltici` | 3 |
+| 13:18 | Hikaye | BASKI ÜRÜNLERİ | `urun/acili-laptop-standi-dizustu-bilgisayar-yukseltici/hikaye.jpg` | 1 |
+| 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/bogumlu-kalemlik-masaustu-kalem-duzenleyici` | 3 |
+| 18:04 | Hikaye | BASKI ÜRÜNLERİ | `urun/bogumlu-kalemlik-masaustu-kalem-duzenleyici/hikaye.jpg` | 1 |
+| 19:40 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-07-09 · Cuma
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/dikey-laptop-standi-masaustu-dizustu-bilgisayar-tutucu` | 3 |
+| 09:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/dikey-laptop-standi-masaustu-dizustu-bilgisayar-tutucu/hikaye.jpg` | 1 |
+| 12:38 | Gönderi | BASKI ÜRÜNLERİ | `urun/izgara-desenli-duzenleyici-ayiricili-masaustu-organizer` | 3 |
+| 13:18 | Hikaye | BASKI ÜRÜNLERİ | `urun/izgara-desenli-duzenleyici-ayiricili-masaustu-organizer/hikaye.jpg` | 1 |
+| 16:40 | Gönderi | BASKI ÜRÜNLERİ | `urun/moduler-cekmece-izgara-desenli-masaustu-cekmece` | 3 |
+| 17:20 | Hikaye | BASKI ÜRÜNLERİ | `urun/moduler-cekmece-izgara-desenli-masaustu-cekmece/hikaye.jpg` | 1 |
+| 19:20 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-07-10 · Cumartesi
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 11:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/moduler-masa-duzenleyici-kalemlik-ve-telefon-bolmeli` | 3 |
+| 11:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/moduler-masa-duzenleyici-kalemlik-ve-telefon-bolmeli/hikaye.jpg` | 1 |
+| 13:20 | Gönderi | BASKI ÜRÜNLERİ | `urun/moduler-masa-organizeri-izgara-desenli-masaustu-duzenleyici` | 3 |
+| 14:00 | Hikaye | BASKI ÜRÜNLERİ | `urun/moduler-masa-organizeri-izgara-desenli-masaustu-duzenleyici/hikaye.jpg` | 1 |
+| 17:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/petek-delikli-kalemlik-kure-formlu-kalem-duzenleyici` | 3 |
+| 17:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/petek-delikli-kalemlik-kure-formlu-kalem-duzenleyici/hikaye.jpg` | 1 |
+| 19:20 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-07-11 · Pazar
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 11:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/ayakli-pasta-standi-kek-ve-cupcake-sunum-standi` | 3 |
+| 11:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/ayakli-pasta-standi-kek-ve-cupcake-sunum-standi/hikaye.jpg` | 1 |
+| 13:20 | Gönderi | BASKI ÜRÜNLERİ | `urun/dokulu-bardak-altligi-seti-kaydirmaz-masa-koruyucu` | 3 |
+| 14:00 | Hikaye | BASKI ÜRÜNLERİ | `urun/dokulu-bardak-altligi-seti-kaydirmaz-masa-koruyucu/hikaye.jpg` | 1 |
+| 17:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/dokulu-sunum-kasesi-dekoratif-kase` | 3 |
+| 17:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/dokulu-sunum-kasesi-dekoratif-kase/hikaye.jpg` | 1 |
+| 19:50 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-07-12 · Pazartesi
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/fitilli-pecete-kutusu-kagit-mendil-kutusu` | 3 |
+| 09:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/fitilli-pecete-kutusu-kagit-mendil-kutusu/hikaye.jpg` | 1 |
+| 12:38 | Gönderi | BASKI ÜRÜNLERİ | `urun/gizli-bolmeli-kase-dekoratif-anahtar-kasesi` | 3 |
+| 13:18 | Hikaye | BASKI ÜRÜNLERİ | `urun/gizli-bolmeli-kase-dekoratif-anahtar-kasesi/hikaye.jpg` | 1 |
+| 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/istiflenebilir-tepsi-kafes-desenli-taki-tepsisi` | 3 |
+| 18:04 | Hikaye | BASKI ÜRÜNLERİ | `urun/istiflenebilir-tepsi-kafes-desenli-taki-tepsisi/hikaye.jpg` | 1 |
+| 19:40 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-07-13 · Salı
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/kapakli-saklama-kavanozu-dokulu-mutfak-ve-banyo-kabi` | 3 |
+| 09:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/kapakli-saklama-kavanozu-dokulu-mutfak-ve-banyo-kabi/hikaye.jpg` | 1 |
+| 12:38 | Gönderi | BASKI ÜRÜNLERİ | `urun/sarmal-desenli-kase-anahtar-ve-taki-kasesi` | 3 |
+| 13:18 | Hikaye | BASKI ÜRÜNLERİ | `urun/sarmal-desenli-kase-anahtar-ve-taki-kasesi/hikaye.jpg` | 1 |
+| 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/ay-ve-mantar-desenli-saksi-mutfak-bitki-saksisi` | 3 |
+| 18:04 | Hikaye | BASKI ÜRÜNLERİ | `urun/ay-ve-mantar-desenli-saksi-mutfak-bitki-saksisi/hikaye.jpg` | 1 |
+| 19:40 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-07-14 · Çarşamba
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/capraz-desenli-saksi-tabakli-ic-mekan-saksisi` | 3 |
+| 09:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/capraz-desenli-saksi-tabakli-ic-mekan-saksisi/hikaye.jpg` | 1 |
+| 12:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/cicek-desenli-kure-saksi-tabakli-ic-mekan-saksisi` | 3 |
+| 12:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/cicek-desenli-kure-saksi-tabakli-ic-mekan-saksisi/hikaye.jpg` | 1 |
+| 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/cokgen-yuzeyli-saksi-tabakli-ic-mekan-saksisi` | 3 |
+| 18:04 | Hikaye | BASKI ÜRÜNLERİ | `urun/cokgen-yuzeyli-saksi-tabakli-ic-mekan-saksisi/hikaye.jpg` | 1 |
+| 19:40 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-07-15 · Perşembe
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:05 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalga-desenli-kare-saksi-tabakli-ic-mekan-saksisi` | 3 |
+| 09:45 | Hikaye | BASKI ÜRÜNLERİ | `urun/dalga-desenli-kare-saksi-tabakli-ic-mekan-saksisi/hikaye.jpg` | 1 |
+| 12:38 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalga-desenli-sulama-kabi-bardakli-bitki-sulama-seti` | 3 |
+| 13:18 | Hikaye | BASKI ÜRÜNLERİ | `urun/dalga-desenli-sulama-kabi-bardakli-bitki-sulama-seti/hikaye.jpg` | 1 |
+| 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalga-dokulu-saksi-tabakli-ic-mekan-saksisi` | 3 |
+| 18:04 | Hikaye | BASKI ÜRÜNLERİ | `urun/dalga-dokulu-saksi-tabakli-ic-mekan-saksisi/hikaye.jpg` | 1 |
+| 19:40 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-07-16 · Cuma
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalga-formlu-saksi-tabakli-ic-mekan-saksisi` | 3 |
+| 09:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/dalga-formlu-saksi-tabakli-ic-mekan-saksisi/hikaye.jpg` | 1 |
+| 12:38 | Gönderi | BASKI ÜRÜNLERİ | `urun/damla-vazo-dokulu-kuru-cicek-vazosu` | 3 |
+| 13:18 | Hikaye | BASKI ÜRÜNLERİ | `urun/damla-vazo-dokulu-kuru-cicek-vazosu/hikaye.jpg` | 1 |
+| 16:40 | Gönderi | BASKI ÜRÜNLERİ | `urun/dokulu-orkide-saksisi-hava-delikli-orkide-saksisi` | 3 |
+| 17:20 | Hikaye | BASKI ÜRÜNLERİ | `urun/dokulu-orkide-saksisi-hava-delikli-orkide-saksisi/hikaye.jpg` | 1 |
+| 19:20 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-07-17 · Cumartesi
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 11:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/egik-desenli-saksi-tabakli-ic-mekan-saksisi` | 3 |
+| 11:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/egik-desenli-saksi-tabakli-ic-mekan-saksisi/hikaye.jpg` | 1 |
+| 13:20 | Gönderi | BASKI ÜRÜNLERİ | `urun/egimli-saksi-tabakli-ic-mekan-saksisi` | 3 |
+| 14:00 | Hikaye | BASKI ÜRÜNLERİ | `urun/egimli-saksi-tabakli-ic-mekan-saksisi/hikaye.jpg` | 1 |
+| 17:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/girdap-desenli-saksi-tabakli-ic-mekan-saksisi` | 3 |
+| 17:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/girdap-desenli-saksi-tabakli-ic-mekan-saksisi/hikaye.jpg` | 1 |
+| 19:20 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-07-18 · Pazar
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 11:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/isinsal-desenli-saksi-tabakli-ic-mekan-saksisi` | 3 |
+| 11:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/isinsal-desenli-saksi-tabakli-ic-mekan-saksisi/hikaye.jpg` | 1 |
+| 13:20 | Gönderi | BASKI ÜRÜNLERİ | `urun/kafes-desenli-orkide-saksisi-hava-delikli-orkide-saksisi` | 3 |
+| 14:00 | Hikaye | BASKI ÜRÜNLERİ | `urun/kafes-desenli-orkide-saksisi-hava-delikli-orkide-saksisi/hikaye.jpg` | 1 |
+| 17:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/kafes-desenli-saksi-tabakli-ic-mekan-saksisi` | 3 |
+| 17:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/kafes-desenli-saksi-tabakli-ic-mekan-saksisi/hikaye.jpg` | 1 |
+| 19:50 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-07-19 · Pazartesi
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/kafes-dokulu-egik-saksi-tabakli-ic-mekan-saksisi` | 3 |
+| 09:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/kafes-dokulu-egik-saksi-tabakli-ic-mekan-saksisi/hikaye.jpg` | 1 |
+| 12:38 | Gönderi | BASKI ÜRÜNLERİ | `urun/kafesli-kure-saksi-tabakli-ic-mekan-saksisi` | 3 |
+| 13:18 | Hikaye | BASKI ÜRÜNLERİ | `urun/kafesli-kure-saksi-tabakli-ic-mekan-saksisi/hikaye.jpg` | 1 |
+| 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/katmanli-vazo-kuru-cicek-ve-pampas-vazosu` | 3 |
+| 18:04 | Hikaye | BASKI ÜRÜNLERİ | `urun/katmanli-vazo-kuru-cicek-ve-pampas-vazosu/hikaye.jpg` | 1 |
+| 19:40 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-07-20 · Salı
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/kivrimli-vazo-kuru-cicek-ve-pampas-vazosu` | 3 |
+| 09:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/kivrimli-vazo-kuru-cicek-ve-pampas-vazosu/hikaye.jpg` | 1 |
+| 12:38 | Gönderi | BASKI ÜRÜNLERİ | `urun/kure-formlu-saksi-tabakli-ic-mekan-saksisi` | 3 |
+| 13:18 | Hikaye | BASKI ÜRÜNLERİ | `urun/kure-formlu-saksi-tabakli-ic-mekan-saksisi/hikaye.jpg` | 1 |
+| 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/masa-ve-duvar-saksisi-askili-dekoratif-saksi` | 3 |
+| 18:04 | Hikaye | BASKI ÜRÜNLERİ | `urun/masa-ve-duvar-saksisi-askili-dekoratif-saksi/hikaye.jpg` | 1 |
+| 19:40 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-07-21 · Çarşamba
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/orgu-desenli-saksi-tabakli-ic-mekan-saksisi` | 3 |
+| 09:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/orgu-desenli-saksi-tabakli-ic-mekan-saksisi/hikaye.jpg` | 1 |
+| 12:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/sarmal-desenli-vazo-kuru-cicek-ve-pampas-vazosu` | 3 |
+| 12:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/sarmal-desenli-vazo-kuru-cicek-ve-pampas-vazosu/hikaye.jpg` | 1 |
+| 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/sarmal-kure-saksi-tabakli-ic-mekan-saksisi` | 3 |
+| 18:04 | Hikaye | BASKI ÜRÜNLERİ | `urun/sarmal-kure-saksi-tabakli-ic-mekan-saksisi/hikaye.jpg` | 1 |
+| 19:40 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-07-22 · Perşembe
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:05 | Gönderi | BASKI ÜRÜNLERİ | `urun/spiral-burgulu-uzun-vazo-kuru-cicek-ve-pampas-vazosu` | 3 |
+| 09:45 | Hikaye | BASKI ÜRÜNLERİ | `urun/spiral-burgulu-uzun-vazo-kuru-cicek-ve-pampas-vazosu/hikaye.jpg` | 1 |
+| 12:38 | Gönderi | BASKI ÜRÜNLERİ | `urun/spiral-desenli-saksi-tabakli-ic-mekan-saksisi` | 3 |
+| 13:18 | Hikaye | BASKI ÜRÜNLERİ | `urun/spiral-desenli-saksi-tabakli-ic-mekan-saksisi/hikaye.jpg` | 1 |
+| 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/desenli-yilbasi-toplari-4-desenli-agac-susu-seti` | 3 |
+| 18:04 | Hikaye | BASKI ÜRÜNLERİ | `urun/desenli-yilbasi-toplari-4-desenli-agac-susu-seti/hikaye.jpg` | 1 |
+| 19:40 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-07-23 · Cuma
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/kafes-desenli-yilbasi-topu-seti-agac-susu` | 3 |
+| 09:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/kafes-desenli-yilbasi-topu-seti-agac-susu/hikaye.jpg` | 1 |
+| 12:38 | — | **boş** | _boş — üretilecek_ | — |
+| 16:40 | — | **boş** | _boş — üretilecek_ | — |
+| 19:20 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## Boş slotlar
 
@@ -2761,7 +3049,31 @@ Bu slotlar için içerik henüz üretilmedi:
 - 2027-06-26 · REELS
 - 2027-06-27 · REELS
 - 2027-06-28 · REELS
-- 2027-06-29 · S2
-- 2027-06-29 · S3
 - 2027-06-29 · REELS
+- 2027-06-30 · REELS
+- 2027-07-01 · REELS
+- 2027-07-02 · REELS
+- 2027-07-03 · REELS
+- 2027-07-04 · REELS
+- 2027-07-05 · REELS
+- 2027-07-06 · REELS
+- 2027-07-07 · REELS
+- 2027-07-08 · REELS
+- 2027-07-09 · REELS
+- 2027-07-10 · REELS
+- 2027-07-11 · REELS
+- 2027-07-12 · REELS
+- 2027-07-13 · REELS
+- 2027-07-14 · REELS
+- 2027-07-15 · REELS
+- 2027-07-16 · REELS
+- 2027-07-17 · REELS
+- 2027-07-18 · REELS
+- 2027-07-19 · REELS
+- 2027-07-20 · REELS
+- 2027-07-21 · REELS
+- 2027-07-22 · REELS
+- 2027-07-23 · S2
+- 2027-07-23 · S3
+- 2027-07-23 · REELS
 
