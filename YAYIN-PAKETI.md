@@ -8,7 +8,7 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme.
 
 ---
 
-# 2026-12-05 · Cumartesi
+# 2026-12-06 · Pazar
 
 ## 11:10 · ÜRÜN & MAĞAZA
 
@@ -67,24 +67,24 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 ---
 
-# 2026-12-06 · Pazar
+# 2026-12-07 · Pazartesi
 
-## 11:10 · ÜRÜN & MAĞAZA
+## 09:10 · ÜRÜN & MAĞAZA
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/2026-11-28-bambu-lab-yazici-serisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/2026-11-28-bambu-lab-yazici-serisi/1.jpg" width="240"></a>
 
-**[2026-11-28-bambu-lab-yazici-serisi](https://github.com/sedatisc/instagram-gorseller/tree/main/2026-11-28-bambu-lab-yazici-serisi)** · 1 kare · hikaye 11:50
+**[2026-11-28-bambu-lab-yazici-serisi](https://github.com/sedatisc/instagram-gorseller/tree/main/2026-11-28-bambu-lab-yazici-serisi)** · 1 kare · hikaye 09:50
 
 ```
 Hızlı ve çok renkli baskı, masanızda. A1 mini'den H2D'ye Bambu Lab ailesinin tamamı Sermen Kreatif'te. Hangi model size uygun, birlikte seçelim.
 #bambulab #3dyazıcı #3dprinter #a1mini #h2d #p2s #h2c #çokrenklibaskı #sermenkreatif
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-ayakli-havlu-pecetelik-kulplu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/japandi-ayakli-havlu-pecetelik-kulplu/1.jpg" width="240"></a>
 
-**[urun/japandi-ayakli-havlu-pecetelik-kulplu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-ayakli-havlu-pecetelik-kulplu)** · 7 kare · hikaye 14:00
+**[urun/japandi-ayakli-havlu-pecetelik-kulplu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-ayakli-havlu-pecetelik-kulplu)** · 7 kare · hikaye 13:18
 
 ```
 Japandi Ayaklı Havlu Peçetelik - Kulplu
@@ -102,11 +102,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-geyik-figuru-yilbasi-dekoru-17-5-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/japandi-geyik-figuru-yilbasi-dekoru-17-5-cm/1.jpg" width="240"></a>
 
-**[urun/japandi-geyik-figuru-yilbasi-dekoru-17-5-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-geyik-figuru-yilbasi-dekoru-17-5-cm)** · 7 kare · hikaye 17:50
+**[urun/japandi-geyik-figuru-yilbasi-dekoru-17-5-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-geyik-figuru-yilbasi-dekoru-17-5-cm)** · 7 kare · hikaye 18:04
 
 ```
 Japandi Geyik Figürü - Yılbaşı Dekoru, 17,5 cm
@@ -126,7 +126,7 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 ---
 
-# 2026-12-07 · Pazartesi
+# 2026-12-08 · Salı
 
 ## 09:10 · ÜRÜN & MAĞAZA
 
@@ -185,7 +185,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2026-12-08 · Salı
+# 2026-12-09 · Çarşamba
 
 ## 09:10 · ÜRÜN & MAĞAZA
 
@@ -198,11 +198,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #bambulab #p3c #önsipariş #3dyazıcı #çokrenklibaskı #3dprinting #sermenkreatif
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kendinden-kilitli-havlu-askisi-nervurlu-duvar-kancasi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kendinden-kilitli-havlu-askisi-nervurlu-duvar-kancasi/1.jpg" width="240"></a>
 
-**[urun/kendinden-kilitli-havlu-askisi-nervurlu-duvar-kancasi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kendinden-kilitli-havlu-askisi-nervurlu-duvar-kancasi)** · 6 kare · hikaye 13:18
+**[urun/kendinden-kilitli-havlu-askisi-nervurlu-duvar-kancasi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kendinden-kilitli-havlu-askisi-nervurlu-duvar-kancasi)** · 6 kare · hikaye 12:50
 
 ```
 Kendinden Kilitli Havlu Askısı - Nervürlü Duvar Kancası
@@ -244,24 +244,24 @@ Banyosunu toplamak isteyen birine yolla.
 
 ---
 
-# 2026-12-09 · Çarşamba
+# 2026-12-10 · Perşembe
 
-## 09:10 · ÜRÜN & MAĞAZA
+## 09:05 · ÜRÜN & MAĞAZA
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/2026-11-28-creality-yazicilar"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/2026-11-28-creality-yazicilar/1.jpg" width="240"></a>
 
-**[2026-11-28-creality-yazicilar](https://github.com/sedatisc/instagram-gorseller/tree/main/2026-11-28-creality-yazicilar)** · 1 kare · hikaye 09:50
+**[2026-11-28-creality-yazicilar](https://github.com/sedatisc/instagram-gorseller/tree/main/2026-11-28-creality-yazicilar)** · 1 kare · hikaye 09:45
 
 ```
 Atölyenizin yeni ustaları. K2 Plus Combo, Ender 3 V4 Combo ve tüm Creality serisi stoklarımızda.
 #creality #k2plus #ender3v4 #3dyazıcı #3dprinter #maker #atölye #sermenkreatif
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kumanda-standi-egimli-bolmeli"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kumanda-standi-egimli-bolmeli/1.jpg" width="240"></a>
 
-**[urun/kumanda-standi-egimli-bolmeli](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kumanda-standi-egimli-bolmeli)** · 6 kare · hikaye 12:50
+**[urun/kumanda-standi-egimli-bolmeli](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kumanda-standi-egimli-bolmeli)** · 6 kare · hikaye 13:18
 
 ```
 Kumanda Standı - Eğimli Bölmeli
@@ -303,13 +303,13 @@ Masası dağınık olan arkadaşına yolla.
 
 ---
 
-# 2026-12-10 · Perşembe
+# 2026-12-11 · Cuma
 
-## 09:05 · ÜRÜN & MAĞAZA
+## 09:10 · ÜRÜN & MAĞAZA
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/2026-11-28-snapmaker-u1"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/2026-11-28-snapmaker-u1/1.jpg" width="240"></a>
 
-**[2026-11-28-snapmaker-u1](https://github.com/sedatisc/instagram-gorseller/tree/main/2026-11-28-snapmaker-u1)** · 1 kare · hikaye 09:45
+**[2026-11-28-snapmaker-u1](https://github.com/sedatisc/instagram-gorseller/tree/main/2026-11-28-snapmaker-u1)** · 1 kare · hikaye 09:50
 
 ```
 Tek baskıda 4 renk. 4 kafalı takım değiştirici, 270 × 270 × 270 mm baskı hacmi ve 500 mm/s'ye varan hız.
@@ -338,11 +338,11 @@ Banyosunu toplamak isteyen birine yolla.
 #sermenkreatif #3dbaski #banyoduzeni #banyodekorasyonu
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-modern-kalemlik-silindir"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/nervurlu-modern-kalemlik-silindir/1.jpg" width="240"></a>
 
-**[urun/nervurlu-modern-kalemlik-silindir](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-modern-kalemlik-silindir)** · 6 kare · hikaye 18:04
+**[urun/nervurlu-modern-kalemlik-silindir](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-modern-kalemlik-silindir)** · 6 kare · hikaye 17:20
 
 ```
 Nervürlü Modern Kalemlik - Silindir
@@ -362,24 +362,24 @@ Masası dağınık olan arkadaşına yolla.
 
 ---
 
-# 2026-12-11 · Cuma
+# 2026-12-12 · Cumartesi
 
-## 09:10 · ÜRÜN & MAĞAZA
+## 11:10 · ÜRÜN & MAĞAZA
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/2026-11-28-phrozen-sonic-mega-8k-v2"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/2026-11-28-phrozen-sonic-mega-8k-v2/1.jpg" width="240"></a>
 
-**[2026-11-28-phrozen-sonic-mega-8k-v2](https://github.com/sedatisc/instagram-gorseller/tree/main/2026-11-28-phrozen-sonic-mega-8k-v2)** · 1 kare · hikaye 09:50
+**[2026-11-28-phrozen-sonic-mega-8k-v2](https://github.com/sedatisc/instagram-gorseller/tree/main/2026-11-28-phrozen-sonic-mega-8k-v2)** · 1 kare · hikaye 11:50
 
 ```
 Büyük baskı, ince detay. 40 cm baskı yüksekliği, otomatik reçine besleme ve hava temizleyiciyle büyük reçine baskılar.
 #phrozen #sonicmega8k #reçine3dyazıcı #msla #resinprinting #figür #sermenkreatif
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-saksi-ve-vazo-modern-masaustu-saksi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/nervurlu-saksi-ve-vazo-modern-masaustu-saksi/1.jpg" width="240"></a>
 
-**[urun/nervurlu-saksi-ve-vazo-modern-masaustu-saksi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-saksi-ve-vazo-modern-masaustu-saksi)** · 8 kare · hikaye 13:18
+**[urun/nervurlu-saksi-ve-vazo-modern-masaustu-saksi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-saksi-ve-vazo-modern-masaustu-saksi)** · 8 kare · hikaye 14:00
 
 ```
 Nervürlü Saksı ve Vazo - Modern Masaüstü Saksı
@@ -397,11 +397,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/pilili-ayakli-dekoratif-pasta-standi-23-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/pilili-ayakli-dekoratif-pasta-standi-23-cm/1.jpg" width="240"></a>
 
-**[urun/pilili-ayakli-dekoratif-pasta-standi-23-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/pilili-ayakli-dekoratif-pasta-standi-23-cm)** · 8 kare · hikaye 17:20
+**[urun/pilili-ayakli-dekoratif-pasta-standi-23-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/pilili-ayakli-dekoratif-pasta-standi-23-cm)** · 8 kare · hikaye 17:50
 
 ```
 Pilili Ayaklı Dekoratif Pasta Standı - 23 cm
@@ -421,7 +421,7 @@ Mutfağını toplamayı seven birine yolla.
 
 ---
 
-# 2026-12-12 · Cumartesi
+# 2026-12-13 · Pazar
 
 ## 11:10 · ÜRÜN & MAĞAZA
 
@@ -480,24 +480,24 @@ Duvarına raf arayan arkadaşına yolla.
 
 ---
 
-# 2026-12-13 · Pazar
+# 2026-12-14 · Pazartesi
 
-## 11:10 · ÜRÜN & MAĞAZA
+## 09:10 · ÜRÜN & MAĞAZA
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/2026-11-28-creality-filament"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/2026-11-28-creality-filament/1.jpg" width="240"></a>
 
-**[2026-11-28-creality-filament](https://github.com/sedatisc/instagram-gorseller/tree/main/2026-11-28-creality-filament)** · 1 kare · hikaye 11:50
+**[2026-11-28-creality-filament](https://github.com/sedatisc/instagram-gorseller/tree/main/2026-11-28-creality-filament)** · 1 kare · hikaye 09:50
 
 ```
 Hyper, CR ve Soleyin serileri. Hızlı baskıya hazır PLA, PETG ve ABS filamentler stoklarımızda.
 #creality #hyperpla #soleyin #filament #pla #petg #3dbaskı #sermenkreatif
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/buzgulu-kese-vazo-dekoratif-kuru-cicek-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/buzgulu-kese-vazo-dekoratif-kuru-cicek-vazosu/1.jpg" width="240"></a>
 
-**[urun/buzgulu-kese-vazo-dekoratif-kuru-cicek-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/buzgulu-kese-vazo-dekoratif-kuru-cicek-vazosu)** · 7 kare · hikaye 14:00
+**[urun/buzgulu-kese-vazo-dekoratif-kuru-cicek-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/buzgulu-kese-vazo-dekoratif-kuru-cicek-vazosu)** · 7 kare · hikaye 13:18
 
 ```
 Büzgülü Kese Vazo - Dekoratif Kuru Çiçek Vazosu
@@ -515,11 +515,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-formlu-raf-cocuk-odasi-masaustu-ve-duvar-rafi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cicek-formlu-raf-cocuk-odasi-masaustu-ve-duvar-rafi/1.jpg" width="240"></a>
 
-**[urun/cicek-formlu-raf-cocuk-odasi-masaustu-ve-duvar-rafi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-formlu-raf-cocuk-odasi-masaustu-ve-duvar-rafi)** · 7 kare · hikaye 17:50
+**[urun/cicek-formlu-raf-cocuk-odasi-masaustu-ve-duvar-rafi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-formlu-raf-cocuk-odasi-masaustu-ve-duvar-rafi)** · 7 kare · hikaye 18:04
 
 ```
 Çiçek Formlu Raf - Çocuk Odası Masaüstü ve Duvar Rafı
@@ -539,7 +539,7 @@ Duvarına raf arayan arkadaşına yolla.
 
 ---
 
-# 2026-12-14 · Pazartesi
+# 2026-12-15 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -609,7 +609,7 @@ Duvarına raf arayan arkadaşına yolla.
 
 ---
 
-# 2026-12-15 · Salı
+# 2026-12-16 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -633,11 +633,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/agac-siluetli-duvar-tablosu-3-parca-dekoratif-pano"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/agac-siluetli-duvar-tablosu-3-parca-dekoratif-pano/1.jpg" width="240"></a>
 
-**[urun/agac-siluetli-duvar-tablosu-3-parca-dekoratif-pano](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/agac-siluetli-duvar-tablosu-3-parca-dekoratif-pano)** · 6 kare · hikaye 13:18
+**[urun/agac-siluetli-duvar-tablosu-3-parca-dekoratif-pano](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/agac-siluetli-duvar-tablosu-3-parca-dekoratif-pano)** · 6 kare · hikaye 12:50
 
 ```
 Ağaç Silüetli Duvar Tablosu - 3 Parça Dekoratif Pano
@@ -679,13 +679,13 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
 ---
 
-# 2026-12-16 · Çarşamba
+# 2026-12-17 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/filte-kapakli-dekoratif-kase-ag-dokulu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/filte-kapakli-dekoratif-kase-ag-dokulu/1.jpg" width="240"></a>
 
-**[urun/filte-kapakli-dekoratif-kase-ag-dokulu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/filte-kapakli-dekoratif-kase-ag-dokulu)** · 6 kare · hikaye 09:50
+**[urun/filte-kapakli-dekoratif-kase-ag-dokulu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/filte-kapakli-dekoratif-kase-ag-dokulu)** · 6 kare · hikaye 09:45
 
 ```
 Filte Kapaklı Dekoratif Kase - Ağ Dokulu
@@ -703,11 +703,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fiyonklu-yilbasi-celengi-kapi-ve-masa-susu-17-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/fiyonklu-yilbasi-celengi-kapi-ve-masa-susu-17-cm/1.jpg" width="240"></a>
 
-**[urun/fiyonklu-yilbasi-celengi-kapi-ve-masa-susu-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fiyonklu-yilbasi-celengi-kapi-ve-masa-susu-17-cm)** · 6 kare · hikaye 12:50
+**[urun/fiyonklu-yilbasi-celengi-kapi-ve-masa-susu-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fiyonklu-yilbasi-celengi-kapi-ve-masa-susu-17-cm)** · 6 kare · hikaye 13:18
 
 ```
 Fiyonklu Yılbaşı Çelengi - Kapı ve Masa Süsü, 17 cm
@@ -749,13 +749,13 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
 ---
 
-# 2026-12-17 · Perşembe
+# 2026-12-18 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/isikli-iskandinav-yilbasi-agaci-delik-desenli-led-mumluk"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/isikli-iskandinav-yilbasi-agaci-delik-desenli-led-mumluk/1.jpg" width="240"></a>
 
-**[urun/isikli-iskandinav-yilbasi-agaci-delik-desenli-led-mumluk](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/isikli-iskandinav-yilbasi-agaci-delik-desenli-led-mumluk)** · 6 kare · hikaye 09:45
+**[urun/isikli-iskandinav-yilbasi-agaci-delik-desenli-led-mumluk](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/isikli-iskandinav-yilbasi-agaci-delik-desenli-led-mumluk)** · 6 kare · hikaye 09:50
 
 ```
 Işıklı İskandinav Yılbaşı Ağacı - Delik Desenli LED Mumluk
@@ -795,11 +795,11 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 #sermenkreatif #3dbaski #yilbasisusu #yilbasi
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-oval-tepsi-minimal-duzenleyici"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/japandi-oval-tepsi-minimal-duzenleyici/1.jpg" width="240"></a>
 
-**[urun/japandi-oval-tepsi-minimal-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-oval-tepsi-minimal-duzenleyici)** · 6 kare · hikaye 18:04
+**[urun/japandi-oval-tepsi-minimal-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-oval-tepsi-minimal-duzenleyici)** · 6 kare · hikaye 17:20
 
 ```
 Japandi Oval Tepsi - Minimal Düzenleyici
@@ -819,13 +819,13 @@ Mutfağını toplamayı seven birine yolla.
 
 ---
 
-# 2026-12-18 · Cuma
+# 2026-12-19 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalp-elli-saksi-sevimli-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kalp-elli-saksi-sevimli-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/kalp-elli-saksi-sevimli-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalp-elli-saksi-sevimli-bitki-saksisi)** · 6 kare · hikaye 09:50
+**[urun/kalp-elli-saksi-sevimli-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalp-elli-saksi-sevimli-bitki-saksisi)** · 6 kare · hikaye 11:50
 
 ```
 Kalp Elli Saksı - Sevimli Bitki Saksısı
@@ -843,11 +843,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/katmanli-yilbasi-agaci-led-mumluk-2-li"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/katmanli-yilbasi-agaci-led-mumluk-2-li/1.jpg" width="240"></a>
 
-**[urun/katmanli-yilbasi-agaci-led-mumluk-2-li](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/katmanli-yilbasi-agaci-led-mumluk-2-li)** · 6 kare · hikaye 13:18
+**[urun/katmanli-yilbasi-agaci-led-mumluk-2-li](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/katmanli-yilbasi-agaci-led-mumluk-2-li)** · 6 kare · hikaye 14:00
 
 ```
 Katmanlı Yılbaşı Ağacı LED Mumluk - 2'li
@@ -865,11 +865,11 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 #sermenkreatif #3dbaski #yilbasisusu #yilbasi
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kendinden-sulamali-saksi-su-seviye-gostergeli"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kendinden-sulamali-saksi-su-seviye-gostergeli/1.jpg" width="240"></a>
 
-**[urun/kendinden-sulamali-saksi-su-seviye-gostergeli](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kendinden-sulamali-saksi-su-seviye-gostergeli)** · 6 kare · hikaye 17:20
+**[urun/kendinden-sulamali-saksi-su-seviye-gostergeli](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kendinden-sulamali-saksi-su-seviye-gostergeli)** · 6 kare · hikaye 17:50
 
 ```
 Kendinden Sulamalı Saksı - Su Seviye Göstergeli
@@ -889,7 +889,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2026-12-19 · Cumartesi
+# 2026-12-20 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -959,13 +959,13 @@ Masası dağınık olan arkadaşına yolla.
 
 ---
 
-# 2026-12-20 · Pazar
+# 2026-12-21 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-desenli-kalp-kutu-gul-detayli"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/orgu-desenli-kalp-kutu-gul-detayli/1.jpg" width="240"></a>
 
-**[urun/orgu-desenli-kalp-kutu-gul-detayli](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-desenli-kalp-kutu-gul-detayli)** · 6 kare · hikaye 11:50
+**[urun/orgu-desenli-kalp-kutu-gul-detayli](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-desenli-kalp-kutu-gul-detayli)** · 6 kare · hikaye 09:50
 
 ```
 Örgü Desenli Kalp Kutu - Gül Detaylı
@@ -983,11 +983,11 @@ Evini toplamayı seven bir arkadaşına yolla.
 #sermenkreatif #3dbaski #evduzeni #saklamakutusu
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/spiral-anahtarlik-donen-cekirdekli"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/spiral-anahtarlik-donen-cekirdekli/1.jpg" width="240"></a>
 
-**[urun/spiral-anahtarlik-donen-cekirdekli](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/spiral-anahtarlik-donen-cekirdekli)** · 6 kare · hikaye 14:00
+**[urun/spiral-anahtarlik-donen-cekirdekli](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/spiral-anahtarlik-donen-cekirdekli)** · 6 kare · hikaye 13:18
 
 ```
 Spiral Anahtarlık - Dönen Çekirdekli
@@ -1005,11 +1005,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #anahtarlik #cantasusu
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/anahtarlikli-duvar-rafi-4-askili-gokkusagi-desenli-dekoratif-anahtar-askisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/anahtarlikli-duvar-rafi-4-askili-gokkusagi-desenli-dekoratif-anahtar-askisi/1.jpg" width="240"></a>
 
-**[urun/anahtarlikli-duvar-rafi-4-askili-gokkusagi-desenli-dekoratif-anahtar-askisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/anahtarlikli-duvar-rafi-4-askili-gokkusagi-desenli-dekoratif-anahtar-askisi)** · 5 kare · hikaye 17:50
+**[urun/anahtarlikli-duvar-rafi-4-askili-gokkusagi-desenli-dekoratif-anahtar-askisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/anahtarlikli-duvar-rafi-4-askili-gokkusagi-desenli-dekoratif-anahtar-askisi)** · 5 kare · hikaye 18:04
 
 ```
 Anahtarlıklı Duvar Rafı – 4 Askılı Gökkuşağı Desenli Dekoratif Anahtar Askısı
@@ -1029,7 +1029,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
 ---
 
-# 2026-12-21 · Pazartesi
+# 2026-12-22 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -1099,7 +1099,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
 ---
 
-# 2026-12-22 · Salı
+# 2026-12-23 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -1123,11 +1123,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #anahtarlik #cantasusu
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/gulumseyen-mor-kedi-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/gulumseyen-mor-kedi-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu/1.jpg" width="240"></a>
 
-**[urun/gulumseyen-mor-kedi-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/gulumseyen-mor-kedi-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu)** · 5 kare · hikaye 13:18
+**[urun/gulumseyen-mor-kedi-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/gulumseyen-mor-kedi-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu)** · 5 kare · hikaye 12:50
 
 ```
 Gülümseyen Mor Kedi Anahtarlık – Örgü Görünümlü 3D Baskı Çanta Süsü
@@ -1169,13 +1169,13 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
 ---
 
-# 2026-12-23 · Çarşamba
+# 2026-12-24 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/havuclu-pembe-tavsan-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/havuclu-pembe-tavsan-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu/1.jpg" width="240"></a>
 
-**[urun/havuclu-pembe-tavsan-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/havuclu-pembe-tavsan-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu)** · 5 kare · hikaye 09:50
+**[urun/havuclu-pembe-tavsan-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/havuclu-pembe-tavsan-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu)** · 5 kare · hikaye 09:45
 
 ```
 Havuçlu Pembe Tavşan Anahtarlık – Örgü Görünümlü 3D Baskı Çanta Süsü
@@ -1193,11 +1193,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #anahtarlik #cantasusu
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-anahtar-askisi-kemer-desenli-5-askili-duvara-monte-dekoratif-anahtarlik-ask"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ince-anahtar-askisi-kemer-desenli-5-askili-duvara-monte-dekoratif-anahtarlik-ask/1.jpg" width="240"></a>
 
-**[urun/ince-anahtar-askisi-kemer-desenli-5-askili-duvara-monte-dekoratif-anahtarlik-ask](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-anahtar-askisi-kemer-desenli-5-askili-duvara-monte-dekoratif-anahtarlik-ask)** · 5 kare · hikaye 12:50
+**[urun/ince-anahtar-askisi-kemer-desenli-5-askili-duvara-monte-dekoratif-anahtarlik-ask](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-anahtar-askisi-kemer-desenli-5-askili-duvara-monte-dekoratif-anahtarlik-ask)** · 5 kare · hikaye 13:18
 
 ```
 İnce Anahtar Askısı – Kemer Desenli 5 Askılı Duvara Monte Dekoratif Anahtarlık Askısı
@@ -1239,13 +1239,13 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
 ---
 
-# 2026-12-24 · Perşembe
+# 2026-12-25 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kivircik-kuzu-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kivircik-kuzu-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu/1.jpg" width="240"></a>
 
-**[urun/kivircik-kuzu-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kivircik-kuzu-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu)** · 5 kare · hikaye 09:45
+**[urun/kivircik-kuzu-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kivircik-kuzu-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu)** · 5 kare · hikaye 09:50
 
 ```
 Kıvırcık Kuzu Anahtarlık – Örgü Görünümlü 3D Baskı Çanta Süsü
@@ -1285,11 +1285,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #anahtarlik #cantasusu
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mini-rafli-askilik-gunes-desenli-4-kancali-duvara-monte-anahtar-ve-canta-askisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/mini-rafli-askilik-gunes-desenli-4-kancali-duvara-monte-anahtar-ve-canta-askisi/1.jpg" width="240"></a>
 
-**[urun/mini-rafli-askilik-gunes-desenli-4-kancali-duvara-monte-anahtar-ve-canta-askisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mini-rafli-askilik-gunes-desenli-4-kancali-duvara-monte-anahtar-ve-canta-askisi)** · 5 kare · hikaye 18:04
+**[urun/mini-rafli-askilik-gunes-desenli-4-kancali-duvara-monte-anahtar-ve-canta-askisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mini-rafli-askilik-gunes-desenli-4-kancali-duvara-monte-anahtar-ve-canta-askisi)** · 5 kare · hikaye 17:20
 
 ```
 Mini Raflı Askılık – Güneş Desenli 4 Kancalı Duvara Monte Anahtar ve Çanta Askısı
@@ -1309,13 +1309,13 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
 ---
 
-# 2026-12-25 · Cuma
+# 2026-12-26 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/rafli-anahtar-askisi-gunes-ve-tepe-desenli-4-kancali-duvara-monte-dekoratif-anah"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/rafli-anahtar-askisi-gunes-ve-tepe-desenli-4-kancali-duvara-monte-dekoratif-anah/1.jpg" width="240"></a>
 
-**[urun/rafli-anahtar-askisi-gunes-ve-tepe-desenli-4-kancali-duvara-monte-dekoratif-anah](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/rafli-anahtar-askisi-gunes-ve-tepe-desenli-4-kancali-duvara-monte-dekoratif-anah)** · 6 kare · hikaye 09:50
+**[urun/rafli-anahtar-askisi-gunes-ve-tepe-desenli-4-kancali-duvara-monte-dekoratif-anah](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/rafli-anahtar-askisi-gunes-ve-tepe-desenli-4-kancali-duvara-monte-dekoratif-anah)** · 6 kare · hikaye 11:50
 
 ```
 Raflı Anahtar Askısı – Güneş ve Tepe Desenli 4 Kancalı Duvara Monte Dekoratif Anahtarlık Askısı
@@ -1333,11 +1333,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #anahtarlik #cantasusu
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/rafli-canta-ve-sapka-askisi-dalga-desenli-3-kancali-duvara-monte-askilik"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/rafli-canta-ve-sapka-askisi-dalga-desenli-3-kancali-duvara-monte-askilik/1.jpg" width="240"></a>
 
-**[urun/rafli-canta-ve-sapka-askisi-dalga-desenli-3-kancali-duvara-monte-askilik](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/rafli-canta-ve-sapka-askisi-dalga-desenli-3-kancali-duvara-monte-askilik)** · 5 kare · hikaye 13:18
+**[urun/rafli-canta-ve-sapka-askisi-dalga-desenli-3-kancali-duvara-monte-askilik](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/rafli-canta-ve-sapka-askisi-dalga-desenli-3-kancali-duvara-monte-askilik)** · 5 kare · hikaye 14:00
 
 ```
 Raflı Çanta ve Şapka Askısı – Dalga Desenli 3 Kancalı Duvara Monte Askılık
@@ -1355,11 +1355,11 @@ Duvarına raf arayan arkadaşına yolla.
 #sermenkreatif #3dbaski #duvarrafi #duvaraskisi
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sevimli-gri-fil-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/sevimli-gri-fil-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu/1.jpg" width="240"></a>
 
-**[urun/sevimli-gri-fil-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sevimli-gri-fil-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu)** · 5 kare · hikaye 17:20
+**[urun/sevimli-gri-fil-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sevimli-gri-fil-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu)** · 5 kare · hikaye 17:50
 
 ```
 Sevimli Gri Fil Anahtarlık – Örgü Görünümlü 3D Baskı Çanta Süsü
@@ -1379,7 +1379,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
 ---
 
-# 2026-12-26 · Cumartesi
+# 2026-12-27 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -1449,13 +1449,13 @@ Duvarına raf arayan arkadaşına yolla.
 
 ---
 
-# 2026-12-27 · Pazar
+# 2026-12-28 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/istiflenebilir-ayakkabilik-delikli-rafli"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/istiflenebilir-ayakkabilik-delikli-rafli/1.jpg" width="240"></a>
 
-**[urun/istiflenebilir-ayakkabilik-delikli-rafli](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/istiflenebilir-ayakkabilik-delikli-rafli)** · 5 kare · hikaye 11:50
+**[urun/istiflenebilir-ayakkabilik-delikli-rafli](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/istiflenebilir-ayakkabilik-delikli-rafli)** · 5 kare · hikaye 09:50
 
 ```
 İstiflenebilir Ayakkabılık - Delikli Raflı
@@ -1473,11 +1473,11 @@ Evini toplamayı seven bir arkadaşına yolla.
 #sermenkreatif #3dbaski #evduzeni #saklamakutusu
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/katlanir-baharatlik-3-kademeli-basamakli-baharat-rafi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/katlanir-baharatlik-3-kademeli-basamakli-baharat-rafi/1.jpg" width="240"></a>
 
-**[urun/katlanir-baharatlik-3-kademeli-basamakli-baharat-rafi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/katlanir-baharatlik-3-kademeli-basamakli-baharat-rafi)** · 6 kare · hikaye 14:00
+**[urun/katlanir-baharatlik-3-kademeli-basamakli-baharat-rafi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/katlanir-baharatlik-3-kademeli-basamakli-baharat-rafi)** · 6 kare · hikaye 13:18
 
 ```
 Katlanır Baharatlık - 3 Kademeli Basamaklı Baharat Rafı
@@ -1495,11 +1495,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-pamuk-ve-kulak-cubugu-kabi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/nervurlu-pamuk-ve-kulak-cubugu-kabi/1.jpg" width="240"></a>
 
-**[urun/nervurlu-pamuk-ve-kulak-cubugu-kabi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-pamuk-ve-kulak-cubugu-kabi)** · 5 kare · hikaye 17:50
+**[urun/nervurlu-pamuk-ve-kulak-cubugu-kabi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-pamuk-ve-kulak-cubugu-kabi)** · 5 kare · hikaye 18:04
 
 ```
 Nervürlü Pamuk ve Kulak Çubuğu Kabı
@@ -1519,7 +1519,7 @@ Banyosunu toplamak isteyen birine yolla.
 
 ---
 
-# 2026-12-28 · Pazartesi
+# 2026-12-29 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -1589,7 +1589,7 @@ Küçük çocuğu olan bir arkadaşına yolla.
 
 ---
 
-# 2026-12-29 · Salı
+# 2026-12-30 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -1613,11 +1613,11 @@ Küçük çocuğu olan bir arkadaşına yolla.
 #sermenkreatif #3dbaski #egiticioyuncak #cocukoyuncagi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/boncuk-dizme-seti-kasali-iri-sekilli-boncuk-egitici-ip-gecirme-oyuncagi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/boncuk-dizme-seti-kasali-iri-sekilli-boncuk-egitici-ip-gecirme-oyuncagi/1.jpg" width="240"></a>
 
-**[urun/boncuk-dizme-seti-kasali-iri-sekilli-boncuk-egitici-ip-gecirme-oyuncagi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/boncuk-dizme-seti-kasali-iri-sekilli-boncuk-egitici-ip-gecirme-oyuncagi)** · 6 kare · hikaye 13:18
+**[urun/boncuk-dizme-seti-kasali-iri-sekilli-boncuk-egitici-ip-gecirme-oyuncagi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/boncuk-dizme-seti-kasali-iri-sekilli-boncuk-egitici-ip-gecirme-oyuncagi)** · 6 kare · hikaye 12:50
 
 ```
 Boncuk Dizme Seti Kasalı İri Şekilli Boncuk Eğitici İp Geçirme Oyuncağı
@@ -1659,13 +1659,13 @@ Küçük çocuğu olan bir arkadaşına yolla.
 
 ---
 
-# 2026-12-30 · Çarşamba
+# 2026-12-31 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cocuk-cay-takimi-evcilik-oyuncak-cay-seti"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cocuk-cay-takimi-evcilik-oyuncak-cay-seti/1.jpg" width="240"></a>
 
-**[urun/cocuk-cay-takimi-evcilik-oyuncak-cay-seti](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cocuk-cay-takimi-evcilik-oyuncak-cay-seti)** · 3 kare · hikaye 09:50
+**[urun/cocuk-cay-takimi-evcilik-oyuncak-cay-seti](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cocuk-cay-takimi-evcilik-oyuncak-cay-seti)** · 3 kare · hikaye 09:45
 
 ```
 Çocuk Çay Takımı - Evcilik Oyuncak Çay Seti
@@ -1683,11 +1683,11 @@ Küçük çocuğu olan bir arkadaşına yolla.
 #sermenkreatif #3dbaski #egiticioyuncak #cocukoyuncagi
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/duygu-damgalari-oyun-hamuru-kalip-seti"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/duygu-damgalari-oyun-hamuru-kalip-seti/1.jpg" width="240"></a>
 
-**[urun/duygu-damgalari-oyun-hamuru-kalip-seti](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/duygu-damgalari-oyun-hamuru-kalip-seti)** · 3 kare · hikaye 12:50
+**[urun/duygu-damgalari-oyun-hamuru-kalip-seti](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/duygu-damgalari-oyun-hamuru-kalip-seti)** · 3 kare · hikaye 13:18
 
 ```
 Duygu Damgaları - Oyun Hamuru Kalıp Seti
@@ -1729,13 +1729,13 @@ Küçük çocuğu olan bir arkadaşına yolla.
 
 ---
 
-# 2026-12-31 · Perşembe
+# 2027-01-01 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-sekil-ve-cark-siralama-oyuncagi-egitici-renk-sekil-eslestirme-seti"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/geometrik-sekil-ve-cark-siralama-oyuncagi-egitici-renk-sekil-eslestirme-seti/1.jpg" width="240"></a>
 
-**[urun/geometrik-sekil-ve-cark-siralama-oyuncagi-egitici-renk-sekil-eslestirme-seti](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-sekil-ve-cark-siralama-oyuncagi-egitici-renk-sekil-eslestirme-seti)** · 5 kare · hikaye 09:45
+**[urun/geometrik-sekil-ve-cark-siralama-oyuncagi-egitici-renk-sekil-eslestirme-seti](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-sekil-ve-cark-siralama-oyuncagi-egitici-renk-sekil-eslestirme-seti)** · 5 kare · hikaye 09:50
 
 ```
 Geometrik Şekil ve Çark Sıralama Oyuncağı Eğitici Renk Şekil Eşleştirme Seti
@@ -1775,11 +1775,11 @@ Küçük çocuğu olan bir arkadaşına yolla.
 #sermenkreatif #3dbaski #egiticioyuncak #cocukoyuncagi
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/masaustu-mini-basketbol-firlatmali-atari-oyunu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/masaustu-mini-basketbol-firlatmali-atari-oyunu/1.jpg" width="240"></a>
 
-**[urun/masaustu-mini-basketbol-firlatmali-atari-oyunu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/masaustu-mini-basketbol-firlatmali-atari-oyunu)** · 3 kare · hikaye 18:04
+**[urun/masaustu-mini-basketbol-firlatmali-atari-oyunu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/masaustu-mini-basketbol-firlatmali-atari-oyunu)** · 3 kare · hikaye 17:20
 
 ```
 Masaüstü Mini Basketbol - Fırlatmalı Atari Oyunu
@@ -1799,13 +1799,13 @@ Küçük çocuğu olan bir arkadaşına yolla.
 
 ---
 
-# 2027-01-01 · Cuma
+# 2027-01-02 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/masaustu-mini-langirt-paletli-atari-oyuncagi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/masaustu-mini-langirt-paletli-atari-oyuncagi/1.jpg" width="240"></a>
 
-**[urun/masaustu-mini-langirt-paletli-atari-oyuncagi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/masaustu-mini-langirt-paletli-atari-oyuncagi)** · 3 kare · hikaye 09:50
+**[urun/masaustu-mini-langirt-paletli-atari-oyuncagi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/masaustu-mini-langirt-paletli-atari-oyuncagi)** · 3 kare · hikaye 11:50
 
 ```
 Masaüstü Mini Langırt - Paletli Atari Oyuncağı
@@ -1823,11 +1823,11 @@ Küçük çocuğu olan bir arkadaşına yolla.
 #sermenkreatif #3dbaski #egiticioyuncak #cocukoyuncagi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-mini-golf-seti-ev-ici-golf-oyunu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/moduler-mini-golf-seti-ev-ici-golf-oyunu/1.jpg" width="240"></a>
 
-**[urun/moduler-mini-golf-seti-ev-ici-golf-oyunu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-mini-golf-seti-ev-ici-golf-oyunu)** · 3 kare · hikaye 13:18
+**[urun/moduler-mini-golf-seti-ev-ici-golf-oyunu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-mini-golf-seti-ev-ici-golf-oyunu)** · 3 kare · hikaye 14:00
 
 ```
 Modüler Mini Golf Seti - Ev İçi Golf Oyunu
@@ -1845,11 +1845,11 @@ Küçük çocuğu olan bir arkadaşına yolla.
 #sermenkreatif #3dbaski #egiticioyuncak #cocukoyuncagi
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/oyuncak-alet-seti-cocuk-tamir-takimi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/oyuncak-alet-seti-cocuk-tamir-takimi/1.jpg" width="240"></a>
 
-**[urun/oyuncak-alet-seti-cocuk-tamir-takimi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/oyuncak-alet-seti-cocuk-tamir-takimi)** · 3 kare · hikaye 17:20
+**[urun/oyuncak-alet-seti-cocuk-tamir-takimi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/oyuncak-alet-seti-cocuk-tamir-takimi)** · 3 kare · hikaye 17:50
 
 ```
 Oyuncak Alet Seti - Çocuk Tamir Takımı
@@ -1869,7 +1869,7 @@ Küçük çocuğu olan bir arkadaşına yolla.
 
 ---
 
-# 2027-01-02 · Cumartesi
+# 2027-01-03 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -1939,13 +1939,13 @@ Küçük çocuğu olan bir arkadaşına yolla.
 
 ---
 
-# 2027-01-03 · Pazar
+# 2027-01-04 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/planor-firlatici-lastikli-ucak-firlatma-oyuncagi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/planor-firlatici-lastikli-ucak-firlatma-oyuncagi/1.jpg" width="240"></a>
 
-**[urun/planor-firlatici-lastikli-ucak-firlatma-oyuncagi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/planor-firlatici-lastikli-ucak-firlatma-oyuncagi)** · 3 kare · hikaye 11:50
+**[urun/planor-firlatici-lastikli-ucak-firlatma-oyuncagi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/planor-firlatici-lastikli-ucak-firlatma-oyuncagi)** · 3 kare · hikaye 09:50
 
 ```
 Uçak Fırlatıcı - Lastikli Uçak Fırlatma Oyuncağı
@@ -1963,11 +1963,11 @@ Küçük çocuğu olan bir arkadaşına yolla.
 #sermenkreatif #3dbaski #egiticioyuncak #cocukoyuncagi
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sihirli-iksir-yapma-seti-rol-yapma-oyuncagi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/sihirli-iksir-yapma-seti-rol-yapma-oyuncagi/1.jpg" width="240"></a>
 
-**[urun/sihirli-iksir-yapma-seti-rol-yapma-oyuncagi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sihirli-iksir-yapma-seti-rol-yapma-oyuncagi)** · 3 kare · hikaye 14:00
+**[urun/sihirli-iksir-yapma-seti-rol-yapma-oyuncagi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sihirli-iksir-yapma-seti-rol-yapma-oyuncagi)** · 3 kare · hikaye 13:18
 
 ```
 Sihirli İksir Yapma Seti - Rol Yapma Oyuncağı
@@ -1985,11 +1985,11 @@ Küçük çocuğu olan bir arkadaşına yolla.
 #sermenkreatif #3dbaski #egiticioyuncak #cocukoyuncagi
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/topac-savas-arenasi-2-topacli-arena-seti"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/topac-savas-arenasi-2-topacli-arena-seti/1.jpg" width="240"></a>
 
-**[urun/topac-savas-arenasi-2-topacli-arena-seti](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/topac-savas-arenasi-2-topacli-arena-seti)** · 3 kare · hikaye 17:50
+**[urun/topac-savas-arenasi-2-topacli-arena-seti](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/topac-savas-arenasi-2-topacli-arena-seti)** · 3 kare · hikaye 18:04
 
 ```
 Topaç Savaş Arenası - 2 Topaçlı Arena Seti
@@ -2009,7 +2009,7 @@ Küçük çocuğu olan bir arkadaşına yolla.
 
 ---
 
-# 2027-01-04 · Pazartesi
+# 2027-01-05 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -2079,7 +2079,7 @@ Küçük çocuğu olan bir arkadaşına yolla.
 
 ---
 
-# 2027-01-05 · Salı
+# 2027-01-06 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -2103,11 +2103,11 @@ Küçük çocuğu olan bir arkadaşına yolla.
 #sermenkreatif #3dbaski #egiticioyuncak #cocukoyuncagi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dinozor-cizim-sablon-kartlari-cocuk-boyama-seti"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dinozor-cizim-sablon-kartlari-cocuk-boyama-seti/1.jpg" width="240"></a>
 
-**[urun/dinozor-cizim-sablon-kartlari-cocuk-boyama-seti](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dinozor-cizim-sablon-kartlari-cocuk-boyama-seti)** · 3 kare · hikaye 13:18
+**[urun/dinozor-cizim-sablon-kartlari-cocuk-boyama-seti](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dinozor-cizim-sablon-kartlari-cocuk-boyama-seti)** · 3 kare · hikaye 12:50
 
 ```
 Dinozor Çizim Şablon Kartları - Çocuk Boyama Seti
@@ -2149,13 +2149,13 @@ Küçük çocuğu olan bir arkadaşına yolla.
 
 ---
 
-# 2027-01-06 · Çarşamba
+# 2027-01-07 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cekmeceli-buzdolabi-yumurtaligi-16-bolmeli-istiflenebilir"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cekmeceli-buzdolabi-yumurtaligi-16-bolmeli-istiflenebilir/1.jpg" width="240"></a>
 
-**[urun/cekmeceli-buzdolabi-yumurtaligi-16-bolmeli-istiflenebilir](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cekmeceli-buzdolabi-yumurtaligi-16-bolmeli-istiflenebilir)** · 5 kare · hikaye 09:50
+**[urun/cekmeceli-buzdolabi-yumurtaligi-16-bolmeli-istiflenebilir](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cekmeceli-buzdolabi-yumurtaligi-16-bolmeli-istiflenebilir)** · 5 kare · hikaye 09:45
 
 ```
 Çekmeceli Buzdolabı Yumurtalığı - 16 Bölmeli, İstiflenebilir
@@ -2173,11 +2173,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/deterjan-kapagi-tutucu-damla-toplayici"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/deterjan-kapagi-tutucu-damla-toplayici/1.jpg" width="240"></a>
 
-**[urun/deterjan-kapagi-tutucu-damla-toplayici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/deterjan-kapagi-tutucu-damla-toplayici)** · 5 kare · hikaye 12:50
+**[urun/deterjan-kapagi-tutucu-damla-toplayici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/deterjan-kapagi-tutucu-damla-toplayici)** · 5 kare · hikaye 13:18
 
 ```
 Deterjan Kapağı Tutucu - Damla Toplayıcı
@@ -2219,13 +2219,13 @@ Evini toplamayı seven bir arkadaşına yolla.
 
 ---
 
-# 2027-01-07 · Perşembe
+# 2027-01-08 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/masa-ustu-cop-kovasi-kapakli-mini-cop-kutusu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/masa-ustu-cop-kovasi-kapakli-mini-cop-kutusu/1.jpg" width="240"></a>
 
-**[urun/masa-ustu-cop-kovasi-kapakli-mini-cop-kutusu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/masa-ustu-cop-kovasi-kapakli-mini-cop-kutusu)** · 5 kare · hikaye 09:45
+**[urun/masa-ustu-cop-kovasi-kapakli-mini-cop-kutusu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/masa-ustu-cop-kovasi-kapakli-mini-cop-kutusu)** · 5 kare · hikaye 09:50
 
 ```
 Masa Üstü Çöp Kovası - Kapaklı Mini Çöp Kutusu
@@ -2265,11 +2265,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/doner-pasta-standi-bilyeli-donen-tablali-25-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/doner-pasta-standi-bilyeli-donen-tablali-25-cm/1.jpg" width="240"></a>
 
-**[urun/doner-pasta-standi-bilyeli-donen-tablali-25-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/doner-pasta-standi-bilyeli-donen-tablali-25-cm)** · 6 kare · hikaye 18:04
+**[urun/doner-pasta-standi-bilyeli-donen-tablali-25-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/doner-pasta-standi-bilyeli-donen-tablali-25-cm)** · 6 kare · hikaye 17:20
 
 ```
 Döner Pasta Standı - Bilyeli Dönen Tablalı, 25 cm
@@ -2289,13 +2289,13 @@ Mutfağını toplamayı seven birine yolla.
 
 ---
 
-# 2027-01-08 · Cuma
+# 2027-01-09 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/limon-ayakli-pasta-standi-cupcake-sunum-standi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/limon-ayakli-pasta-standi-cupcake-sunum-standi/1.jpg" width="240"></a>
 
-**[urun/limon-ayakli-pasta-standi-cupcake-sunum-standi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/limon-ayakli-pasta-standi-cupcake-sunum-standi)** · 3 kare · hikaye 09:50
+**[urun/limon-ayakli-pasta-standi-cupcake-sunum-standi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/limon-ayakli-pasta-standi-cupcake-sunum-standi)** · 3 kare · hikaye 11:50
 
 ```
 Limon Ayaklı Pasta Standı - Cupcake Sunum Standı
@@ -2313,11 +2313,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/buyuk-dunya-haritasi-duvar-dekoru-50-x-100-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/buyuk-dunya-haritasi-duvar-dekoru-50-x-100-cm/1.jpg" width="240"></a>
 
-**[urun/buyuk-dunya-haritasi-duvar-dekoru-50-x-100-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/buyuk-dunya-haritasi-duvar-dekoru-50-x-100-cm)** · 6 kare · hikaye 13:18
+**[urun/buyuk-dunya-haritasi-duvar-dekoru-50-x-100-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/buyuk-dunya-haritasi-duvar-dekoru-50-x-100-cm)** · 6 kare · hikaye 14:00
 
 ```
 Büyük Dünya Haritası Duvar Dekoru - 50 x 100 cm
@@ -2335,11 +2335,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ejderhali-kitap-destegi-kanatli-ejderha-kitaplik-ayraci"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ejderhali-kitap-destegi-kanatli-ejderha-kitaplik-ayraci/1.jpg" width="240"></a>
 
-**[urun/ejderhali-kitap-destegi-kanatli-ejderha-kitaplik-ayraci](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ejderhali-kitap-destegi-kanatli-ejderha-kitaplik-ayraci)** · 5 kare · hikaye 17:20
+**[urun/ejderhali-kitap-destegi-kanatli-ejderha-kitaplik-ayraci](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ejderhali-kitap-destegi-kanatli-ejderha-kitaplik-ayraci)** · 5 kare · hikaye 17:50
 
 ```
 Ejderhalı Kitap Desteği - Kanatlı Ejderha Kitaplık Ayracı
@@ -2359,7 +2359,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
 ---
 
-# 2027-01-09 · Cumartesi
+# 2027-01-10 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -2429,13 +2429,13 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
 ---
 
-# 2027-01-10 · Pazar
+# 2027-01-11 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-gul-biblo-solmayan-gul-hediye"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kalpli-gul-biblo-solmayan-gul-hediye/1.jpg" width="240"></a>
 
-**[urun/kalpli-gul-biblo-solmayan-gul-hediye](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-gul-biblo-solmayan-gul-hediye)** · 5 kare · hikaye 11:50
+**[urun/kalpli-gul-biblo-solmayan-gul-hediye](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-gul-biblo-solmayan-gul-hediye)** · 5 kare · hikaye 09:50
 
 ```
 Kalpli Gül Biblo - Solmayan Gül Hediye
@@ -2453,11 +2453,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kitap-okuyan-ejderha-raf-kenari-biblo"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kitap-okuyan-ejderha-raf-kenari-biblo/1.jpg" width="240"></a>
 
-**[urun/kitap-okuyan-ejderha-raf-kenari-biblo](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kitap-okuyan-ejderha-raf-kenari-biblo)** · 5 kare · hikaye 14:00
+**[urun/kitap-okuyan-ejderha-raf-kenari-biblo](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kitap-okuyan-ejderha-raf-kenari-biblo)** · 5 kare · hikaye 13:18
 
 ```
 Kitap Okuyan Ejderha - Raf Kenarı Biblo
@@ -2475,11 +2475,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kitap-okuyan-gargoyle-kitaplik-bekcisi-biblo"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kitap-okuyan-gargoyle-kitaplik-bekcisi-biblo/1.jpg" width="240"></a>
 
-**[urun/kitap-okuyan-gargoyle-kitaplik-bekcisi-biblo](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kitap-okuyan-gargoyle-kitaplik-bekcisi-biblo)** · 5 kare · hikaye 17:50
+**[urun/kitap-okuyan-gargoyle-kitaplik-bekcisi-biblo](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kitap-okuyan-gargoyle-kitaplik-bekcisi-biblo)** · 5 kare · hikaye 18:04
 
 ```
 Kitap Okuyan Gargoyle - Kitaplık Bekçisi Biblo
@@ -2499,7 +2499,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
 ---
 
-# 2027-01-11 · Pazartesi
+# 2027-01-12 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -2569,7 +2569,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
 ---
 
-# 2027-01-12 · Salı
+# 2027-01-13 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -2593,11 +2593,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sinek-kusu-ve-gul-duvar-susu-dairesel-duvar-dekoru"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/sinek-kusu-ve-gul-duvar-susu-dairesel-duvar-dekoru/1.jpg" width="240"></a>
 
-**[urun/sinek-kusu-ve-gul-duvar-susu-dairesel-duvar-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sinek-kusu-ve-gul-duvar-susu-dairesel-duvar-dekoru)** · 6 kare · hikaye 13:18
+**[urun/sinek-kusu-ve-gul-duvar-susu-dairesel-duvar-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sinek-kusu-ve-gul-duvar-susu-dairesel-duvar-dekoru)** · 6 kare · hikaye 12:50
 
 ```
 Sinek Kuşu ve Gül Duvar Süsü - Dairesel Duvar Dekoru
@@ -2639,13 +2639,13 @@ Mutfağını toplamayı seven birine yolla.
 
 ---
 
-# 2027-01-13 · Çarşamba
+# 2027-01-14 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/boncuklu-dekoratif-tepsi-taki-mum-ve-aksesuar-icin-yuvarlak-duzenleyici-sehpa-te"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/boncuklu-dekoratif-tepsi-taki-mum-ve-aksesuar-icin-yuvarlak-duzenleyici-sehpa-te/1.jpg" width="240"></a>
 
-**[urun/boncuklu-dekoratif-tepsi-taki-mum-ve-aksesuar-icin-yuvarlak-duzenleyici-sehpa-te](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/boncuklu-dekoratif-tepsi-taki-mum-ve-aksesuar-icin-yuvarlak-duzenleyici-sehpa-te)** · 3 kare · hikaye 09:50
+**[urun/boncuklu-dekoratif-tepsi-taki-mum-ve-aksesuar-icin-yuvarlak-duzenleyici-sehpa-te](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/boncuklu-dekoratif-tepsi-taki-mum-ve-aksesuar-icin-yuvarlak-duzenleyici-sehpa-te)** · 3 kare · hikaye 09:45
 
 ```
 Boncuklu Dekoratif Tepsi – Takı, Mum ve Aksesuar İçin Yuvarlak Düzenleyici Sehpa Tepsisi
@@ -2663,11 +2663,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/deniz-temali-taki-kasesi-mercan-ve-deniz-kabuklu-dekoratif-yuzukluk-ve-taki-taba"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/deniz-temali-taki-kasesi-mercan-ve-deniz-kabuklu-dekoratif-yuzukluk-ve-taki-taba/1.jpg" width="240"></a>
 
-**[urun/deniz-temali-taki-kasesi-mercan-ve-deniz-kabuklu-dekoratif-yuzukluk-ve-taki-taba](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/deniz-temali-taki-kasesi-mercan-ve-deniz-kabuklu-dekoratif-yuzukluk-ve-taki-taba)** · 3 kare · hikaye 12:50
+**[urun/deniz-temali-taki-kasesi-mercan-ve-deniz-kabuklu-dekoratif-yuzukluk-ve-taki-taba](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/deniz-temali-taki-kasesi-mercan-ve-deniz-kabuklu-dekoratif-yuzukluk-ve-taki-taba)** · 3 kare · hikaye 13:18
 
 ```
 Deniz Temalı Takı Kasesi – Mercan ve Deniz Kabuklu Dekoratif Yüzüklük ve Takı Tabağı
@@ -2709,13 +2709,13 @@ Mutfağını toplamayı seven birine yolla.
 
 ---
 
-# 2027-01-14 · Perşembe
+# 2027-01-15 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kumas-dokulu-duzenleyici-tepsi-taki-anahtar-ve-aksesuar-icin-dekoratif-organizer"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kumas-dokulu-duzenleyici-tepsi-taki-anahtar-ve-aksesuar-icin-dekoratif-organizer/1.jpg" width="240"></a>
 
-**[urun/kumas-dokulu-duzenleyici-tepsi-taki-anahtar-ve-aksesuar-icin-dekoratif-organizer](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kumas-dokulu-duzenleyici-tepsi-taki-anahtar-ve-aksesuar-icin-dekoratif-organizer)** · 3 kare · hikaye 09:45
+**[urun/kumas-dokulu-duzenleyici-tepsi-taki-anahtar-ve-aksesuar-icin-dekoratif-organizer](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kumas-dokulu-duzenleyici-tepsi-taki-anahtar-ve-aksesuar-icin-dekoratif-organizer)** · 3 kare · hikaye 09:50
 
 ```
 Kumaş Dokulu Düzenleyici Tepsi – Takı, Anahtar ve Aksesuar İçin Dekoratif Organizer Tepsi
@@ -2755,11 +2755,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-ayakli-sunum-standi-mum-bitki-ve-parfum-icin-dekoratif-yukseltici-tabla"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/nervurlu-ayakli-sunum-standi-mum-bitki-ve-parfum-icin-dekoratif-yukseltici-tabla/1.jpg" width="240"></a>
 
-**[urun/nervurlu-ayakli-sunum-standi-mum-bitki-ve-parfum-icin-dekoratif-yukseltici-tabla](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-ayakli-sunum-standi-mum-bitki-ve-parfum-icin-dekoratif-yukseltici-tabla)** · 3 kare · hikaye 18:04
+**[urun/nervurlu-ayakli-sunum-standi-mum-bitki-ve-parfum-icin-dekoratif-yukseltici-tabla](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-ayakli-sunum-standi-mum-bitki-ve-parfum-icin-dekoratif-yukseltici-tabla)** · 3 kare · hikaye 17:20
 
 ```
 Nervürlü Ayaklı Sunum Standı – Mum, Bitki ve Parfüm İçin Dekoratif Yükseltici Tabla
@@ -2779,13 +2779,13 @@ Mutfağını toplamayı seven birine yolla.
 
 ---
 
-# 2027-01-15 · Cuma
+# 2027-01-16 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-oval-dekoratif-tepsi-mum-taki-ve-aksesuar-icin-modern-duzenleyici-sehpa"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/nervurlu-oval-dekoratif-tepsi-mum-taki-ve-aksesuar-icin-modern-duzenleyici-sehpa/1.jpg" width="240"></a>
 
-**[urun/nervurlu-oval-dekoratif-tepsi-mum-taki-ve-aksesuar-icin-modern-duzenleyici-sehpa](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-oval-dekoratif-tepsi-mum-taki-ve-aksesuar-icin-modern-duzenleyici-sehpa)** · 3 kare · hikaye 09:50
+**[urun/nervurlu-oval-dekoratif-tepsi-mum-taki-ve-aksesuar-icin-modern-duzenleyici-sehpa](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-oval-dekoratif-tepsi-mum-taki-ve-aksesuar-icin-modern-duzenleyici-sehpa)** · 3 kare · hikaye 11:50
 
 ```
 Nervürlü Oval Dekoratif Tepsi – Mum, Takı ve Aksesuar İçin Modern Düzenleyici Sehpa Tepsisi
@@ -2803,11 +2803,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zikzak-kenarli-dekoratif-tepsi-orta-sehpa-ve-sunum-icin-yuvarlak-modern-servis-t"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zikzak-kenarli-dekoratif-tepsi-orta-sehpa-ve-sunum-icin-yuvarlak-modern-servis-t/1.jpg" width="240"></a>
 
-**[urun/zikzak-kenarli-dekoratif-tepsi-orta-sehpa-ve-sunum-icin-yuvarlak-modern-servis-t](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zikzak-kenarli-dekoratif-tepsi-orta-sehpa-ve-sunum-icin-yuvarlak-modern-servis-t)** · 3 kare · hikaye 13:18
+**[urun/zikzak-kenarli-dekoratif-tepsi-orta-sehpa-ve-sunum-icin-yuvarlak-modern-servis-t](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zikzak-kenarli-dekoratif-tepsi-orta-sehpa-ve-sunum-icin-yuvarlak-modern-servis-t)** · 3 kare · hikaye 14:00
 
 ```
 Zikzak Kenarlı Dekoratif Tepsi – Orta Sehpa ve Sunum İçin Yuvarlak Modern Servis Tepsisi
@@ -2825,11 +2825,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ahsap-panel-gorunumlu-duvar-rafi-2-rafli-duzenleyici"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ahsap-panel-gorunumlu-duvar-rafi-2-rafli-duzenleyici/1.jpg" width="240"></a>
 
-**[urun/ahsap-panel-gorunumlu-duvar-rafi-2-rafli-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ahsap-panel-gorunumlu-duvar-rafi-2-rafli-duzenleyici)** · 6 kare · hikaye 17:20
+**[urun/ahsap-panel-gorunumlu-duvar-rafi-2-rafli-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ahsap-panel-gorunumlu-duvar-rafi-2-rafli-duzenleyici)** · 6 kare · hikaye 17:50
 
 ```
 Ahşap Panel Görünümlü Duvar Rafı - 2 Raflı Düzenleyici
@@ -2849,7 +2849,7 @@ Duvarına raf arayan arkadaşına yolla.
 
 ---
 
-# 2027-01-16 · Cumartesi
+# 2027-01-17 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -2919,13 +2919,13 @@ Duvarına raf arayan arkadaşına yolla.
 
 ---
 
-# 2027-01-17 · Pazar
+# 2027-01-18 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/elmas-formlu-duvar-rafi-geometrik-bitki-rafi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/elmas-formlu-duvar-rafi-geometrik-bitki-rafi/1.jpg" width="240"></a>
 
-**[urun/elmas-formlu-duvar-rafi-geometrik-bitki-rafi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/elmas-formlu-duvar-rafi-geometrik-bitki-rafi)** · 6 kare · hikaye 11:50
+**[urun/elmas-formlu-duvar-rafi-geometrik-bitki-rafi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/elmas-formlu-duvar-rafi-geometrik-bitki-rafi)** · 6 kare · hikaye 09:50
 
 ```
 Elmas Formlu Duvar Rafı - Geometrik Bitki Rafı
@@ -2943,11 +2943,11 @@ Duvarına raf arayan arkadaşına yolla.
 #sermenkreatif #3dbaski #duvarrafi #duvaraskisi
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/garaj-kapili-anahtarlik-duvar-anahtar-askisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/garaj-kapili-anahtarlik-duvar-anahtar-askisi/1.jpg" width="240"></a>
 
-**[urun/garaj-kapili-anahtarlik-duvar-anahtar-askisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/garaj-kapili-anahtarlik-duvar-anahtar-askisi)** · 4 kare · hikaye 14:00
+**[urun/garaj-kapili-anahtarlik-duvar-anahtar-askisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/garaj-kapili-anahtarlik-duvar-anahtar-askisi)** · 4 kare · hikaye 13:18
 
 ```
 Garaj Kapılı Anahtarlık - Duvar Anahtar Askısı
@@ -2965,11 +2965,11 @@ Duvarına raf arayan arkadaşına yolla.
 #sermenkreatif #3dbaski #duvarrafi #duvaraskisi
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kemerli-duvar-rafi-katmanli-minimal-raf"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kemerli-duvar-rafi-katmanli-minimal-raf/1.jpg" width="240"></a>
 
-**[urun/kemerli-duvar-rafi-katmanli-minimal-raf](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kemerli-duvar-rafi-katmanli-minimal-raf)** · 7 kare · hikaye 17:50
+**[urun/kemerli-duvar-rafi-katmanli-minimal-raf](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kemerli-duvar-rafi-katmanli-minimal-raf)** · 7 kare · hikaye 18:04
 
 ```
 Kemerli Duvar Rafı - Katmanlı Minimal Raf
@@ -2989,7 +2989,7 @@ Duvarına raf arayan arkadaşına yolla.
 
 ---
 
-# 2027-01-18 · Pazartesi
+# 2027-01-19 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -3059,7 +3059,7 @@ Duvarına raf arayan arkadaşına yolla.
 
 ---
 
-# 2027-01-19 · Salı
+# 2027-01-20 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -3083,11 +3083,11 @@ Duvarına raf arayan arkadaşına yolla.
 #sermenkreatif #3dbaski #duvarrafi #duvaraskisi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/tuplu-duvar-rafi-nervurlu-mini-bitki-rafi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/tuplu-duvar-rafi-nervurlu-mini-bitki-rafi/1.jpg" width="240"></a>
 
-**[urun/tuplu-duvar-rafi-nervurlu-mini-bitki-rafi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/tuplu-duvar-rafi-nervurlu-mini-bitki-rafi)** · 6 kare · hikaye 13:18
+**[urun/tuplu-duvar-rafi-nervurlu-mini-bitki-rafi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/tuplu-duvar-rafi-nervurlu-mini-bitki-rafi)** · 6 kare · hikaye 12:50
 
 ```
 Tüplü Duvar Rafı - Nervürlü Mini Bitki Rafı
@@ -3129,13 +3129,13 @@ Küçük çocuğu olan bir arkadaşına yolla.
 
 ---
 
-# 2027-01-20 · Çarşamba
+# 2027-01-21 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ari-petegi-bulmacasi-altigen-zeka-oyunu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ari-petegi-bulmacasi-altigen-zeka-oyunu/1.jpg" width="240"></a>
 
-**[urun/ari-petegi-bulmacasi-altigen-zeka-oyunu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ari-petegi-bulmacasi-altigen-zeka-oyunu)** · 3 kare · hikaye 09:50
+**[urun/ari-petegi-bulmacasi-altigen-zeka-oyunu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ari-petegi-bulmacasi-altigen-zeka-oyunu)** · 3 kare · hikaye 09:45
 
 ```
 Arı Peteği Bulmacası - Altıgen Zeka Oyunu
@@ -3153,11 +3153,11 @@ Küçük çocuğu olan bir arkadaşına yolla.
 #sermenkreatif #3dbaski #egiticioyuncak #cocukoyuncagi
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bagcik-baglama-egiticisi-ayakkabi-baglama-ogrenme-oyuncagi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/bagcik-baglama-egiticisi-ayakkabi-baglama-ogrenme-oyuncagi/1.jpg" width="240"></a>
 
-**[urun/bagcik-baglama-egiticisi-ayakkabi-baglama-ogrenme-oyuncagi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bagcik-baglama-egiticisi-ayakkabi-baglama-ogrenme-oyuncagi)** · 3 kare · hikaye 12:50
+**[urun/bagcik-baglama-egiticisi-ayakkabi-baglama-ogrenme-oyuncagi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bagcik-baglama-egiticisi-ayakkabi-baglama-ogrenme-oyuncagi)** · 3 kare · hikaye 13:18
 
 ```
 Bağcık Bağlama Eğiticisi - Ayakkabı Bağlama Öğrenme Oyuncağı
@@ -3199,13 +3199,13 @@ Küçük çocuğu olan bir arkadaşına yolla.
 
 ---
 
-# 2027-01-21 · Perşembe
+# 2027-01-22 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/carpim-tablosu-tablasi-egitici-matematik-oyuncagi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/carpim-tablosu-tablasi-egitici-matematik-oyuncagi/1.jpg" width="240"></a>
 
-**[urun/carpim-tablosu-tablasi-egitici-matematik-oyuncagi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/carpim-tablosu-tablasi-egitici-matematik-oyuncagi)** · 3 kare · hikaye 09:45
+**[urun/carpim-tablosu-tablasi-egitici-matematik-oyuncagi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/carpim-tablosu-tablasi-egitici-matematik-oyuncagi)** · 3 kare · hikaye 09:50
 
 ```
 Çarpım Tablosu Tablası - Eğitici Matematik Oyuncağı
@@ -3245,11 +3245,11 @@ Küçük çocuğu olan bir arkadaşına yolla.
 #sermenkreatif #3dbaski #egiticioyuncak #cocukoyuncagi
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/doku-ve-renk-ayirma-seti-duyusal-egitici-oyuncak"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/doku-ve-renk-ayirma-seti-duyusal-egitici-oyuncak/1.jpg" width="240"></a>
 
-**[urun/doku-ve-renk-ayirma-seti-duyusal-egitici-oyuncak](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/doku-ve-renk-ayirma-seti-duyusal-egitici-oyuncak)** · 3 kare · hikaye 18:04
+**[urun/doku-ve-renk-ayirma-seti-duyusal-egitici-oyuncak](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/doku-ve-renk-ayirma-seti-duyusal-egitici-oyuncak)** · 3 kare · hikaye 17:20
 
 ```
 Doku ve Renk Ayırma Seti - Duyusal Eğitici Oyuncak
@@ -3269,13 +3269,13 @@ Küçük çocuğu olan bir arkadaşına yolla.
 
 ---
 
-# 2027-01-22 · Cuma
+# 2027-01-23 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/duygu-eslestirme-seti-egitici-duygu-karti-oyuncagi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/duygu-eslestirme-seti-egitici-duygu-karti-oyuncagi/1.jpg" width="240"></a>
 
-**[urun/duygu-eslestirme-seti-egitici-duygu-karti-oyuncagi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/duygu-eslestirme-seti-egitici-duygu-karti-oyuncagi)** · 3 kare · hikaye 09:50
+**[urun/duygu-eslestirme-seti-egitici-duygu-karti-oyuncagi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/duygu-eslestirme-seti-egitici-duygu-karti-oyuncagi)** · 3 kare · hikaye 11:50
 
 ```
 Duygu Eşleştirme Seti - Eğitici Duygu Kartı Oyuncağı
@@ -3293,11 +3293,11 @@ Küçük çocuğu olan bir arkadaşına yolla.
 #sermenkreatif #3dbaski #egiticioyuncak #cocukoyuncagi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/duyusal-oyun-kepce-seti-kum-ve-pirinc-oyun-aparati"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/duyusal-oyun-kepce-seti-kum-ve-pirinc-oyun-aparati/1.jpg" width="240"></a>
 
-**[urun/duyusal-oyun-kepce-seti-kum-ve-pirinc-oyun-aparati](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/duyusal-oyun-kepce-seti-kum-ve-pirinc-oyun-aparati)** · 3 kare · hikaye 13:18
+**[urun/duyusal-oyun-kepce-seti-kum-ve-pirinc-oyun-aparati](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/duyusal-oyun-kepce-seti-kum-ve-pirinc-oyun-aparati)** · 3 kare · hikaye 14:00
 
 ```
 Duyusal Oyun Kepçe Seti - Kum ve Pirinç Oyun Aparatı
@@ -3315,11 +3315,11 @@ Küçük çocuğu olan bir arkadaşına yolla.
 #sermenkreatif #3dbaski #egiticioyuncak #cocukoyuncagi
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/gizli-mesaj-topaci-optik-bilim-oyuncagi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/gizli-mesaj-topaci-optik-bilim-oyuncagi/1.jpg" width="240"></a>
 
-**[urun/gizli-mesaj-topaci-optik-bilim-oyuncagi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/gizli-mesaj-topaci-optik-bilim-oyuncagi)** · 3 kare · hikaye 17:20
+**[urun/gizli-mesaj-topaci-optik-bilim-oyuncagi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/gizli-mesaj-topaci-optik-bilim-oyuncagi)** · 3 kare · hikaye 17:50
 
 ```
 Gizli Mesaj Topacı - Optik Bilim Oyuncağı
@@ -3339,7 +3339,7 @@ Küçük çocuğu olan bir arkadaşına yolla.
 
 ---
 
-# 2027-01-23 · Cumartesi
+# 2027-01-24 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -3409,13 +3409,13 @@ Oyun gecesi kurduğun arkadaşına yolla.
 
 ---
 
-# 2027-01-24 · Pazar
+# 2027-01-25 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kitap-kapat-kutusu-oyunu-zarli-sayi-oyunu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kitap-kapat-kutusu-oyunu-zarli-sayi-oyunu/1.jpg" width="240"></a>
 
-**[urun/kitap-kapat-kutusu-oyunu-zarli-sayi-oyunu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kitap-kapat-kutusu-oyunu-zarli-sayi-oyunu)** · 5 kare · hikaye 11:50
+**[urun/kitap-kapat-kutusu-oyunu-zarli-sayi-oyunu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kitap-kapat-kutusu-oyunu-zarli-sayi-oyunu)** · 5 kare · hikaye 09:50
 
 ```
 Kitap Kapat Kutusu Oyunu - Zarlı Sayı Oyunu
@@ -3433,11 +3433,11 @@ Oyun gecesi kurduğun arkadaşına yolla.
 #sermenkreatif #3dbaski #kutuoyunu #masaoyunu
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kitap-kizma-birader-oyunu-kitap-gorunumlu-aile-oyunu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kitap-kizma-birader-oyunu-kitap-gorunumlu-aile-oyunu/1.jpg" width="240"></a>
 
-**[urun/kitap-kizma-birader-oyunu-kitap-gorunumlu-aile-oyunu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kitap-kizma-birader-oyunu-kitap-gorunumlu-aile-oyunu)** · 5 kare · hikaye 14:00
+**[urun/kitap-kizma-birader-oyunu-kitap-gorunumlu-aile-oyunu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kitap-kizma-birader-oyunu-kitap-gorunumlu-aile-oyunu)** · 5 kare · hikaye 13:18
 
 ```
 Kitap Kızma Birader Oyunu - Kitap Görünümlü Aile Oyunu
@@ -3455,11 +3455,11 @@ Oyun gecesi kurduğun arkadaşına yolla.
 #sermenkreatif #3dbaski #kutuoyunu #masaoyunu
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kitap-satranc-takimi-kitap-gorunumlu-katlanir-satranc-tahtasi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kitap-satranc-takimi-kitap-gorunumlu-katlanir-satranc-tahtasi/1.jpg" width="240"></a>
 
-**[urun/kitap-satranc-takimi-kitap-gorunumlu-katlanir-satranc-tahtasi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kitap-satranc-takimi-kitap-gorunumlu-katlanir-satranc-tahtasi)** · 6 kare · hikaye 17:50
+**[urun/kitap-satranc-takimi-kitap-gorunumlu-katlanir-satranc-tahtasi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kitap-satranc-takimi-kitap-gorunumlu-katlanir-satranc-tahtasi)** · 6 kare · hikaye 18:04
 
 ```
 Kitap Satranç Takımı - Kitap Görünümlü Katlanır Satranç Tahtası
@@ -3479,7 +3479,7 @@ Oyun gecesi kurduğun arkadaşına yolla.
 
 ---
 
-# 2027-01-25 · Pazartesi
+# 2027-01-26 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -3549,7 +3549,7 @@ Küçük çocuğu olan bir arkadaşına yolla.
 
 ---
 
-# 2027-01-26 · Salı
+# 2027-01-27 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -3573,11 +3573,11 @@ Küçük çocuğu olan bir arkadaşına yolla.
 #sermenkreatif #3dbaski #egiticioyuncak #cocukoyuncagi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ucan-top-oyuncagi-uflemeli-bilim-oyuncagi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ucan-top-oyuncagi-uflemeli-bilim-oyuncagi/1.jpg" width="240"></a>
 
-**[urun/ucan-top-oyuncagi-uflemeli-bilim-oyuncagi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ucan-top-oyuncagi-uflemeli-bilim-oyuncagi)** · 3 kare · hikaye 13:18
+**[urun/ucan-top-oyuncagi-uflemeli-bilim-oyuncagi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ucan-top-oyuncagi-uflemeli-bilim-oyuncagi)** · 3 kare · hikaye 12:50
 
 ```
 Uçan Top Oyuncağı - Üflemeli Bilim Oyuncağı
@@ -3619,13 +3619,13 @@ Küçük çocuğu olan bir arkadaşına yolla.
 
 ---
 
-# 2027-01-27 · Çarşamba
+# 2027-01-28 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ani-muzesi-fotograf-cercevesi-8-mini-cerceveli-figurlu-kisiye-ozel-hediye"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ani-muzesi-fotograf-cercevesi-8-mini-cerceveli-figurlu-kisiye-ozel-hediye/1.jpg" width="240"></a>
 
-**[urun/ani-muzesi-fotograf-cercevesi-8-mini-cerceveli-figurlu-kisiye-ozel-hediye](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ani-muzesi-fotograf-cercevesi-8-mini-cerceveli-figurlu-kisiye-ozel-hediye)** · 6 kare · hikaye 09:50
+**[urun/ani-muzesi-fotograf-cercevesi-8-mini-cerceveli-figurlu-kisiye-ozel-hediye](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ani-muzesi-fotograf-cercevesi-8-mini-cerceveli-figurlu-kisiye-ozel-hediye)** · 6 kare · hikaye 09:45
 
 ```
 Anı Müzesi Fotoğraf Çerçevesi 8 Mini Çerçeveli Figürlü Kişiye Özel Hediye
@@ -3643,11 +3643,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/balkabagi-miknatisli-fotograf-tutucu-cadilar-bayrami-buzdolabi-magneti"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/balkabagi-miknatisli-fotograf-tutucu-cadilar-bayrami-buzdolabi-magneti/1.jpg" width="240"></a>
 
-**[urun/balkabagi-miknatisli-fotograf-tutucu-cadilar-bayrami-buzdolabi-magneti](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/balkabagi-miknatisli-fotograf-tutucu-cadilar-bayrami-buzdolabi-magneti)** · 6 kare · hikaye 12:50
+**[urun/balkabagi-miknatisli-fotograf-tutucu-cadilar-bayrami-buzdolabi-magneti](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/balkabagi-miknatisli-fotograf-tutucu-cadilar-bayrami-buzdolabi-magneti)** · 6 kare · hikaye 13:18
 
 ```
 Balkabağı Mıknatıslı Fotoğraf Tutucu Cadılar Bayramı Buzdolabı Magneti
@@ -3689,13 +3689,13 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
 ---
 
-# 2027-01-28 · Perşembe
+# 2027-01-29 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/buzgulu-fotograf-cercevesi-kumas-gorunumlu-dekoratif-masaustu-cerceve"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/buzgulu-fotograf-cercevesi-kumas-gorunumlu-dekoratif-masaustu-cerceve/1.jpg" width="240"></a>
 
-**[urun/buzgulu-fotograf-cercevesi-kumas-gorunumlu-dekoratif-masaustu-cerceve](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/buzgulu-fotograf-cercevesi-kumas-gorunumlu-dekoratif-masaustu-cerceve)** · 6 kare · hikaye 09:45
+**[urun/buzgulu-fotograf-cercevesi-kumas-gorunumlu-dekoratif-masaustu-cerceve](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/buzgulu-fotograf-cercevesi-kumas-gorunumlu-dekoratif-masaustu-cerceve)** · 6 kare · hikaye 09:50
 
 ```
 Büzgülü Fotoğraf Çerçevesi Kumaş Görünümlü Dekoratif Masaüstü Çerçeve
@@ -3735,11 +3735,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kisiye-ozel-fotograf-kitabi-miknatisli-mini-album"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kisiye-ozel-fotograf-kitabi-miknatisli-mini-album/1.jpg" width="240"></a>
 
-**[urun/kisiye-ozel-fotograf-kitabi-miknatisli-mini-album](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kisiye-ozel-fotograf-kitabi-miknatisli-mini-album)** · 4 kare · hikaye 18:04
+**[urun/kisiye-ozel-fotograf-kitabi-miknatisli-mini-album](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kisiye-ozel-fotograf-kitabi-miknatisli-mini-album)** · 4 kare · hikaye 17:20
 
 ```
 Kişiye Özel Fotoğraf Kitabı - Mıknatıslı Mini Albüm
@@ -3759,13 +3759,13 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
 ---
 
-# 2027-01-29 · Cuma
+# 2027-01-30 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/klasor-fotograf-albumu-akordeon-sayfali-masa-albumu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/klasor-fotograf-albumu-akordeon-sayfali-masa-albumu/1.jpg" width="240"></a>
 
-**[urun/klasor-fotograf-albumu-akordeon-sayfali-masa-albumu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/klasor-fotograf-albumu-akordeon-sayfali-masa-albumu)** · 4 kare · hikaye 09:50
+**[urun/klasor-fotograf-albumu-akordeon-sayfali-masa-albumu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/klasor-fotograf-albumu-akordeon-sayfali-masa-albumu)** · 4 kare · hikaye 11:50
 
 ```
 Klasör Fotoğraf Albümü - Akordeon Sayfalı Masa Albümü
@@ -3783,11 +3783,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/klasor-fotograf-albumu-instax-mini-uyumlu-12-fotograflik-kisiye-ozel-masaustu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/klasor-fotograf-albumu-instax-mini-uyumlu-12-fotograflik-kisiye-ozel-masaustu/1.jpg" width="240"></a>
 
-**[urun/klasor-fotograf-albumu-instax-mini-uyumlu-12-fotograflik-kisiye-ozel-masaustu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/klasor-fotograf-albumu-instax-mini-uyumlu-12-fotograflik-kisiye-ozel-masaustu)** · 6 kare · hikaye 13:18
+**[urun/klasor-fotograf-albumu-instax-mini-uyumlu-12-fotograflik-kisiye-ozel-masaustu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/klasor-fotograf-albumu-instax-mini-uyumlu-12-fotograflik-kisiye-ozel-masaustu)** · 6 kare · hikaye 14:00
 
 ```
 Klasör Fotoğraf Albümü Instax Mini Uyumlu 12 Fotoğraflık Kişiye Özel Masaüstü
@@ -3805,11 +3805,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/koli-fotograf-kutusu-klasor-ayracli-saklama-kutusu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/koli-fotograf-kutusu-klasor-ayracli-saklama-kutusu/1.jpg" width="240"></a>
 
-**[urun/koli-fotograf-kutusu-klasor-ayracli-saklama-kutusu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/koli-fotograf-kutusu-klasor-ayracli-saklama-kutusu)** · 4 kare · hikaye 17:20
+**[urun/koli-fotograf-kutusu-klasor-ayracli-saklama-kutusu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/koli-fotograf-kutusu-klasor-ayracli-saklama-kutusu)** · 4 kare · hikaye 17:50
 
 ```
 Koli Fotoğraf Kutusu - Klasör Ayraçlı Saklama Kutusu
@@ -3829,7 +3829,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
 ---
 
-# 2027-01-30 · Cumartesi
+# 2027-01-31 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -3899,13 +3899,13 @@ Evini toplamayı seven bir arkadaşına yolla.
 
 ---
 
-# 2027-01-31 · Pazar
+# 2027-02-01 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-kalemlik-seti-3-lu-dokulu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/japandi-kalemlik-seti-3-lu-dokulu/1.jpg" width="240"></a>
 
-**[urun/japandi-kalemlik-seti-3-lu-dokulu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-kalemlik-seti-3-lu-dokulu)** · 5 kare · hikaye 11:50
+**[urun/japandi-kalemlik-seti-3-lu-dokulu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-kalemlik-seti-3-lu-dokulu)** · 5 kare · hikaye 09:50
 
 ```
 Japandi Kalemlik Seti - 3'lü Dokulu
@@ -3923,11 +3923,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/petek-desenli-kapi-stoperi-2-renkli"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/petek-desenli-kapi-stoperi-2-renkli/1.jpg" width="240"></a>
 
-**[urun/petek-desenli-kapi-stoperi-2-renkli](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/petek-desenli-kapi-stoperi-2-renkli)** · 5 kare · hikaye 14:00
+**[urun/petek-desenli-kapi-stoperi-2-renkli](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/petek-desenli-kapi-stoperi-2-renkli)** · 5 kare · hikaye 13:18
 
 ```
 Petek Desenli Kapı Stoperi - 2 Renkli
@@ -3945,11 +3945,11 @@ Evini toplamayı seven bir arkadaşına yolla.
 #sermenkreatif #3dbaski #evduzeni #saklamakutusu
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/noel-baba-botu-catal-bicaklik-yilbasi-sofrasi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/noel-baba-botu-catal-bicaklik-yilbasi-sofrasi/1.jpg" width="240"></a>
 
-**[urun/noel-baba-botu-catal-bicaklik-yilbasi-sofrasi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/noel-baba-botu-catal-bicaklik-yilbasi-sofrasi)** · 3 kare · hikaye 17:50
+**[urun/noel-baba-botu-catal-bicaklik-yilbasi-sofrasi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/noel-baba-botu-catal-bicaklik-yilbasi-sofrasi)** · 3 kare · hikaye 18:04
 
 ```
 Noel Baba Botu Çatal Bıçaklık - Yılbaşı Sofrası
@@ -3969,7 +3969,7 @@ Mutfağını toplamayı seven birine yolla.
 
 ---
 
-# 2027-02-01 · Pazartesi
+# 2027-02-02 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -4039,7 +4039,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
 ---
 
-# 2027-02-02 · Salı
+# 2027-02-03 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -4063,11 +4063,11 @@ Oyun gecesi kurduğun arkadaşına yolla.
 #sermenkreatif #3dbaski #kutuoyunu #masaoyunu
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/banka-soygunu-oyunu-iki-kisilik-strateji-oyunu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/banka-soygunu-oyunu-iki-kisilik-strateji-oyunu/1.jpg" width="240"></a>
 
-**[urun/banka-soygunu-oyunu-iki-kisilik-strateji-oyunu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/banka-soygunu-oyunu-iki-kisilik-strateji-oyunu)** · 3 kare · hikaye 13:18
+**[urun/banka-soygunu-oyunu-iki-kisilik-strateji-oyunu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/banka-soygunu-oyunu-iki-kisilik-strateji-oyunu)** · 3 kare · hikaye 12:50
 
 ```
 Banka Soygunu Oyunu - İki Kişilik Strateji Oyunu
@@ -4109,13 +4109,13 @@ Oyun gecesi kurduğun arkadaşına yolla.
 
 ---
 
-# 2027-02-03 · Çarşamba
+# 2027-02-04 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/domino-seti-modern-tasarim-kutulu-domino"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/domino-seti-modern-tasarim-kutulu-domino/1.jpg" width="240"></a>
 
-**[urun/domino-seti-modern-tasarim-kutulu-domino](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/domino-seti-modern-tasarim-kutulu-domino)** · 3 kare · hikaye 09:50
+**[urun/domino-seti-modern-tasarim-kutulu-domino](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/domino-seti-modern-tasarim-kutulu-domino)** · 3 kare · hikaye 09:45
 
 ```
 Domino Seti - Modern Tasarım Kutulu Domino
@@ -4133,11 +4133,11 @@ Oyun gecesi kurduğun arkadaşına yolla.
 #sermenkreatif #3dbaski #kutuoyunu #masaoyunu
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/havuc-hafiza-oyunu-cocuk-kutu-oyunu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/havuc-hafiza-oyunu-cocuk-kutu-oyunu/1.jpg" width="240"></a>
 
-**[urun/havuc-hafiza-oyunu-cocuk-kutu-oyunu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/havuc-hafiza-oyunu-cocuk-kutu-oyunu)** · 3 kare · hikaye 12:50
+**[urun/havuc-hafiza-oyunu-cocuk-kutu-oyunu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/havuc-hafiza-oyunu-cocuk-kutu-oyunu)** · 3 kare · hikaye 13:18
 
 ```
 Havuç Hafıza Oyunu - Çocuk Kutu Oyunu
@@ -4179,13 +4179,13 @@ Oyun gecesi kurduğun arkadaşına yolla.
 
 ---
 
-# 2027-02-04 · Perşembe
+# 2027-02-05 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kendinden-ayiran-4-lu-bagla-strateji-kutu-oyunu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kendinden-ayiran-4-lu-bagla-strateji-kutu-oyunu/1.jpg" width="240"></a>
 
-**[urun/kendinden-ayiran-4-lu-bagla-strateji-kutu-oyunu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kendinden-ayiran-4-lu-bagla-strateji-kutu-oyunu)** · 3 kare · hikaye 09:45
+**[urun/kendinden-ayiran-4-lu-bagla-strateji-kutu-oyunu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kendinden-ayiran-4-lu-bagla-strateji-kutu-oyunu)** · 3 kare · hikaye 09:50
 
 ```
 Kendinden Ayıran 4'lü Bağla - Strateji Kutu Oyunu
@@ -4225,11 +4225,11 @@ Oyun gecesi kurduğun arkadaşına yolla.
 #sermenkreatif #3dbaski #kutuoyunu #masaoyunu
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/parmak-futbolu-masa-ustu-futbol-oyunu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/parmak-futbolu-masa-ustu-futbol-oyunu/1.jpg" width="240"></a>
 
-**[urun/parmak-futbolu-masa-ustu-futbol-oyunu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/parmak-futbolu-masa-ustu-futbol-oyunu)** · 3 kare · hikaye 18:04
+**[urun/parmak-futbolu-masa-ustu-futbol-oyunu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/parmak-futbolu-masa-ustu-futbol-oyunu)** · 3 kare · hikaye 17:20
 
 ```
 Parmak Futbolu - Masa Üstü Futbol Oyunu
@@ -4249,13 +4249,13 @@ Oyun gecesi kurduğun arkadaşına yolla.
 
 ---
 
-# 2027-02-05 · Cuma
+# 2027-02-06 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/renk-eslestirme-yarisi-hizli-aile-oyunu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/renk-eslestirme-yarisi-hizli-aile-oyunu/1.jpg" width="240"></a>
 
-**[urun/renk-eslestirme-yarisi-hizli-aile-oyunu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/renk-eslestirme-yarisi-hizli-aile-oyunu)** · 3 kare · hikaye 09:50
+**[urun/renk-eslestirme-yarisi-hizli-aile-oyunu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/renk-eslestirme-yarisi-hizli-aile-oyunu)** · 3 kare · hikaye 11:50
 
 ```
 Renk Eşleştirme Yarışı - Hızlı Aile Oyunu
@@ -4273,11 +4273,11 @@ Oyun gecesi kurduğun arkadaşına yolla.
 #sermenkreatif #3dbaski #kutuoyunu #masaoyunu
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/seyahat-satranc-seti-kutulu-mini-satranc"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/seyahat-satranc-seti-kutulu-mini-satranc/1.jpg" width="240"></a>
 
-**[urun/seyahat-satranc-seti-kutulu-mini-satranc](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/seyahat-satranc-seti-kutulu-mini-satranc)** · 3 kare · hikaye 13:18
+**[urun/seyahat-satranc-seti-kutulu-mini-satranc](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/seyahat-satranc-seti-kutulu-mini-satranc)** · 3 kare · hikaye 14:00
 
 ```
 Seyahat Satranç Seti - Kutulu Mini Satranç
@@ -4295,11 +4295,11 @@ Oyun gecesi kurduğun arkadaşına yolla.
 #sermenkreatif #3dbaski #kutuoyunu #masaoyunu
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-makyaj-duzenleyici-4-bolmeli-fircalikli-masaustu-kozmetik-organizer"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cizgili-makyaj-duzenleyici-4-bolmeli-fircalikli-masaustu-kozmetik-organizer/1.jpg" width="240"></a>
 
-**[urun/cizgili-makyaj-duzenleyici-4-bolmeli-fircalikli-masaustu-kozmetik-organizer](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-makyaj-duzenleyici-4-bolmeli-fircalikli-masaustu-kozmetik-organizer)** · 5 kare · hikaye 17:20
+**[urun/cizgili-makyaj-duzenleyici-4-bolmeli-fircalikli-masaustu-kozmetik-organizer](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-makyaj-duzenleyici-4-bolmeli-fircalikli-masaustu-kozmetik-organizer)** · 5 kare · hikaye 17:50
 
 ```
 Çizgili Makyaj Düzenleyici 4 Bölmeli Fırçalıklı Masaüstü Kozmetik Organizer
@@ -4319,7 +4319,7 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-02-06 · Cumartesi
+# 2027-02-07 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -4389,13 +4389,13 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-02-07 · Pazar
+# 2027-02-08 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/toka-ve-sac-lastigi-standi-kemer-formlu-sac-aksesuari-duzenleyici"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/toka-ve-sac-lastigi-standi-kemer-formlu-sac-aksesuari-duzenleyici/1.jpg" width="240"></a>
 
-**[urun/toka-ve-sac-lastigi-standi-kemer-formlu-sac-aksesuari-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/toka-ve-sac-lastigi-standi-kemer-formlu-sac-aksesuari-duzenleyici)** · 6 kare · hikaye 11:50
+**[urun/toka-ve-sac-lastigi-standi-kemer-formlu-sac-aksesuari-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/toka-ve-sac-lastigi-standi-kemer-formlu-sac-aksesuari-duzenleyici)** · 6 kare · hikaye 09:50
 
 ```
 Toka ve Saç Lastiği Standı - Kemer Formlu Saç Aksesuarı Düzenleyici
@@ -4413,11 +4413,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ay-lambasi-krater-dokulu-gece-lambasi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ay-lambasi-krater-dokulu-gece-lambasi/1.jpg" width="240"></a>
 
-**[urun/ay-lambasi-krater-dokulu-gece-lambasi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ay-lambasi-krater-dokulu-gece-lambasi)** · 4 kare · hikaye 14:00
+**[urun/ay-lambasi-krater-dokulu-gece-lambasi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ay-lambasi-krater-dokulu-gece-lambasi)** · 4 kare · hikaye 13:18
 
 ```
 Ay Lambası - Krater Dokulu Gece Lambası
@@ -4435,11 +4435,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgu-desenli-masa-lambasi-ucayakli"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgu-desenli-masa-lambasi-ucayakli/1.jpg" width="240"></a>
 
-**[urun/burgu-desenli-masa-lambasi-ucayakli](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgu-desenli-masa-lambasi-ucayakli)** · 5 kare · hikaye 17:50
+**[urun/burgu-desenli-masa-lambasi-ucayakli](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgu-desenli-masa-lambasi-ucayakli)** · 5 kare · hikaye 18:04
 
 ```
 Burgu Desenli Masa Lambası - Üçayaklı
@@ -4459,7 +4459,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
 ---
 
-# 2027-02-08 · Pazartesi
+# 2027-02-09 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -4529,7 +4529,7 @@ Masası dağınık olan arkadaşına yolla.
 
 ---
 
-# 2027-02-09 · Salı
+# 2027-02-10 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -4553,11 +4553,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-parca-cekmecesi-etiketli-kup-duzenleyici"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/moduler-parca-cekmecesi-etiketli-kup-duzenleyici/1.jpg" width="240"></a>
 
-**[urun/moduler-parca-cekmecesi-etiketli-kup-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-parca-cekmecesi-etiketli-kup-duzenleyici)** · 5 kare · hikaye 13:18
+**[urun/moduler-parca-cekmecesi-etiketli-kup-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-parca-cekmecesi-etiketli-kup-duzenleyici)** · 5 kare · hikaye 12:50
 
 ```
 Modüler Parça Çekmecesi - Etiketli Küp Düzenleyici
@@ -4599,13 +4599,13 @@ Masası dağınık olan arkadaşına yolla.
 
 ---
 
-# 2027-02-10 · Çarşamba
+# 2027-02-11 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dolap-alti-strec-film-ve-folyo-tutucu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dolap-alti-strec-film-ve-folyo-tutucu/1.jpg" width="240"></a>
 
-**[urun/dolap-alti-strec-film-ve-folyo-tutucu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dolap-alti-strec-film-ve-folyo-tutucu)** · 5 kare · hikaye 09:50
+**[urun/dolap-alti-strec-film-ve-folyo-tutucu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dolap-alti-strec-film-ve-folyo-tutucu)** · 5 kare · hikaye 09:45
 
 ```
 Dolap Altı Streç Film ve Folyo Tutucu
@@ -4623,11 +4623,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/gunluk-tiklamali-dagitici-7-gozlu-haftalik-duzenleyici"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/gunluk-tiklamali-dagitici-7-gozlu-haftalik-duzenleyici/1.jpg" width="240"></a>
 
-**[urun/gunluk-tiklamali-dagitici-7-gozlu-haftalik-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/gunluk-tiklamali-dagitici-7-gozlu-haftalik-duzenleyici)** · 5 kare · hikaye 12:50
+**[urun/gunluk-tiklamali-dagitici-7-gozlu-haftalik-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/gunluk-tiklamali-dagitici-7-gozlu-haftalik-duzenleyici)** · 5 kare · hikaye 13:18
 
 ```
 Günlük Tıklamalı Dağıtıcı - 7 Gözlü Haftalık Düzenleyici
@@ -4669,13 +4669,13 @@ Mutfağını toplamayı seven birine yolla.
 
 ---
 
-# 2027-02-11 · Perşembe
+# 2027-02-12 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-laptop-standi-acili-yukseltici"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-laptop-standi-acili-yukseltici/1.jpg" width="240"></a>
 
-**[urun/minimal-laptop-standi-acili-yukseltici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-laptop-standi-acili-yukseltici)** · 5 kare · hikaye 09:45
+**[urun/minimal-laptop-standi-acili-yukseltici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-laptop-standi-acili-yukseltici)** · 5 kare · hikaye 09:50
 
 ```
 Minimal Laptop Standı - Açılı Yükseltici
@@ -4715,11 +4715,11 @@ Oyun gecesi kurduğun arkadaşına yolla.
 #sermenkreatif #3dbaski #kutuoyunu #masaoyunu
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kopekli-okey-takimi-sosis-kopek-istakali-komple-set"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kopekli-okey-takimi-sosis-kopek-istakali-komple-set/1.jpg" width="240"></a>
 
-**[urun/kopekli-okey-takimi-sosis-kopek-istakali-komple-set](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kopekli-okey-takimi-sosis-kopek-istakali-komple-set)** · 5 kare · hikaye 18:04
+**[urun/kopekli-okey-takimi-sosis-kopek-istakali-komple-set](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kopekli-okey-takimi-sosis-kopek-istakali-komple-set)** · 5 kare · hikaye 17:20
 
 ```
 Köpekli Okey Takımı - Sosis Köpek Istakalı Komple Set
@@ -4739,13 +4739,13 @@ Oyun gecesi kurduğun arkadaşına yolla.
 
 ---
 
-# 2027-02-12 · Cuma
+# 2027-02-13 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cep-yaris-arabasi-lastik-motorlu-oyuncak-araba"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cep-yaris-arabasi-lastik-motorlu-oyuncak-araba/1.jpg" width="240"></a>
 
-**[urun/cep-yaris-arabasi-lastik-motorlu-oyuncak-araba](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cep-yaris-arabasi-lastik-motorlu-oyuncak-araba)** · 3 kare · hikaye 09:50
+**[urun/cep-yaris-arabasi-lastik-motorlu-oyuncak-araba](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cep-yaris-arabasi-lastik-motorlu-oyuncak-araba)** · 3 kare · hikaye 11:50
 
 ```
 Cep Yarış Arabası - Lastik Motorlu Oyuncak Araba
@@ -4763,11 +4763,11 @@ Küçük çocuğu olan bir arkadaşına yolla.
 #sermenkreatif #3dbaski #egiticioyuncak #cocukoyuncagi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kurmali-4x4-oyuncak-araba-yayli-mekanizmali"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kurmali-4x4-oyuncak-araba-yayli-mekanizmali/1.jpg" width="240"></a>
 
-**[urun/kurmali-4x4-oyuncak-araba-yayli-mekanizmali](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kurmali-4x4-oyuncak-araba-yayli-mekanizmali)** · 3 kare · hikaye 13:18
+**[urun/kurmali-4x4-oyuncak-araba-yayli-mekanizmali](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kurmali-4x4-oyuncak-araba-yayli-mekanizmali)** · 3 kare · hikaye 14:00
 
 ```
 Kurmalı 4x4 Oyuncak Araba - Yaylı Mekanizmalı
@@ -4785,11 +4785,11 @@ Küçük çocuğu olan bir arkadaşına yolla.
 #sermenkreatif #3dbaski #egiticioyuncak #cocukoyuncagi
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dikey-pecetelik-nervurlu-mendil-kutusu-tepsi-tabanli-dekoratif-kagit-mendil-kutu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dikey-pecetelik-nervurlu-mendil-kutusu-tepsi-tabanli-dekoratif-kagit-mendil-kutu/1.jpg" width="240"></a>
 
-**[urun/dikey-pecetelik-nervurlu-mendil-kutusu-tepsi-tabanli-dekoratif-kagit-mendil-kutu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dikey-pecetelik-nervurlu-mendil-kutusu-tepsi-tabanli-dekoratif-kagit-mendil-kutu)** · 3 kare · hikaye 17:20
+**[urun/dikey-pecetelik-nervurlu-mendil-kutusu-tepsi-tabanli-dekoratif-kagit-mendil-kutu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dikey-pecetelik-nervurlu-mendil-kutusu-tepsi-tabanli-dekoratif-kagit-mendil-kutu)** · 3 kare · hikaye 17:50
 
 ```
 Dikey Peçetelik Nervürlü Mendil Kutusu – Tepsi Tabanlı Dekoratif Kağıt Mendil Kutusu Kil / Bej
@@ -4809,7 +4809,7 @@ Mutfağını toplamayı seven birine yolla.
 
 ---
 
-# 2027-02-13 · Cumartesi
+# 2027-02-14 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -4879,13 +4879,13 @@ Mutfağını toplamayı seven birine yolla.
 
 ---
 
-# 2027-02-14 · Pazar
+# 2027-02-15 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/3d-fil-yapbozu-gecmeli-katmanli-egitici-oyuncak"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/3d-fil-yapbozu-gecmeli-katmanli-egitici-oyuncak/1.jpg" width="240"></a>
 
-**[urun/3d-fil-yapbozu-gecmeli-katmanli-egitici-oyuncak](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/3d-fil-yapbozu-gecmeli-katmanli-egitici-oyuncak)** · 3 kare · hikaye 11:50
+**[urun/3d-fil-yapbozu-gecmeli-katmanli-egitici-oyuncak](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/3d-fil-yapbozu-gecmeli-katmanli-egitici-oyuncak)** · 3 kare · hikaye 09:50
 
 ```
 3D Fil Yapbozu - Geçmeli Katmanlı Eğitici Oyuncak
@@ -4903,11 +4903,11 @@ Oyun gecesi kurduğun arkadaşına yolla.
 #sermenkreatif #3dbaski #kutuoyunu #masaoyunu
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/alfabe-yapbozu-harfleri-yerine-yerlestirme-oyuncagi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/alfabe-yapbozu-harfleri-yerine-yerlestirme-oyuncagi/1.jpg" width="240"></a>
 
-**[urun/alfabe-yapbozu-harfleri-yerine-yerlestirme-oyuncagi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/alfabe-yapbozu-harfleri-yerine-yerlestirme-oyuncagi)** · 3 kare · hikaye 14:00
+**[urun/alfabe-yapbozu-harfleri-yerine-yerlestirme-oyuncagi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/alfabe-yapbozu-harfleri-yerine-yerlestirme-oyuncagi)** · 3 kare · hikaye 13:18
 
 ```
 Alfabe Yapbozu - Harfleri Yerine Yerleştirme Oyuncağı
@@ -4925,11 +4925,11 @@ Oyun gecesi kurduğun arkadaşına yolla.
 #sermenkreatif #3dbaski #kutuoyunu #masaoyunu
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/hayvan-sekil-yapbozu-sekil-eslestirme-oyuncagi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/hayvan-sekil-yapbozu-sekil-eslestirme-oyuncagi/1.jpg" width="240"></a>
 
-**[urun/hayvan-sekil-yapbozu-sekil-eslestirme-oyuncagi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/hayvan-sekil-yapbozu-sekil-eslestirme-oyuncagi)** · 3 kare · hikaye 17:50
+**[urun/hayvan-sekil-yapbozu-sekil-eslestirme-oyuncagi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/hayvan-sekil-yapbozu-sekil-eslestirme-oyuncagi)** · 3 kare · hikaye 18:04
 
 ```
 Hayvan Şekil Yapbozu - Şekil Eşleştirme Oyuncağı
@@ -4949,7 +4949,7 @@ Oyun gecesi kurduğun arkadaşına yolla.
 
 ---
 
-# 2027-02-15 · Pazartesi
+# 2027-02-16 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -5019,7 +5019,7 @@ Evini toplamayı seven bir arkadaşına yolla.
 
 ---
 
-# 2027-02-16 · Salı
+# 2027-02-17 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -5043,11 +5043,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/buyuk-tabakli-saksi-cikarilabilir-tabakli-genis-saksi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/buyuk-tabakli-saksi-cikarilabilir-tabakli-genis-saksi/1.jpg" width="240"></a>
 
-**[urun/buyuk-tabakli-saksi-cikarilabilir-tabakli-genis-saksi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/buyuk-tabakli-saksi-cikarilabilir-tabakli-genis-saksi)** · 6 kare · hikaye 13:18
+**[urun/buyuk-tabakli-saksi-cikarilabilir-tabakli-genis-saksi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/buyuk-tabakli-saksi-cikarilabilir-tabakli-genis-saksi)** · 6 kare · hikaye 12:50
 
 ```
 Büyük Tabaklı Saksı - Çıkarılabilir Tabaklı Geniş Saksı
@@ -5089,13 +5089,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-02-17 · Çarşamba
+# 2027-02-18 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalga-desenli-saksi-su-tabakli-dekoratif-saksi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalga-desenli-saksi-su-tabakli-dekoratif-saksi/1.jpg" width="240"></a>
 
-**[urun/dalga-desenli-saksi-su-tabakli-dekoratif-saksi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalga-desenli-saksi-su-tabakli-dekoratif-saksi)** · 6 kare · hikaye 09:50
+**[urun/dalga-desenli-saksi-su-tabakli-dekoratif-saksi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalga-desenli-saksi-su-tabakli-dekoratif-saksi)** · 6 kare · hikaye 09:45
 
 ```
 Dalga Desenli Saksı - Su Tabaklı Dekoratif Saksı
@@ -5113,11 +5113,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/gizli-bolmeli-saksi-nilufer-formlu-saksi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/gizli-bolmeli-saksi-nilufer-formlu-saksi/1.jpg" width="240"></a>
 
-**[urun/gizli-bolmeli-saksi-nilufer-formlu-saksi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/gizli-bolmeli-saksi-nilufer-formlu-saksi)** · 6 kare · hikaye 12:50
+**[urun/gizli-bolmeli-saksi-nilufer-formlu-saksi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/gizli-bolmeli-saksi-nilufer-formlu-saksi)** · 6 kare · hikaye 13:18
 
 ```
 Gizli Bölmeli Saksı - Nilüfer Formlu Saksı
@@ -5159,13 +5159,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-02-18 · Perşembe
+# 2027-02-19 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kendinden-sulamali-saksi-bambu-formlu-su-gostergeli"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kendinden-sulamali-saksi-bambu-formlu-su-gostergeli/1.jpg" width="240"></a>
 
-**[urun/kendinden-sulamali-saksi-bambu-formlu-su-gostergeli](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kendinden-sulamali-saksi-bambu-formlu-su-gostergeli)** · 5 kare · hikaye 09:45
+**[urun/kendinden-sulamali-saksi-bambu-formlu-su-gostergeli](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kendinden-sulamali-saksi-bambu-formlu-su-gostergeli)** · 5 kare · hikaye 09:50
 
 ```
 Kendinden Sulamalı Saksı - Bambu Formlu Su Göstergeli
@@ -5205,11 +5205,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/poligon-desenli-saksi-tabakli"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/poligon-desenli-saksi-tabakli/1.jpg" width="240"></a>
 
-**[urun/poligon-desenli-saksi-tabakli](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/poligon-desenli-saksi-tabakli)** · 6 kare · hikaye 18:04
+**[urun/poligon-desenli-saksi-tabakli](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/poligon-desenli-saksi-tabakli)** · 6 kare · hikaye 17:20
 
 ```
 Poligon Desenli Saksı - Tabaklı
@@ -5229,13 +5229,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-02-19 · Cuma
+# 2027-02-20 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/respiro-dalgali-saksi-seti-3-lu-ayakli-stand"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/respiro-dalgali-saksi-seti-3-lu-ayakli-stand/1.jpg" width="240"></a>
 
-**[urun/respiro-dalgali-saksi-seti-3-lu-ayakli-stand](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/respiro-dalgali-saksi-seti-3-lu-ayakli-stand)** · 6 kare · hikaye 09:50
+**[urun/respiro-dalgali-saksi-seti-3-lu-ayakli-stand](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/respiro-dalgali-saksi-seti-3-lu-ayakli-stand)** · 6 kare · hikaye 11:50
 
 ```
 Dalgalı Saksı Seti - 3'lü Ayaklı Stand
@@ -5253,11 +5253,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kis-manzarali-fener-ayakli-led-mumluk"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kis-manzarali-fener-ayakli-led-mumluk/1.jpg" width="240"></a>
 
-**[urun/kis-manzarali-fener-ayakli-led-mumluk](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kis-manzarali-fener-ayakli-led-mumluk)** · 5 kare · hikaye 13:18
+**[urun/kis-manzarali-fener-ayakli-led-mumluk](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kis-manzarali-fener-ayakli-led-mumluk)** · 5 kare · hikaye 14:00
 
 ```
 Kış Manzaralı Fener - Ayaklı LED Mumluk
@@ -5275,11 +5275,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kurabiye-temali-mum-dekoru-led-isikli-yilbasi-susu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kurabiye-temali-mum-dekoru-led-isikli-yilbasi-susu/1.jpg" width="240"></a>
 
-**[urun/kurabiye-temali-mum-dekoru-led-isikli-yilbasi-susu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kurabiye-temali-mum-dekoru-led-isikli-yilbasi-susu)** · 3 kare · hikaye 17:20
+**[urun/kurabiye-temali-mum-dekoru-led-isikli-yilbasi-susu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kurabiye-temali-mum-dekoru-led-isikli-yilbasi-susu)** · 3 kare · hikaye 17:50
 
 ```
 Kurabiye Temalı Mum Dekoru - LED Işıklı Yılbaşı Süsü
@@ -5299,7 +5299,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
 ---
 
-# 2027-02-20 · Cumartesi
+# 2027-02-21 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -5369,13 +5369,13 @@ Masası dağınık olan arkadaşına yolla.
 
 ---
 
-# 2027-02-21 · Pazar
+# 2027-02-22 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kitap-tavla-takimi-kitap-gorunumlu-katlanir-tavla"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kitap-tavla-takimi-kitap-gorunumlu-katlanir-tavla/1.jpg" width="240"></a>
 
-**[urun/kitap-tavla-takimi-kitap-gorunumlu-katlanir-tavla](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kitap-tavla-takimi-kitap-gorunumlu-katlanir-tavla)** · 6 kare · hikaye 11:50
+**[urun/kitap-tavla-takimi-kitap-gorunumlu-katlanir-tavla](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kitap-tavla-takimi-kitap-gorunumlu-katlanir-tavla)** · 6 kare · hikaye 09:50
 
 ```
 Kitap Tavla Takımı - Kitap Görünümlü Katlanır Tavla
@@ -5393,11 +5393,11 @@ Oyun gecesi kurduğun arkadaşına yolla.
 #sermenkreatif #3dbaski #kutuoyunu #masaoyunu
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-oval-tepsi-anahtar-ve-taki-tepsisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/nervurlu-oval-tepsi-anahtar-ve-taki-tepsisi/1.jpg" width="240"></a>
 
-**[urun/nervurlu-oval-tepsi-anahtar-ve-taki-tepsisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-oval-tepsi-anahtar-ve-taki-tepsisi)** · 6 kare · hikaye 14:00
+**[urun/nervurlu-oval-tepsi-anahtar-ve-taki-tepsisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-oval-tepsi-anahtar-ve-taki-tepsisi)** · 6 kare · hikaye 13:18
 
 ```
 Nervürlü Oval Tepsi - Anahtar ve Takı Tepsisi
@@ -5415,11 +5415,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/altigen-duvar-saksisi-petek-dizilimli-askili-saksi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/altigen-duvar-saksisi-petek-dizilimli-askili-saksi/1.jpg" width="240"></a>
 
-**[urun/altigen-duvar-saksisi-petek-dizilimli-askili-saksi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/altigen-duvar-saksisi-petek-dizilimli-askili-saksi)** · 5 kare · hikaye 17:50
+**[urun/altigen-duvar-saksisi-petek-dizilimli-askili-saksi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/altigen-duvar-saksisi-petek-dizilimli-askili-saksi)** · 5 kare · hikaye 18:04
 
 ```
 Altıgen Duvar Saksısı - Petek Dizilimli Askılı Saksı
@@ -5439,7 +5439,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-02-22 · Pazartesi
+# 2027-02-23 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -5509,7 +5509,7 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 ---
 
-# 2027-02-23 · Salı
+# 2027-02-24 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -5533,11 +5533,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bulut-halkali-vazo-modern-dekoratif-vazo"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/bulut-halkali-vazo-modern-dekoratif-vazo/1.jpg" width="240"></a>
 
-**[urun/bulut-halkali-vazo-modern-dekoratif-vazo](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bulut-halkali-vazo-modern-dekoratif-vazo)** · 6 kare · hikaye 13:18
+**[urun/bulut-halkali-vazo-modern-dekoratif-vazo](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bulut-halkali-vazo-modern-dekoratif-vazo)** · 6 kare · hikaye 12:50
 
 ```
 Bulut Halkalı Vazo - Modern Dekoratif Vazo
@@ -5579,13 +5579,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-02-24 · Çarşamba
+# 2027-02-25 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dekoratif-vazo-ve-mumluk-seti-tepsili-5-parca"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dekoratif-vazo-ve-mumluk-seti-tepsili-5-parca/1.jpg" width="240"></a>
 
-**[urun/dekoratif-vazo-ve-mumluk-seti-tepsili-5-parca](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dekoratif-vazo-ve-mumluk-seti-tepsili-5-parca)** · 6 kare · hikaye 09:50
+**[urun/dekoratif-vazo-ve-mumluk-seti-tepsili-5-parca](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dekoratif-vazo-ve-mumluk-seti-tepsili-5-parca)** · 6 kare · hikaye 09:45
 
 ```
 Dekoratif Vazo ve Mumluk Seti - Tepsili 5 Parça
@@ -5603,11 +5603,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/felicia-vazo-spiral-nervurlu-dekoratif-vazo"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/felicia-vazo-spiral-nervurlu-dekoratif-vazo/1.jpg" width="240"></a>
 
-**[urun/felicia-vazo-spiral-nervurlu-dekoratif-vazo](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/felicia-vazo-spiral-nervurlu-dekoratif-vazo)** · 6 kare · hikaye 12:50
+**[urun/felicia-vazo-spiral-nervurlu-dekoratif-vazo](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/felicia-vazo-spiral-nervurlu-dekoratif-vazo)** · 6 kare · hikaye 13:18
 
 ```
 Felicia Vazo - Spiral Nervürlü Dekoratif Vazo
@@ -5649,13 +5649,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-02-25 · Perşembe
+# 2027-02-26 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-mini-vazo-seti-3-lu-nervurlu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/japandi-mini-vazo-seti-3-lu-nervurlu/1.jpg" width="240"></a>
 
-**[urun/japandi-mini-vazo-seti-3-lu-nervurlu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-mini-vazo-seti-3-lu-nervurlu)** · 6 kare · hikaye 09:45
+**[urun/japandi-mini-vazo-seti-3-lu-nervurlu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-mini-vazo-seti-3-lu-nervurlu)** · 6 kare · hikaye 09:50
 
 ```
 Japandi Mini Vazo Seti - 3'lü Nervürlü
@@ -5695,11 +5695,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-vazo-seti-3-lu-nervurlu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/japandi-vazo-seti-3-lu-nervurlu/1.jpg" width="240"></a>
 
-**[urun/japandi-vazo-seti-3-lu-nervurlu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-vazo-seti-3-lu-nervurlu)** · 6 kare · hikaye 18:04
+**[urun/japandi-vazo-seti-3-lu-nervurlu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-vazo-seti-3-lu-nervurlu)** · 6 kare · hikaye 17:20
 
 ```
 Nervürlü Amfora Vazo Seti - 3'lü
@@ -5719,13 +5719,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-02-26 · Cuma
+# 2027-02-27 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/lino-oluklu-vazo-iki-renkli-minimal-dekoratif-vazo"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/lino-oluklu-vazo-iki-renkli-minimal-dekoratif-vazo/1.jpg" width="240"></a>
 
-**[urun/lino-oluklu-vazo-iki-renkli-minimal-dekoratif-vazo](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/lino-oluklu-vazo-iki-renkli-minimal-dekoratif-vazo)** · 6 kare · hikaye 09:50
+**[urun/lino-oluklu-vazo-iki-renkli-minimal-dekoratif-vazo](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/lino-oluklu-vazo-iki-renkli-minimal-dekoratif-vazo)** · 6 kare · hikaye 11:50
 
 ```
 Lino Oluklu Vazo - İki Renkli Minimal Dekoratif Vazo
@@ -5743,11 +5743,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mcm-retro-vazo-fasetli"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/mcm-retro-vazo-fasetli/1.jpg" width="240"></a>
 
-**[urun/mcm-retro-vazo-fasetli](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mcm-retro-vazo-fasetli)** · 6 kare · hikaye 13:18
+**[urun/mcm-retro-vazo-fasetli](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mcm-retro-vazo-fasetli)** · 6 kare · hikaye 14:00
 
 ```
 MCM Retro Vazo - Fasetli
@@ -5765,11 +5765,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-ince-vazo-seti-2-li-uzun-ve-kisa"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/nervurlu-ince-vazo-seti-2-li-uzun-ve-kisa/1.jpg" width="240"></a>
 
-**[urun/nervurlu-ince-vazo-seti-2-li-uzun-ve-kisa](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-ince-vazo-seti-2-li-uzun-ve-kisa)** · 7 kare · hikaye 17:20
+**[urun/nervurlu-ince-vazo-seti-2-li-uzun-ve-kisa](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-ince-vazo-seti-2-li-uzun-ve-kisa)** · 7 kare · hikaye 17:50
 
 ```
 Nervürlü İnce Vazo Seti - 2'li Uzun ve Kısa
@@ -5789,7 +5789,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-02-27 · Cumartesi
+# 2027-02-28 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -5859,13 +5859,13 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 ---
 
-# 2027-02-28 · Pazar
+# 2027-03-01 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-yilbasi-agaci-seti-3-lu-yildizli"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-yilbasi-agaci-seti-3-lu-yildizli/1.jpg" width="240"></a>
 
-**[urun/modern-yilbasi-agaci-seti-3-lu-yildizli](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-yilbasi-agaci-seti-3-lu-yildizli)** · 5 kare · hikaye 11:50
+**[urun/modern-yilbasi-agaci-seti-3-lu-yildizli](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-yilbasi-agaci-seti-3-lu-yildizli)** · 5 kare · hikaye 09:50
 
 ```
 Modern Yılbaşı Ağacı Seti - 3'lü Yıldızlı
@@ -5883,11 +5883,11 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 #sermenkreatif #3dbaski #yilbasisusu #yilbasi
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dekoratif-yilbasi-agaci-yildizli-masaustu-cam-agaci-biblo-yilbasi-susu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dekoratif-yilbasi-agaci-yildizli-masaustu-cam-agaci-biblo-yilbasi-susu/1.jpg" width="240"></a>
 
-**[urun/dekoratif-yilbasi-agaci-yildizli-masaustu-cam-agaci-biblo-yilbasi-susu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dekoratif-yilbasi-agaci-yildizli-masaustu-cam-agaci-biblo-yilbasi-susu)** · 6 kare · hikaye 14:00
+**[urun/dekoratif-yilbasi-agaci-yildizli-masaustu-cam-agaci-biblo-yilbasi-susu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dekoratif-yilbasi-agaci-yildizli-masaustu-cam-agaci-biblo-yilbasi-susu)** · 6 kare · hikaye 13:18
 
 ```
 Dekoratif Yılbaşı Ağacı Yıldızlı Masaüstü Çam Ağacı Biblo Yılbaşı Süsü
@@ -5905,11 +5905,11 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 #sermenkreatif #3dbaski #yilbasisusu #yilbasi
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/isikli-kardan-adam-led-mumlu-yilbasi-dekoru"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/isikli-kardan-adam-led-mumlu-yilbasi-dekoru/1.jpg" width="240"></a>
 
-**[urun/isikli-kardan-adam-led-mumlu-yilbasi-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/isikli-kardan-adam-led-mumlu-yilbasi-dekoru)** · 5 kare · hikaye 17:50
+**[urun/isikli-kardan-adam-led-mumlu-yilbasi-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/isikli-kardan-adam-led-mumlu-yilbasi-dekoru)** · 5 kare · hikaye 18:04
 
 ```
 Işıklı Kardan Adam - LED Mumlu Yılbaşı Dekoru
@@ -5929,7 +5929,7 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 ---
 
-# 2027-03-01 · Pazartesi
+# 2027-03-02 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -5999,7 +5999,7 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 ---
 
-# 2027-03-02 · Salı
+# 2027-03-03 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -6023,11 +6023,11 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 #sermenkreatif #3dbaski #yilbasisusu #yilbasi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-findikkiran-asker-biblo-japandi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-findikkiran-asker-biblo-japandi/1.jpg" width="240"></a>
 
-**[urun/modern-findikkiran-asker-biblo-japandi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-findikkiran-asker-biblo-japandi)** · 6 kare · hikaye 13:18
+**[urun/modern-findikkiran-asker-biblo-japandi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-findikkiran-asker-biblo-japandi)** · 6 kare · hikaye 12:50
 
 ```
 Modern Fındıkkıran Asker Biblo - Japandi
@@ -6069,13 +6069,13 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 ---
 
-# 2027-03-03 · Çarşamba
+# 2027-03-04 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-desenli-kardan-adam-biblo-bereli-ve-atkili"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/orgu-desenli-kardan-adam-biblo-bereli-ve-atkili/1.jpg" width="240"></a>
 
-**[urun/orgu-desenli-kardan-adam-biblo-bereli-ve-atkili](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-desenli-kardan-adam-biblo-bereli-ve-atkili)** · 6 kare · hikaye 09:50
+**[urun/orgu-desenli-kardan-adam-biblo-bereli-ve-atkili](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-desenli-kardan-adam-biblo-bereli-ve-atkili)** · 6 kare · hikaye 09:45
 
 ```
 Örgü Desenli Kardan Adam Biblo - Bereli ve Atkılı
@@ -6093,11 +6093,11 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 #sermenkreatif #3dbaski #yilbasisusu #yilbasi
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-desenli-yilbasi-topu-seti-3-lu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/orgu-desenli-yilbasi-topu-seti-3-lu/1.jpg" width="240"></a>
 
-**[urun/orgu-desenli-yilbasi-topu-seti-3-lu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-desenli-yilbasi-topu-seti-3-lu)** · 6 kare · hikaye 12:50
+**[urun/orgu-desenli-yilbasi-topu-seti-3-lu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-desenli-yilbasi-topu-seti-3-lu)** · 6 kare · hikaye 13:18
 
 ```
 Örgü Desenli Yılbaşı Topu Seti - 3'lü
@@ -6139,13 +6139,13 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 ---
 
-# 2027-03-04 · Perşembe
+# 2027-03-05 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yilbasi-fiyonk-sus-seti"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/yilbasi-fiyonk-sus-seti/1.jpg" width="240"></a>
 
-**[urun/yilbasi-fiyonk-sus-seti](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yilbasi-fiyonk-sus-seti)** · 6 kare · hikaye 09:45
+**[urun/yilbasi-fiyonk-sus-seti](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yilbasi-fiyonk-sus-seti)** · 6 kare · hikaye 09:50
 
 ```
 Yılbaşı Fiyonk Süs Seti
@@ -6185,11 +6185,11 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 #sermenkreatif #3dbaski #yilbasisusu #yilbasi
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yilbasi-top-sus-seti-7-adet-kirmizi-desenli-yilbasi-agaci-susu-kirilmaz"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/yilbasi-top-sus-seti-7-adet-kirmizi-desenli-yilbasi-agaci-susu-kirilmaz/1.jpg" width="240"></a>
 
-**[urun/yilbasi-top-sus-seti-7-adet-kirmizi-desenli-yilbasi-agaci-susu-kirilmaz](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yilbasi-top-sus-seti-7-adet-kirmizi-desenli-yilbasi-agaci-susu-kirilmaz)** · 6 kare · hikaye 18:04
+**[urun/yilbasi-top-sus-seti-7-adet-kirmizi-desenli-yilbasi-agaci-susu-kirilmaz](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yilbasi-top-sus-seti-7-adet-kirmizi-desenli-yilbasi-agaci-susu-kirilmaz)** · 6 kare · hikaye 17:20
 
 ```
 Yılbaşı Top Süs Seti 7 Adet Kırmızı Desenli Yılbaşı Ağacı Süsü Kırılmaz
@@ -6209,13 +6209,13 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 ---
 
-# 2027-03-05 · Cuma
+# 2027-03-06 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yilbasi-yildiz-sus-seti-6-adet-askili-yilbasi-agaci-susu-desenli-yildiz"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/yilbasi-yildiz-sus-seti-6-adet-askili-yilbasi-agaci-susu-desenli-yildiz/1.jpg" width="240"></a>
 
-**[urun/yilbasi-yildiz-sus-seti-6-adet-askili-yilbasi-agaci-susu-desenli-yildiz](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yilbasi-yildiz-sus-seti-6-adet-askili-yilbasi-agaci-susu-desenli-yildiz)** · 6 kare · hikaye 09:50
+**[urun/yilbasi-yildiz-sus-seti-6-adet-askili-yilbasi-agaci-susu-desenli-yildiz](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yilbasi-yildiz-sus-seti-6-adet-askili-yilbasi-agaci-susu-desenli-yildiz)** · 6 kare · hikaye 11:50
 
 ```
 Yılbaşı Yıldız Süs Seti 6 Adet Askılı Yılbaşı Ağacı Süsü Desenli Yıldız
@@ -6233,11 +6233,11 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 #sermenkreatif #3dbaski #yilbasisusu #yilbasi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/alttan-tablali-kulak-cubugu-dispenseri-silk-parlak-banyo-duzenleyici"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/alttan-tablali-kulak-cubugu-dispenseri-silk-parlak-banyo-duzenleyici/1.jpg" width="240"></a>
 
-**[urun/alttan-tablali-kulak-cubugu-dispenseri-silk-parlak-banyo-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/alttan-tablali-kulak-cubugu-dispenseri-silk-parlak-banyo-duzenleyici)** · 8 kare · hikaye 13:18
+**[urun/alttan-tablali-kulak-cubugu-dispenseri-silk-parlak-banyo-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/alttan-tablali-kulak-cubugu-dispenseri-silk-parlak-banyo-duzenleyici)** · 8 kare · hikaye 14:00
 
 ```
 Alttan Tablalı Kulak Çubuğu Dispenseri - Banyo Düzenleyici
@@ -6255,11 +6255,11 @@ Banyosunu toplamak isteyen birine yolla.
 #sermenkreatif #3dbaski #banyoduzeni #banyodekorasyonu
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/banyo-pamuk-ve-kulak-cubugu-duzenleyici-silk-parlak-3d-baski"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/banyo-pamuk-ve-kulak-cubugu-duzenleyici-silk-parlak-3d-baski/1.jpg" width="240"></a>
 
-**[urun/banyo-pamuk-ve-kulak-cubugu-duzenleyici-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/banyo-pamuk-ve-kulak-cubugu-duzenleyici-silk-parlak-3d-baski)** · 8 kare · hikaye 17:20
+**[urun/banyo-pamuk-ve-kulak-cubugu-duzenleyici-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/banyo-pamuk-ve-kulak-cubugu-duzenleyici-silk-parlak-3d-baski)** · 8 kare · hikaye 17:50
 
 ```
 Banyo Pamuk ve Kulak Çubuğu Düzenleyici - 3D Baskı
@@ -6279,7 +6279,7 @@ Banyosunu toplamak isteyen birine yolla.
 
 ---
 
-# 2027-03-06 · Cumartesi
+# 2027-03-07 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -6349,13 +6349,13 @@ Banyosunu toplamak isteyen birine yolla.
 
 ---
 
-# 2027-03-07 · Pazar
+# 2027-03-08 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/duvar-tipi-fon-askisi-silk-parlak-3d-baski"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/duvar-tipi-fon-askisi-silk-parlak-3d-baski/1.jpg" width="240"></a>
 
-**[urun/duvar-tipi-fon-askisi-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/duvar-tipi-fon-askisi-silk-parlak-3d-baski)** · 8 kare · hikaye 11:50
+**[urun/duvar-tipi-fon-askisi-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/duvar-tipi-fon-askisi-silk-parlak-3d-baski)** · 8 kare · hikaye 09:50
 
 ```
 Duvar Tipi Fön Askısı - 3D Baskı
@@ -6373,11 +6373,11 @@ Banyosunu toplamak isteyen birine yolla.
 #sermenkreatif #3dbaski #banyoduzeni #banyodekorasyonu
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fitilli-kulak-cubugu-dispenseri-silk-parlak-banyo-duzenleyici"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/fitilli-kulak-cubugu-dispenseri-silk-parlak-banyo-duzenleyici/1.jpg" width="240"></a>
 
-**[urun/fitilli-kulak-cubugu-dispenseri-silk-parlak-banyo-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fitilli-kulak-cubugu-dispenseri-silk-parlak-banyo-duzenleyici)** · 8 kare · hikaye 14:00
+**[urun/fitilli-kulak-cubugu-dispenseri-silk-parlak-banyo-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fitilli-kulak-cubugu-dispenseri-silk-parlak-banyo-duzenleyici)** · 8 kare · hikaye 13:18
 
 ```
 Fitilli Kulak Çubuğu Dispenseri - Banyo Düzenleyici
@@ -6395,11 +6395,11 @@ Banyosunu toplamak isteyen birine yolla.
 #sermenkreatif #3dbaski #banyoduzeni #banyodekorasyonu
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fitilli-vanity-duzenleyici-silk-parlak-3d-baski"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/fitilli-vanity-duzenleyici-silk-parlak-3d-baski/1.jpg" width="240"></a>
 
-**[urun/fitilli-vanity-duzenleyici-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fitilli-vanity-duzenleyici-silk-parlak-3d-baski)** · 8 kare · hikaye 17:50
+**[urun/fitilli-vanity-duzenleyici-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fitilli-vanity-duzenleyici-silk-parlak-3d-baski)** · 8 kare · hikaye 18:04
 
 ```
 Fitilli Vanity Düzenleyici - 3D Baskı
@@ -6419,7 +6419,7 @@ Banyosunu toplamak isteyen birine yolla.
 
 ---
 
-# 2027-03-08 · Pazartesi
+# 2027-03-09 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -6489,7 +6489,7 @@ Banyosunu toplamak isteyen birine yolla.
 
 ---
 
-# 2027-03-09 · Salı
+# 2027-03-10 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -6513,11 +6513,11 @@ Banyosunu toplamak isteyen birine yolla.
 #sermenkreatif #3dbaski #banyoduzeni #banyodekorasyonu
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kulak-cubugu-kabi-silk-parlak-banyo-duzenleyici"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kulak-cubugu-kabi-silk-parlak-banyo-duzenleyici/1.jpg" width="240"></a>
 
-**[urun/kulak-cubugu-kabi-silk-parlak-banyo-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kulak-cubugu-kabi-silk-parlak-banyo-duzenleyici)** · 8 kare · hikaye 13:18
+**[urun/kulak-cubugu-kabi-silk-parlak-banyo-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kulak-cubugu-kabi-silk-parlak-banyo-duzenleyici)** · 8 kare · hikaye 12:50
 
 ```
 Kulak Çubuğu Kabı - Banyo Düzenleyici
@@ -6559,13 +6559,13 @@ Banyosunu toplamak isteyen birine yolla.
 
 ---
 
-# 2027-03-10 · Çarşamba
+# 2027-03-11 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-banyo-tasima-duzenleyici-silk-parlak-3d-baski"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-banyo-tasima-duzenleyici-silk-parlak-3d-baski/1.jpg" width="240"></a>
 
-**[urun/minimal-banyo-tasima-duzenleyici-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-banyo-tasima-duzenleyici-silk-parlak-3d-baski)** · 8 kare · hikaye 09:50
+**[urun/minimal-banyo-tasima-duzenleyici-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-banyo-tasima-duzenleyici-silk-parlak-3d-baski)** · 8 kare · hikaye 09:45
 
 ```
 Minimal Banyo Taşıma Düzenleyici - 3D Baskı
@@ -6583,11 +6583,11 @@ Banyosunu toplamak isteyen birine yolla.
 #sermenkreatif #3dbaski #banyoduzeni #banyodekorasyonu
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-banyo-tasima-duzenleyici-silk-parlak-3d-baski"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-banyo-tasima-duzenleyici-silk-parlak-3d-baski/1.jpg" width="240"></a>
 
-**[urun/modern-banyo-tasima-duzenleyici-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-banyo-tasima-duzenleyici-silk-parlak-3d-baski)** · 8 kare · hikaye 12:50
+**[urun/modern-banyo-tasima-duzenleyici-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-banyo-tasima-duzenleyici-silk-parlak-3d-baski)** · 8 kare · hikaye 13:18
 
 ```
 Modern Banyo Taşıma Düzenleyici - 3D Baskı
@@ -6629,13 +6629,13 @@ Banyosunu toplamak isteyen birine yolla.
 
 ---
 
-# 2027-03-11 · Perşembe
+# 2027-03-12 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/pamuk-seyahat-kabi-silk-parlak-3d-baski"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/pamuk-seyahat-kabi-silk-parlak-3d-baski/1.jpg" width="240"></a>
 
-**[urun/pamuk-seyahat-kabi-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/pamuk-seyahat-kabi-silk-parlak-3d-baski)** · 8 kare · hikaye 09:45
+**[urun/pamuk-seyahat-kabi-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/pamuk-seyahat-kabi-silk-parlak-3d-baski)** · 8 kare · hikaye 09:50
 
 ```
 Pamuk Seyahat Kabı - 3D Baskı
@@ -6675,11 +6675,11 @@ Banyosunu toplamak isteyen birine yolla.
 #sermenkreatif #3dbaski #banyoduzeni #banyodekorasyonu
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/pamuk-ve-kulak-cubugu-tutucu-silk-parlak-banyo-duzenleyici"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/pamuk-ve-kulak-cubugu-tutucu-silk-parlak-banyo-duzenleyici/1.jpg" width="240"></a>
 
-**[urun/pamuk-ve-kulak-cubugu-tutucu-silk-parlak-banyo-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/pamuk-ve-kulak-cubugu-tutucu-silk-parlak-banyo-duzenleyici)** · 8 kare · hikaye 18:04
+**[urun/pamuk-ve-kulak-cubugu-tutucu-silk-parlak-banyo-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/pamuk-ve-kulak-cubugu-tutucu-silk-parlak-banyo-duzenleyici)** · 8 kare · hikaye 17:20
 
 ```
 Pamuk ve Kulak Çubuğu Tutucu - Banyo Düzenleyici
@@ -6699,13 +6699,13 @@ Banyosunu toplamak isteyen birine yolla.
 
 ---
 
-# 2027-03-12 · Cuma
+# 2027-03-13 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/vidali-kapakli-kozmetik-kap-seti-silk-parlak-seyahat-kabi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/vidali-kapakli-kozmetik-kap-seti-silk-parlak-seyahat-kabi/1.jpg" width="240"></a>
 
-**[urun/vidali-kapakli-kozmetik-kap-seti-silk-parlak-seyahat-kabi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/vidali-kapakli-kozmetik-kap-seti-silk-parlak-seyahat-kabi)** · 8 kare · hikaye 09:50
+**[urun/vidali-kapakli-kozmetik-kap-seti-silk-parlak-seyahat-kabi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/vidali-kapakli-kozmetik-kap-seti-silk-parlak-seyahat-kabi)** · 8 kare · hikaye 11:50
 
 ```
 Vidalı Kapaklı Kozmetik Kap Seti - Seyahat Kabı
@@ -6723,11 +6723,11 @@ Banyosunu toplamak isteyen birine yolla.
 #sermenkreatif #3dbaski #banyoduzeni #banyodekorasyonu
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bulut-kalemlik-silk-parlak-3d-baski"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/bulut-kalemlik-silk-parlak-3d-baski/1.jpg" width="240"></a>
 
-**[urun/bulut-kalemlik-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bulut-kalemlik-silk-parlak-3d-baski)** · 8 kare · hikaye 13:18
+**[urun/bulut-kalemlik-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bulut-kalemlik-silk-parlak-3d-baski)** · 8 kare · hikaye 14:00
 
 ```
 Bulut Kalemlik - 3D Baskı
@@ -6745,11 +6745,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burusuk-silk-kalemlik-silk-parlak-makyaj-fircaligi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burusuk-silk-kalemlik-silk-parlak-makyaj-fircaligi/1.jpg" width="240"></a>
 
-**[urun/burusuk-silk-kalemlik-silk-parlak-makyaj-fircaligi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burusuk-silk-kalemlik-silk-parlak-makyaj-fircaligi)** · 8 kare · hikaye 17:20
+**[urun/burusuk-silk-kalemlik-silk-parlak-makyaj-fircaligi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burusuk-silk-kalemlik-silk-parlak-makyaj-fircaligi)** · 8 kare · hikaye 17:50
 
 ```
 Buruşuk Silk Kalemlik - Silk Parlak Makyaj Fırçalığı
@@ -6769,7 +6769,7 @@ Masası dağınık olan arkadaşına yolla.
 
 ---
 
-# 2027-03-13 · Cumartesi
+# 2027-03-14 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -6839,13 +6839,13 @@ Masası dağınık olan arkadaşına yolla.
 
 ---
 
-# 2027-03-14 · Pazar
+# 2027-03-15 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalp-kalemlik-silk-parlak-3d-baski"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kalp-kalemlik-silk-parlak-3d-baski/1.jpg" width="240"></a>
 
-**[urun/kalp-kalemlik-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalp-kalemlik-silk-parlak-3d-baski)** · 8 kare · hikaye 11:50
+**[urun/kalp-kalemlik-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalp-kalemlik-silk-parlak-3d-baski)** · 8 kare · hikaye 09:50
 
 ```
 Kalp Kalemlik - 3D Baskı
@@ -6863,11 +6863,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kapitone-kalp-kalemlik-silk-parlak-3d-baski"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kapitone-kalp-kalemlik-silk-parlak-3d-baski/1.jpg" width="240"></a>
 
-**[urun/kapitone-kalp-kalemlik-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kapitone-kalp-kalemlik-silk-parlak-3d-baski)** · 8 kare · hikaye 14:00
+**[urun/kapitone-kalp-kalemlik-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kapitone-kalp-kalemlik-silk-parlak-3d-baski)** · 8 kare · hikaye 13:18
 
 ```
 Kapitone Kalp Kalemlik - 3D Baskı
@@ -6885,11 +6885,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kapusonlu-sisme-mont-kalemlik-silk-parlak-3d-baski"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kapusonlu-sisme-mont-kalemlik-silk-parlak-3d-baski/1.jpg" width="240"></a>
 
-**[urun/kapusonlu-sisme-mont-kalemlik-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kapusonlu-sisme-mont-kalemlik-silk-parlak-3d-baski)** · 8 kare · hikaye 17:50
+**[urun/kapusonlu-sisme-mont-kalemlik-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kapusonlu-sisme-mont-kalemlik-silk-parlak-3d-baski)** · 8 kare · hikaye 18:04
 
 ```
 Kapüşonlu Şişme Mont Kalemlik - 3D Baskı
@@ -6909,7 +6909,7 @@ Masası dağınık olan arkadaşına yolla.
 
 ---
 
-# 2027-03-15 · Pazartesi
+# 2027-03-16 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -6979,7 +6979,7 @@ Masası dağınık olan arkadaşına yolla.
 
 ---
 
-# 2027-03-16 · Salı
+# 2027-03-17 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -7003,11 +7003,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bulut-kademeli-stand-silk-parlak-parfum-ve-bakim-standi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/bulut-kademeli-stand-silk-parlak-parfum-ve-bakim-standi/1.jpg" width="240"></a>
 
-**[urun/bulut-kademeli-stand-silk-parlak-parfum-ve-bakim-standi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bulut-kademeli-stand-silk-parlak-parfum-ve-bakim-standi)** · 8 kare · hikaye 13:18
+**[urun/bulut-kademeli-stand-silk-parlak-parfum-ve-bakim-standi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bulut-kademeli-stand-silk-parlak-parfum-ve-bakim-standi)** · 8 kare · hikaye 12:50
 
 ```
 Bulut Kademeli Stand - Parfüm ve Bakım Standı
@@ -7049,13 +7049,13 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-03-17 · Çarşamba
+# 2027-03-18 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fitilli-cekmeceli-duzenleyici-silk-parlak-makyaj-organizeri"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/fitilli-cekmeceli-duzenleyici-silk-parlak-makyaj-organizeri/1.jpg" width="240"></a>
 
-**[urun/fitilli-cekmeceli-duzenleyici-silk-parlak-makyaj-organizeri](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fitilli-cekmeceli-duzenleyici-silk-parlak-makyaj-organizeri)** · 8 kare · hikaye 09:50
+**[urun/fitilli-cekmeceli-duzenleyici-silk-parlak-makyaj-organizeri](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fitilli-cekmeceli-duzenleyici-silk-parlak-makyaj-organizeri)** · 8 kare · hikaye 09:45
 
 ```
 Fitilli Çekmeceli Düzenleyici - Makyaj Organizeri
@@ -7073,11 +7073,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fitilli-dikdortgen-fircalik-silk-parlak-makyaj-fircaligi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/fitilli-dikdortgen-fircalik-silk-parlak-makyaj-fircaligi/1.jpg" width="240"></a>
 
-**[urun/fitilli-dikdortgen-fircalik-silk-parlak-makyaj-fircaligi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fitilli-dikdortgen-fircalik-silk-parlak-makyaj-fircaligi)** · 8 kare · hikaye 12:50
+**[urun/fitilli-dikdortgen-fircalik-silk-parlak-makyaj-fircaligi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fitilli-dikdortgen-fircalik-silk-parlak-makyaj-fircaligi)** · 8 kare · hikaye 13:18
 
 ```
 Fitilli Dikdörtgen Fırçalık - Makyaj Fırçalığı
@@ -7119,13 +7119,13 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-03-18 · Perşembe
+# 2027-03-19 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/iskandinav-fitilli-coklu-duzenleyici-silk-parlak-makyaj-organizeri"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/iskandinav-fitilli-coklu-duzenleyici-silk-parlak-makyaj-organizeri/1.jpg" width="240"></a>
 
-**[urun/iskandinav-fitilli-coklu-duzenleyici-silk-parlak-makyaj-organizeri](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/iskandinav-fitilli-coklu-duzenleyici-silk-parlak-makyaj-organizeri)** · 8 kare · hikaye 09:45
+**[urun/iskandinav-fitilli-coklu-duzenleyici-silk-parlak-makyaj-organizeri](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/iskandinav-fitilli-coklu-duzenleyici-silk-parlak-makyaj-organizeri)** · 8 kare · hikaye 09:50
 
 ```
 İskandinav Fitilli Çoklu Düzenleyici - Makyaj Organizeri
@@ -7165,11 +7165,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kademeli-sergi-rafi-silk-parlak-parfum-ve-bakim-standi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kademeli-sergi-rafi-silk-parlak-parfum-ve-bakim-standi/1.jpg" width="240"></a>
 
-**[urun/kademeli-sergi-rafi-silk-parlak-parfum-ve-bakim-standi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kademeli-sergi-rafi-silk-parlak-parfum-ve-bakim-standi)** · 8 kare · hikaye 18:04
+**[urun/kademeli-sergi-rafi-silk-parlak-parfum-ve-bakim-standi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kademeli-sergi-rafi-silk-parlak-parfum-ve-bakim-standi)** · 8 kare · hikaye 17:20
 
 ```
 Kademeli Sergi Rafı - Parfüm ve Bakım Standı
@@ -7189,13 +7189,13 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-03-19 · Cuma
+# 2027-03-20 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalp-toka-duzenleyici-silk-parlak-3d-baski"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kalp-toka-duzenleyici-silk-parlak-3d-baski/1.jpg" width="240"></a>
 
-**[urun/kalp-toka-duzenleyici-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalp-toka-duzenleyici-silk-parlak-3d-baski)** · 8 kare · hikaye 09:50
+**[urun/kalp-toka-duzenleyici-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalp-toka-duzenleyici-silk-parlak-3d-baski)** · 8 kare · hikaye 11:50
 
 ```
 Kalp Toka Düzenleyici - 3D Baskı
@@ -7213,11 +7213,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-ruj-ve-balm-standi-silk-parlak-ruj-ve-balm-tutucu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kalpli-ruj-ve-balm-standi-silk-parlak-ruj-ve-balm-tutucu/1.jpg" width="240"></a>
 
-**[urun/kalpli-ruj-ve-balm-standi-silk-parlak-ruj-ve-balm-tutucu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-ruj-ve-balm-standi-silk-parlak-ruj-ve-balm-tutucu)** · 8 kare · hikaye 13:18
+**[urun/kalpli-ruj-ve-balm-standi-silk-parlak-ruj-ve-balm-tutucu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-ruj-ve-balm-standi-silk-parlak-ruj-ve-balm-tutucu)** · 8 kare · hikaye 14:00
 
 ```
 Kalpli Ruj ve Balm Standı - Ruj ve Balm Tutucu
@@ -7235,11 +7235,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kapitone-canta-formlu-fircalik-silk-parlak-makyaj-fircaligi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kapitone-canta-formlu-fircalik-silk-parlak-makyaj-fircaligi/1.jpg" width="240"></a>
 
-**[urun/kapitone-canta-formlu-fircalik-silk-parlak-makyaj-fircaligi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kapitone-canta-formlu-fircalik-silk-parlak-makyaj-fircaligi)** · 8 kare · hikaye 17:20
+**[urun/kapitone-canta-formlu-fircalik-silk-parlak-makyaj-fircaligi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kapitone-canta-formlu-fircalik-silk-parlak-makyaj-fircaligi)** · 8 kare · hikaye 17:50
 
 ```
 Kapitone Çanta Formlu Fırçalık - Silk Parlak Makyaj Fırçalığı
@@ -7259,7 +7259,7 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-03-20 · Cumartesi
+# 2027-03-21 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -7329,13 +7329,13 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-03-21 · Pazar
+# 2027-03-22 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/makyaj-ve-parfum-organizeri-silk-parlak-parfum-ve-bakim-standi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/makyaj-ve-parfum-organizeri-silk-parlak-parfum-ve-bakim-standi/1.jpg" width="240"></a>
 
-**[urun/makyaj-ve-parfum-organizeri-silk-parlak-parfum-ve-bakim-standi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/makyaj-ve-parfum-organizeri-silk-parlak-parfum-ve-bakim-standi)** · 8 kare · hikaye 11:50
+**[urun/makyaj-ve-parfum-organizeri-silk-parlak-parfum-ve-bakim-standi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/makyaj-ve-parfum-organizeri-silk-parlak-parfum-ve-bakim-standi)** · 8 kare · hikaye 09:50
 
 ```
 Makyaj ve Parfüm Organizeri - Parfüm ve Bakım Standı
@@ -7353,11 +7353,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/manikur-istasyonu-buyuk-silk-parlak-3d-baski"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/manikur-istasyonu-buyuk-silk-parlak-3d-baski/1.jpg" width="240"></a>
 
-**[urun/manikur-istasyonu-buyuk-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/manikur-istasyonu-buyuk-silk-parlak-3d-baski)** · 8 kare · hikaye 14:00
+**[urun/manikur-istasyonu-buyuk-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/manikur-istasyonu-buyuk-silk-parlak-3d-baski)** · 8 kare · hikaye 13:18
 
 ```
 Manikür İstasyonu Büyük - 3D Baskı
@@ -7375,11 +7375,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-kademeli-raf-silk-parlak-parfum-ve-bakim-standi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-kademeli-raf-silk-parlak-parfum-ve-bakim-standi/1.jpg" width="240"></a>
 
-**[urun/modern-kademeli-raf-silk-parlak-parfum-ve-bakim-standi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-kademeli-raf-silk-parlak-parfum-ve-bakim-standi)** · 8 kare · hikaye 17:50
+**[urun/modern-kademeli-raf-silk-parlak-parfum-ve-bakim-standi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-kademeli-raf-silk-parlak-parfum-ve-bakim-standi)** · 8 kare · hikaye 18:04
 
 ```
 Modern Kademeli Raf - Parfüm ve Bakım Standı
@@ -7399,7 +7399,7 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-03-22 · Pazartesi
+# 2027-03-23 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -7469,7 +7469,7 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-03-23 · Salı
+# 2027-03-24 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -7493,11 +7493,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yuvarlak-koseli-masa-duzenleyici-silk-parlak-kalemlik"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/yuvarlak-koseli-masa-duzenleyici-silk-parlak-kalemlik/1.jpg" width="240"></a>
 
-**[urun/yuvarlak-koseli-masa-duzenleyici-silk-parlak-kalemlik](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yuvarlak-koseli-masa-duzenleyici-silk-parlak-kalemlik)** · 8 kare · hikaye 13:18
+**[urun/yuvarlak-koseli-masa-duzenleyici-silk-parlak-kalemlik](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yuvarlak-koseli-masa-duzenleyici-silk-parlak-kalemlik)** · 8 kare · hikaye 12:50
 
 ```
 Yuvarlak Köşeli Masa Düzenleyici - Kalemlik
@@ -7539,13 +7539,13 @@ Banyosunu toplamak isteyen birine yolla.
 
 ---
 
-# 2027-03-24 · Çarşamba
+# 2027-03-25 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/akiskan-kendinden-sulamali-saksi-hazneli-dekoratif-saksi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/akiskan-kendinden-sulamali-saksi-hazneli-dekoratif-saksi/1.jpg" width="240"></a>
 
-**[urun/akiskan-kendinden-sulamali-saksi-hazneli-dekoratif-saksi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/akiskan-kendinden-sulamali-saksi-hazneli-dekoratif-saksi)** · 8 kare · hikaye 09:50
+**[urun/akiskan-kendinden-sulamali-saksi-hazneli-dekoratif-saksi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/akiskan-kendinden-sulamali-saksi-hazneli-dekoratif-saksi)** · 8 kare · hikaye 09:45
 
 ```
 Akışkan Kendinden Sulamalı Saksı - Hazneli Dekoratif Saksı
@@ -7563,11 +7563,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/akustik-panel-icin-duvar-vazosu-dekoratif-duvar-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/akustik-panel-icin-duvar-vazosu-dekoratif-duvar-saksisi/1.jpg" width="240"></a>
 
-**[urun/akustik-panel-icin-duvar-vazosu-dekoratif-duvar-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/akustik-panel-icin-duvar-vazosu-dekoratif-duvar-saksisi)** · 8 kare · hikaye 12:50
+**[urun/akustik-panel-icin-duvar-vazosu-dekoratif-duvar-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/akustik-panel-icin-duvar-vazosu-dekoratif-duvar-saksisi)** · 8 kare · hikaye 13:18
 
 ```
 Akustik Panel İçin Duvar Vazosu - Dekoratif Duvar Saksısı
@@ -7609,13 +7609,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-03-25 · Perşembe
+# 2027-03-26 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ayakli-yuvarlak-nervurlu-saksi-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ayakli-yuvarlak-nervurlu-saksi-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/ayakli-yuvarlak-nervurlu-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ayakli-yuvarlak-nervurlu-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 09:45
+**[urun/ayakli-yuvarlak-nervurlu-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ayakli-yuvarlak-nervurlu-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 09:50
 
 ```
 Ayaklı Yuvarlak Nervürlü Saksı - İç Mekân Bitki Saksısı
@@ -7655,11 +7655,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-saksi-ve-sarmal-tabak-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-saksi-ve-sarmal-tabak-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/dalgali-saksi-ve-sarmal-tabak-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-saksi-ve-sarmal-tabak-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 18:04
+**[urun/dalgali-saksi-ve-sarmal-tabak-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-saksi-ve-sarmal-tabak-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 17:20
 
 ```
 Dalgalı Saksı ve Sarmal Tabak - İç Mekân Bitki Saksısı
@@ -7679,13 +7679,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-03-26 · Cuma
+# 2027-03-27 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/gizli-tabakli-saksi-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/gizli-tabakli-saksi-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/gizli-tabakli-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/gizli-tabakli-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 09:50
+**[urun/gizli-tabakli-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/gizli-tabakli-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 11:50
 
 ```
 Gizli Tabaklı Saksı - İç Mekân Bitki Saksısı
@@ -7703,11 +7703,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kabarcik-kup-saksi-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kabarcik-kup-saksi-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/kabarcik-kup-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kabarcik-kup-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 13:18
+**[urun/kabarcik-kup-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kabarcik-kup-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 14:00
 
 ```
 Kabarcık Küp Saksı - İç Mekân Bitki Saksısı
@@ -7725,11 +7725,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-yuvarlak-saksi-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-yuvarlak-saksi-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/minimal-yuvarlak-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-yuvarlak-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 17:20
+**[urun/minimal-yuvarlak-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-yuvarlak-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 17:50
 
 ```
 Minimal Yuvarlak Saksı - İç Mekân Bitki Saksısı
@@ -7749,7 +7749,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-03-27 · Cumartesi
+# 2027-03-28 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -7819,13 +7819,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-03-28 · Pazar
+# 2027-03-29 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/parametrik-ic-saksi-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/parametrik-ic-saksi-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/parametrik-ic-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/parametrik-ic-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 11:50
+**[urun/parametrik-ic-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/parametrik-ic-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 09:50
 
 ```
 Parametrik İç Saksı - İç Mekân Bitki Saksısı
@@ -7843,11 +7843,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/poligon-orkide-saksisi-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/poligon-orkide-saksisi-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/poligon-orkide-saksisi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/poligon-orkide-saksisi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 14:00
+**[urun/poligon-orkide-saksisi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/poligon-orkide-saksisi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 13:18
 
 ```
 Poligon Orkide Saksısı - İç Mekân Bitki Saksısı
@@ -7865,11 +7865,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/retro-drenajli-saksi-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/retro-drenajli-saksi-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/retro-drenajli-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/retro-drenajli-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 17:50
+**[urun/retro-drenajli-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/retro-drenajli-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 18:04
 
 ```
 Retro Drenajlı Saksı - İç Mekân Bitki Saksısı
@@ -7889,7 +7889,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-03-29 · Pazartesi
+# 2027-03-30 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -7959,7 +7959,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-03-30 · Salı
+# 2027-03-31 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -7983,11 +7983,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/tas-gorunumlu-sulamali-saksi-hazneli-dekoratif-saksi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/tas-gorunumlu-sulamali-saksi-hazneli-dekoratif-saksi/1.jpg" width="240"></a>
 
-**[urun/tas-gorunumlu-sulamali-saksi-hazneli-dekoratif-saksi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/tas-gorunumlu-sulamali-saksi-hazneli-dekoratif-saksi)** · 8 kare · hikaye 13:18
+**[urun/tas-gorunumlu-sulamali-saksi-hazneli-dekoratif-saksi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/tas-gorunumlu-sulamali-saksi-hazneli-dekoratif-saksi)** · 8 kare · hikaye 12:50
 
 ```
 Taş Görünümlü Sulamalı Saksı - Hazneli Dekoratif Saksı
@@ -8029,13 +8029,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-03-31 · Çarşamba
+# 2027-04-01 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yukseltilmis-saksi-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/yukseltilmis-saksi-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/yukseltilmis-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yukseltilmis-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 09:50
+**[urun/yukseltilmis-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yukseltilmis-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 09:45
 
 ```
 Yükseltilmiş Saksı - İç Mekân Bitki Saksısı
@@ -8053,11 +8053,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zen-akis-sulamali-saksi-hazneli-dekoratif-saksi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zen-akis-sulamali-saksi-hazneli-dekoratif-saksi/1.jpg" width="240"></a>
 
-**[urun/zen-akis-sulamali-saksi-hazneli-dekoratif-saksi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zen-akis-sulamali-saksi-hazneli-dekoratif-saksi)** · 8 kare · hikaye 12:50
+**[urun/zen-akis-sulamali-saksi-hazneli-dekoratif-saksi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zen-akis-sulamali-saksi-hazneli-dekoratif-saksi)** · 8 kare · hikaye 13:18
 
 ```
 Zen Akış Sulamalı Saksı - Hazneli Dekoratif Saksı
@@ -8099,13 +8099,13 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
 ---
 
-# 2027-04-01 · Perşembe
+# 2027-04-02 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/led-mumluk-agaclar-3d-baski-yilbasi-dekoru"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/led-mumluk-agaclar-3d-baski-yilbasi-dekoru/1.jpg" width="240"></a>
 
-**[urun/led-mumluk-agaclar-3d-baski-yilbasi-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/led-mumluk-agaclar-3d-baski-yilbasi-dekoru)** · 6 kare · hikaye 09:45
+**[urun/led-mumluk-agaclar-3d-baski-yilbasi-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/led-mumluk-agaclar-3d-baski-yilbasi-dekoru)** · 6 kare · hikaye 09:50
 
 ```
 LED Mumluk Ağaçlar - 3D Baskı Yılbaşı Dekoru
@@ -8145,11 +8145,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mumluk-yilbasi-agaci-3d-baski-yilbasi-dekoru"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/mumluk-yilbasi-agaci-3d-baski-yilbasi-dekoru/1.jpg" width="240"></a>
 
-**[urun/mumluk-yilbasi-agaci-3d-baski-yilbasi-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mumluk-yilbasi-agaci-3d-baski-yilbasi-dekoru)** · 5 kare · hikaye 18:04
+**[urun/mumluk-yilbasi-agaci-3d-baski-yilbasi-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mumluk-yilbasi-agaci-3d-baski-yilbasi-dekoru)** · 5 kare · hikaye 17:20
 
 ```
 Mumluk Yılbaşı Ağacı - 3D Baskı Yılbaşı Dekoru
@@ -8169,13 +8169,13 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
 ---
 
-# 2027-04-02 · Cuma
+# 2027-04-03 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/noel-baba-fener-led-mumluk-yilbasi-dekoru"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/noel-baba-fener-led-mumluk-yilbasi-dekoru/1.jpg" width="240"></a>
 
-**[urun/noel-baba-fener-led-mumluk-yilbasi-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/noel-baba-fener-led-mumluk-yilbasi-dekoru)** · 3 kare · hikaye 09:50
+**[urun/noel-baba-fener-led-mumluk-yilbasi-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/noel-baba-fener-led-mumluk-yilbasi-dekoru)** · 3 kare · hikaye 11:50
 
 ```
 Noel Baba Fener - LED Mumluk Yılbaşı Dekoru
@@ -8193,11 +8193,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yildiz-mumluk-seti-3d-baski-yilbasi-dekoru"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/yildiz-mumluk-seti-3d-baski-yilbasi-dekoru/1.jpg" width="240"></a>
 
-**[urun/yildiz-mumluk-seti-3d-baski-yilbasi-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yildiz-mumluk-seti-3d-baski-yilbasi-dekoru)** · 5 kare · hikaye 13:18
+**[urun/yildiz-mumluk-seti-3d-baski-yilbasi-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yildiz-mumluk-seti-3d-baski-yilbasi-dekoru)** · 5 kare · hikaye 14:00
 
 ```
 Yıldız Mumluk Seti - 3D Baskı Yılbaşı Dekoru
@@ -8215,11 +8215,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-oval-vanity-tepsisi-silk-parlak-makyaj-organizeri"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-oval-vanity-tepsisi-silk-parlak-makyaj-organizeri/1.jpg" width="240"></a>
 
-**[urun/dalgali-oval-vanity-tepsisi-silk-parlak-makyaj-organizeri](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-oval-vanity-tepsisi-silk-parlak-makyaj-organizeri)** · 8 kare · hikaye 17:20
+**[urun/dalgali-oval-vanity-tepsisi-silk-parlak-makyaj-organizeri](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-oval-vanity-tepsisi-silk-parlak-makyaj-organizeri)** · 8 kare · hikaye 17:50
 
 ```
 Dalgalı Oval Vanity Tepsisi - Makyaj Organizeri
@@ -8239,7 +8239,7 @@ Mutfağını toplamayı seven birine yolla.
 
 ---
 
-# 2027-04-03 · Cumartesi
+# 2027-04-04 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -8309,13 +8309,13 @@ Mutfağını toplamayı seven birine yolla.
 
 ---
 
-# 2027-04-04 · Pazar
+# 2027-04-05 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/akiskan-heykel-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/akiskan-heykel-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/akiskan-heykel-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/akiskan-heykel-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 11:50
+**[urun/akiskan-heykel-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/akiskan-heykel-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 09:50
 
 ```
 Akışkan Heykel Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -8333,11 +8333,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalga-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalga-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/dalga-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalga-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 14:00
+**[urun/dalga-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalga-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 13:18
 
 ```
 Dalga Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -8355,11 +8355,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/drapeli-modern-vazo-silk-parlak-3d-baski"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/drapeli-modern-vazo-silk-parlak-3d-baski/1.jpg" width="240"></a>
 
-**[urun/drapeli-modern-vazo-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/drapeli-modern-vazo-silk-parlak-3d-baski)** · 8 kare · hikaye 17:50
+**[urun/drapeli-modern-vazo-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/drapeli-modern-vazo-silk-parlak-3d-baski)** · 8 kare · hikaye 18:04
 
 ```
 Drapeli Modern Vazo - 3D Baskı
@@ -8379,7 +8379,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-04-05 · Pazartesi
+# 2027-04-06 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -8449,7 +8449,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-04-06 · Salı
+# 2027-04-07 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -8473,11 +8473,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-spiral-modern-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ince-spiral-modern-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/ince-spiral-modern-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-spiral-modern-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 13:18
+**[urun/ince-spiral-modern-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-spiral-modern-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 12:50
 
 ```
 İnce Spiral Modern Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -8519,13 +8519,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-04-07 · Çarşamba
+# 2027-04-08 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-vazo-uclusu-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/japandi-vazo-uclusu-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/japandi-vazo-uclusu-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-vazo-uclusu-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 09:50
+**[urun/japandi-vazo-uclusu-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-vazo-uclusu-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 09:45
 
 ```
 Japandi Vazo Üçlüsü - Kuru Çiçek ve Pampas Vazosu
@@ -8543,11 +8543,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kabarcik-vazo-silk-parlak-3d-baski"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kabarcik-vazo-silk-parlak-3d-baski/1.jpg" width="240"></a>
 
-**[urun/kabarcik-vazo-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kabarcik-vazo-silk-parlak-3d-baski)** · 8 kare · hikaye 12:50
+**[urun/kabarcik-vazo-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kabarcik-vazo-silk-parlak-3d-baski)** · 8 kare · hikaye 13:18
 
 ```
 Kabarcık Vazo - 3D Baskı
@@ -8589,13 +8589,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-04-08 · Perşembe
+# 2027-04-09 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kapitone-fiyonklu-vazo-silk-parlak-3d-baski"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kapitone-fiyonklu-vazo-silk-parlak-3d-baski/1.jpg" width="240"></a>
 
-**[urun/kapitone-fiyonklu-vazo-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kapitone-fiyonklu-vazo-silk-parlak-3d-baski)** · 8 kare · hikaye 09:45
+**[urun/kapitone-fiyonklu-vazo-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kapitone-fiyonklu-vazo-silk-parlak-3d-baski)** · 8 kare · hikaye 09:50
 
 ```
 Kapitone Fiyonklu Vazo - 3D Baskı
@@ -8635,11 +8635,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/klasik-kivrim-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/klasik-kivrim-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/klasik-kivrim-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/klasik-kivrim-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 18:04
+**[urun/klasik-kivrim-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/klasik-kivrim-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 17:20
 
 ```
 Klasik Kıvrım Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -8659,13 +8659,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-04-09 · Cuma
+# 2027-04-10 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kumas-kese-gorunumlu-vazo-silk-parlak-3d-baski"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kumas-kese-gorunumlu-vazo-silk-parlak-3d-baski/1.jpg" width="240"></a>
 
-**[urun/kumas-kese-gorunumlu-vazo-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kumas-kese-gorunumlu-vazo-silk-parlak-3d-baski)** · 8 kare · hikaye 09:50
+**[urun/kumas-kese-gorunumlu-vazo-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kumas-kese-gorunumlu-vazo-silk-parlak-3d-baski)** · 8 kare · hikaye 11:50
 
 ```
 Kumaş Kese Görünümlü Vazo - 3D Baskı
@@ -8683,11 +8683,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kurdele-vazo-silk-parlak-3d-baski"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kurdele-vazo-silk-parlak-3d-baski/1.jpg" width="240"></a>
 
-**[urun/kurdele-vazo-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kurdele-vazo-silk-parlak-3d-baski)** · 8 kare · hikaye 13:18
+**[urun/kurdele-vazo-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kurdele-vazo-silk-parlak-3d-baski)** · 8 kare · hikaye 14:00
 
 ```
 Kurdele Vazo - 3D Baskı
@@ -8705,11 +8705,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-modern-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/nervurlu-modern-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/nervurlu-modern-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-modern-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 17:20
+**[urun/nervurlu-modern-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-modern-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 17:50
 
 ```
 Nervürlü Modern Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -8729,7 +8729,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-04-10 · Cumartesi
+# 2027-04-11 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -8799,13 +8799,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-04-11 · Pazar
+# 2027-04-12 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-spiral-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-spiral-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/zarif-spiral-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-spiral-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 11:50
+**[urun/zarif-spiral-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-spiral-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 09:50
 
 ```
 Zarif Spiral Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -8823,11 +8823,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zeytin-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zeytin-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/zeytin-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zeytin-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 14:00
+**[urun/zeytin-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zeytin-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 13:18
 
 ```
 Zeytin Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -8845,11 +8845,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgu-yilbasi-agaci-3d-baski-yilbasi-dekoru"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgu-yilbasi-agaci-3d-baski-yilbasi-dekoru/1.jpg" width="240"></a>
 
-**[urun/burgu-yilbasi-agaci-3d-baski-yilbasi-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgu-yilbasi-agaci-3d-baski-yilbasi-dekoru)** · 6 kare · hikaye 17:50
+**[urun/burgu-yilbasi-agaci-3d-baski-yilbasi-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgu-yilbasi-agaci-3d-baski-yilbasi-dekoru)** · 6 kare · hikaye 18:04
 
 ```
 Burgu Yılbaşı Ağacı - 3D Baskı Yılbaşı Dekoru
@@ -8869,7 +8869,7 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 ---
 
-# 2027-04-12 · Pazartesi
+# 2027-04-13 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -8939,7 +8939,7 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 ---
 
-# 2027-04-13 · Salı
+# 2027-04-14 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -8963,11 +8963,11 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 #sermenkreatif #3dbaski #yilbasisusu #yilbasi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/agacli-kapi-kosesi-3d-baski-yilbasi-dekoru"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/agacli-kapi-kosesi-3d-baski-yilbasi-dekoru/1.jpg" width="240"></a>
 
-**[urun/agacli-kapi-kosesi-3d-baski-yilbasi-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/agacli-kapi-kosesi-3d-baski-yilbasi-dekoru)** · 3 kare · hikaye 13:18
+**[urun/agacli-kapi-kosesi-3d-baski-yilbasi-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/agacli-kapi-kosesi-3d-baski-yilbasi-dekoru)** · 3 kare · hikaye 12:50
 
 ```
 Ağaçlı Kapı Köşesi - 3D Baskı Yılbaşı Dekoru
@@ -9009,13 +9009,13 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 ---
 
-# 2027-04-14 · Çarşamba
+# 2027-04-15 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cuceli-kapi-kosesi-3d-baski-yilbasi-dekoru"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cuceli-kapi-kosesi-3d-baski-yilbasi-dekoru/1.jpg" width="240"></a>
 
-**[urun/cuceli-kapi-kosesi-3d-baski-yilbasi-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cuceli-kapi-kosesi-3d-baski-yilbasi-dekoru)** · 3 kare · hikaye 09:50
+**[urun/cuceli-kapi-kosesi-3d-baski-yilbasi-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cuceli-kapi-kosesi-3d-baski-yilbasi-dekoru)** · 3 kare · hikaye 09:45
 
 ```
 Cüceli Kapı Köşesi - 3D Baskı Yılbaşı Dekoru
@@ -9033,11 +9033,11 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 #sermenkreatif #3dbaski #yilbasisusu #yilbasi
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/donen-yilbasi-agaci-3d-baski-yilbasi-dekoru"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/donen-yilbasi-agaci-3d-baski-yilbasi-dekoru/1.jpg" width="240"></a>
 
-**[urun/donen-yilbasi-agaci-3d-baski-yilbasi-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/donen-yilbasi-agaci-3d-baski-yilbasi-dekoru)** · 3 kare · hikaye 12:50
+**[urun/donen-yilbasi-agaci-3d-baski-yilbasi-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/donen-yilbasi-agaci-3d-baski-yilbasi-dekoru)** · 3 kare · hikaye 13:18
 
 ```
 Dönen Yılbaşı Ağacı - 3D Baskı Yılbaşı Dekoru
@@ -9079,13 +9079,13 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 ---
 
-# 2027-04-15 · Perşembe
+# 2027-04-16 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-yilbasi-topu-3d-baski-yilbasi-dekoru"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/japandi-yilbasi-topu-3d-baski-yilbasi-dekoru/1.jpg" width="240"></a>
 
-**[urun/japandi-yilbasi-topu-3d-baski-yilbasi-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-yilbasi-topu-3d-baski-yilbasi-dekoru)** · 7 kare · hikaye 09:45
+**[urun/japandi-yilbasi-topu-3d-baski-yilbasi-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-yilbasi-topu-3d-baski-yilbasi-dekoru)** · 7 kare · hikaye 09:50
 
 ```
 Japandi Yılbaşı Topu - 3D Baskı Yılbaşı Dekoru
@@ -9125,11 +9125,11 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 #sermenkreatif #3dbaski #yilbasisusu #yilbasi
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kar-tanesi-sus-seti-yilbasi-agaci-susu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kar-tanesi-sus-seti-yilbasi-agaci-susu/1.jpg" width="240"></a>
 
-**[urun/kar-tanesi-sus-seti-yilbasi-agaci-susu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kar-tanesi-sus-seti-yilbasi-agaci-susu)** · 5 kare · hikaye 18:04
+**[urun/kar-tanesi-sus-seti-yilbasi-agaci-susu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kar-tanesi-sus-seti-yilbasi-agaci-susu)** · 5 kare · hikaye 17:20
 
 ```
 Kar Tanesi Süs Seti - Yılbaşı Ağacı Süsü
@@ -9149,13 +9149,13 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 ---
 
-# 2027-04-16 · Cuma
+# 2027-04-17 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kis-kurabiye-kaliplari-yilbasi-sofra-dekoru"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kis-kurabiye-kaliplari-yilbasi-sofra-dekoru/1.jpg" width="240"></a>
 
-**[urun/kis-kurabiye-kaliplari-yilbasi-sofra-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kis-kurabiye-kaliplari-yilbasi-sofra-dekoru)** · 4 kare · hikaye 09:50
+**[urun/kis-kurabiye-kaliplari-yilbasi-sofra-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kis-kurabiye-kaliplari-yilbasi-sofra-dekoru)** · 4 kare · hikaye 11:50
 
 ```
 Kış Kurabiye Kalıpları - Yılbaşı Sofra Dekoru
@@ -9173,11 +9173,11 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 #sermenkreatif #3dbaski #yilbasisusu #yilbasi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kis-treni-kar-kuresi-3d-baski-yilbasi-dekoru"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kis-treni-kar-kuresi-3d-baski-yilbasi-dekoru/1.jpg" width="240"></a>
 
-**[urun/kis-treni-kar-kuresi-3d-baski-yilbasi-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kis-treni-kar-kuresi-3d-baski-yilbasi-dekoru)** · 4 kare · hikaye 13:18
+**[urun/kis-treni-kar-kuresi-3d-baski-yilbasi-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kis-treni-kar-kuresi-3d-baski-yilbasi-dekoru)** · 4 kare · hikaye 14:00
 
 ```
 Kış Treni Kar Küresi - 3D Baskı Yılbaşı Dekoru
@@ -9195,11 +9195,11 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 #sermenkreatif #3dbaski #yilbasisusu #yilbasi
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kurabiye-ejderha-yilbasi-biblosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kurabiye-ejderha-yilbasi-biblosu/1.jpg" width="240"></a>
 
-**[urun/kurabiye-ejderha-yilbasi-biblosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kurabiye-ejderha-yilbasi-biblosu)** · 3 kare · hikaye 17:20
+**[urun/kurabiye-ejderha-yilbasi-biblosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kurabiye-ejderha-yilbasi-biblosu)** · 3 kare · hikaye 17:50
 
 ```
 Kurabiye Ejderha - Yılbaşı Biblosu
@@ -9219,7 +9219,7 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 ---
 
-# 2027-04-17 · Cumartesi
+# 2027-04-18 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -9289,13 +9289,13 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 ---
 
-# 2027-04-18 · Pazar
+# 2027-04-19 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/noel-baba-kapi-kosesi-3d-baski-yilbasi-dekoru"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/noel-baba-kapi-kosesi-3d-baski-yilbasi-dekoru/1.jpg" width="240"></a>
 
-**[urun/noel-baba-kapi-kosesi-3d-baski-yilbasi-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/noel-baba-kapi-kosesi-3d-baski-yilbasi-dekoru)** · 5 kare · hikaye 11:50
+**[urun/noel-baba-kapi-kosesi-3d-baski-yilbasi-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/noel-baba-kapi-kosesi-3d-baski-yilbasi-dekoru)** · 5 kare · hikaye 09:50
 
 ```
 Noel Baba Kapı Köşesi - 3D Baskı Yılbaşı Dekoru
@@ -9313,11 +9313,11 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 #sermenkreatif #3dbaski #yilbasisusu #yilbasi
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/noel-baba-sise-sapkasi-yilbasi-sofra-dekoru"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/noel-baba-sise-sapkasi-yilbasi-sofra-dekoru/1.jpg" width="240"></a>
 
-**[urun/noel-baba-sise-sapkasi-yilbasi-sofra-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/noel-baba-sise-sapkasi-yilbasi-sofra-dekoru)** · 3 kare · hikaye 14:00
+**[urun/noel-baba-sise-sapkasi-yilbasi-sofra-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/noel-baba-sise-sapkasi-yilbasi-sofra-dekoru)** · 3 kare · hikaye 13:18
 
 ```
 Noel Baba Şişe Şapkası - Yılbaşı Sofra Dekoru
@@ -9335,11 +9335,11 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 #sermenkreatif #3dbaski #yilbasisusu #yilbasi
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-hediye-kutusu-3d-baski-yilbasi-dekoru"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/orgu-hediye-kutusu-3d-baski-yilbasi-dekoru/1.jpg" width="240"></a>
 
-**[urun/orgu-hediye-kutusu-3d-baski-yilbasi-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-hediye-kutusu-3d-baski-yilbasi-dekoru)** · 5 kare · hikaye 17:50
+**[urun/orgu-hediye-kutusu-3d-baski-yilbasi-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-hediye-kutusu-3d-baski-yilbasi-dekoru)** · 5 kare · hikaye 18:04
 
 ```
 Örgü Hediye Kutusu - 3D Baskı Yılbaşı Dekoru
@@ -9359,7 +9359,7 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 ---
 
-# 2027-04-19 · Pazartesi
+# 2027-04-20 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -9429,7 +9429,7 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 ---
 
-# 2027-04-20 · Salı
+# 2027-04-21 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -9453,11 +9453,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cubuklu-bitki-sulama-kuresi-yavas-sulama-aparati"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cubuklu-bitki-sulama-kuresi-yavas-sulama-aparati/1.jpg" width="240"></a>
 
-**[urun/cubuklu-bitki-sulama-kuresi-yavas-sulama-aparati](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cubuklu-bitki-sulama-kuresi-yavas-sulama-aparati)** · 8 kare · hikaye 13:18
+**[urun/cubuklu-bitki-sulama-kuresi-yavas-sulama-aparati](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cubuklu-bitki-sulama-kuresi-yavas-sulama-aparati)** · 8 kare · hikaye 12:50
 
 ```
 Çubuklu Bitki Sulama Küresi - Yavaş Sulama Aparatı
@@ -9499,13 +9499,13 @@ Duvarına raf arayan arkadaşına yolla.
 
 ---
 
-# 2027-04-21 · Çarşamba
+# 2027-04-22 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/akrobat-denge-oyunu-istiflenebilir-figur-kule-kurma-oyuncagi-kutulu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/akrobat-denge-oyunu-istiflenebilir-figur-kule-kurma-oyuncagi-kutulu/1.jpg" width="240"></a>
 
-**[urun/akrobat-denge-oyunu-istiflenebilir-figur-kule-kurma-oyuncagi-kutulu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/akrobat-denge-oyunu-istiflenebilir-figur-kule-kurma-oyuncagi-kutulu)** · 6 kare · hikaye 09:50
+**[urun/akrobat-denge-oyunu-istiflenebilir-figur-kule-kurma-oyuncagi-kutulu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/akrobat-denge-oyunu-istiflenebilir-figur-kule-kurma-oyuncagi-kutulu)** · 6 kare · hikaye 09:45
 
 ```
 Akrobat Denge Oyunu İstiflenebilir Figür Kule Kurma Oyuncağı Kutulu
@@ -9523,11 +9523,11 @@ Küçük çocuğu olan bir arkadaşına yolla.
 #sermenkreatif #3dbaski #egiticioyuncak #cocukoyuncagi
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cubuklu-sayma-seti-1-9-rakam-kartli-egitici-matematik-oyuncagi-kutulu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cubuklu-sayma-seti-1-9-rakam-kartli-egitici-matematik-oyuncagi-kutulu/1.jpg" width="240"></a>
 
-**[urun/cubuklu-sayma-seti-1-9-rakam-kartli-egitici-matematik-oyuncagi-kutulu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cubuklu-sayma-seti-1-9-rakam-kartli-egitici-matematik-oyuncagi-kutulu)** · 6 kare · hikaye 12:50
+**[urun/cubuklu-sayma-seti-1-9-rakam-kartli-egitici-matematik-oyuncagi-kutulu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cubuklu-sayma-seti-1-9-rakam-kartli-egitici-matematik-oyuncagi-kutulu)** · 6 kare · hikaye 13:18
 
 ```
 Çubuklu Sayma Seti 1-9 Rakam Kartlı Eğitici Matematik Oyuncağı Kutulu
@@ -9569,13 +9569,13 @@ Küçük çocuğu olan bir arkadaşına yolla.
 
 ---
 
-# 2027-04-22 · Perşembe
+# 2027-04-23 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/rakam-yapbozu-ve-sayma-tahtasi-1-10-rakam-ogrenme-egitici-oyuncak-seti"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/rakam-yapbozu-ve-sayma-tahtasi-1-10-rakam-ogrenme-egitici-oyuncak-seti/1.jpg" width="240"></a>
 
-**[urun/rakam-yapbozu-ve-sayma-tahtasi-1-10-rakam-ogrenme-egitici-oyuncak-seti](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/rakam-yapbozu-ve-sayma-tahtasi-1-10-rakam-ogrenme-egitici-oyuncak-seti)** · 6 kare · hikaye 09:45
+**[urun/rakam-yapbozu-ve-sayma-tahtasi-1-10-rakam-ogrenme-egitici-oyuncak-seti](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/rakam-yapbozu-ve-sayma-tahtasi-1-10-rakam-ogrenme-egitici-oyuncak-seti)** · 6 kare · hikaye 09:50
 
 ```
 Rakam Yapbozu ve Sayma Tahtası 1-10 Rakam Öğrenme Eğitici Oyuncak Seti
@@ -9615,11 +9615,11 @@ Küçük çocuğu olan bir arkadaşına yolla.
 #sermenkreatif #3dbaski #egiticioyuncak #cocukoyuncagi
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/360-doner-makyaj-organizeri-silk-parlak-3d-baski"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/360-doner-makyaj-organizeri-silk-parlak-3d-baski/1.jpg" width="240"></a>
 
-**[urun/360-doner-makyaj-organizeri-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/360-doner-makyaj-organizeri-silk-parlak-3d-baski)** · 8 kare · hikaye 18:04
+**[urun/360-doner-makyaj-organizeri-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/360-doner-makyaj-organizeri-silk-parlak-3d-baski)** · 8 kare · hikaye 17:20
 
 ```
 360° Döner Makyaj Organizeri - 3D Baskı
@@ -9639,13 +9639,13 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-04-23 · Cuma
+# 2027-04-24 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/360-fircalik-ve-organizer-silk-parlak-makyaj-organizeri"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/360-fircalik-ve-organizer-silk-parlak-makyaj-organizeri/1.jpg" width="240"></a>
 
-**[urun/360-fircalik-ve-organizer-silk-parlak-makyaj-organizeri](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/360-fircalik-ve-organizer-silk-parlak-makyaj-organizeri)** · 8 kare · hikaye 09:50
+**[urun/360-fircalik-ve-organizer-silk-parlak-makyaj-organizeri](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/360-fircalik-ve-organizer-silk-parlak-makyaj-organizeri)** · 8 kare · hikaye 11:50
 
 ```
 360° Fırçalık ve Organizer - Makyaj Organizeri
@@ -9663,11 +9663,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/agac-formlu-taki-kutusu-silk-parlak-3d-baski"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/agac-formlu-taki-kutusu-silk-parlak-3d-baski/1.jpg" width="240"></a>
 
-**[urun/agac-formlu-taki-kutusu-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/agac-formlu-taki-kutusu-silk-parlak-3d-baski)** · 8 kare · hikaye 13:18
+**[urun/agac-formlu-taki-kutusu-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/agac-formlu-taki-kutusu-silk-parlak-3d-baski)** · 8 kare · hikaye 14:00
 
 ```
 Ağaç Formlu Takı Kutusu - 3D Baskı
@@ -9685,11 +9685,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ayakli-deniz-kabugu-taki-tabagi-silk-parlak-taki-duzenleyici"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ayakli-deniz-kabugu-taki-tabagi-silk-parlak-taki-duzenleyici/1.jpg" width="240"></a>
 
-**[urun/ayakli-deniz-kabugu-taki-tabagi-silk-parlak-taki-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ayakli-deniz-kabugu-taki-tabagi-silk-parlak-taki-duzenleyici)** · 8 kare · hikaye 17:20
+**[urun/ayakli-deniz-kabugu-taki-tabagi-silk-parlak-taki-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ayakli-deniz-kabugu-taki-tabagi-silk-parlak-taki-duzenleyici)** · 8 kare · hikaye 17:50
 
 ```
 Ayaklı Deniz Kabuğu Takı Tabağı - Takı Düzenleyici
@@ -9709,7 +9709,7 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-04-24 · Cumartesi
+# 2027-04-25 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -9779,13 +9779,13 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-04-25 · Pazar
+# 2027-04-26 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/buyuk-fiyonklu-fircalik-silk-parlak-makyaj-fircaligi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/buyuk-fiyonklu-fircalik-silk-parlak-makyaj-fircaligi/1.jpg" width="240"></a>
 
-**[urun/buyuk-fiyonklu-fircalik-silk-parlak-makyaj-fircaligi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/buyuk-fiyonklu-fircalik-silk-parlak-makyaj-fircaligi)** · 8 kare · hikaye 11:50
+**[urun/buyuk-fiyonklu-fircalik-silk-parlak-makyaj-fircaligi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/buyuk-fiyonklu-fircalik-silk-parlak-makyaj-fircaligi)** · 8 kare · hikaye 09:50
 
 ```
 Büyük Fiyonklu Fırçalık - Makyaj Fırçalığı
@@ -9803,11 +9803,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/buzgulu-kese-fircalik-silk-parlak-makyaj-fircaligi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/buzgulu-kese-fircalik-silk-parlak-makyaj-fircaligi/1.jpg" width="240"></a>
 
-**[urun/buzgulu-kese-fircalik-silk-parlak-makyaj-fircaligi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/buzgulu-kese-fircalik-silk-parlak-makyaj-fircaligi)** · 8 kare · hikaye 14:00
+**[urun/buzgulu-kese-fircalik-silk-parlak-makyaj-fircaligi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/buzgulu-kese-fircalik-silk-parlak-makyaj-fircaligi)** · 8 kare · hikaye 13:18
 
 ```
 Büzgülü Kese Fırçalık - Makyaj Fırçalığı
@@ -9825,11 +9825,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicekli-masa-ve-makyaj-organizeri-silk-parlak-kalemlik"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cicekli-masa-ve-makyaj-organizeri-silk-parlak-kalemlik/1.jpg" width="240"></a>
 
-**[urun/cicekli-masa-ve-makyaj-organizeri-silk-parlak-kalemlik](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicekli-masa-ve-makyaj-organizeri-silk-parlak-kalemlik)** · 8 kare · hikaye 17:50
+**[urun/cicekli-masa-ve-makyaj-organizeri-silk-parlak-kalemlik](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicekli-masa-ve-makyaj-organizeri-silk-parlak-kalemlik)** · 8 kare · hikaye 18:04
 
 ```
 Çiçekli Masa ve Makyaj Organizeri - Kalemlik
@@ -9849,7 +9849,7 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-04-26 · Pazartesi
+# 2027-04-27 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -9919,7 +9919,7 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-04-27 · Salı
+# 2027-04-28 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -9943,11 +9943,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/doner-makyaj-ve-saklama-organizeri-silk-parlak-3d-baski"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/doner-makyaj-ve-saklama-organizeri-silk-parlak-3d-baski/1.jpg" width="240"></a>
 
-**[urun/doner-makyaj-ve-saklama-organizeri-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/doner-makyaj-ve-saklama-organizeri-silk-parlak-3d-baski)** · 8 kare · hikaye 13:18
+**[urun/doner-makyaj-ve-saklama-organizeri-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/doner-makyaj-ve-saklama-organizeri-silk-parlak-3d-baski)** · 8 kare · hikaye 12:50
 
 ```
 Döner Makyaj ve Saklama Organizeri - 3D Baskı
@@ -9989,13 +9989,13 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-04-28 · Çarşamba
+# 2027-04-29 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fistolu-vanity-tepsisi-silk-parlak-makyaj-organizeri"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/fistolu-vanity-tepsisi-silk-parlak-makyaj-organizeri/1.jpg" width="240"></a>
 
-**[urun/fistolu-vanity-tepsisi-silk-parlak-makyaj-organizeri](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fistolu-vanity-tepsisi-silk-parlak-makyaj-organizeri)** · 8 kare · hikaye 09:50
+**[urun/fistolu-vanity-tepsisi-silk-parlak-makyaj-organizeri](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fistolu-vanity-tepsisi-silk-parlak-makyaj-organizeri)** · 8 kare · hikaye 09:45
 
 ```
 Fistolu Vanity Tepsisi - Makyaj Organizeri
@@ -10013,11 +10013,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fitilli-makyaj-fircaligi-silk-parlak-3d-baski"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/fitilli-makyaj-fircaligi-silk-parlak-3d-baski/1.jpg" width="240"></a>
 
-**[urun/fitilli-makyaj-fircaligi-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fitilli-makyaj-fircaligi-silk-parlak-3d-baski)** · 8 kare · hikaye 12:50
+**[urun/fitilli-makyaj-fircaligi-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fitilli-makyaj-fircaligi-silk-parlak-3d-baski)** · 8 kare · hikaye 13:18
 
 ```
 Fitilli Makyaj Fırçalığı - 3D Baskı
@@ -10059,13 +10059,13 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-04-29 · Perşembe
+# 2027-04-30 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fiyonk-desenli-seyahat-kutu-seti-silk-parlak-seyahat-kabi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/fiyonk-desenli-seyahat-kutu-seti-silk-parlak-seyahat-kabi/1.jpg" width="240"></a>
 
-**[urun/fiyonk-desenli-seyahat-kutu-seti-silk-parlak-seyahat-kabi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fiyonk-desenli-seyahat-kutu-seti-silk-parlak-seyahat-kabi)** · 8 kare · hikaye 09:45
+**[urun/fiyonk-desenli-seyahat-kutu-seti-silk-parlak-seyahat-kabi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fiyonk-desenli-seyahat-kutu-seti-silk-parlak-seyahat-kabi)** · 8 kare · hikaye 09:50
 
 ```
 Fiyonk Desenli Seyahat Kutu Seti - Seyahat Kabı
@@ -10105,11 +10105,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fiyonk-taki-tepsisi-silk-parlak-taki-duzenleyici"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/fiyonk-taki-tepsisi-silk-parlak-taki-duzenleyici/1.jpg" width="240"></a>
 
-**[urun/fiyonk-taki-tepsisi-silk-parlak-taki-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fiyonk-taki-tepsisi-silk-parlak-taki-duzenleyici)** · 8 kare · hikaye 18:04
+**[urun/fiyonk-taki-tepsisi-silk-parlak-taki-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fiyonk-taki-tepsisi-silk-parlak-taki-duzenleyici)** · 8 kare · hikaye 17:20
 
 ```
 Fiyonk Takı Tepsisi - Takı Düzenleyici
@@ -10129,13 +10129,13 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-04-30 · Cuma
+# 2027-05-01 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fiyonklu-cok-bolmeli-kumanda-kutusu-silk-parlak-kalemlik"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/fiyonklu-cok-bolmeli-kumanda-kutusu-silk-parlak-kalemlik/1.jpg" width="240"></a>
 
-**[urun/fiyonklu-cok-bolmeli-kumanda-kutusu-silk-parlak-kalemlik](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fiyonklu-cok-bolmeli-kumanda-kutusu-silk-parlak-kalemlik)** · 8 kare · hikaye 09:50
+**[urun/fiyonklu-cok-bolmeli-kumanda-kutusu-silk-parlak-kalemlik](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fiyonklu-cok-bolmeli-kumanda-kutusu-silk-parlak-kalemlik)** · 8 kare · hikaye 11:50
 
 ```
 Fiyonklu Çok Bölmeli Kumanda Kutusu - Kalemlik
@@ -10153,11 +10153,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fiyonklu-fircalik-organizeri-silk-parlak-makyaj-fircaligi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/fiyonklu-fircalik-organizeri-silk-parlak-makyaj-fircaligi/1.jpg" width="240"></a>
 
-**[urun/fiyonklu-fircalik-organizeri-silk-parlak-makyaj-fircaligi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fiyonklu-fircalik-organizeri-silk-parlak-makyaj-fircaligi)** · 8 kare · hikaye 13:18
+**[urun/fiyonklu-fircalik-organizeri-silk-parlak-makyaj-fircaligi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fiyonklu-fircalik-organizeri-silk-parlak-makyaj-fircaligi)** · 8 kare · hikaye 14:00
 
 ```
 Fiyonklu Fırçalık Organizeri - Makyaj Fırçalığı
@@ -10175,11 +10175,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fiyonklu-fircalik-silk-parlak-makyaj-fircaligi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/fiyonklu-fircalik-silk-parlak-makyaj-fircaligi/1.jpg" width="240"></a>
 
-**[urun/fiyonklu-fircalik-silk-parlak-makyaj-fircaligi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fiyonklu-fircalik-silk-parlak-makyaj-fircaligi)** · 8 kare · hikaye 17:20
+**[urun/fiyonklu-fircalik-silk-parlak-makyaj-fircaligi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fiyonklu-fircalik-silk-parlak-makyaj-fircaligi)** · 8 kare · hikaye 17:50
 
 ```
 Fiyonklu Fırçalık - Makyaj Fırçalığı
@@ -10199,7 +10199,7 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-05-01 · Cumartesi
+# 2027-05-02 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -10269,13 +10269,13 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-05-02 · Pazar
+# 2027-05-03 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fiyonklu-parfum-ve-makyaj-sepeti-silk-parlak-makyaj-organizeri"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/fiyonklu-parfum-ve-makyaj-sepeti-silk-parlak-makyaj-organizeri/1.jpg" width="240"></a>
 
-**[urun/fiyonklu-parfum-ve-makyaj-sepeti-silk-parlak-makyaj-organizeri](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fiyonklu-parfum-ve-makyaj-sepeti-silk-parlak-makyaj-organizeri)** · 8 kare · hikaye 11:50
+**[urun/fiyonklu-parfum-ve-makyaj-sepeti-silk-parlak-makyaj-organizeri](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fiyonklu-parfum-ve-makyaj-sepeti-silk-parlak-makyaj-organizeri)** · 8 kare · hikaye 09:50
 
 ```
 Fiyonklu Parfüm ve Makyaj Sepeti - Makyaj Organizeri
@@ -10293,11 +10293,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fiyonklu-saklama-kutusu-silk-parlak-makyaj-organizeri"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/fiyonklu-saklama-kutusu-silk-parlak-makyaj-organizeri/1.jpg" width="240"></a>
 
-**[urun/fiyonklu-saklama-kutusu-silk-parlak-makyaj-organizeri](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fiyonklu-saklama-kutusu-silk-parlak-makyaj-organizeri)** · 8 kare · hikaye 14:00
+**[urun/fiyonklu-saklama-kutusu-silk-parlak-makyaj-organizeri](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fiyonklu-saklama-kutusu-silk-parlak-makyaj-organizeri)** · 8 kare · hikaye 13:18
 
 ```
 Fiyonklu Saklama Kutusu - Makyaj Organizeri
@@ -10315,11 +10315,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fiyonklu-taki-kasesi-silk-parlak-taki-duzenleyici"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/fiyonklu-taki-kasesi-silk-parlak-taki-duzenleyici/1.jpg" width="240"></a>
 
-**[urun/fiyonklu-taki-kasesi-silk-parlak-taki-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fiyonklu-taki-kasesi-silk-parlak-taki-duzenleyici)** · 8 kare · hikaye 17:50
+**[urun/fiyonklu-taki-kasesi-silk-parlak-taki-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fiyonklu-taki-kasesi-silk-parlak-taki-duzenleyici)** · 8 kare · hikaye 18:04
 
 ```
 Fiyonklu Takı Kasesi - Takı Düzenleyici
@@ -10339,7 +10339,7 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-05-03 · Pazartesi
+# 2027-05-04 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -10409,7 +10409,7 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-05-04 · Salı
+# 2027-05-05 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -10433,11 +10433,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kabarcik-kozmetik-kabi-silk-parlak-makyaj-fircaligi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kabarcik-kozmetik-kabi-silk-parlak-makyaj-fircaligi/1.jpg" width="240"></a>
 
-**[urun/kabarcik-kozmetik-kabi-silk-parlak-makyaj-fircaligi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kabarcik-kozmetik-kabi-silk-parlak-makyaj-fircaligi)** · 8 kare · hikaye 13:18
+**[urun/kabarcik-kozmetik-kabi-silk-parlak-makyaj-fircaligi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kabarcik-kozmetik-kabi-silk-parlak-makyaj-fircaligi)** · 8 kare · hikaye 12:50
 
 ```
 Kabarcık Kozmetik Kabı - Makyaj Fırçalığı
@@ -10479,13 +10479,13 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-05-05 · Çarşamba
+# 2027-05-06 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kabarik-yuzuk-tabagi-silk-parlak-taki-duzenleyici"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kabarik-yuzuk-tabagi-silk-parlak-taki-duzenleyici/1.jpg" width="240"></a>
 
-**[urun/kabarik-yuzuk-tabagi-silk-parlak-taki-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kabarik-yuzuk-tabagi-silk-parlak-taki-duzenleyici)** · 8 kare · hikaye 09:50
+**[urun/kabarik-yuzuk-tabagi-silk-parlak-taki-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kabarik-yuzuk-tabagi-silk-parlak-taki-duzenleyici)** · 8 kare · hikaye 09:45
 
 ```
 Kabarık Yüzük Tabağı - Takı Düzenleyici
@@ -10503,11 +10503,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalp-desenli-kapakli-kutu-silk-parlak-taki-kutusu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kalp-desenli-kapakli-kutu-silk-parlak-taki-kutusu/1.jpg" width="240"></a>
 
-**[urun/kalp-desenli-kapakli-kutu-silk-parlak-taki-kutusu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalp-desenli-kapakli-kutu-silk-parlak-taki-kutusu)** · 8 kare · hikaye 12:50
+**[urun/kalp-desenli-kapakli-kutu-silk-parlak-taki-kutusu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalp-desenli-kapakli-kutu-silk-parlak-taki-kutusu)** · 8 kare · hikaye 13:18
 
 ```
 Kalp Desenli Kapaklı Kutu - Takı Kutusu
@@ -10549,13 +10549,13 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-05-06 · Perşembe
+# 2027-05-07 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalp-formlu-firca-temizleme-altligi-silk-parlak-makyaj-organizeri"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kalp-formlu-firca-temizleme-altligi-silk-parlak-makyaj-organizeri/1.jpg" width="240"></a>
 
-**[urun/kalp-formlu-firca-temizleme-altligi-silk-parlak-makyaj-organizeri](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalp-formlu-firca-temizleme-altligi-silk-parlak-makyaj-organizeri)** · 8 kare · hikaye 09:45
+**[urun/kalp-formlu-firca-temizleme-altligi-silk-parlak-makyaj-organizeri](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalp-formlu-firca-temizleme-altligi-silk-parlak-makyaj-organizeri)** · 8 kare · hikaye 09:50
 
 ```
 Kalp Formlu Fırça Temizleme Altlığı - Makyaj Organizeri
@@ -10595,11 +10595,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalp-formlu-masa-ve-makyaj-istasyonu-silk-parlak-makyaj-organizeri"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kalp-formlu-masa-ve-makyaj-istasyonu-silk-parlak-makyaj-organizeri/1.jpg" width="240"></a>
 
-**[urun/kalp-formlu-masa-ve-makyaj-istasyonu-silk-parlak-makyaj-organizeri](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalp-formlu-masa-ve-makyaj-istasyonu-silk-parlak-makyaj-organizeri)** · 8 kare · hikaye 18:04
+**[urun/kalp-formlu-masa-ve-makyaj-istasyonu-silk-parlak-makyaj-organizeri](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalp-formlu-masa-ve-makyaj-istasyonu-silk-parlak-makyaj-organizeri)** · 8 kare · hikaye 17:20
 
 ```
 Kalp Formlu Masa ve Makyaj İstasyonu - Makyaj Organizeri
@@ -10619,13 +10619,13 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-05-07 · Cuma
+# 2027-05-08 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalp-hediye-kutusu-silk-parlak-3d-baski"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kalp-hediye-kutusu-silk-parlak-3d-baski/1.jpg" width="240"></a>
 
-**[urun/kalp-hediye-kutusu-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalp-hediye-kutusu-silk-parlak-3d-baski)** · 8 kare · hikaye 09:50
+**[urun/kalp-hediye-kutusu-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalp-hediye-kutusu-silk-parlak-3d-baski)** · 8 kare · hikaye 11:50
 
 ```
 Kalp Hediye Kutusu - 3D Baskı
@@ -10643,11 +10643,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalp-kutu-silk-parlak-taki-kutusu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kalp-kutu-silk-parlak-taki-kutusu/1.jpg" width="240"></a>
 
-**[urun/kalp-kutu-silk-parlak-taki-kutusu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalp-kutu-silk-parlak-taki-kutusu)** · 8 kare · hikaye 13:18
+**[urun/kalp-kutu-silk-parlak-taki-kutusu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalp-kutu-silk-parlak-taki-kutusu)** · 8 kare · hikaye 14:00
 
 ```
 Kalp Kutu - Takı Kutusu
@@ -10665,11 +10665,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kapitone-fiyonk-taki-tepsisi-silk-parlak-taki-duzenleyici"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kapitone-fiyonk-taki-tepsisi-silk-parlak-taki-duzenleyici/1.jpg" width="240"></a>
 
-**[urun/kapitone-fiyonk-taki-tepsisi-silk-parlak-taki-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kapitone-fiyonk-taki-tepsisi-silk-parlak-taki-duzenleyici)** · 8 kare · hikaye 17:20
+**[urun/kapitone-fiyonk-taki-tepsisi-silk-parlak-taki-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kapitone-fiyonk-taki-tepsisi-silk-parlak-taki-duzenleyici)** · 8 kare · hikaye 17:50
 
 ```
 Kapitone Fiyonk Takı Tepsisi - Takı Düzenleyici
@@ -10689,7 +10689,7 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-05-08 · Cumartesi
+# 2027-05-09 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -10759,13 +10759,13 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-05-09 · Pazar
+# 2027-05-10 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/korse-fircalik-organizeri-silk-parlak-makyaj-fircaligi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/korse-fircalik-organizeri-silk-parlak-makyaj-fircaligi/1.jpg" width="240"></a>
 
-**[urun/korse-fircalik-organizeri-silk-parlak-makyaj-fircaligi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/korse-fircalik-organizeri-silk-parlak-makyaj-fircaligi)** · 8 kare · hikaye 11:50
+**[urun/korse-fircalik-organizeri-silk-parlak-makyaj-fircaligi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/korse-fircalik-organizeri-silk-parlak-makyaj-fircaligi)** · 8 kare · hikaye 09:50
 
 ```
 Korse Fırçalık Organizeri - Silk Parlak Makyaj Fırçalığı
@@ -10783,11 +10783,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/korse-formlu-fircalik-silk-parlak-makyaj-fircaligi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/korse-formlu-fircalik-silk-parlak-makyaj-fircaligi/1.jpg" width="240"></a>
 
-**[urun/korse-formlu-fircalik-silk-parlak-makyaj-fircaligi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/korse-formlu-fircalik-silk-parlak-makyaj-fircaligi)** · 8 kare · hikaye 14:00
+**[urun/korse-formlu-fircalik-silk-parlak-makyaj-fircaligi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/korse-formlu-fircalik-silk-parlak-makyaj-fircaligi)** · 8 kare · hikaye 13:18
 
 ```
 Korse Formlu Fırçalık - Makyaj Fırçalığı
@@ -10805,11 +10805,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kozmetik-raf-modulu-silk-parlak-makyaj-organizeri"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kozmetik-raf-modulu-silk-parlak-makyaj-organizeri/1.jpg" width="240"></a>
 
-**[urun/kozmetik-raf-modulu-silk-parlak-makyaj-organizeri](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kozmetik-raf-modulu-silk-parlak-makyaj-organizeri)** · 8 kare · hikaye 17:50
+**[urun/kozmetik-raf-modulu-silk-parlak-makyaj-organizeri](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kozmetik-raf-modulu-silk-parlak-makyaj-organizeri)** · 8 kare · hikaye 18:04
 
 ```
 Kozmetik Raf Modülü - Makyaj Organizeri
@@ -10829,7 +10829,7 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-05-10 · Pazartesi
+# 2027-05-11 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -10899,7 +10899,7 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-05-11 · Salı
+# 2027-05-12 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -10923,11 +10923,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/melek-kanadi-taki-tabagi-silk-parlak-taki-duzenleyici"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/melek-kanadi-taki-tabagi-silk-parlak-taki-duzenleyici/1.jpg" width="240"></a>
 
-**[urun/melek-kanadi-taki-tabagi-silk-parlak-taki-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/melek-kanadi-taki-tabagi-silk-parlak-taki-duzenleyici)** · 8 kare · hikaye 13:18
+**[urun/melek-kanadi-taki-tabagi-silk-parlak-taki-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/melek-kanadi-taki-tabagi-silk-parlak-taki-duzenleyici)** · 8 kare · hikaye 12:50
 
 ```
 Melek Kanadı Takı Tabağı - Takı Düzenleyici
@@ -10969,13 +10969,13 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-05-12 · Çarşamba
+# 2027-05-13 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-makyaj-organizeri-silk-parlak-3d-baski"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/moduler-makyaj-organizeri-silk-parlak-3d-baski/1.jpg" width="240"></a>
 
-**[urun/moduler-makyaj-organizeri-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-makyaj-organizeri-silk-parlak-3d-baski)** · 8 kare · hikaye 09:50
+**[urun/moduler-makyaj-organizeri-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-makyaj-organizeri-silk-parlak-3d-baski)** · 8 kare · hikaye 09:45
 
 ```
 Modüler Makyaj Organizeri - 3D Baskı
@@ -10993,11 +10993,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-makyaj-ve-banyo-duzenleyici-silk-parlak-makyaj-organizeri"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/moduler-makyaj-ve-banyo-duzenleyici-silk-parlak-makyaj-organizeri/1.jpg" width="240"></a>
 
-**[urun/moduler-makyaj-ve-banyo-duzenleyici-silk-parlak-makyaj-organizeri](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-makyaj-ve-banyo-duzenleyici-silk-parlak-makyaj-organizeri)** · 8 kare · hikaye 12:50
+**[urun/moduler-makyaj-ve-banyo-duzenleyici-silk-parlak-makyaj-organizeri](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-makyaj-ve-banyo-duzenleyici-silk-parlak-makyaj-organizeri)** · 8 kare · hikaye 13:18
 
 ```
 Modüler Makyaj ve Banyo Düzenleyici - Makyaj Organizeri
@@ -11039,13 +11039,13 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-05-13 · Perşembe
+# 2027-05-14 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sevimli-banyo-duzenleyicileri-silk-parlak-3d-baski"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/sevimli-banyo-duzenleyicileri-silk-parlak-3d-baski/1.jpg" width="240"></a>
 
-**[urun/sevimli-banyo-duzenleyicileri-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sevimli-banyo-duzenleyicileri-silk-parlak-3d-baski)** · 8 kare · hikaye 09:45
+**[urun/sevimli-banyo-duzenleyicileri-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sevimli-banyo-duzenleyicileri-silk-parlak-3d-baski)** · 8 kare · hikaye 09:50
 
 ```
 Sevimli Banyo Düzenleyicileri - 3D Baskı
@@ -11085,11 +11085,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/silk-deniz-kabugu-kutu-silk-parlak-taki-kutusu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/silk-deniz-kabugu-kutu-silk-parlak-taki-kutusu/1.jpg" width="240"></a>
 
-**[urun/silk-deniz-kabugu-kutu-silk-parlak-taki-kutusu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/silk-deniz-kabugu-kutu-silk-parlak-taki-kutusu)** · 8 kare · hikaye 18:04
+**[urun/silk-deniz-kabugu-kutu-silk-parlak-taki-kutusu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/silk-deniz-kabugu-kutu-silk-parlak-taki-kutusu)** · 8 kare · hikaye 17:20
 
 ```
 Silk Deniz Kabuğu Kutu - Silk Parlak Takı Kutusu
@@ -11109,13 +11109,13 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-05-14 · Cuma
+# 2027-05-15 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/silk-fiyonklu-makyaj-fircaligi-silk-parlak-3d-baski"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/silk-fiyonklu-makyaj-fircaligi-silk-parlak-3d-baski/1.jpg" width="240"></a>
 
-**[urun/silk-fiyonklu-makyaj-fircaligi-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/silk-fiyonklu-makyaj-fircaligi-silk-parlak-3d-baski)** · 8 kare · hikaye 09:50
+**[urun/silk-fiyonklu-makyaj-fircaligi-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/silk-fiyonklu-makyaj-fircaligi-silk-parlak-3d-baski)** · 8 kare · hikaye 11:50
 
 ```
 Silk Fiyonklu Makyaj Fırçalığı - Silk Parlak 3D Baskı
@@ -11133,11 +11133,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/silk-fiyonklu-saklama-kabi-silk-parlak-makyaj-fircaligi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/silk-fiyonklu-saklama-kabi-silk-parlak-makyaj-fircaligi/1.jpg" width="240"></a>
 
-**[urun/silk-fiyonklu-saklama-kabi-silk-parlak-makyaj-fircaligi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/silk-fiyonklu-saklama-kabi-silk-parlak-makyaj-fircaligi)** · 8 kare · hikaye 13:18
+**[urun/silk-fiyonklu-saklama-kabi-silk-parlak-makyaj-fircaligi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/silk-fiyonklu-saklama-kabi-silk-parlak-makyaj-fircaligi)** · 8 kare · hikaye 14:00
 
 ```
 Silk Fiyonklu Saklama Kabı - Silk Parlak Makyaj Fırçalığı
@@ -11155,11 +11155,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/silk-kalp-taki-kutusu-silk-parlak-taki-duzenleyici"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/silk-kalp-taki-kutusu-silk-parlak-taki-duzenleyici/1.jpg" width="240"></a>
 
-**[urun/silk-kalp-taki-kutusu-silk-parlak-taki-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/silk-kalp-taki-kutusu-silk-parlak-taki-duzenleyici)** · 8 kare · hikaye 17:20
+**[urun/silk-kalp-taki-kutusu-silk-parlak-taki-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/silk-kalp-taki-kutusu-silk-parlak-taki-duzenleyici)** · 8 kare · hikaye 17:50
 
 ```
 Silk Kalp Takı Kutusu - Silk Parlak Takı Düzenleyici
@@ -11179,7 +11179,7 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-05-15 · Cumartesi
+# 2027-05-16 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -11249,13 +11249,13 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-05-16 · Pazar
+# 2027-05-17 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/telefon-standli-fiyonklu-duzenleyici-silk-parlak-kalemlik"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/telefon-standli-fiyonklu-duzenleyici-silk-parlak-kalemlik/1.jpg" width="240"></a>
 
-**[urun/telefon-standli-fiyonklu-duzenleyici-silk-parlak-kalemlik](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/telefon-standli-fiyonklu-duzenleyici-silk-parlak-kalemlik)** · 8 kare · hikaye 11:50
+**[urun/telefon-standli-fiyonklu-duzenleyici-silk-parlak-kalemlik](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/telefon-standli-fiyonklu-duzenleyici-silk-parlak-kalemlik)** · 8 kare · hikaye 09:50
 
 ```
 Telefon Standlı Fiyonklu Düzenleyici - Kalemlik
@@ -11273,11 +11273,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/tugla-duvar-desenli-fircalik-silk-parlak-makyaj-fircaligi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/tugla-duvar-desenli-fircalik-silk-parlak-makyaj-fircaligi/1.jpg" width="240"></a>
 
-**[urun/tugla-duvar-desenli-fircalik-silk-parlak-makyaj-fircaligi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/tugla-duvar-desenli-fircalik-silk-parlak-makyaj-fircaligi)** · 8 kare · hikaye 14:00
+**[urun/tugla-duvar-desenli-fircalik-silk-parlak-makyaj-fircaligi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/tugla-duvar-desenli-fircalik-silk-parlak-makyaj-fircaligi)** · 8 kare · hikaye 13:18
 
 ```
 Tuğla Duvar Desenli Fırçalık - Makyaj Fırçalığı
@@ -11295,11 +11295,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/vanity-organizeri-silk-parlak-3d-baski"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/vanity-organizeri-silk-parlak-3d-baski/1.jpg" width="240"></a>
 
-**[urun/vanity-organizeri-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/vanity-organizeri-silk-parlak-3d-baski)** · 8 kare · hikaye 17:50
+**[urun/vanity-organizeri-silk-parlak-3d-baski](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/vanity-organizeri-silk-parlak-3d-baski)** · 8 kare · hikaye 18:04
 
 ```
 Vanity Organizeri - 3D Baskı
@@ -11319,7 +11319,7 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-05-17 · Pazartesi
+# 2027-05-18 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -11389,7 +11389,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-05-18 · Salı
+# 2027-05-19 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -11413,11 +11413,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/akiskan-dilimli-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/akiskan-dilimli-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/akiskan-dilimli-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/akiskan-dilimli-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 13:18
+**[urun/akiskan-dilimli-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/akiskan-dilimli-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 12:50
 
 ```
 Akışkan Dilimli Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -11459,13 +11459,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-05-19 · Çarşamba
+# 2027-05-20 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/altigen-retro-saksi-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/altigen-retro-saksi-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/altigen-retro-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/altigen-retro-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 09:50
+**[urun/altigen-retro-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/altigen-retro-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 09:45
 
 ```
 Altıgen Retro Saksı - İç Mekân Bitki Saksısı
@@ -11483,11 +11483,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ay-formlu-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ay-formlu-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/ay-formlu-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ay-formlu-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 12:50
+**[urun/ay-formlu-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ay-formlu-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 13:18
 
 ```
 Ay Formlu Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -11529,13 +11529,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-05-20 · Perşembe
+# 2027-05-21 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ayakli-retro-saksi-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ayakli-retro-saksi-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/ayakli-retro-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ayakli-retro-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 09:45
+**[urun/ayakli-retro-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ayakli-retro-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 09:50
 
 ```
 Ayaklı Retro Saksı - İç Mekân Bitki Saksısı
@@ -11575,11 +11575,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bohem-halka-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/bohem-halka-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/bohem-halka-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bohem-halka-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 18:04
+**[urun/bohem-halka-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bohem-halka-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 17:20
 
 ```
 Bohem Halka Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -11599,13 +11599,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-05-21 · Cuma
+# 2027-05-22 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bohem-saksi-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/bohem-saksi-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/bohem-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bohem-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 09:50
+**[urun/bohem-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bohem-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 11:50
 
 ```
 Bohem Saksı - İç Mekân Bitki Saksısı
@@ -11623,11 +11623,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bosluklu-nordik-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/bosluklu-nordik-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/bosluklu-nordik-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bosluklu-nordik-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 13:18
+**[urun/bosluklu-nordik-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bosluklu-nordik-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 14:00
 
 ```
 Boşluklu Nordik Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -11645,11 +11645,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-akiskan-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-akiskan-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/burgulu-akiskan-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-akiskan-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 17:20
+**[urun/burgulu-akiskan-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-akiskan-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 17:50
 
 ```
 Burgulu Akışkan Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -11669,7 +11669,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-05-22 · Cumartesi
+# 2027-05-23 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -11739,13 +11739,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-05-23 · Pazar
+# 2027-05-24 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/buyuk-boy-yer-saksisi-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/buyuk-boy-yer-saksisi-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/buyuk-boy-yer-saksisi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/buyuk-boy-yer-saksisi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 11:50
+**[urun/buyuk-boy-yer-saksisi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/buyuk-boy-yer-saksisi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 09:50
 
 ```
 Büyük Boy Yer Saksısı - İç Mekân Bitki Saksısı
@@ -11763,11 +11763,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cakil-halka-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cakil-halka-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/cakil-halka-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cakil-halka-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 14:00
+**[urun/cakil-halka-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cakil-halka-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 13:18
 
 ```
 Çakıl Halka Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -11785,11 +11785,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/can-formlu-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/can-formlu-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/can-formlu-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/can-formlu-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 17:50
+**[urun/can-formlu-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/can-formlu-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 18:04
 
 ```
 Çan Formlu Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -11809,7 +11809,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-05-24 · Pazartesi
+# 2027-05-25 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -11879,7 +11879,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-05-25 · Salı
+# 2027-05-26 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -11903,11 +11903,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-nervurlu-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-nervurlu-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/dalgali-nervurlu-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-nervurlu-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 13:18
+**[urun/dalgali-nervurlu-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-nervurlu-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 12:50
 
 ```
 Dalgalı Nervürlü Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -11949,13 +11949,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-05-26 · Çarşamba
+# 2027-05-27 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/damla-formlu-japandi-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/damla-formlu-japandi-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/damla-formlu-japandi-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/damla-formlu-japandi-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 09:50
+**[urun/damla-formlu-japandi-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/damla-formlu-japandi-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 09:45
 
 ```
 Damla Formlu Japandi Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -11973,11 +11973,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dekoratif-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dekoratif-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/dekoratif-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dekoratif-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 12:50
+**[urun/dekoratif-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dekoratif-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 13:18
 
 ```
 Dekoratif Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -12019,13 +12019,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-05-27 · Perşembe
+# 2027-05-28 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/desenli-modern-saksi-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/desenli-modern-saksi-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/desenli-modern-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/desenli-modern-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 09:45
+**[urun/desenli-modern-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/desenli-modern-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 09:50
 
 ```
 Desenli Modern Saksı - İç Mekân Bitki Saksısı
@@ -12065,11 +12065,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/desenli-silindir-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/desenli-silindir-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/desenli-silindir-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/desenli-silindir-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 18:04
+**[urun/desenli-silindir-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/desenli-silindir-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 17:20
 
 ```
 Desenli Silindir Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -12089,13 +12089,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-05-28 · Cuma
+# 2027-05-29 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dilimli-zeytin-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dilimli-zeytin-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/dilimli-zeytin-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dilimli-zeytin-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 09:50
+**[urun/dilimli-zeytin-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dilimli-zeytin-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 11:50
 
 ```
 Dilimli Zeytin Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -12113,11 +12113,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dokulu-sade-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dokulu-sade-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/dokulu-sade-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dokulu-sade-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 13:18
+**[urun/dokulu-sade-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dokulu-sade-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 14:00
 
 ```
 Dokulu Sade Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -12135,11 +12135,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/drenajli-tabakli-saksi-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/drenajli-tabakli-saksi-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/drenajli-tabakli-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/drenajli-tabakli-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 17:20
+**[urun/drenajli-tabakli-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/drenajli-tabakli-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 17:50
 
 ```
 Drenajlı Tabaklı Saksı - İç Mekân Bitki Saksısı
@@ -12159,7 +12159,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-05-29 · Cumartesi
+# 2027-05-30 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -12229,13 +12229,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-05-30 · Pazar
+# 2027-05-31 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fraktal-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/fraktal-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/fraktal-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fraktal-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 11:50
+**[urun/fraktal-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fraktal-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 09:50
 
 ```
 Fraktal Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -12253,11 +12253,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-modern-saksi-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/geometrik-modern-saksi-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/geometrik-modern-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-modern-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 14:00
+**[urun/geometrik-modern-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-modern-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 13:18
 
 ```
 Geometrik Modern Saksı - İç Mekân Bitki Saksısı
@@ -12275,11 +12275,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/halat-desenli-saksi-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/halat-desenli-saksi-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/halat-desenli-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/halat-desenli-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 17:50
+**[urun/halat-desenli-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/halat-desenli-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 18:04
 
 ```
 Halat Desenli Saksı - İç Mekân Bitki Saksısı
@@ -12299,7 +12299,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-05-31 · Pazartesi
+# 2027-06-01 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -12369,7 +12369,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-06-01 · Salı
+# 2027-06-02 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -12393,11 +12393,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/iki-parcali-drenajli-saksi-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/iki-parcali-drenajli-saksi-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/iki-parcali-drenajli-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/iki-parcali-drenajli-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 13:18
+**[urun/iki-parcali-drenajli-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/iki-parcali-drenajli-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 12:50
 
 ```
 İki Parçalı Drenajlı Saksı - İç Mekân Bitki Saksısı
@@ -12439,13 +12439,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-06-02 · Çarşamba
+# 2027-06-03 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-nervurlu-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ince-nervurlu-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/ince-nervurlu-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-nervurlu-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 09:50
+**[urun/ince-nervurlu-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-nervurlu-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 09:45
 
 ```
 İnce Nervürlü Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -12463,11 +12463,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-uzun-burgu-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ince-uzun-burgu-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/ince-uzun-burgu-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-uzun-burgu-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 12:50
+**[urun/ince-uzun-burgu-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-uzun-burgu-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 13:18
 
 ```
 İnce Uzun Burgu Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -12509,13 +12509,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-06-03 · Perşembe
+# 2027-06-04 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/iskandinav-dokulu-saksi-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/iskandinav-dokulu-saksi-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/iskandinav-dokulu-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/iskandinav-dokulu-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 09:45
+**[urun/iskandinav-dokulu-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/iskandinav-dokulu-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 09:50
 
 ```
 İskandinav Dokulu Saksı - İç Mekân Bitki Saksısı
@@ -12555,11 +12555,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-amfora-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/japandi-amfora-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/japandi-amfora-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-amfora-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 18:04
+**[urun/japandi-amfora-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-amfora-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 17:20
 
 ```
 Japandi Amfora Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -12579,13 +12579,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-06-04 · Cuma
+# 2027-06-05 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-boyun-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/japandi-boyun-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/japandi-boyun-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-boyun-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 09:50
+**[urun/japandi-boyun-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-boyun-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 11:50
 
 ```
 Japandi Boyun Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -12603,11 +12603,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-ikili-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/japandi-ikili-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/japandi-ikili-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-ikili-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 13:18
+**[urun/japandi-ikili-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-ikili-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 14:00
 
 ```
 Japandi İkili Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -12625,11 +12625,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-kure-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/japandi-kure-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/japandi-kure-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-kure-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 17:20
+**[urun/japandi-kure-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-kure-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 17:50
 
 ```
 Japandi Küre Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -12649,7 +12649,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-06-05 · Cumartesi
+# 2027-06-06 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -12719,13 +12719,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-06-06 · Pazar
+# 2027-06-07 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kademeli-spiral-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kademeli-spiral-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/kademeli-spiral-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kademeli-spiral-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 11:50
+**[urun/kademeli-spiral-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kademeli-spiral-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 09:50
 
 ```
 Kademeli Spiral Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -12743,11 +12743,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kafes-desenli-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kafes-desenli-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/kafes-desenli-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kafes-desenli-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 14:00
+**[urun/kafes-desenli-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kafes-desenli-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 13:18
 
 ```
 Kafes Desenli Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -12765,11 +12765,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kafes-dokulu-uzun-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kafes-dokulu-uzun-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/kafes-dokulu-uzun-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kafes-dokulu-uzun-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 17:50
+**[urun/kafes-dokulu-uzun-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kafes-dokulu-uzun-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 18:04
 
 ```
 Kafes Dokulu Uzun Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -12789,7 +12789,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-06-07 · Pazartesi
+# 2027-06-08 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -12859,7 +12859,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-06-08 · Salı
+# 2027-06-09 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -12883,11 +12883,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kedi-saksi-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kedi-saksi-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/kedi-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kedi-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 13:18
+**[urun/kedi-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kedi-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 12:50
 
 ```
 Kedi Saksı - İç Mekân Bitki Saksısı
@@ -12929,13 +12929,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-06-09 · Çarşamba
+# 2027-06-10 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kilitli-tabakli-saksi-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kilitli-tabakli-saksi-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/kilitli-tabakli-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kilitli-tabakli-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 09:50
+**[urun/kilitli-tabakli-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kilitli-tabakli-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 09:45
 
 ```
 Kilitli Tabaklı Saksı - İç Mekân Bitki Saksısı
@@ -12953,11 +12953,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kinetik-desenli-saksi-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kinetik-desenli-saksi-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/kinetik-desenli-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kinetik-desenli-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 12:50
+**[urun/kinetik-desenli-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kinetik-desenli-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 13:18
 
 ```
 Kinetik Desenli Saksı - İç Mekân Bitki Saksısı
@@ -12999,13 +12999,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-06-10 · Perşembe
+# 2027-06-11 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kivrimli-cicek-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kivrimli-cicek-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/kivrimli-cicek-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kivrimli-cicek-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 09:45
+**[urun/kivrimli-cicek-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kivrimli-cicek-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 09:50
 
 ```
 Kıvrımlı Çiçek Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -13045,11 +13045,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kristal-dokulu-saksi-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kristal-dokulu-saksi-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/kristal-dokulu-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kristal-dokulu-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 18:04
+**[urun/kristal-dokulu-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kristal-dokulu-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 17:20
 
 ```
 Kristal Dokulu Saksı - İç Mekân Bitki Saksısı
@@ -13069,13 +13069,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-06-11 · Cuma
+# 2027-06-12 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kristal-kesim-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kristal-kesim-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/kristal-kesim-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kristal-kesim-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 09:50
+**[urun/kristal-kesim-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kristal-kesim-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 11:50
 
 ```
 Kristal Kesim Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -13093,11 +13093,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/lale-yapragi-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/lale-yapragi-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/lale-yapragi-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/lale-yapragi-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 13:18
+**[urun/lale-yapragi-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/lale-yapragi-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 14:00
 
 ```
 Lale Yaprağı Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -13115,11 +13115,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/low-poly-vorteks-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/low-poly-vorteks-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/low-poly-vorteks-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/low-poly-vorteks-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 17:20
+**[urun/low-poly-vorteks-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/low-poly-vorteks-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 17:50
 
 ```
 Low-Poly Vorteks Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -13139,7 +13139,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-06-12 · Cumartesi
+# 2027-06-13 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -13209,13 +13209,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-06-13 · Pazar
+# 2027-06-14 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-japandi-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-japandi-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/modern-japandi-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-japandi-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 11:50
+**[urun/modern-japandi-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-japandi-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 09:50
 
 ```
 Modern Japandi Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -13233,11 +13233,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-kivrim-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-kivrim-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/modern-kivrim-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-kivrim-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 14:00
+**[urun/modern-kivrim-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-kivrim-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 13:18
 
 ```
 Modern Kıvrım Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -13255,11 +13255,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-saksi-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-saksi-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/modern-saksi-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-saksi-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 17:50
+**[urun/modern-saksi-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-saksi-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 18:04
 
 ```
 Modern Saksı-Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -13279,7 +13279,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-06-14 · Pazartesi
+# 2027-06-15 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -13349,7 +13349,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-06-15 · Salı
+# 2027-06-16 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -13373,11 +13373,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-oval-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/nervurlu-oval-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/nervurlu-oval-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-oval-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 13:18
+**[urun/nervurlu-oval-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-oval-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 12:50
 
 ```
 Nervürlü Oval Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -13419,13 +13419,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-06-16 · Çarşamba
+# 2027-06-17 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-saksi-serisi-5-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/nervurlu-saksi-serisi-5-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/nervurlu-saksi-serisi-5-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-saksi-serisi-5-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 09:50
+**[urun/nervurlu-saksi-serisi-5-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-saksi-serisi-5-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 09:45
 
 ```
 Nervürlü Saksı Serisi 5 - İç Mekân Bitki Saksısı
@@ -13443,11 +13443,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-saksi-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/nervurlu-saksi-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/nervurlu-saksi-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-saksi-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 12:50
+**[urun/nervurlu-saksi-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-saksi-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 13:18
 
 ```
 Nervürlü Saksı-Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -13489,13 +13489,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-06-17 · Perşembe
+# 2027-06-18 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-yuvarlak-kendinden-sulamali-saksi-hazneli-dekoratif-saksi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/nervurlu-yuvarlak-kendinden-sulamali-saksi-hazneli-dekoratif-saksi/1.jpg" width="240"></a>
 
-**[urun/nervurlu-yuvarlak-kendinden-sulamali-saksi-hazneli-dekoratif-saksi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-yuvarlak-kendinden-sulamali-saksi-hazneli-dekoratif-saksi)** · 8 kare · hikaye 09:45
+**[urun/nervurlu-yuvarlak-kendinden-sulamali-saksi-hazneli-dekoratif-saksi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-yuvarlak-kendinden-sulamali-saksi-hazneli-dekoratif-saksi)** · 8 kare · hikaye 09:50
 
 ```
 Nervürlü Yuvarlak Kendinden Sulamalı Saksı - Hazneli Dekoratif Saksı
@@ -13535,11 +13535,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/oluklu-modern-saksi-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/oluklu-modern-saksi-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/oluklu-modern-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/oluklu-modern-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 18:04
+**[urun/oluklu-modern-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/oluklu-modern-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 17:20
 
 ```
 Oluklu Modern Saksı - İç Mekân Bitki Saksısı
@@ -13559,13 +13559,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-06-18 · Cuma
+# 2027-06-19 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/oluklu-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/oluklu-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/oluklu-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/oluklu-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 09:50
+**[urun/oluklu-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/oluklu-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 11:50
 
 ```
 Oluklu Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -13583,11 +13583,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-desenli-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/orgu-desenli-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/orgu-desenli-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-desenli-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 13:18
+**[urun/orgu-desenli-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-desenli-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 14:00
 
 ```
 Örgü Desenli Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -13605,11 +13605,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orkide-saksisi-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/orkide-saksisi-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/orkide-saksisi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orkide-saksisi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 17:20
+**[urun/orkide-saksisi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orkide-saksisi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 17:50
 
 ```
 Orkide Saksısı - İç Mekân Bitki Saksısı
@@ -13629,7 +13629,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-06-19 · Cumartesi
+# 2027-06-20 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -13699,13 +13699,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-06-20 · Pazar
+# 2027-06-21 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/poligon-saksi-ve-sarmal-tabak-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/poligon-saksi-ve-sarmal-tabak-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/poligon-saksi-ve-sarmal-tabak-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/poligon-saksi-ve-sarmal-tabak-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 11:50
+**[urun/poligon-saksi-ve-sarmal-tabak-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/poligon-saksi-ve-sarmal-tabak-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 09:50
 
 ```
 Poligon Saksı ve Sarmal Tabak - İç Mekân Bitki Saksısı
@@ -13723,11 +13723,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/pul-desenli-saksi-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/pul-desenli-saksi-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/pul-desenli-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/pul-desenli-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 14:00
+**[urun/pul-desenli-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/pul-desenli-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 13:18
 
 ```
 Pul Desenli Saksı - İç Mekân Bitki Saksısı
@@ -13745,11 +13745,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ramen-kasesi-saksi-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ramen-kasesi-saksi-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/ramen-kasesi-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ramen-kasesi-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 17:50
+**[urun/ramen-kasesi-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ramen-kasesi-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 18:04
 
 ```
 Ramen Kâsesi Saksı - İç Mekân Bitki Saksısı
@@ -13769,7 +13769,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-06-21 · Pazartesi
+# 2027-06-22 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -13839,7 +13839,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-06-22 · Salı
+# 2027-06-23 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -13863,11 +13863,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-vazo-koleksiyonu-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/sade-vazo-koleksiyonu-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/sade-vazo-koleksiyonu-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-vazo-koleksiyonu-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 13:18
+**[urun/sade-vazo-koleksiyonu-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-vazo-koleksiyonu-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 12:50
 
 ```
 Sade Vazo Koleksiyonu - Kuru Çiçek ve Pampas Vazosu
@@ -13909,13 +13909,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-06-23 · Çarşamba
+# 2027-06-24 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sonsuz-dalga-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/sonsuz-dalga-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/sonsuz-dalga-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sonsuz-dalga-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 09:50
+**[urun/sonsuz-dalga-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sonsuz-dalga-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 09:45
 
 ```
 Sonsuz Dalga Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -13933,11 +13933,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sonsuzluk-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/sonsuzluk-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/sonsuzluk-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sonsuzluk-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 12:50
+**[urun/sonsuzluk-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sonsuzluk-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 13:18
 
 ```
 Sonsuzluk Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -13979,13 +13979,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-06-24 · Perşembe
+# 2027-06-25 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/spiral-nervurlu-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/spiral-nervurlu-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/spiral-nervurlu-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/spiral-nervurlu-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 09:45
+**[urun/spiral-nervurlu-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/spiral-nervurlu-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 09:50
 
 ```
 Spiral Nervürlü Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -14025,11 +14025,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/su-tablali-saksi-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/su-tablali-saksi-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/su-tablali-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/su-tablali-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 18:04
+**[urun/su-tablali-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/su-tablali-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 17:20
 
 ```
 Su Tablalı Saksı - İç Mekân Bitki Saksısı
@@ -14049,13 +14049,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-06-25 · Cuma
+# 2027-06-26 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/tabakli-saksi-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/tabakli-saksi-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/tabakli-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/tabakli-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 09:50
+**[urun/tabakli-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/tabakli-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 11:50
 
 ```
 Tabaklı Saksı - İç Mekân Bitki Saksısı
@@ -14073,11 +14073,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/tasarim-vazo-no-10-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/tasarim-vazo-no-10-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/tasarim-vazo-no-10-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/tasarim-vazo-no-10-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 13:18
+**[urun/tasarim-vazo-no-10-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/tasarim-vazo-no-10-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 14:00
 
 ```
 Tasarım Vazo No.10 - Kuru Çiçek ve Pampas Vazosu
@@ -14095,11 +14095,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/tasarim-vazo-no-18-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/tasarim-vazo-no-18-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/tasarim-vazo-no-18-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/tasarim-vazo-no-18-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 17:20
+**[urun/tasarim-vazo-no-18-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/tasarim-vazo-no-18-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 17:50
 
 ```
 Tasarım Vazo No.18 - Kuru Çiçek ve Pampas Vazosu
@@ -14119,7 +14119,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-06-26 · Cumartesi
+# 2027-06-27 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -14189,13 +14189,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-06-27 · Pazar
+# 2027-06-28 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/uclu-kure-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/uclu-kure-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/uclu-kure-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/uclu-kure-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 11:50
+**[urun/uclu-kure-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/uclu-kure-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 09:50
 
 ```
 Üçlü Küre Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -14213,11 +14213,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/uclu-spiral-tabakli-saksi-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/uclu-spiral-tabakli-saksi-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/uclu-spiral-tabakli-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/uclu-spiral-tabakli-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 14:00
+**[urun/uclu-spiral-tabakli-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/uclu-spiral-tabakli-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 13:18
 
 ```
 Üçlü Spiral Tabaklı Saksı - İç Mekân Bitki Saksısı
@@ -14235,11 +14235,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ufuk-burgu-vazo-kuru-cicek-ve-pampas-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ufuk-burgu-vazo-kuru-cicek-ve-pampas-vazosu/1.jpg" width="240"></a>
 
-**[urun/ufuk-burgu-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ufuk-burgu-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 17:50
+**[urun/ufuk-burgu-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ufuk-burgu-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 18:04
 
 ```
 Ufuk Burgu Vazo - Kuru Çiçek ve Pampas Vazosu
@@ -14259,7 +14259,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-06-28 · Pazartesi
+# 2027-06-29 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -14329,7 +14329,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-06-29 · Salı
+# 2027-06-30 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -14353,11 +14353,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yaprak-dokulu-duvar-saksisi-dekoratif-duvar-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/yaprak-dokulu-duvar-saksisi-dekoratif-duvar-saksisi/1.jpg" width="240"></a>
 
-**[urun/yaprak-dokulu-duvar-saksisi-dekoratif-duvar-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yaprak-dokulu-duvar-saksisi-dekoratif-duvar-saksisi)** · 8 kare · hikaye 13:18
+**[urun/yaprak-dokulu-duvar-saksisi-dekoratif-duvar-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yaprak-dokulu-duvar-saksisi-dekoratif-duvar-saksisi)** · 8 kare · hikaye 12:50
 
 ```
 Yaprak Dokulu Duvar Saksısı - Dekoratif Duvar Saksısı
@@ -14399,13 +14399,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-06-30 · Çarşamba
+# 2027-07-01 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zen-ayakli-saksi-ic-mekan-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zen-ayakli-saksi-ic-mekan-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/zen-ayakli-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zen-ayakli-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 09:50
+**[urun/zen-ayakli-saksi-ic-mekan-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zen-ayakli-saksi-ic-mekan-bitki-saksisi)** · 8 kare · hikaye 09:45
 
 ```
 Zen Ayaklı Saksı - İç Mekân Bitki Saksısı
@@ -14423,11 +14423,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/acilir-yilbasi-agaci-3d-baski-yilbasi-dekoru"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/acilir-yilbasi-agaci-3d-baski-yilbasi-dekoru/1.jpg" width="240"></a>
 
-**[urun/acilir-yilbasi-agaci-3d-baski-yilbasi-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/acilir-yilbasi-agaci-3d-baski-yilbasi-dekoru)** · 4 kare · hikaye 12:50
+**[urun/acilir-yilbasi-agaci-3d-baski-yilbasi-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/acilir-yilbasi-agaci-3d-baski-yilbasi-dekoru)** · 4 kare · hikaye 13:18
 
 ```
 Açılır Yılbaşı Ağacı - 3D Baskı Yılbaşı Dekoru
@@ -14469,13 +14469,13 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 ---
 
-# 2027-07-01 · Perşembe
+# 2027-07-02 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-findikkiran-asker-yilbasi-biblosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/japandi-findikkiran-asker-yilbasi-biblosu/1.jpg" width="240"></a>
 
-**[urun/japandi-findikkiran-asker-yilbasi-biblosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-findikkiran-asker-yilbasi-biblosu)** · 7 kare · hikaye 09:45
+**[urun/japandi-findikkiran-asker-yilbasi-biblosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-findikkiran-asker-yilbasi-biblosu)** · 7 kare · hikaye 09:50
 
 ```
 Japandi Fındıkkıran Asker - Yılbaşı Biblosu
@@ -14515,11 +14515,11 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 #sermenkreatif #3dbaski #yilbasisusu #yilbasi
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kar-tanesi-susleri-yilbasi-agaci-susu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kar-tanesi-susleri-yilbasi-agaci-susu/1.jpg" width="240"></a>
 
-**[urun/kar-tanesi-susleri-yilbasi-agaci-susu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kar-tanesi-susleri-yilbasi-agaci-susu)** · 5 kare · hikaye 18:04
+**[urun/kar-tanesi-susleri-yilbasi-agaci-susu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kar-tanesi-susleri-yilbasi-agaci-susu)** · 5 kare · hikaye 17:20
 
 ```
 Kar Tanesi Süsleri - Yılbaşı Ağacı Süsü
@@ -14539,13 +14539,13 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 ---
 
-# 2027-07-02 · Cuma
+# 2027-07-03 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-geyik-yilbasi-biblosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/orgu-geyik-yilbasi-biblosu/1.jpg" width="240"></a>
 
-**[urun/orgu-geyik-yilbasi-biblosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-geyik-yilbasi-biblosu)** · 3 kare · hikaye 09:50
+**[urun/orgu-geyik-yilbasi-biblosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-geyik-yilbasi-biblosu)** · 3 kare · hikaye 11:50
 
 ```
 Örgü Geyik - Yılbaşı Biblosu
@@ -14563,11 +14563,11 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 #sermenkreatif #3dbaski #yilbasisusu #yilbasi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-kardan-adam-yilbasi-biblosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/orgu-kardan-adam-yilbasi-biblosu/1.jpg" width="240"></a>
 
-**[urun/orgu-kardan-adam-yilbasi-biblosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-kardan-adam-yilbasi-biblosu)** · 3 kare · hikaye 13:18
+**[urun/orgu-kardan-adam-yilbasi-biblosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-kardan-adam-yilbasi-biblosu)** · 3 kare · hikaye 14:00
 
 ```
 Örgü Kardan Adam - Yılbaşı Biblosu
@@ -14585,11 +14585,11 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 #sermenkreatif #3dbaski #yilbasisusu #yilbasi
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-noel-baba-yilbasi-biblosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/orgu-noel-baba-yilbasi-biblosu/1.jpg" width="240"></a>
 
-**[urun/orgu-noel-baba-yilbasi-biblosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-noel-baba-yilbasi-biblosu)** · 3 kare · hikaye 17:20
+**[urun/orgu-noel-baba-yilbasi-biblosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-noel-baba-yilbasi-biblosu)** · 3 kare · hikaye 17:50
 
 ```
 Örgü Noel Baba - Yılbaşı Biblosu
@@ -14609,7 +14609,7 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 ---
 
-# 2027-07-03 · Cumartesi
+# 2027-07-04 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -14679,13 +14679,13 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 ---
 
-# 2027-07-04 · Pazar
+# 2027-07-05 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalga-desenli-masa-lambasi-fitilli-abajurlu-gece-lambasi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalga-desenli-masa-lambasi-fitilli-abajurlu-gece-lambasi/1.jpg" width="240"></a>
 
-**[urun/dalga-desenli-masa-lambasi-fitilli-abajurlu-gece-lambasi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalga-desenli-masa-lambasi-fitilli-abajurlu-gece-lambasi)** · 3 kare · hikaye 11:50
+**[urun/dalga-desenli-masa-lambasi-fitilli-abajurlu-gece-lambasi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalga-desenli-masa-lambasi-fitilli-abajurlu-gece-lambasi)** · 3 kare · hikaye 09:50
 
 ```
 Dalga Desenli Masa Lambası - Fitilli Abajurlu Gece Lambası
@@ -14703,11 +14703,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dokulu-govde-masa-lambasi-fitilli-abajurlu-gece-lambasi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dokulu-govde-masa-lambasi-fitilli-abajurlu-gece-lambasi/1.jpg" width="240"></a>
 
-**[urun/dokulu-govde-masa-lambasi-fitilli-abajurlu-gece-lambasi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dokulu-govde-masa-lambasi-fitilli-abajurlu-gece-lambasi)** · 3 kare · hikaye 14:00
+**[urun/dokulu-govde-masa-lambasi-fitilli-abajurlu-gece-lambasi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dokulu-govde-masa-lambasi-fitilli-abajurlu-gece-lambasi)** · 3 kare · hikaye 13:18
 
 ```
 Dokulu Gövde Masa Lambası - Fitilli Abajurlu Gece Lambası
@@ -14725,11 +14725,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fotograf-saklama-kutusu-miknatisli-kitap-formlu-kutu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/fotograf-saklama-kutusu-miknatisli-kitap-formlu-kutu/1.jpg" width="240"></a>
 
-**[urun/fotograf-saklama-kutusu-miknatisli-kitap-formlu-kutu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fotograf-saklama-kutusu-miknatisli-kitap-formlu-kutu)** · 3 kare · hikaye 17:50
+**[urun/fotograf-saklama-kutusu-miknatisli-kitap-formlu-kutu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fotograf-saklama-kutusu-miknatisli-kitap-formlu-kutu)** · 3 kare · hikaye 18:04
 
 ```
 Fotoğraf Saklama Kutusu - Mıknatıslı Kitap Formlu Kutu
@@ -14749,7 +14749,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
 ---
 
-# 2027-07-05 · Pazartesi
+# 2027-07-06 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -14819,7 +14819,7 @@ Evini toplamayı seven bir arkadaşına yolla.
 
 ---
 
-# 2027-07-06 · Salı
+# 2027-07-07 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -14843,11 +14843,11 @@ Evini toplamayı seven bir arkadaşına yolla.
 #sermenkreatif #3dbaski #evduzeni #saklamakutusu
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dokulu-kapakli-kap-banyo-ve-mutfak-saklama-kabi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dokulu-kapakli-kap-banyo-ve-mutfak-saklama-kabi/1.jpg" width="240"></a>
 
-**[urun/dokulu-kapakli-kap-banyo-ve-mutfak-saklama-kabi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dokulu-kapakli-kap-banyo-ve-mutfak-saklama-kabi)** · 3 kare · hikaye 13:18
+**[urun/dokulu-kapakli-kap-banyo-ve-mutfak-saklama-kabi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dokulu-kapakli-kap-banyo-ve-mutfak-saklama-kabi)** · 3 kare · hikaye 12:50
 
 ```
 Dokulu Kapaklı Kap - Banyo ve Mutfak Saklama Kabı
@@ -14889,13 +14889,13 @@ Evini toplamayı seven bir arkadaşına yolla.
 
 ---
 
-# 2027-07-07 · Çarşamba
+# 2027-07-08 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/elmas-desenli-kapakli-kap-cevirmeli-kapakli-saklama-kabi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/elmas-desenli-kapakli-kap-cevirmeli-kapakli-saklama-kabi/1.jpg" width="240"></a>
 
-**[urun/elmas-desenli-kapakli-kap-cevirmeli-kapakli-saklama-kabi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/elmas-desenli-kapakli-kap-cevirmeli-kapakli-saklama-kabi)** · 3 kare · hikaye 09:50
+**[urun/elmas-desenli-kapakli-kap-cevirmeli-kapakli-saklama-kabi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/elmas-desenli-kapakli-kap-cevirmeli-kapakli-saklama-kabi)** · 3 kare · hikaye 09:45
 
 ```
 Elmas Desenli Kapaklı Kap - Çevirmeli Kapaklı Saklama Kabı
@@ -14913,11 +14913,11 @@ Evini toplamayı seven bir arkadaşına yolla.
 #sermenkreatif #3dbaski #evduzeni #saklamakutusu
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/istiflenebilir-saklama-kutusu-kapakli-duzenleyici-kutu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/istiflenebilir-saklama-kutusu-kapakli-duzenleyici-kutu/1.jpg" width="240"></a>
 
-**[urun/istiflenebilir-saklama-kutusu-kapakli-duzenleyici-kutu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/istiflenebilir-saklama-kutusu-kapakli-duzenleyici-kutu)** · 3 kare · hikaye 12:50
+**[urun/istiflenebilir-saklama-kutusu-kapakli-duzenleyici-kutu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/istiflenebilir-saklama-kutusu-kapakli-duzenleyici-kutu)** · 3 kare · hikaye 13:18
 
 ```
 İstiflenebilir Saklama Kutusu - Kapaklı Düzenleyici Kutu
@@ -14959,13 +14959,13 @@ Evini toplamayı seven bir arkadaşına yolla.
 
 ---
 
-# 2027-07-08 · Perşembe
+# 2027-07-09 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kumandalik-3-bolmeli-tv-kumanda-tutucu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kumandalik-3-bolmeli-tv-kumanda-tutucu/1.jpg" width="240"></a>
 
-**[urun/kumandalik-3-bolmeli-tv-kumanda-tutucu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kumandalik-3-bolmeli-tv-kumanda-tutucu)** · 3 kare · hikaye 09:45
+**[urun/kumandalik-3-bolmeli-tv-kumanda-tutucu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kumandalik-3-bolmeli-tv-kumanda-tutucu)** · 3 kare · hikaye 09:50
 
 ```
 Kumandalık - 3 Bölmeli TV Kumanda Tutucu
@@ -15005,11 +15005,11 @@ Evini toplamayı seven bir arkadaşına yolla.
 #sermenkreatif #3dbaski #evduzeni #saklamakutusu
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yuvarlak-saklama-kabi-dokulu-kapakli-kap"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/yuvarlak-saklama-kabi-dokulu-kapakli-kap/1.jpg" width="240"></a>
 
-**[urun/yuvarlak-saklama-kabi-dokulu-kapakli-kap](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yuvarlak-saklama-kabi-dokulu-kapakli-kap)** · 3 kare · hikaye 18:04
+**[urun/yuvarlak-saklama-kabi-dokulu-kapakli-kap](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yuvarlak-saklama-kabi-dokulu-kapakli-kap)** · 3 kare · hikaye 17:20
 
 ```
 Yuvarlak Saklama Kabı - Dokulu Kapaklı Kap
@@ -15029,13 +15029,13 @@ Evini toplamayı seven bir arkadaşına yolla.
 
 ---
 
-# 2027-07-09 · Cuma
+# 2027-07-10 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/akvaryum-cati-kapagi-ev-formlu-kare-akvaryum-kapagi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/akvaryum-cati-kapagi-ev-formlu-kare-akvaryum-kapagi/1.jpg" width="240"></a>
 
-**[urun/akvaryum-cati-kapagi-ev-formlu-kare-akvaryum-kapagi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/akvaryum-cati-kapagi-ev-formlu-kare-akvaryum-kapagi)** · 3 kare · hikaye 09:50
+**[urun/akvaryum-cati-kapagi-ev-formlu-kare-akvaryum-kapagi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/akvaryum-cati-kapagi-ev-formlu-kare-akvaryum-kapagi)** · 3 kare · hikaye 11:50
 
 ```
 Akvaryum Çatı Kapağı - Ev Formlu Kare Akvaryum Kapağı
@@ -15053,11 +15053,11 @@ Kedisi ya da köpeği olan birine yolla.
 #sermenkreatif #3dbaski #evcilhayvan #kedikopek
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kumandali-forklift-montajli-tam-set-uzaktan-kumandali-oyuncak"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kumandali-forklift-montajli-tam-set-uzaktan-kumandali-oyuncak/1.jpg" width="240"></a>
 
-**[urun/kumandali-forklift-montajli-tam-set-uzaktan-kumandali-oyuncak](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kumandali-forklift-montajli-tam-set-uzaktan-kumandali-oyuncak)** · 3 kare · hikaye 13:18
+**[urun/kumandali-forklift-montajli-tam-set-uzaktan-kumandali-oyuncak](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kumandali-forklift-montajli-tam-set-uzaktan-kumandali-oyuncak)** · 3 kare · hikaye 14:00
 
 ```
 Kumandalı Forklift - Montajlı Tam Set Uzaktan Kumandalı Oyuncak
@@ -15075,11 +15075,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #3dbaskiurun #evdekorasyonu
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kumandali-futbol-robotu-montajli-tam-set-uzaktan-kumandali-oyuncak"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kumandali-futbol-robotu-montajli-tam-set-uzaktan-kumandali-oyuncak/1.jpg" width="240"></a>
 
-**[urun/kumandali-futbol-robotu-montajli-tam-set-uzaktan-kumandali-oyuncak](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kumandali-futbol-robotu-montajli-tam-set-uzaktan-kumandali-oyuncak)** · 3 kare · hikaye 17:20
+**[urun/kumandali-futbol-robotu-montajli-tam-set-uzaktan-kumandali-oyuncak](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kumandali-futbol-robotu-montajli-tam-set-uzaktan-kumandali-oyuncak)** · 3 kare · hikaye 17:50
 
 ```
 Kumandalı Futbol Robotu - Montajlı Tam Set Uzaktan Kumandalı Oyuncak
@@ -15099,7 +15099,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
 ---
 
-# 2027-07-10 · Cumartesi
+# 2027-07-11 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -15169,13 +15169,13 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
 ---
 
-# 2027-07-11 · Pazar
+# 2027-07-12 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kumandali-yaris-arabasi-montajli-tam-set-uzaktan-kumandali-oyuncak"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kumandali-yaris-arabasi-montajli-tam-set-uzaktan-kumandali-oyuncak/1.jpg" width="240"></a>
 
-**[urun/kumandali-yaris-arabasi-montajli-tam-set-uzaktan-kumandali-oyuncak](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kumandali-yaris-arabasi-montajli-tam-set-uzaktan-kumandali-oyuncak)** · 3 kare · hikaye 11:50
+**[urun/kumandali-yaris-arabasi-montajli-tam-set-uzaktan-kumandali-oyuncak](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kumandali-yaris-arabasi-montajli-tam-set-uzaktan-kumandali-oyuncak)** · 3 kare · hikaye 09:50
 
 ```
 Kumandalı Yarış Arabası - Montajlı Tam Set Uzaktan Kumandalı Oyuncak
@@ -15193,11 +15193,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #3dbaskiurun #evdekorasyonu
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ay-guveli-topuz-cubugu-dekoratif-sac-cubugu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ay-guveli-topuz-cubugu-dekoratif-sac-cubugu/1.jpg" width="240"></a>
 
-**[urun/ay-guveli-topuz-cubugu-dekoratif-sac-cubugu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ay-guveli-topuz-cubugu-dekoratif-sac-cubugu)** · 3 kare · hikaye 14:00
+**[urun/ay-guveli-topuz-cubugu-dekoratif-sac-cubugu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ay-guveli-topuz-cubugu-dekoratif-sac-cubugu)** · 3 kare · hikaye 13:18
 
 ```
 Ay Güveli Topuz Çubuğu - Dekoratif Saç Çubuğu
@@ -15215,11 +15215,11 @@ Makyaj masası dağınık olan birine yolla.
 #sermenkreatif #3dbaski #makyajorganizeri #takiduzenleyici
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/guve-desenli-tarot-kutusu-kabartmali-kart-kutusu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/guve-desenli-tarot-kutusu-kabartmali-kart-kutusu/1.jpg" width="240"></a>
 
-**[urun/guve-desenli-tarot-kutusu-kabartmali-kart-kutusu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/guve-desenli-tarot-kutusu-kabartmali-kart-kutusu)** · 3 kare · hikaye 17:50
+**[urun/guve-desenli-tarot-kutusu-kabartmali-kart-kutusu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/guve-desenli-tarot-kutusu-kabartmali-kart-kutusu)** · 3 kare · hikaye 18:04
 
 ```
 Güve Desenli Tarot Kutusu - Kabartmalı Kart Kutusu
@@ -15239,7 +15239,7 @@ Makyaj masası dağınık olan birine yolla.
 
 ---
 
-# 2027-07-12 · Pazartesi
+# 2027-07-13 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -15309,7 +15309,7 @@ Oyun gecesi kurduğun arkadaşına yolla.
 
 ---
 
-# 2027-07-13 · Salı
+# 2027-07-14 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -15333,11 +15333,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bogumlu-kalemlik-masaustu-kalem-duzenleyici"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/bogumlu-kalemlik-masaustu-kalem-duzenleyici/1.jpg" width="240"></a>
 
-**[urun/bogumlu-kalemlik-masaustu-kalem-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bogumlu-kalemlik-masaustu-kalem-duzenleyici)** · 3 kare · hikaye 13:18
+**[urun/bogumlu-kalemlik-masaustu-kalem-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bogumlu-kalemlik-masaustu-kalem-duzenleyici)** · 3 kare · hikaye 12:50
 
 ```
 Boğumlu Kalemlik - Masaüstü Kalem Düzenleyici
@@ -15379,13 +15379,13 @@ Masası dağınık olan arkadaşına yolla.
 
 ---
 
-# 2027-07-14 · Çarşamba
+# 2027-07-15 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/izgara-desenli-duzenleyici-ayiricili-masaustu-organizer"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/izgara-desenli-duzenleyici-ayiricili-masaustu-organizer/1.jpg" width="240"></a>
 
-**[urun/izgara-desenli-duzenleyici-ayiricili-masaustu-organizer](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/izgara-desenli-duzenleyici-ayiricili-masaustu-organizer)** · 3 kare · hikaye 09:50
+**[urun/izgara-desenli-duzenleyici-ayiricili-masaustu-organizer](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/izgara-desenli-duzenleyici-ayiricili-masaustu-organizer)** · 3 kare · hikaye 09:45
 
 ```
 Izgara Desenli Düzenleyici - Ayırıcılı Masaüstü Organizer
@@ -15403,11 +15403,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-cekmece-izgara-desenli-masaustu-cekmece"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/moduler-cekmece-izgara-desenli-masaustu-cekmece/1.jpg" width="240"></a>
 
-**[urun/moduler-cekmece-izgara-desenli-masaustu-cekmece](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-cekmece-izgara-desenli-masaustu-cekmece)** · 3 kare · hikaye 12:50
+**[urun/moduler-cekmece-izgara-desenli-masaustu-cekmece](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-cekmece-izgara-desenli-masaustu-cekmece)** · 3 kare · hikaye 13:18
 
 ```
 Modüler Çekmece - Izgara Desenli Masaüstü Çekmece
@@ -15449,13 +15449,13 @@ Masası dağınık olan arkadaşına yolla.
 
 ---
 
-# 2027-07-15 · Perşembe
+# 2027-07-16 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-masa-organizeri-izgara-desenli-masaustu-duzenleyici"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/moduler-masa-organizeri-izgara-desenli-masaustu-duzenleyici/1.jpg" width="240"></a>
 
-**[urun/moduler-masa-organizeri-izgara-desenli-masaustu-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-masa-organizeri-izgara-desenli-masaustu-duzenleyici)** · 3 kare · hikaye 09:45
+**[urun/moduler-masa-organizeri-izgara-desenli-masaustu-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-masa-organizeri-izgara-desenli-masaustu-duzenleyici)** · 3 kare · hikaye 09:50
 
 ```
 Modüler Masa Organizeri - Izgara Desenli Masaüstü Düzenleyici
@@ -15495,11 +15495,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ayakli-pasta-standi-kek-ve-cupcake-sunum-standi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ayakli-pasta-standi-kek-ve-cupcake-sunum-standi/1.jpg" width="240"></a>
 
-**[urun/ayakli-pasta-standi-kek-ve-cupcake-sunum-standi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ayakli-pasta-standi-kek-ve-cupcake-sunum-standi)** · 3 kare · hikaye 18:04
+**[urun/ayakli-pasta-standi-kek-ve-cupcake-sunum-standi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ayakli-pasta-standi-kek-ve-cupcake-sunum-standi)** · 3 kare · hikaye 17:20
 
 ```
 Ayaklı Pasta Standı - Kek ve Cupcake Sunum Standı
@@ -15519,13 +15519,13 @@ Mutfağını toplamayı seven birine yolla.
 
 ---
 
-# 2027-07-16 · Cuma
+# 2027-07-17 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dokulu-bardak-altligi-seti-kaydirmaz-masa-koruyucu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dokulu-bardak-altligi-seti-kaydirmaz-masa-koruyucu/1.jpg" width="240"></a>
 
-**[urun/dokulu-bardak-altligi-seti-kaydirmaz-masa-koruyucu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dokulu-bardak-altligi-seti-kaydirmaz-masa-koruyucu)** · 3 kare · hikaye 09:50
+**[urun/dokulu-bardak-altligi-seti-kaydirmaz-masa-koruyucu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dokulu-bardak-altligi-seti-kaydirmaz-masa-koruyucu)** · 3 kare · hikaye 11:50
 
 ```
 Dokulu Bardak Altlığı Seti - Kaydırmaz Masa Koruyucu
@@ -15543,11 +15543,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dokulu-sunum-kasesi-dekoratif-kase"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dokulu-sunum-kasesi-dekoratif-kase/1.jpg" width="240"></a>
 
-**[urun/dokulu-sunum-kasesi-dekoratif-kase](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dokulu-sunum-kasesi-dekoratif-kase)** · 3 kare · hikaye 13:18
+**[urun/dokulu-sunum-kasesi-dekoratif-kase](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dokulu-sunum-kasesi-dekoratif-kase)** · 3 kare · hikaye 14:00
 
 ```
 Dokulu Sunum Kasesi - Dekoratif Kase
@@ -15565,11 +15565,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fitilli-pecete-kutusu-kagit-mendil-kutusu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/fitilli-pecete-kutusu-kagit-mendil-kutusu/1.jpg" width="240"></a>
 
-**[urun/fitilli-pecete-kutusu-kagit-mendil-kutusu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fitilli-pecete-kutusu-kagit-mendil-kutusu)** · 3 kare · hikaye 17:20
+**[urun/fitilli-pecete-kutusu-kagit-mendil-kutusu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fitilli-pecete-kutusu-kagit-mendil-kutusu)** · 3 kare · hikaye 17:50
 
 ```
 Fitilli Peçete Kutusu - Kağıt Mendil Kutusu
@@ -15589,7 +15589,7 @@ Mutfağını toplamayı seven birine yolla.
 
 ---
 
-# 2027-07-17 · Cumartesi
+# 2027-07-18 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -15659,13 +15659,13 @@ Mutfağını toplamayı seven birine yolla.
 
 ---
 
-# 2027-07-18 · Pazar
+# 2027-07-19 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sarmal-desenli-kase-anahtar-ve-taki-kasesi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/sarmal-desenli-kase-anahtar-ve-taki-kasesi/1.jpg" width="240"></a>
 
-**[urun/sarmal-desenli-kase-anahtar-ve-taki-kasesi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sarmal-desenli-kase-anahtar-ve-taki-kasesi)** · 3 kare · hikaye 11:50
+**[urun/sarmal-desenli-kase-anahtar-ve-taki-kasesi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sarmal-desenli-kase-anahtar-ve-taki-kasesi)** · 3 kare · hikaye 09:50
 
 ```
 Sarmal Desenli Kase - Anahtar ve Takı Kasesi
@@ -15683,11 +15683,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ay-ve-mantar-desenli-saksi-mutfak-bitki-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ay-ve-mantar-desenli-saksi-mutfak-bitki-saksisi/1.jpg" width="240"></a>
 
-**[urun/ay-ve-mantar-desenli-saksi-mutfak-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ay-ve-mantar-desenli-saksi-mutfak-bitki-saksisi)** · 3 kare · hikaye 14:00
+**[urun/ay-ve-mantar-desenli-saksi-mutfak-bitki-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ay-ve-mantar-desenli-saksi-mutfak-bitki-saksisi)** · 3 kare · hikaye 13:18
 
 ```
 Ay ve Mantar Desenli Saksı - Mutfak Bitki Saksısı
@@ -15705,11 +15705,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/capraz-desenli-saksi-tabakli-ic-mekan-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/capraz-desenli-saksi-tabakli-ic-mekan-saksisi/1.jpg" width="240"></a>
 
-**[urun/capraz-desenli-saksi-tabakli-ic-mekan-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/capraz-desenli-saksi-tabakli-ic-mekan-saksisi)** · 3 kare · hikaye 17:50
+**[urun/capraz-desenli-saksi-tabakli-ic-mekan-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/capraz-desenli-saksi-tabakli-ic-mekan-saksisi)** · 3 kare · hikaye 18:04
 
 ```
 Çapraz Desenli Saksı - Tabaklı İç Mekân Saksısı
@@ -15729,7 +15729,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-07-19 · Pazartesi
+# 2027-07-20 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -15799,7 +15799,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-07-20 · Salı
+# 2027-07-21 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -15823,11 +15823,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalga-dokulu-saksi-tabakli-ic-mekan-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalga-dokulu-saksi-tabakli-ic-mekan-saksisi/1.jpg" width="240"></a>
 
-**[urun/dalga-dokulu-saksi-tabakli-ic-mekan-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalga-dokulu-saksi-tabakli-ic-mekan-saksisi)** · 3 kare · hikaye 13:18
+**[urun/dalga-dokulu-saksi-tabakli-ic-mekan-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalga-dokulu-saksi-tabakli-ic-mekan-saksisi)** · 3 kare · hikaye 12:50
 
 ```
 Dalga Dokulu Saksı - Tabaklı İç Mekân Saksısı
@@ -15869,13 +15869,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-07-21 · Çarşamba
+# 2027-07-22 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/damla-vazo-dokulu-kuru-cicek-vazosu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/damla-vazo-dokulu-kuru-cicek-vazosu/1.jpg" width="240"></a>
 
-**[urun/damla-vazo-dokulu-kuru-cicek-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/damla-vazo-dokulu-kuru-cicek-vazosu)** · 3 kare · hikaye 09:50
+**[urun/damla-vazo-dokulu-kuru-cicek-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/damla-vazo-dokulu-kuru-cicek-vazosu)** · 3 kare · hikaye 09:45
 
 ```
 Damla Vazo - Dokulu Kuru Çiçek Vazosu
@@ -15893,11 +15893,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dokulu-orkide-saksisi-hava-delikli-orkide-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dokulu-orkide-saksisi-hava-delikli-orkide-saksisi/1.jpg" width="240"></a>
 
-**[urun/dokulu-orkide-saksisi-hava-delikli-orkide-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dokulu-orkide-saksisi-hava-delikli-orkide-saksisi)** · 3 kare · hikaye 12:50
+**[urun/dokulu-orkide-saksisi-hava-delikli-orkide-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dokulu-orkide-saksisi-hava-delikli-orkide-saksisi)** · 3 kare · hikaye 13:18
 
 ```
 Dokulu Orkide Saksısı - Hava Delikli Orkide Saksısı
@@ -15939,13 +15939,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-07-22 · Perşembe
+# 2027-07-23 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/egimli-saksi-tabakli-ic-mekan-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/egimli-saksi-tabakli-ic-mekan-saksisi/1.jpg" width="240"></a>
 
-**[urun/egimli-saksi-tabakli-ic-mekan-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/egimli-saksi-tabakli-ic-mekan-saksisi)** · 3 kare · hikaye 09:45
+**[urun/egimli-saksi-tabakli-ic-mekan-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/egimli-saksi-tabakli-ic-mekan-saksisi)** · 3 kare · hikaye 09:50
 
 ```
 Eğimli Saksı - Tabaklı İç Mekân Saksısı
@@ -15985,11 +15985,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/isinsal-desenli-saksi-tabakli-ic-mekan-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/isinsal-desenli-saksi-tabakli-ic-mekan-saksisi/1.jpg" width="240"></a>
 
-**[urun/isinsal-desenli-saksi-tabakli-ic-mekan-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/isinsal-desenli-saksi-tabakli-ic-mekan-saksisi)** · 3 kare · hikaye 18:04
+**[urun/isinsal-desenli-saksi-tabakli-ic-mekan-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/isinsal-desenli-saksi-tabakli-ic-mekan-saksisi)** · 3 kare · hikaye 17:20
 
 ```
 Işınsal Desenli Saksı - Tabaklı İç Mekân Saksısı
@@ -16009,13 +16009,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-07-23 · Cuma
+# 2027-07-24 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kafes-desenli-orkide-saksisi-hava-delikli-orkide-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kafes-desenli-orkide-saksisi-hava-delikli-orkide-saksisi/1.jpg" width="240"></a>
 
-**[urun/kafes-desenli-orkide-saksisi-hava-delikli-orkide-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kafes-desenli-orkide-saksisi-hava-delikli-orkide-saksisi)** · 3 kare · hikaye 09:50
+**[urun/kafes-desenli-orkide-saksisi-hava-delikli-orkide-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kafes-desenli-orkide-saksisi-hava-delikli-orkide-saksisi)** · 3 kare · hikaye 11:50
 
 ```
 Kafes Desenli Orkide Saksısı - Hava Delikli Orkide Saksısı
@@ -16033,11 +16033,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kafes-desenli-saksi-tabakli-ic-mekan-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kafes-desenli-saksi-tabakli-ic-mekan-saksisi/1.jpg" width="240"></a>
 
-**[urun/kafes-desenli-saksi-tabakli-ic-mekan-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kafes-desenli-saksi-tabakli-ic-mekan-saksisi)** · 3 kare · hikaye 13:18
+**[urun/kafes-desenli-saksi-tabakli-ic-mekan-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kafes-desenli-saksi-tabakli-ic-mekan-saksisi)** · 3 kare · hikaye 14:00
 
 ```
 Kafes Desenli Saksı - Tabaklı İç Mekân Saksısı
@@ -16055,11 +16055,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 16:40 · BASKI ÜRÜNLERİ
+## 17:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kafes-dokulu-egik-saksi-tabakli-ic-mekan-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kafes-dokulu-egik-saksi-tabakli-ic-mekan-saksisi/1.jpg" width="240"></a>
 
-**[urun/kafes-dokulu-egik-saksi-tabakli-ic-mekan-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kafes-dokulu-egik-saksi-tabakli-ic-mekan-saksisi)** · 3 kare · hikaye 17:20
+**[urun/kafes-dokulu-egik-saksi-tabakli-ic-mekan-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kafes-dokulu-egik-saksi-tabakli-ic-mekan-saksisi)** · 3 kare · hikaye 17:50
 
 ```
 Kafes Dokulu Eğik Saksı - Tabaklı İç Mekân Saksısı
@@ -16079,7 +16079,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-07-24 · Cumartesi
+# 2027-07-25 · Pazar
 
 ## 11:10 · BASKI ÜRÜNLERİ
 
@@ -16149,13 +16149,13 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-07-25 · Pazar
+# 2027-07-26 · Pazartesi
 
-## 11:10 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kure-formlu-saksi-tabakli-ic-mekan-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kure-formlu-saksi-tabakli-ic-mekan-saksisi/1.jpg" width="240"></a>
 
-**[urun/kure-formlu-saksi-tabakli-ic-mekan-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kure-formlu-saksi-tabakli-ic-mekan-saksisi)** · 3 kare · hikaye 11:50
+**[urun/kure-formlu-saksi-tabakli-ic-mekan-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kure-formlu-saksi-tabakli-ic-mekan-saksisi)** · 3 kare · hikaye 09:50
 
 ```
 Küre Formlu Saksı - Tabaklı İç Mekân Saksısı
@@ -16173,11 +16173,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/masa-ve-duvar-saksisi-askili-dekoratif-saksi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/masa-ve-duvar-saksisi-askili-dekoratif-saksi/1.jpg" width="240"></a>
 
-**[urun/masa-ve-duvar-saksisi-askili-dekoratif-saksi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/masa-ve-duvar-saksisi-askili-dekoratif-saksi)** · 3 kare · hikaye 14:00
+**[urun/masa-ve-duvar-saksisi-askili-dekoratif-saksi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/masa-ve-duvar-saksisi-askili-dekoratif-saksi)** · 3 kare · hikaye 13:18
 
 ```
 Masa ve Duvar Saksısı - Askılı Dekoratif Saksı
@@ -16195,11 +16195,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 17:10 · BASKI ÜRÜNLERİ
+## 17:24 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-desenli-saksi-tabakli-ic-mekan-saksisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/orgu-desenli-saksi-tabakli-ic-mekan-saksisi/1.jpg" width="240"></a>
 
-**[urun/orgu-desenli-saksi-tabakli-ic-mekan-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-desenli-saksi-tabakli-ic-mekan-saksisi)** · 3 kare · hikaye 17:50
+**[urun/orgu-desenli-saksi-tabakli-ic-mekan-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-desenli-saksi-tabakli-ic-mekan-saksisi)** · 3 kare · hikaye 18:04
 
 ```
 Örgü Desenli Saksı - Tabaklı İç Mekân Saksısı
@@ -16219,7 +16219,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-07-26 · Pazartesi
+# 2027-07-27 · Salı
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -16289,7 +16289,7 @@ Evi bitki dolu olan arkadaşına yolla.
 
 ---
 
-# 2027-07-27 · Salı
+# 2027-07-28 · Çarşamba
 
 ## 09:10 · BASKI ÜRÜNLERİ
 
@@ -16313,11 +16313,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #saksi
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/desenli-yilbasi-toplari-4-desenli-agac-susu-seti"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/desenli-yilbasi-toplari-4-desenli-agac-susu-seti/1.jpg" width="240"></a>
 
-**[urun/desenli-yilbasi-toplari-4-desenli-agac-susu-seti](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/desenli-yilbasi-toplari-4-desenli-agac-susu-seti)** · 3 kare · hikaye 13:18
+**[urun/desenli-yilbasi-toplari-4-desenli-agac-susu-seti](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/desenli-yilbasi-toplari-4-desenli-agac-susu-seti)** · 3 kare · hikaye 12:50
 
 ```
 Desenli Yılbaşı Topları - 4 Desenli Ağaç Süsü Seti
@@ -16359,13 +16359,13 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 ---
 
-# 2027-07-28 · Çarşamba
+# 2027-07-29 · Perşembe
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 09:05 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/biskuvili-tatli-mum-krem-gorunumlu-el-yapimi-dekoratif-mum"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/biskuvili-tatli-mum-krem-gorunumlu-el-yapimi-dekoratif-mum/1.jpg" width="240"></a>
 
-**[urun/biskuvili-tatli-mum-krem-gorunumlu-el-yapimi-dekoratif-mum](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/biskuvili-tatli-mum-krem-gorunumlu-el-yapimi-dekoratif-mum)** · 5 kare · hikaye 09:50
+**[urun/biskuvili-tatli-mum-krem-gorunumlu-el-yapimi-dekoratif-mum](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/biskuvili-tatli-mum-krem-gorunumlu-el-yapimi-dekoratif-mum)** · 5 kare · hikaye 09:45
 
 ```
 Bisküvili Tatlı Mum - Krem Görünümlü El Yapımı Dekoratif Mum
@@ -16383,11 +16383,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #3dbaskiurun #evdekorasyonu
 ```
 
-## 12:10 · BASKI ÜRÜNLERİ
+## 12:38 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bulut-mum-cam-bardakta-el-yapimi-dekoratif-mum"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/bulut-mum-cam-bardakta-el-yapimi-dekoratif-mum/1.jpg" width="240"></a>
 
-**[urun/bulut-mum-cam-bardakta-el-yapimi-dekoratif-mum](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bulut-mum-cam-bardakta-el-yapimi-dekoratif-mum)** · 5 kare · hikaye 12:50
+**[urun/bulut-mum-cam-bardakta-el-yapimi-dekoratif-mum](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bulut-mum-cam-bardakta-el-yapimi-dekoratif-mum)** · 5 kare · hikaye 13:18
 
 ```
 Bulut Mum - Cam Bardakta El Yapımı Dekoratif Mum
@@ -16429,13 +16429,13 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
 ---
 
-# 2027-07-29 · Perşembe
+# 2027-07-30 · Cuma
 
-## 09:05 · BASKI ÜRÜNLERİ
+## 09:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/deniz-kizi-kase-mum-deniz-kabuklu-el-yapimi-dekoratif-mum"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/deniz-kizi-kase-mum-deniz-kabuklu-el-yapimi-dekoratif-mum/1.jpg" width="240"></a>
 
-**[urun/deniz-kizi-kase-mum-deniz-kabuklu-el-yapimi-dekoratif-mum](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/deniz-kizi-kase-mum-deniz-kabuklu-el-yapimi-dekoratif-mum)** · 5 kare · hikaye 09:45
+**[urun/deniz-kizi-kase-mum-deniz-kabuklu-el-yapimi-dekoratif-mum](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/deniz-kizi-kase-mum-deniz-kabuklu-el-yapimi-dekoratif-mum)** · 5 kare · hikaye 09:50
 
 ```
 Deniz Kızı Kase Mum - Deniz Kabuklu El Yapımı Dekoratif Mum
@@ -16475,11 +16475,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #3dbaskiurun #evdekorasyonu
 ```
 
-## 17:24 · BASKI ÜRÜNLERİ
+## 16:40 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/limonlu-kokteyl-mum-kadeh-bardakta-el-yapimi-dekoratif-mum"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/limonlu-kokteyl-mum-kadeh-bardakta-el-yapimi-dekoratif-mum/1.jpg" width="240"></a>
 
-**[urun/limonlu-kokteyl-mum-kadeh-bardakta-el-yapimi-dekoratif-mum](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/limonlu-kokteyl-mum-kadeh-bardakta-el-yapimi-dekoratif-mum)** · 5 kare · hikaye 18:04
+**[urun/limonlu-kokteyl-mum-kadeh-bardakta-el-yapimi-dekoratif-mum](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/limonlu-kokteyl-mum-kadeh-bardakta-el-yapimi-dekoratif-mum)** · 5 kare · hikaye 17:20
 
 ```
 Limonlu Kokteyl Mum - Kadeh Bardakta El Yapımı Dekoratif Mum
@@ -16499,13 +16499,13 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
 ---
 
-# 2027-07-30 · Cuma
+# 2027-07-31 · Cumartesi
 
-## 09:10 · BASKI ÜRÜNLERİ
+## 11:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sonbahar-kase-mum-balkabagi-ve-tarcin-figurlu-el-yapimi-dekoratif-mum"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/sonbahar-kase-mum-balkabagi-ve-tarcin-figurlu-el-yapimi-dekoratif-mum/1.jpg" width="240"></a>
 
-**[urun/sonbahar-kase-mum-balkabagi-ve-tarcin-figurlu-el-yapimi-dekoratif-mum](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sonbahar-kase-mum-balkabagi-ve-tarcin-figurlu-el-yapimi-dekoratif-mum)** · 5 kare · hikaye 09:50
+**[urun/sonbahar-kase-mum-balkabagi-ve-tarcin-figurlu-el-yapimi-dekoratif-mum](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sonbahar-kase-mum-balkabagi-ve-tarcin-figurlu-el-yapimi-dekoratif-mum)** · 5 kare · hikaye 11:50
 
 ```
 Sonbahar Kase Mum - Balkabağı ve Tarçın Figürlü El Yapımı Dekoratif Mum
@@ -16523,11 +16523,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #3dbaskiurun #evdekorasyonu
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
+## 13:20 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yilbasi-kadeh-mum-cikolata-ve-baston-seker-figurlu-el-yapimi-dekoratif-mum"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/yilbasi-kadeh-mum-cikolata-ve-baston-seker-figurlu-el-yapimi-dekoratif-mum/1.jpg" width="240"></a>
 
-**[urun/yilbasi-kadeh-mum-cikolata-ve-baston-seker-figurlu-el-yapimi-dekoratif-mum](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yilbasi-kadeh-mum-cikolata-ve-baston-seker-figurlu-el-yapimi-dekoratif-mum)** · 5 kare · hikaye 13:18
+**[urun/yilbasi-kadeh-mum-cikolata-ve-baston-seker-figurlu-el-yapimi-dekoratif-mum](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yilbasi-kadeh-mum-cikolata-ve-baston-seker-figurlu-el-yapimi-dekoratif-mum)** · 5 kare · hikaye 14:00
 
 ```
 Yılbaşı Kadeh Mum - Çikolata ve Baston Şeker Figürlü El Yapımı Dekoratif Mum
