@@ -2734,8 +2734,9 @@
    "klasor": "urun/mini-sera-saksi-klasik-sera-gorunumlu-dekoratif-saksi",
    "kategori": "baski",
    "konu": "mini-sera-saksi-klasik-sera-gorunumlu-dekoratif-saksi",
-   "durum": "hazir",
-   "kare": 5
+   "durum": "katalogdan-dustu",
+   "kare": 5,
+   "neden": "Üründen kaldırıldı ya da stokta yok"
   },
   {
    "klasor": "urun/nervurlu-tabakli-saksi-iki-renkli-modern-saksi",
@@ -6392,6 +6393,62 @@
    "konu": "kafes-desenli-yilbasi-topu-seti-agac-susu",
    "durum": "hazir",
    "kare": 3
+  },
+  {
+   "klasor": "urun/biskuvili-tatli-mum-krem-gorunumlu-el-yapimi-dekoratif-mum",
+   "kategori": "baski",
+   "konu": "biskuvili-tatli-mum-krem-gorunumlu-el-yapimi-dekoratif-mum",
+   "durum": "hazir",
+   "kare": 5
+  },
+  {
+   "klasor": "urun/bulut-mum-cam-bardakta-el-yapimi-dekoratif-mum",
+   "kategori": "baski",
+   "konu": "bulut-mum-cam-bardakta-el-yapimi-dekoratif-mum",
+   "durum": "hazir",
+   "kare": 5
+  },
+  {
+   "klasor": "urun/cilekli-tatli-mum-cikolata-figurlu-el-yapimi-dekoratif-mum",
+   "kategori": "baski",
+   "konu": "cilekli-tatli-mum-cikolata-figurlu-el-yapimi-dekoratif-mum",
+   "durum": "hazir",
+   "kare": 5
+  },
+  {
+   "klasor": "urun/deniz-kizi-kase-mum-deniz-kabuklu-el-yapimi-dekoratif-mum",
+   "kategori": "baski",
+   "konu": "deniz-kizi-kase-mum-deniz-kabuklu-el-yapimi-dekoratif-mum",
+   "durum": "hazir",
+   "kare": 5
+  },
+  {
+   "klasor": "urun/kahveli-kadeh-mum-kahve-cekirdekli-el-yapimi-dekoratif-mum",
+   "kategori": "baski",
+   "konu": "kahveli-kadeh-mum-kahve-cekirdekli-el-yapimi-dekoratif-mum",
+   "durum": "hazir",
+   "kare": 5
+  },
+  {
+   "klasor": "urun/limonlu-kokteyl-mum-kadeh-bardakta-el-yapimi-dekoratif-mum",
+   "kategori": "baski",
+   "konu": "limonlu-kokteyl-mum-kadeh-bardakta-el-yapimi-dekoratif-mum",
+   "durum": "hazir",
+   "kare": 5
+  },
+  {
+   "klasor": "urun/sonbahar-kase-mum-balkabagi-ve-tarcin-figurlu-el-yapimi-dekoratif-mum",
+   "kategori": "baski",
+   "konu": "sonbahar-kase-mum-balkabagi-ve-tarcin-figurlu-el-yapimi-dekoratif-mum",
+   "durum": "hazir",
+   "kare": 5
+  },
+  {
+   "klasor": "urun/yilbasi-kadeh-mum-cikolata-ve-baston-seker-figurlu-el-yapimi-dekoratif-mum",
+   "kategori": "baski",
+   "konu": "yilbasi-kadeh-mum-cikolata-ve-baston-seker-figurlu-el-yapimi-dekoratif-mum",
+   "durum": "hazir",
+   "kare": 5
   }
  ],
  "kampanya": [
