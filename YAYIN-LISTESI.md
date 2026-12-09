@@ -8,8 +8,7 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:10 | Gönderi | ÜRÜN & MAĞAZA | `2026-11-28-bambu-lab-s1` | 1 |
-| 09:50 | Hikaye | ÜRÜN & MAĞAZA | `2026-11-28-bambu-lab-s1/hikaye.jpg` | 1 |
+| 09:10 | Yayınlandı | ÜRÜN & MAĞAZA | `2026-11-28-bambu-lab-s1` | — |
 | 12:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/cicek-formlu-cerezlik-sunum-tabagi-6-bolmeli-orta-kaseli` | 7 |
 | 12:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/cicek-formlu-cerezlik-sunum-tabagi-6-bolmeli-orta-kaseli/hikaye.jpg` | 1 |
 | 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/dekoratif-kozalak-figuru-yilbasi-ve-kis-dekoru-12-cm` | 7 |

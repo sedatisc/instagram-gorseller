@@ -10,17 +10,6 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme.
 
 # 2026-12-09 · Çarşamba
 
-## 09:10 · ÜRÜN & MAĞAZA
-
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/2026-11-28-bambu-lab-s1"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/2026-11-28-bambu-lab-s1/1.jpg" width="240"></a>
-
-**[2026-11-28-bambu-lab-s1](https://github.com/sedatisc/instagram-gorseller/tree/main/2026-11-28-bambu-lab-s1)** · 1 kare · hikaye 09:50
-
-```
-Elinizde kablosuz bir 3D tarayıcı. Bambu Lab S1; mavi lazer ve kızılötesi ışıkla 0,02 mm hassasiyette tarar, 3,5 saat pil ömrüyle kablosuz çalışır ve taradığınız modeli tek tıkla Bambu Studio'ya aktarır. Ön sipariş ve bilgi için DM ya da profildeki bağlantı.
-#bambulab #bambulabs1 #3dtarayıcı #3dscanner #tersinemühendislik #3dbaskı #3dprinting #sermenkreatif
-```
-
 ## 12:10 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-formlu-cerezlik-sunum-tabagi-6-bolmeli-orta-kaseli"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cicek-formlu-cerezlik-sunum-tabagi-6-bolmeli-orta-kaseli/1.jpg" width="240"></a>
