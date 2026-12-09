@@ -8,58 +8,6 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme.
 
 ---
 
-# 2026-12-09 · Çarşamba
-
-## 12:10 · BASKI ÜRÜNLERİ
-
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-formlu-cerezlik-sunum-tabagi-6-bolmeli-orta-kaseli"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cicek-formlu-cerezlik-sunum-tabagi-6-bolmeli-orta-kaseli/1.jpg" width="240"></a>
-
-**[urun/cicek-formlu-cerezlik-sunum-tabagi-6-bolmeli-orta-kaseli](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-formlu-cerezlik-sunum-tabagi-6-bolmeli-orta-kaseli)** · 7 kare · hikaye 12:50
-
-```
-Çiçek Formlu Çerezlik Sunum Tabağı - 6 Bölmeli, Orta Kaseli
-
-Altı bölmeli çiçek formlu çerezlik; ortadaki kasesiyle çerez, kuruyemiş ve meze sunumu için.
-
-Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
-
-Stok kodu: SK-PCT-048
-
-Faturalı satış, Samsun'dan kargo.
-
-Ürün sayfası: sermenkreatif.com/urun/cicek-formlu-cerezlik-sunum-tabagi-6-bolmeli-orta-kaseli
-
-Mutfağını toplamayı seven birine yolla.
-
-#sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
-```
-
-## 17:24 · BASKI ÜRÜNLERİ
-
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dekoratif-kozalak-figuru-yilbasi-ve-kis-dekoru-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dekoratif-kozalak-figuru-yilbasi-ve-kis-dekoru-12-cm/1.jpg" width="240"></a>
-
-**[urun/dekoratif-kozalak-figuru-yilbasi-ve-kis-dekoru-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dekoratif-kozalak-figuru-yilbasi-ve-kis-dekoru-12-cm)** · 7 kare · hikaye 18:04
-
-```
-Dekoratif Kozalak Figürü - Yılbaşı ve Kış Dekoru, 12 cm
-
-Üst üste binen pul detaylı, ayakta duran dekoratif kozalak.
-
-Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
-
-Stok kodu: SK-PCT-053
-
-Faturalı satış, Samsun'dan kargo.
-
-Ürün sayfası: sermenkreatif.com/urun/dekoratif-kozalak-figuru-yilbasi-ve-kis-dekoru-12-cm
-
-Yılbaşı hazırlığına başlayan arkadaşına yolla.
-
-#sermenkreatif #3dbaski #yilbasisusu #yilbasi
-```
-
----
-
 # 2026-12-10 · Perşembe
 
 ## 09:05 · BASKI ÜRÜNLERİ
