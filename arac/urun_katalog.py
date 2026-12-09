@@ -187,6 +187,8 @@ def metin(klasor):
         p.append(k["aciklama"])
     p.append("Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D "
              "baskının kendi dokusu; renk seçenekleri için yazabilirsin.")
+    if k.get("stok"):
+        p.append("Stok kodu: %s" % k["stok"])
     # Gönderi metnine fiyat yazılmıyor. Güncel fiyat ürün sayfasında
     # duruyor; metne yazılınca site fiyatı değişse de gönderide eski
     # rakam kalıyor.

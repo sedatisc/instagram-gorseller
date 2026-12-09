@@ -101,6 +101,9 @@ def urun(slug):
             return slug, {"ad": o.get("name", ""),
                           "aciklama": re.sub(r"\s+", " ", ac).strip()[:200],
                           "fiyat": str(of.get("price", "")),
+                          # Stok kodu gönderi metnine yazılıyor; müşteri
+                          # mağazada ve pazaryerlerinde aynı kodla arıyor.
+                          "stok": str(o.get("sku") or o.get("mpn") or ""),
                           "gorsel": gor[:8]}
     return slug, None
 
