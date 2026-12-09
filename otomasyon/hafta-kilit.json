@@ -1,102 +1,102 @@
 {
- "not": "Onaylanmis gunler. Yalniz sitedeki 3D baski urunleri, gorseller oldugu gibi. Stoktan dusen urun atlanir.",
+ "not": "Onaylanmış günler. Buradaki gün plandan çıkmaz, sırası kaymaz. Stoktan düşen ürün yine atlanır. Hafta onaylanınca arac/hafta_kilitle.py ile yenilenir.",
  "gunler": {
-  "2026-11-23": [
+  "2026-12-09": [
    {
     "slot": "s1",
-    "klasor": "urun/pamuk-seyahat-kabi-silk-parlak-3d-baski"
+    "klasor": "2026-11-28-bambu-lab-s1"
    },
    {
     "slot": "s2",
-    "klasor": "urun/japandi-desteksiz-agac-masaustu-yilbasi-dekoru"
+    "klasor": "urun/cicek-formlu-cerezlik-sunum-tabagi-6-bolmeli-orta-kaseli"
    },
    {
     "slot": "s3",
-    "klasor": "urun/vidali-sokup-tak-oyuncak-tren-tornavidali-egitici-yapim-seti"
+    "klasor": "urun/dekoratif-kozalak-figuru-yilbasi-ve-kis-dekoru-12-cm"
    }
   ],
-  "2026-11-24": [
+  "2026-12-10": [
    {
     "slot": "s1",
-    "klasor": "urun/kozalak-cuce-evi-yilbasi-kis-dekoru"
+    "klasor": "urun/japandi-ayakli-havlu-pecetelik-kulplu"
    },
    {
     "slot": "s2",
-    "klasor": "urun/kitap-mangala-oyunu-kitap-gorunumlu-akil-ve-strateji-oyunu"
+    "klasor": "urun/japandi-geyik-figuru-yilbasi-dekoru-17-5-cm"
    },
    {
     "slot": "s3",
-    "klasor": "urun/desenli-dudak-balmi-tutucu-silk-parlak-3d-baski"
+    "klasor": "urun/ayakli-nervurlu-saksi-tabakli"
    }
   ],
-  "2026-11-25": [
+  "2026-12-11": [
    {
     "slot": "s1",
-    "klasor": "urun/kurdele-vazo-silk-parlak-3d-baski"
+    "klasor": "urun/bitki-sulama-kuresi-yavas-sulama-aparati"
    },
    {
     "slot": "s2",
-    "klasor": "urun/retro-drenajli-saksi-ic-mekan-bitki-saksisi"
+    "klasor": "urun/kendinden-kilitli-havlu-askisi-nervurlu-duvar-kancasi"
    },
    {
     "slot": "s3",
-    "klasor": "urun/burgu-yilbasi-agaci-3d-baski-yilbasi-dekoru"
+    "klasor": "urun/kendinden-suzgecli-sabunluk-akitmali"
    }
   ],
-  "2026-11-26": [
+  "2026-12-12": [
    {
     "slot": "s1",
-    "klasor": "urun/vidali-yapim-tahtasi-tornavidali-sok-tak-egitici-oyuncak-seti"
+    "klasor": "2026-11-28-bambu-lab-yazici-serisi"
    },
    {
     "slot": "s2",
-    "klasor": "urun/cizgi-sanati-susler-yilbasi-agaci-susu"
+    "klasor": "urun/kumanda-standi-egimli-bolmeli"
    },
    {
     "slot": "s3",
-    "klasor": "urun/6-bolmeli-tezgah-duzenleyici-silk-parlak-3d-baski"
+    "klasor": "urun/moduler-masa-rafi-monitor-yukseltici"
    }
   ],
-  "2026-11-27": [
+  "2026-12-13": [
    {
     "slot": "s1",
-    "klasor": "urun/vahsi-hayvan-kit-kartlari-kopar-tak-3d-hayvan-figur-seti"
+    "klasor": "urun/nervurlu-dis-fircaligi-seti-2-bardak-ve-tepsi"
    },
    {
     "slot": "s2",
-    "klasor": "urun/voronoi-aynali-makyaj-organizeri-silk-parlak-makyaj-fircaligi"
+    "klasor": "urun/nervurlu-modern-kalemlik-silindir"
    },
    {
     "slot": "s3",
-    "klasor": "urun/japandi-agac-seti-masaustu-yilbasi-dekoru"
+    "klasor": "urun/nervurlu-saksi-ve-vazo-modern-masaustu-saksi"
    }
   ],
-  "2026-11-28": [
+  "2026-12-14": [
    {
     "slot": "s1",
-    "klasor": "urun/spiral-zeytin-vazo-kuru-cicek-ve-pampas-vazosu"
+    "klasor": "urun/pilili-ayakli-dekoratif-pasta-standi-23-cm"
    },
    {
     "slot": "s2",
-    "klasor": "urun/japandi-saksi-ic-mekan-bitki-saksisi"
+    "klasor": "urun/ayakli-kopek-mama-kabi-standi-japandi-isim-plakali"
    },
    {
     "slot": "s3",
-    "klasor": "urun/agac-tepesi-yildizlari-yilbasi-agaci-susu"
+    "klasor": "urun/bolmeli-antre-duzenleyici-rafli-5-askili-anahtarlik"
    }
   ],
-  "2026-11-29": [
+  "2026-12-15": [
    {
     "slot": "s1",
-    "klasor": "urun/vidali-kulak-cubugu-seyahat-kabi-silk-parlak-3d-baski"
+    "klasor": "2026-11-28-bambu-lab-h3c"
    },
    {
     "slot": "s2",
-    "klasor": "urun/desteksiz-yilbasi-agaci-3d-baski-yilbasi-dekoru"
+    "klasor": "urun/buzgulu-kese-vazo-dekoratif-kuru-cicek-vazosu"
    },
    {
     "slot": "s3",
-    "klasor": "urun/cocuk-oklavasi-desenli-oyun-hamuru-merdanesi"
+    "klasor": "urun/cicek-formlu-raf-cocuk-odasi-masaustu-ve-duvar-rafi"
    }
   ]
  }

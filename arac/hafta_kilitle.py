@@ -33,13 +33,18 @@ NOT = ("Onaylanmış günler. Buradaki gün plandan çıkmaz, sırası kaymaz. "
 
 def main():
     adet = int(sys.argv[1]) if len(sys.argv) > 1 else 8
+    # İkinci değer verilirse kilit o günden başlıyor. Varsayılan yarın:
+    # bugünün işleri gece yarısı Buffer'a gitmiş oluyor. Gün içinde
+    # onay gelirse bugünün kalan saatleri de kilide alınabilsin diye
+    # başlangıç dışarıdan verilebiliyor.
+    bas = (date.fromisoformat(sys.argv[2]) if len(sys.argv) > 2
+           else date.today() + timedelta(days=1))
     _, slotlar = sira.kuyruk()
-    bugun = date.today()
-    bug_s = bugun.isoformat()
+    bug_s = date.today().isoformat()
     gunler = sorted({s["tarih"] for s in slotlar if s["tarih"] >= bug_s})
     kilit = {}
     for n, t in enumerate(gunler[:adet]):
-        yeni = (bugun + timedelta(days=n + 1)).isoformat()
+        yeni = (bas + timedelta(days=n)).isoformat()
         kilit[yeni] = [
             {"slot": s["slot"], "klasor": s["klasor"]}
             for s in sorted((x for x in slotlar if x["tarih"] == t),
