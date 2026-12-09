@@ -31,6 +31,11 @@ KATEGORILER = ["rehber", "baski", "magaza", "proje", "uygulama"]
 GUNLUK = {"baski": 2}
 DONEN = ["rehber", "magaza", "proje", "uygulama"]
 
+# Dönen kategori (marka, yazıcı, uygulama tanıtımı) kaç günde bir sabah
+# slotuna giriyor. Ürün ağırlıklı akış isteniyor: marka gönderileri her
+# gün değil, araya giriyor. Aradaki günlerde sabah slotu da ürün oluyor.
+DONEN_ARALIK = 3
+
 
 # Günün üç gönderi slotu. Hangi kategorinin geleceği sabit değil:
 # s2 ve s3 baskı ürününü tercih ediyor, s1 dönen kategoriyi; bir kuyruk
@@ -311,6 +316,8 @@ def kuyruk():
             continue
         for slot in ANMA.get(gun_t, SLOTLAR):
             kat = TERCIH[slot]
+            if not kat and g % DONEN_ARALIK:
+                kat = "baski"          # marka günü değil: ürün çıkıyor
             if not kat or not kuy.get(kat):
                 kat = sirayla()
                 if kat is None and kuy.get("baski"):
