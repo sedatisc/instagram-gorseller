@@ -34,54 +34,6 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
-
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-geyik-figuru-yilbasi-dekoru-17-5-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/japandi-geyik-figuru-yilbasi-dekoru-17-5-cm/1.jpg" width="240"></a>
-
-**[urun/japandi-geyik-figuru-yilbasi-dekoru-17-5-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/japandi-geyik-figuru-yilbasi-dekoru-17-5-cm)** · 7 kare · hikaye 13:18
-
-```
-Japandi Geyik Figürü - Yılbaşı Dekoru, 17,5 cm
-
-Sade hatlı, ayakta duran minimal geyik figürü.
-
-Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
-
-Stok kodu: SK-PCT-064
-
-Faturalı satış, Samsun'dan kargo.
-
-Ürün sayfası: sermenkreatif.com/urun/japandi-geyik-figuru-yilbasi-dekoru-17-5-cm
-
-Yılbaşı hazırlığına başlayan arkadaşına yolla.
-
-#sermenkreatif #3dbaski #yilbasisusu #yilbasi
-```
-
-## 17:24 · BASKI ÜRÜNLERİ
-
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ayakli-nervurlu-saksi-tabakli"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ayakli-nervurlu-saksi-tabakli/1.jpg" width="240"></a>
-
-**[urun/ayakli-nervurlu-saksi-tabakli](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ayakli-nervurlu-saksi-tabakli)** · 6 kare · hikaye 18:04
-
-```
-Ayaklı Nervürlü Saksı - Tabaklı
-
-Dört ayak üzerinde duran, ince nervürlü silindir saksı.
-
-Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
-
-Stok kodu: SK-PCT-155
-
-Faturalı satış, Samsun'dan kargo.
-
-Ürün sayfası: sermenkreatif.com/urun/ayakli-nervurlu-saksi-tabakli
-
-Evi bitki dolu olan arkadaşına yolla.
-
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
-```
-
 ---
 
 # 2026-12-11 · Cuma

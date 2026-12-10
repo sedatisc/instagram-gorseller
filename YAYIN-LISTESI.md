@@ -10,10 +10,8 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 |---|---|---|---|---|
 | 09:05 | Gönderi | BASKI ÜRÜNLERİ | `urun/japandi-ayakli-havlu-pecetelik-kulplu` | 7 |
 | 09:45 | Hikaye | BASKI ÜRÜNLERİ | `urun/japandi-ayakli-havlu-pecetelik-kulplu/hikaye.jpg` | 1 |
-| 12:38 | Gönderi | BASKI ÜRÜNLERİ | `urun/japandi-geyik-figuru-yilbasi-dekoru-17-5-cm` | 7 |
-| 13:18 | Hikaye | BASKI ÜRÜNLERİ | `urun/japandi-geyik-figuru-yilbasi-dekoru-17-5-cm/hikaye.jpg` | 1 |
-| 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/ayakli-nervurlu-saksi-tabakli` | 6 |
-| 18:04 | Hikaye | BASKI ÜRÜNLERİ | `urun/ayakli-nervurlu-saksi-tabakli/hikaye.jpg` | 1 |
+| 12:38 | Yayınlandı | BASKI ÜRÜNLERİ | `urun/japandi-geyik-figuru-yilbasi-dekoru-17-5-cm` | — |
+| 17:24 | Yayınlandı | BASKI ÜRÜNLERİ | `urun/japandi-geyik-figuru-yilbasi-dekoru-17-5-cm` | — |
 | 19:40 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2026-12-11 · Cuma
