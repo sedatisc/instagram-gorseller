@@ -1,7 +1,8 @@
 # Son yayın
 
-2026-12-09 21:39 (kuru) · 0 yayın · 0 hata
+2026-12-10 10:54 (kuru) · 0 yayın · 2 hata
 
 | İş | Durum | Not |
 |---|---|---|
-| — | boş | vakti gelmiş yeni iş yok |
+| urun/japandi-ayakli-havlu-pecetelik-kulplu|gonderi | HATA | urun/japandi-ayakli-havlu-pecetelik-kulplu içinde .jpg kare yok |
+| urun/japandi-ayakli-havlu-pecetelik-kulplu|hikaye | HATA | urun/japandi-ayakli-havlu-pecetelik-kulplu/hikaye.jpg yok |
