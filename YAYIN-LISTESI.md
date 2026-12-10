@@ -80,20 +80,20 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:10 | Gönderi | ÜRÜN & MAĞAZA | `2026-11-28-bambu-lab-p3c` | 1 |
-| 09:50 | Hikaye | ÜRÜN & MAĞAZA | `2026-11-28-bambu-lab-p3c/hikaye.jpg` | 1 |
-| 12:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-isimli-mama-kabi-tutucu-kedi-ve-kopek` | 7 |
-| 12:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/dalgali-isimli-mama-kabi-tutucu-kedi-ve-kopek/hikaye.jpg` | 1 |
-| 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/isimli-kopek-tasma-askisi-pati-motifli-duvar-askisi` | 7 |
-| 18:04 | Hikaye | BASKI ÜRÜNLERİ | `urun/isimli-kopek-tasma-askisi-pati-motifli-duvar-askisi/hikaye.jpg` | 1 |
+| 09:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-isimli-mama-kabi-tutucu-kedi-ve-kopek` | 7 |
+| 09:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/dalgali-isimli-mama-kabi-tutucu-kedi-ve-kopek/hikaye.jpg` | 1 |
+| 12:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/isimli-kopek-tasma-askisi-pati-motifli-duvar-askisi` | 7 |
+| 12:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/isimli-kopek-tasma-askisi-pati-motifli-duvar-askisi/hikaye.jpg` | 1 |
+| 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/nervurlu-cift-duvar-askisi-minimal-kanca` | 7 |
+| 18:04 | Hikaye | BASKI ÜRÜNLERİ | `urun/nervurlu-cift-duvar-askisi-minimal-kanca/hikaye.jpg` | 1 |
 | 19:40 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2026-12-17 · Perşembe
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:05 | Gönderi | BASKI ÜRÜNLERİ | `urun/nervurlu-cift-duvar-askisi-minimal-kanca` | 7 |
-| 09:45 | Hikaye | BASKI ÜRÜNLERİ | `urun/nervurlu-cift-duvar-askisi-minimal-kanca/hikaye.jpg` | 1 |
+| 09:05 | Gönderi | ÜRÜN & MAĞAZA | `2026-11-28-bambu-lab-p3c` | 1 |
+| 09:45 | Hikaye | ÜRÜN & MAĞAZA | `2026-11-28-bambu-lab-p3c/hikaye.jpg` | 1 |
 | 12:38 | Gönderi | BASKI ÜRÜNLERİ | `urun/yildiz-kenarli-ayakli-pasta-standi-25-cm` | 7 |
 | 13:18 | Hikaye | BASKI ÜRÜNLERİ | `urun/yildiz-kenarli-ayakli-pasta-standi-25-cm/hikaye.jpg` | 1 |
 | 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/agac-siluetli-duvar-tablosu-3-parca-dekoratif-pano` | 6 |
@@ -116,20 +116,20 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 11:10 | Gönderi | ÜRÜN & MAĞAZA | `2026-11-28-creality-yazicilar` | 1 |
-| 11:50 | Hikaye | ÜRÜN & MAĞAZA | `2026-11-28-creality-yazicilar/hikaye.jpg` | 1 |
-| 13:20 | Gönderi | BASKI ÜRÜNLERİ | `urun/geyikli-dekoratif-samdan-4-mumluk-iskandinav-tarzi` | 6 |
-| 14:00 | Hikaye | BASKI ÜRÜNLERİ | `urun/geyikli-dekoratif-samdan-4-mumluk-iskandinav-tarzi/hikaye.jpg` | 1 |
-| 17:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/isikli-iskandinav-yilbasi-agaci-delik-desenli-led-mumluk` | 6 |
-| 17:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/isikli-iskandinav-yilbasi-agaci-delik-desenli-led-mumluk/hikaye.jpg` | 1 |
+| 11:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/geyikli-dekoratif-samdan-4-mumluk-iskandinav-tarzi` | 6 |
+| 11:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/geyikli-dekoratif-samdan-4-mumluk-iskandinav-tarzi/hikaye.jpg` | 1 |
+| 13:20 | Gönderi | BASKI ÜRÜNLERİ | `urun/isikli-iskandinav-yilbasi-agaci-delik-desenli-led-mumluk` | 6 |
+| 14:00 | Hikaye | BASKI ÜRÜNLERİ | `urun/isikli-iskandinav-yilbasi-agaci-delik-desenli-led-mumluk/hikaye.jpg` | 1 |
+| 17:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/japandi-cuce-figuru-yilbasi-gnome-dekoru-12-cm` | 6 |
+| 17:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/japandi-cuce-figuru-yilbasi-gnome-dekoru-12-cm/hikaye.jpg` | 1 |
 | 19:20 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2026-12-20 · Pazar
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 11:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/japandi-cuce-figuru-yilbasi-gnome-dekoru-12-cm` | 6 |
-| 11:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/japandi-cuce-figuru-yilbasi-gnome-dekoru-12-cm/hikaye.jpg` | 1 |
+| 11:10 | Gönderi | ÜRÜN & MAĞAZA | `2026-11-28-creality-yazicilar` | 1 |
+| 11:50 | Hikaye | ÜRÜN & MAĞAZA | `2026-11-28-creality-yazicilar/hikaye.jpg` | 1 |
 | 13:20 | Gönderi | BASKI ÜRÜNLERİ | `urun/japandi-oval-tepsi-minimal-duzenleyici` | 6 |
 | 14:00 | Hikaye | BASKI ÜRÜNLERİ | `urun/japandi-oval-tepsi-minimal-duzenleyici/hikaye.jpg` | 1 |
 | 17:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/kalp-elli-saksi-sevimli-bitki-saksisi` | 6 |
@@ -152,20 +152,20 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:10 | Gönderi | ÜRÜN & MAĞAZA | `2026-11-28-snapmaker-u1` | 1 |
-| 09:50 | Hikaye | ÜRÜN & MAĞAZA | `2026-11-28-snapmaker-u1/hikaye.jpg` | 1 |
-| 12:38 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-anahtar-tepsisi-yuvarlak-koseli` | 6 |
-| 13:18 | Hikaye | BASKI ÜRÜNLERİ | `urun/modern-anahtar-tepsisi-yuvarlak-koseli/hikaye.jpg` | 1 |
-| 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/nervurlu-duzenleyici-kutu-masaustu-organizer` | 6 |
-| 18:04 | Hikaye | BASKI ÜRÜNLERİ | `urun/nervurlu-duzenleyici-kutu-masaustu-organizer/hikaye.jpg` | 1 |
+| 09:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-anahtar-tepsisi-yuvarlak-koseli` | 6 |
+| 09:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/modern-anahtar-tepsisi-yuvarlak-koseli/hikaye.jpg` | 1 |
+| 12:38 | Gönderi | BASKI ÜRÜNLERİ | `urun/nervurlu-duzenleyici-kutu-masaustu-organizer` | 6 |
+| 13:18 | Hikaye | BASKI ÜRÜNLERİ | `urun/nervurlu-duzenleyici-kutu-masaustu-organizer/hikaye.jpg` | 1 |
+| 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/orgu-desenli-kalp-kutu-gul-detayli` | 6 |
+| 18:04 | Hikaye | BASKI ÜRÜNLERİ | `urun/orgu-desenli-kalp-kutu-gul-detayli/hikaye.jpg` | 1 |
 | 19:40 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2026-12-23 · Çarşamba
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/orgu-desenli-kalp-kutu-gul-detayli` | 6 |
-| 09:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/orgu-desenli-kalp-kutu-gul-detayli/hikaye.jpg` | 1 |
+| 09:10 | Gönderi | ÜRÜN & MAĞAZA | `2026-11-28-snapmaker-u1` | 1 |
+| 09:50 | Hikaye | ÜRÜN & MAĞAZA | `2026-11-28-snapmaker-u1/hikaye.jpg` | 1 |
 | 12:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/spiral-anahtarlik-donen-cekirdekli` | 6 |
 | 12:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/spiral-anahtarlik-donen-cekirdekli/hikaye.jpg` | 1 |
 | 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/anahtarlikli-duvar-rafi-4-askili-gokkusagi-desenli-dekoratif-anahtar-askisi` | 5 |
@@ -188,20 +188,20 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:10 | Gönderi | ÜRÜN & MAĞAZA | `2026-11-28-phrozen-sonic-mega-8k-v2` | 1 |
-| 09:50 | Hikaye | ÜRÜN & MAĞAZA | `2026-11-28-phrozen-sonic-mega-8k-v2/hikaye.jpg` | 1 |
-| 12:38 | Gönderi | BASKI ÜRÜNLERİ | `urun/gulen-yesil-kurbaga-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu` | 5 |
-| 13:18 | Hikaye | BASKI ÜRÜNLERİ | `urun/gulen-yesil-kurbaga-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu/hikaye.jpg` | 1 |
-| 16:40 | Gönderi | BASKI ÜRÜNLERİ | `urun/gulumseyen-mor-kedi-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu` | 5 |
-| 17:20 | Hikaye | BASKI ÜRÜNLERİ | `urun/gulumseyen-mor-kedi-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu/hikaye.jpg` | 1 |
+| 09:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/gulen-yesil-kurbaga-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu` | 5 |
+| 09:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/gulen-yesil-kurbaga-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu/hikaye.jpg` | 1 |
+| 12:38 | Gönderi | BASKI ÜRÜNLERİ | `urun/gulumseyen-mor-kedi-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu` | 5 |
+| 13:18 | Hikaye | BASKI ÜRÜNLERİ | `urun/gulumseyen-mor-kedi-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu/hikaye.jpg` | 1 |
+| 16:40 | Gönderi | BASKI ÜRÜNLERİ | `urun/gulumseyen-turuncu-tilki-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu` | 5 |
+| 17:20 | Hikaye | BASKI ÜRÜNLERİ | `urun/gulumseyen-turuncu-tilki-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu/hikaye.jpg` | 1 |
 | 19:20 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2026-12-26 · Cumartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 11:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/gulumseyen-turuncu-tilki-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu` | 5 |
-| 11:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/gulumseyen-turuncu-tilki-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu/hikaye.jpg` | 1 |
+| 11:10 | Gönderi | ÜRÜN & MAĞAZA | `2026-11-28-phrozen-sonic-mega-8k-v2` | 1 |
+| 11:50 | Hikaye | ÜRÜN & MAĞAZA | `2026-11-28-phrozen-sonic-mega-8k-v2/hikaye.jpg` | 1 |
 | 13:20 | Gönderi | BASKI ÜRÜNLERİ | `urun/havuclu-pembe-tavsan-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu` | 5 |
 | 14:00 | Hikaye | BASKI ÜRÜNLERİ | `urun/havuclu-pembe-tavsan-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu/hikaye.jpg` | 1 |
 | 17:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/ince-anahtar-askisi-kemer-desenli-5-askili-duvara-monte-dekoratif-anahtarlik-ask` | 5 |
@@ -224,20 +224,20 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:10 | Gönderi | ÜRÜN & MAĞAZA | `2026-11-28-sunlu-filament-serisi` | 1 |
-| 09:50 | Hikaye | ÜRÜN & MAĞAZA | `2026-11-28-sunlu-filament-serisi/hikaye.jpg` | 1 |
-| 12:38 | Gönderi | BASKI ÜRÜNLERİ | `urun/mini-rafli-askilik-gunes-desenli-4-kancali-duvara-monte-anahtar-ve-canta-askisi` | 5 |
-| 13:18 | Hikaye | BASKI ÜRÜNLERİ | `urun/mini-rafli-askilik-gunes-desenli-4-kancali-duvara-monte-anahtar-ve-canta-askisi/hikaye.jpg` | 1 |
-| 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/rafli-anahtar-askisi-gunes-ve-tepe-desenli-4-kancali-duvara-monte-dekoratif-anah` | 6 |
-| 18:04 | Hikaye | BASKI ÜRÜNLERİ | `urun/rafli-anahtar-askisi-gunes-ve-tepe-desenli-4-kancali-duvara-monte-dekoratif-anah/hikaye.jpg` | 1 |
+| 09:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/mini-rafli-askilik-gunes-desenli-4-kancali-duvara-monte-anahtar-ve-canta-askisi` | 5 |
+| 09:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/mini-rafli-askilik-gunes-desenli-4-kancali-duvara-monte-anahtar-ve-canta-askisi/hikaye.jpg` | 1 |
+| 12:38 | Gönderi | BASKI ÜRÜNLERİ | `urun/rafli-anahtar-askisi-gunes-ve-tepe-desenli-4-kancali-duvara-monte-dekoratif-anah` | 6 |
+| 13:18 | Hikaye | BASKI ÜRÜNLERİ | `urun/rafli-anahtar-askisi-gunes-ve-tepe-desenli-4-kancali-duvara-monte-dekoratif-anah/hikaye.jpg` | 1 |
+| 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/rafli-canta-ve-sapka-askisi-dalga-desenli-3-kancali-duvara-monte-askilik` | 5 |
+| 18:04 | Hikaye | BASKI ÜRÜNLERİ | `urun/rafli-canta-ve-sapka-askisi-dalga-desenli-3-kancali-duvara-monte-askilik/hikaye.jpg` | 1 |
 | 19:40 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2026-12-29 · Salı
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/rafli-canta-ve-sapka-askisi-dalga-desenli-3-kancali-duvara-monte-askilik` | 5 |
-| 09:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/rafli-canta-ve-sapka-askisi-dalga-desenli-3-kancali-duvara-monte-askilik/hikaye.jpg` | 1 |
+| 09:10 | Gönderi | ÜRÜN & MAĞAZA | `2026-11-28-sunlu-filament-serisi` | 1 |
+| 09:50 | Hikaye | ÜRÜN & MAĞAZA | `2026-11-28-sunlu-filament-serisi/hikaye.jpg` | 1 |
 | 12:38 | Gönderi | BASKI ÜRÜNLERİ | `urun/sevimli-gri-fil-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu` | 5 |
 | 13:18 | Hikaye | BASKI ÜRÜNLERİ | `urun/sevimli-gri-fil-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu/hikaye.jpg` | 1 |
 | 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/yeleli-sari-aslan-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu` | 5 |
@@ -260,20 +260,20 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:05 | Gönderi | ÜRÜN & MAĞAZA | `2026-11-28-creality-filament` | 1 |
-| 09:45 | Hikaye | ÜRÜN & MAĞAZA | `2026-11-28-creality-filament/hikaye.jpg` | 1 |
-| 12:38 | Gönderi | BASKI ÜRÜNLERİ | `urun/katlanir-baharatlik-3-kademeli-basamakli-baharat-rafi` | 6 |
-| 13:18 | Hikaye | BASKI ÜRÜNLERİ | `urun/katlanir-baharatlik-3-kademeli-basamakli-baharat-rafi/hikaye.jpg` | 1 |
-| 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/nervurlu-pamuk-ve-kulak-cubugu-kabi` | 5 |
-| 18:04 | Hikaye | BASKI ÜRÜNLERİ | `urun/nervurlu-pamuk-ve-kulak-cubugu-kabi/hikaye.jpg` | 1 |
+| 09:05 | Gönderi | BASKI ÜRÜNLERİ | `urun/katlanir-baharatlik-3-kademeli-basamakli-baharat-rafi` | 6 |
+| 09:45 | Hikaye | BASKI ÜRÜNLERİ | `urun/katlanir-baharatlik-3-kademeli-basamakli-baharat-rafi/hikaye.jpg` | 1 |
+| 12:38 | Gönderi | BASKI ÜRÜNLERİ | `urun/nervurlu-pamuk-ve-kulak-cubugu-kabi` | 5 |
+| 13:18 | Hikaye | BASKI ÜRÜNLERİ | `urun/nervurlu-pamuk-ve-kulak-cubugu-kabi/hikaye.jpg` | 1 |
+| 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/pamuk-ve-kulak-cubugu-seti-nervurlu-banyo-duzenleyici` | 6 |
+| 18:04 | Hikaye | BASKI ÜRÜNLERİ | `urun/pamuk-ve-kulak-cubugu-seti-nervurlu-banyo-duzenleyici/hikaye.jpg` | 1 |
 | 19:40 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-01-01 · Cuma
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/pamuk-ve-kulak-cubugu-seti-nervurlu-banyo-duzenleyici` | 6 |
-| 09:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/pamuk-ve-kulak-cubugu-seti-nervurlu-banyo-duzenleyici/hikaye.jpg` | 1 |
+| 09:10 | Gönderi | ÜRÜN & MAĞAZA | `2026-11-28-creality-filament` | 1 |
+| 09:50 | Hikaye | ÜRÜN & MAĞAZA | `2026-11-28-creality-filament/hikaye.jpg` | 1 |
 | 12:38 | Gönderi | BASKI ÜRÜNLERİ | `urun/retro-disket-bardak-altligi-seti-8-li-suruculu` | 4 |
 | 13:18 | Hikaye | BASKI ÜRÜNLERİ | `urun/retro-disket-bardak-altligi-seti-8-li-suruculu/hikaye.jpg` | 1 |
 | 16:40 | Gönderi | BASKI ÜRÜNLERİ | `urun/aktivite-tahtasi-6-bolmeli-mesgul-tahtasi-disli-saat-vida-somun-egitici-oyuncak` | 6 |
