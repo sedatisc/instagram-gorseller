@@ -1244,15 +1244,17 @@
    "klasor": "urun/kumanda-standi-egimli-bolmeli",
    "kategori": "baski",
    "konu": "kumanda-standi-egimli-bolmeli",
-   "durum": "hazir",
-   "kare": 4
+   "durum": "yayinlandi",
+   "kare": 4,
+   "tarih": "2026-12-12"
   },
   {
    "klasor": "urun/moduler-masa-rafi-monitor-yukseltici",
    "kategori": "baski",
    "konu": "moduler-masa-rafi-monitor-yukseltici",
-   "durum": "hazir",
-   "kare": 4
+   "durum": "yayinlandi",
+   "kare": 4,
+   "tarih": "2026-12-12"
   },
   {
    "klasor": "urun/nervurlu-dis-fircaligi-seti-2-bardak-ve-tepsi",
@@ -5836,9 +5838,10 @@
    "klasor": "2026-11-28-bambu-lab-yazici-serisi",
    "kategori": "magaza",
    "konu": "bambu-lab-seri",
-   "durum": "hazir",
+   "durum": "yayinlandi",
    "kare": 1,
-   "baslik": "Bambu Lab 3D yazıcılar"
+   "baslik": "Bambu Lab 3D yazıcılar",
+   "tarih": "2026-12-12"
   },
   {
    "klasor": "2026-11-28-bambu-lab-h3c",

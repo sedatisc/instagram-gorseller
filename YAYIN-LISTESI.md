@@ -15,18 +15,6 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 | 16:40 | Yayınlandı | BASKI ÜRÜNLERİ | `urun/kendinden-suzgecli-sabunluk-akitmali` | — |
 | 19:20 | **Reels** | — | _boş — üretilecek_ | — |
 
-## 2026-12-12 · Cumartesi
-
-| Saat | Tür | Slot | Klasör | Kare |
-|---|---|---|---|---|
-| 11:10 | Gönderi | ÜRÜN & MAĞAZA | `2026-11-28-bambu-lab-yazici-serisi` | 1 |
-| 11:50 | Hikaye | ÜRÜN & MAĞAZA | `2026-11-28-bambu-lab-yazici-serisi/hikaye.jpg` | 1 |
-| 13:20 | Gönderi | BASKI ÜRÜNLERİ | `urun/kumanda-standi-egimli-bolmeli` | 6 |
-| 14:00 | Hikaye | BASKI ÜRÜNLERİ | `urun/kumanda-standi-egimli-bolmeli/hikaye.jpg` | 1 |
-| 17:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/moduler-masa-rafi-monitor-yukseltici` | 6 |
-| 17:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/moduler-masa-rafi-monitor-yukseltici/hikaye.jpg` | 1 |
-| 19:20 | **Reels** | — | _boş — üretilecek_ | — |
-
 ## 2026-12-13 · Pazar
 
 | Saat | Tür | Slot | Klasör | Kare |
@@ -3019,7 +3007,6 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 Bu slotlar için içerik henüz üretilmedi:
 
 - 2026-12-11 · REELS
-- 2026-12-12 · REELS
 - 2026-12-13 · REELS
 - 2026-12-14 · REELS
 - 2026-12-15 · REELS
