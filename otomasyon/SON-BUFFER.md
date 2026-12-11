@@ -1,12 +1,12 @@
 # Son Buffer gönderimi
 
-2026-12-10 · 0 hata
+2026-12-11 · 0 hata
 
 | Saat | İş | Durum |
 |---|---|---|
-| 2026-12-10T13:18 | urun/japandi-geyik-figuru-yilbasi-dekoru-17-5-cm|hikaye | planlandı |
-| 2026-12-10T17:24 | urun/ayakli-nervurlu-saksi-tabakli|gonderi | planlandı |
-| 2026-12-10T18:04 | urun/ayakli-nervurlu-saksi-tabakli|hikaye | planlandı |
-| 2026-12-10T09:05 | urun/japandi-ayakli-havlu-pecetelik-kulplu|gonderi | atlandı: saati geçti |
-| 2026-12-10T09:45 | urun/japandi-ayakli-havlu-pecetelik-kulplu|hikaye | atlandı: saati geçti |
-| 2026-12-10T12:38 | urun/japandi-geyik-figuru-yilbasi-dekoru-17-5-cm|gonderi | atlandı: saati geçti |
+| 2026-12-11T16:40 | urun/kendinden-suzgecli-sabunluk-akitmali|gonderi | planlandı |
+| 2026-12-11T17:20 | urun/kendinden-suzgecli-sabunluk-akitmali|hikaye | planlandı |
+| 2026-12-11T09:10 | urun/bitki-sulama-kuresi-yavas-sulama-aparati|gonderi | atlandı: saati geçti |
+| 2026-12-11T09:50 | urun/bitki-sulama-kuresi-yavas-sulama-aparati|hikaye | atlandı: saati geçti |
+| 2026-12-11T12:38 | urun/kendinden-kilitli-havlu-askisi-nervurlu-duvar-kancasi|gonderi | atlandı: saati geçti |
+| 2026-12-11T13:18 | urun/kendinden-kilitli-havlu-askisi-nervurlu-duvar-kancasi|hikaye | atlandı: saati geçti |
