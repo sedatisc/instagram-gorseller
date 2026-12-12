@@ -1,62 +1,6 @@
 {
  "not": "Onaylanmış günler. Buradaki gün plandan çıkmaz, sırası kaymaz. Stoktan düşen ürün yine atlanır. Hafta onaylanınca arac/hafta_kilitle.py ile yenilenir.",
  "gunler": {
-  "2026-12-09": [
-   {
-    "slot": "s1",
-    "klasor": "2026-11-28-bambu-lab-s1"
-   },
-   {
-    "slot": "s2",
-    "klasor": "urun/cicek-formlu-cerezlik-sunum-tabagi-6-bolmeli-orta-kaseli"
-   },
-   {
-    "slot": "s3",
-    "klasor": "urun/dekoratif-kozalak-figuru-yilbasi-ve-kis-dekoru-12-cm"
-   }
-  ],
-  "2026-12-10": [
-   {
-    "slot": "s1",
-    "klasor": "urun/japandi-ayakli-havlu-pecetelik-kulplu"
-   },
-   {
-    "slot": "s2",
-    "klasor": "urun/japandi-geyik-figuru-yilbasi-dekoru-17-5-cm"
-   },
-   {
-    "slot": "s3",
-    "klasor": "urun/ayakli-nervurlu-saksi-tabakli"
-   }
-  ],
-  "2026-12-11": [
-   {
-    "slot": "s1",
-    "klasor": "urun/bitki-sulama-kuresi-yavas-sulama-aparati"
-   },
-   {
-    "slot": "s2",
-    "klasor": "urun/kendinden-kilitli-havlu-askisi-nervurlu-duvar-kancasi"
-   },
-   {
-    "slot": "s3",
-    "klasor": "urun/kendinden-suzgecli-sabunluk-akitmali"
-   }
-  ],
-  "2026-12-12": [
-   {
-    "slot": "s1",
-    "klasor": "2026-11-28-bambu-lab-yazici-serisi"
-   },
-   {
-    "slot": "s2",
-    "klasor": "urun/kumanda-standi-egimli-bolmeli"
-   },
-   {
-    "slot": "s3",
-    "klasor": "urun/moduler-masa-rafi-monitor-yukseltici"
-   }
-  ],
   "2026-12-13": [
    {
     "slot": "s1",
@@ -97,6 +41,76 @@
    {
     "slot": "s3",
     "klasor": "urun/cicek-formlu-raf-cocuk-odasi-masaustu-ve-duvar-rafi"
+   }
+  ],
+  "2026-12-16": [
+   {
+    "slot": "s1",
+    "klasor": "2026-11-28-bambu-lab-p3c"
+   },
+   {
+    "slot": "s2",
+    "klasor": "urun/japandi-ayakli-havlu-pecetelik-kulplu"
+   },
+   {
+    "slot": "s3",
+    "klasor": "urun/bitki-sulama-kuresi-yavas-sulama-aparati"
+   }
+  ],
+  "2026-12-17": [
+   {
+    "slot": "s1",
+    "klasor": "urun/kendinden-kilitli-havlu-askisi-nervurlu-duvar-kancasi"
+   },
+   {
+    "slot": "s2",
+    "klasor": "urun/dalgali-isimli-mama-kabi-tutucu-kedi-ve-kopek"
+   },
+   {
+    "slot": "s3",
+    "klasor": "urun/isimli-kopek-tasma-askisi-pati-motifli-duvar-askisi"
+   }
+  ],
+  "2026-12-18": [
+   {
+    "slot": "s1",
+    "klasor": "urun/nervurlu-cift-duvar-askisi-minimal-kanca"
+   },
+   {
+    "slot": "s2",
+    "klasor": "urun/yildiz-kenarli-ayakli-pasta-standi-25-cm"
+   },
+   {
+    "slot": "s3",
+    "klasor": "urun/agac-siluetli-duvar-tablosu-3-parca-dekoratif-pano"
+   }
+  ],
+  "2026-12-19": [
+   {
+    "slot": "s1",
+    "klasor": "2026-11-28-creality-yazicilar"
+   },
+   {
+    "slot": "s2",
+    "klasor": "urun/balon-kopek-biblo-modern-pop-art-dekor"
+   },
+   {
+    "slot": "s3",
+    "klasor": "urun/filte-kapakli-dekoratif-kase-ag-dokulu"
+   }
+  ],
+  "2026-12-20": [
+   {
+    "slot": "s1",
+    "klasor": "urun/fiyonklu-yilbasi-celengi-kapi-ve-masa-susu-17-cm"
+   },
+   {
+    "slot": "s2",
+    "klasor": "urun/geyikli-dekoratif-samdan-4-mumluk-iskandinav-tarzi"
+   },
+   {
+    "slot": "s3",
+    "klasor": "urun/isikli-iskandinav-yilbasi-agaci-delik-desenli-led-mumluk"
    }
   ]
  }
