@@ -6766,6 +6766,440 @@
    "konu": "zencefilli-kurabiye-ev-kapi-zili-kapagi-kapiniz-da-yilbasina-hazir",
    "durum": "hazir",
    "kare": 7
+  },
+  {
+   "klasor": "urun/dokulu-dus-rafi-banyonuza-dogal-bir-dokunus",
+   "kategori": "baski",
+   "konu": "dokulu-dus-rafi-banyonuza-dogal-bir-dokunus",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/organik-desenli-dus-rafi-banyoda-duzen-ve-stil-bir-arada",
+   "kategori": "baski",
+   "konu": "organik-desenli-dus-rafi-banyoda-duzen-ve-stil-bir-arada",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/pamuk-ve-kulak-cubugu-duzenleyici-bakim-rutininiz-tek-yerde",
+   "kategori": "baski",
+   "konu": "pamuk-ve-kulak-cubugu-duzenleyici-bakim-rutininiz-tek-yerde",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/suyu-akitan-sabunluk-sabununuz-hep-kuru-kalir",
+   "kategori": "baski",
+   "konu": "suyu-akitan-sabunluk-sabununuz-hep-kuru-kalir",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/gorunmez-kitap-rafi-kitaplariniz-havada-asili-gibi",
+   "kategori": "baski",
+   "konu": "gorunmez-kitap-rafi-kitaplariniz-havada-asili-gibi",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/katlanir-duvar-askisi-gerektiginde-acilir-sonra-kaybolur",
+   "kategori": "baski",
+   "konu": "katlanir-duvar-askisi-gerektiginde-acilir-sonra-kaybolur",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/minimal-duvar-askisi-sade-cizgilerle-duzenli-duvarlar",
+   "kategori": "baski",
+   "konu": "minimal-duvar-askisi-sade-cizgilerle-duzenli-duvarlar",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/katmanli-zen-led-lamba-kagit-dokulu-huzur-veren-isik",
+   "kategori": "baski",
+   "konu": "katmanli-zen-led-lamba-kagit-dokulu-huzur-veren-isik",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/kure-desenli-led-lamba-duvarlara-yayilan-buyuleyici-desen",
+   "kategori": "baski",
+   "konu": "kure-desenli-led-lamba-duvarlara-yayilan-buyuleyici-desen",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/mantar-ev-gece-lambasi-cocuk-odasina-masal-isigi",
+   "kategori": "baski",
+   "konu": "mantar-ev-gece-lambasi-cocuk-odasina-masal-isigi",
+   "durum": "hazir",
+   "kare": 1
+  },
+  {
+   "klasor": "urun/mantar-led-lamba-evinize-sicak-bir-orman-isigi",
+   "kategori": "baski",
+   "konu": "mantar-led-lamba-evinize-sicak-bir-orman-isigi",
+   "durum": "hazir",
+   "kare": 1
+  },
+  {
+   "klasor": "urun/mini-led-gece-lambasi-kucuk-boyu-buyuk-sicaklik",
+   "kategori": "baski",
+   "konu": "mini-led-gece-lambasi-kucuk-boyu-buyuk-sicaklik",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/mini-nervurlu-led-lamba-avuc-ici-boyutunda-sicak-isik",
+   "kategori": "baski",
+   "konu": "mini-nervurlu-led-lamba-avuc-ici-boyutunda-sicak-isik",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/nervurlu-led-masa-lambasi-odaya-yumusak-sicak-bir-isik",
+   "kategori": "baski",
+   "konu": "nervurlu-led-masa-lambasi-odaya-yumusak-sicak-bir-isik",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/nervurlu-sarkit-abajur-sicak-isik-buyuleyici-golgeler",
+   "kategori": "baski",
+   "konu": "nervurlu-sarkit-abajur-sicak-isik-buyuleyici-golgeler",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/organik-desenli-sarkit-abajur-duvarlara-yayilan-organik-desen",
+   "kategori": "baski",
+   "konu": "organik-desenli-sarkit-abajur-duvarlara-yayilan-organik-desen",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/organik-formlu-tabure-sehpa-oturun-koyun-hayran-kalin",
+   "kategori": "baski",
+   "konu": "organik-formlu-tabure-sehpa-oturun-koyun-hayran-kalin",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/organik-yan-sehpa-mobilya-degil-bir-sanat-eseri",
+   "kategori": "baski",
+   "konu": "organik-yan-sehpa-mobilya-degil-bir-sanat-eseri",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/washi-stili-led-masa-lambasi-yumusak-sicak-sakin-isik",
+   "kategori": "baski",
+   "konu": "washi-stili-led-masa-lambasi-yumusak-sicak-sakin-isik",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/aski-uzatma-kancasi-dolabinizda-iki-kat-fazla-alan",
+   "kategori": "baski",
+   "konu": "aski-uzatma-kancasi-dolabinizda-iki-kat-fazla-alan",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/istiflenebilir-duzenleyici-kutu-her-esyaya-duzenli-bir-yer",
+   "kategori": "baski",
+   "konu": "istiflenebilir-duzenleyici-kutu-her-esyaya-duzenli-bir-yer",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/istiflenebilir-duzenleyici-set-masanizda-her-sey-yerli-yerinde",
+   "kategori": "baski",
+   "konu": "istiflenebilir-duzenleyici-set-masanizda-her-sey-yerli-yerinde",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/kafes-desenli-saklama-sepeti-mutfakta-tazelik-ve-duzen",
+   "kategori": "baski",
+   "konu": "kafes-desenli-saklama-sepeti-mutfakta-tazelik-ve-duzen",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/kapakli-saklama-kutusu-esyalariniz-duzenli-ve-gizli",
+   "kategori": "baski",
+   "konu": "kapakli-saklama-kutusu-esyalariniz-duzenli-ve-gizli",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/kose-duzenleyici-bos-koseler-artik-ise-yariyor",
+   "kategori": "baski",
+   "konu": "kose-duzenleyici-bos-koseler-artik-ise-yariyor",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/kose-tipi-saklama-modulu-koseleri-degerlendiren-akilli-cozum",
+   "kategori": "baski",
+   "konu": "kose-tipi-saklama-modulu-koseleri-degerlendiren-akilli-cozum",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/moduler-egimli-sepet-duvarda-da-masada-da-duzen",
+   "kategori": "baski",
+   "konu": "moduler-egimli-sepet-duvarda-da-masada-da-duzen",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/gul-formlu-makyaj-fircaligi-makyaj-masanizda-acan-bir-gul",
+   "kategori": "baski",
+   "konu": "gul-formlu-makyaj-fircaligi-makyaj-masanizda-acan-bir-gul",
+   "durum": "hazir",
+   "kare": 1
+  },
+  {
+   "klasor": "urun/nervurlu-mucevher-kutusu-kucuk-degerlilerinize-zarif-bir-yuva",
+   "kategori": "baski",
+   "konu": "nervurlu-mucevher-kutusu-kucuk-degerlilerinize-zarif-bir-yuva",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/ayarlanabilir-tablet-standi-ekraniniz-istediginiz-acida",
+   "kategori": "baski",
+   "konu": "ayarlanabilir-tablet-standi-ekraniniz-istediginiz-acida",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/dokulu-kartvizitlik-masanizda-prestijli-bir-durus",
+   "kategori": "baski",
+   "konu": "dokulu-kartvizitlik-masanizda-prestijli-bir-durus",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/istiflenebilir-mini-duzenleyici-atas-ve-raptiyelere-renkli-yuva",
+   "kategori": "baski",
+   "konu": "istiflenebilir-mini-duzenleyici-atas-ve-raptiyelere-renkli-yuva",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/organik-kalemlik-masaniza-heykelsi-bir-dokunus",
+   "kategori": "baski",
+   "konu": "organik-kalemlik-masaniza-heykelsi-bir-dokunus",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/surgu-kapakli-masa-duzenleyici-masanizda-sade-ve-duzenli-bir-alan",
+   "kategori": "baski",
+   "konu": "surgu-kapakli-masa-duzenleyici-masanizda-sade-ve-duzenli-bir-alan",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/voronoi-kalemlik-masaniza-dogadan-ilham",
+   "kategori": "baski",
+   "konu": "voronoi-kalemlik-masaniza-dogadan-ilham",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/acik-dokulu-dekoratif-kase-havadar-tasarim-sik-sunum",
+   "kategori": "baski",
+   "konu": "acik-dokulu-dekoratif-kase-havadar-tasarim-sik-sunum",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/ayakli-organik-meyvelik-meyveleriniz-sanat-eseri-gibi",
+   "kategori": "baski",
+   "konu": "ayakli-organik-meyvelik-meyveleriniz-sanat-eseri-gibi",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/cift-tabanli-catal-kasiklik-ister-lavaboya-akitin-ister-tepside-toplayin",
+   "kategori": "baski",
+   "konu": "cift-tabanli-catal-kasiklik-ister-lavaboya-akitin-ister-tepside-toplayin",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/egimli-tabanli-catal-kasiklik-icinde-su-birikmez",
+   "kategori": "baski",
+   "konu": "egimli-tabanli-catal-kasiklik-icinde-su-birikmez",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/geometrik-antre-kasesi-anahtarlariniza-zarif-bir-durak",
+   "kategori": "baski",
+   "konu": "geometrik-antre-kasesi-anahtarlariniza-zarif-bir-durak",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/geometrik-kafes-tepsi-masaniza-mimari-bir-dokunus",
+   "kategori": "baski",
+   "konu": "geometrik-kafes-tepsi-masaniza-mimari-bir-dokunus",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/illuzyon-izgarali-oval-tepsi-bakis-acisina-gore-kaybolan-tepsi",
+   "kategori": "baski",
+   "konu": "illuzyon-izgarali-oval-tepsi-bakis-acisina-gore-kaybolan-tepsi",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/istiflenebilir-sebze-meyve-sepeti-meyve-ve-sebzeler-daha-uzun-taze",
+   "kategori": "baski",
+   "konu": "istiflenebilir-sebze-meyve-sepeti-meyve-ve-sebzeler-daha-uzun-taze",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/kafes-desenli-dekoratif-tepsi-kucuk-esyalara-sik-bir-yuva",
+   "kategori": "baski",
+   "konu": "kafes-desenli-dekoratif-tepsi-kucuk-esyalara-sik-bir-yuva",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/kapakli-file-meyvelik-meyveler-hem-korunur-hem-nefes-alir",
+   "kategori": "baski",
+   "konu": "kapakli-file-meyvelik-meyveler-hem-korunur-hem-nefes-alir",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/kendini-bosaltan-sungerlik-tezgahta-su-birikintisine-son",
+   "kategori": "baski",
+   "konu": "kendini-bosaltan-sungerlik-tezgahta-su-birikintisine-son",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/koltuk-kolcak-tepsisi-kahveniz-koltukta-guvende",
+   "kategori": "baski",
+   "konu": "koltuk-kolcak-tepsisi-kahveniz-koltukta-guvende",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/lavabo-sungerligi-sungeriniz-hep-kuru-ve-hijyenik",
+   "kategori": "baski",
+   "konu": "lavabo-sungerligi-sungeriniz-hep-kuru-ve-hijyenik",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/mercan-desenli-dekoratif-kase-iki-renk-tek-muhtesem-kase",
+   "kategori": "baski",
+   "konu": "mercan-desenli-dekoratif-kase-iki-renk-tek-muhtesem-kase",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/mutfak-bezi-tutucu-bezler-hep-elinizin-altinda",
+   "kategori": "baski",
+   "konu": "mutfak-bezi-tutucu-bezler-hep-elinizin-altinda",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/nervurlu-bardak-dispenseri-kahve-koseniz-artik-duzenli",
+   "kategori": "baski",
+   "konu": "nervurlu-bardak-dispenseri-kahve-koseniz-artik-duzenli",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/nervurlu-catal-kasiklik-tezgahiniz-hep-kuru-kalsin",
+   "kategori": "baski",
+   "konu": "nervurlu-catal-kasiklik-tezgahiniz-hep-kuru-kalsin",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/organik-desenli-pecetelik-sofraniza-zarif-bir-dokunus",
+   "kategori": "baski",
+   "konu": "organik-desenli-pecetelik-sofraniza-zarif-bir-dokunus",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/petek-dokulu-yuvarlak-tepsi-isik-ve-golgeyle-oynayan-doku",
+   "kategori": "baski",
+   "konu": "petek-dokulu-yuvarlak-tepsi-isik-ve-golgeyle-oynayan-doku",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/pileli-dekoratif-kase-isikla-canlanan-ince-pileler",
+   "kategori": "baski",
+   "konu": "pileli-dekoratif-kase-isikla-canlanan-ince-pileler",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/seffaf-etkili-kafes-kase-bakis-acisiyla-degisen-desen",
+   "kategori": "baski",
+   "konu": "seffaf-etkili-kafes-kase-bakis-acisiyla-degisen-desen",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/spiral-kafes-dekoratif-kase-masanizin-yeni-gozdesi",
+   "kategori": "baski",
+   "konu": "spiral-kafes-dekoratif-kase-masanizin-yeni-gozdesi",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/suzgecli-catal-kasiklik-islak-catal-kasiklar-hep-kuru",
+   "kategori": "baski",
+   "konu": "suzgecli-catal-kasiklik-islak-catal-kasiklar-hep-kuru",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/voronoi-desenli-pecetelik-dayanikli-zarif-kalici",
+   "kategori": "baski",
+   "konu": "voronoi-desenli-pecetelik-dayanikli-zarif-kalici",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/voronoi-pecetelik-sofraniza-modern-bir-dokunus",
+   "kategori": "baski",
+   "konu": "voronoi-pecetelik-sofraniza-modern-bir-dokunus",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/yayli-tabanli-obje-tepsisi-esyalarinizi-yumusacik-karsilar",
+   "kategori": "baski",
+   "konu": "yayli-tabanli-obje-tepsisi-esyalarinizi-yumusacik-karsilar",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/voronoi-desenli-saksi-kabi-bitkiniz-icin-heykelsi-bir-kilif",
+   "kategori": "baski",
+   "konu": "voronoi-desenli-saksi-kabi-bitkiniz-icin-heykelsi-bir-kilif",
+   "durum": "hazir",
+   "kare": 3
   }
  ],
  "kampanya": [

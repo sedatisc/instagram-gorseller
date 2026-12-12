@@ -5,7 +5,7 @@
   "6-bolmeli-tezgah-duzenleyici-silk-parlak-3d-baski": {
    "ad": "6 Bölmeli Tezgâh Düzenleyici - 3D Baskı",
    "aciklama": "6 Bölmeli Tezgâh Düzenleyici, pamuk, kulak çubuğu ve bakım ürünlerini banyoda düzenli ve hijyenik tutan dekoratif düzenleyicidir. Atölyemizde 3D baskı ile özenle üretilir; 12 renk seçeneği.",
-   "fiyat": "419.90",
+   "fiyat": "399.90",
    "stok": "SK-PCT-699",
    "gorsel": [
     "744cfaee-e19b-4382-bf64-10e786f3a4ed",
@@ -116,6 +116,18 @@
     "513965e6-3363-4f47-b90c-265eaa0e283e",
     "fe418111-eebd-454e-87e7-c53fe0806d83",
     "5e349017-e108-4fc2-871b-548a5bf4be35"
+   ],
+   "kat": "banyo"
+  },
+  "dokulu-dus-rafi-banyonuza-dogal-bir-dokunus": {
+   "ad": "Dokulu Duş Rafı - Banyonuza doğal bir dokunuş",
+   "aciklama": "Dokulu Duş Rafı, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "509.90",
+   "stok": "SK-PCT-843",
+   "gorsel": [
+    "c0d49d1e-d6df-491d-bd3a-ab501cb95359",
+    "f256128f-0013-4255-9607-07e43e364553",
+    "0cca6ea2-43fc-4977-b356-ec2f48f15fa2"
    ],
    "kat": "banyo"
   },
@@ -399,6 +411,18 @@
    ],
    "kat": "banyo"
   },
+  "organik-desenli-dus-rafi-banyoda-duzen-ve-stil-bir-arada": {
+   "ad": "Organik Desenli Duş Rafı - Banyoda düzen ve stil bir arada",
+   "aciklama": "Organik Desenli Duş Rafı, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "249.90",
+   "stok": "SK-PCT-842",
+   "gorsel": [
+    "fea3e127-b5b0-4660-8d97-0df749f03150",
+    "ca87120d-2939-46bb-b8ee-8ee7f67e5d87",
+    "e1c9afb8-108e-4c34-b717-e29856356481"
+   ],
+   "kat": "banyo"
+  },
   "pamuk-seyahat-kabi-silk-parlak-3d-baski": {
    "ad": "Pamuk Seyahat Kabı - 3D Baskı",
    "aciklama": "Pamuk Seyahat Kabı, pamuk, kulak çubuğu ve küçük bakım ürünlerini çantada hijyenik şekilde taşımanızı sağlayan kapaklı seyahat kabıdır. Atölyemizde 3D baskı ile özenle üretilir; 12 renk seçeneği.",
@@ -413,6 +437,18 @@
     "10bba984-4468-47ff-870e-c4826d438c85",
     "1771eeb9-4d40-4ddf-91d2-86e3b8e84d85",
     "f604ca31-e795-4b45-a233-962b78ce7ecc"
+   ],
+   "kat": "banyo"
+  },
+  "pamuk-ve-kulak-cubugu-duzenleyici-bakim-rutininiz-tek-yerde": {
+   "ad": "Pamuk Ve Kulak Çubuğu Düzenleyici - Bakım rutininiz tek yerde",
+   "aciklama": "Pamuk Ve Kulak Çubuğu Düzenleyici, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "349.90",
+   "stok": "SK-PCT-851",
+   "gorsel": [
+    "33d347e4-0a1d-4260-86ba-e379971d5d27",
+    "8f7d77c7-9126-487e-a165-311443f835fa",
+    "2d344dff-ca99-47e2-bab3-822aca927c0e"
    ],
    "kat": "banyo"
   },
@@ -462,6 +498,18 @@
     "cf2e3f99-480c-43fc-8748-65a0330b4d0d",
     "d071aac0-899c-4eba-ba6c-83e029b6a96a",
     "7e5b5119-06a4-4fe4-9e92-46e1ba0b663f"
+   ],
+   "kat": "banyo"
+  },
+  "suyu-akitan-sabunluk-sabununuz-hep-kuru-kalir": {
+   "ad": "Suyu Akıtan Sabunluk - Sabununuz hep kuru kalır",
+   "aciklama": "Suyu Akıtan Sabunluk, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "159.90",
+   "stok": "SK-PCT-837",
+   "gorsel": [
+    "0bd6abf6-f3dc-4c36-b65f-e8ff11857041",
+    "26038efc-2d98-4d05-b345-f78f15d87ddd",
+    "8bc7dfdd-396d-4ec8-befe-1f1ba8d370bb"
    ],
    "kat": "banyo"
   },
@@ -846,7 +894,7 @@
   "alyan-anahtarli-vida-takma-oyuncagi-renk-ve-boy-eslestirme-egitici-set": {
    "ad": "Alyan Anahtarlı Vida Takma Oyuncağı Renk ve Boy Eşleştirme Eğitici Set",
    "aciklama": "Alyan Anahtarlı Vida Takma Oyuncağı, çocukların vidaları doğru deliğe yerleştirip alyan anahtarıyla sıktığı eğitici bir settir.",
-   "fiyat": "899.90",
+   "fiyat": "889.90",
    "stok": "SK-OYN-09",
    "gorsel": [
     "6c0145ef-afe5-4b0e-997e-850eb70c94aa",
@@ -1050,7 +1098,7 @@
   "duygu-damgalari-oyun-hamuru-kalip-seti": {
    "ad": "Duygu Damgaları - Oyun Hamuru Kalıp Seti",
    "aciklama": "Farklı yüz ifadeleri basan saplı oyun hamuru damgaları; oyunla duygu öğrenme.",
-   "fiyat": "279.90",
+   "fiyat": "259.90",
    "stok": "SK-PCT-183",
    "gorsel": [
     "c6b98d2e-238b-48ea-8c7f-27a738280d32",
@@ -1298,7 +1346,7 @@
   "oyuncak-alet-seti-cocuk-tamir-takimi": {
    "ad": "Oyuncak Alet Seti - Çocuk Tamir Takımı",
    "aciklama": "Çekiç, İngiliz anahtarı, tornavida ve testereden oluşan güvenli kenarlı oyuncak alet seti.",
-   "fiyat": "269.90",
+   "fiyat": "259.90",
    "stok": "SK-PCT-201",
    "gorsel": [
     "bf1b66f5-e54d-4d79-83da-ebb16f169f5c",
@@ -1467,7 +1515,7 @@
   "uzayan-cekic-stres-oyuncagi-cek-uzasin-bas-toplansin": {
    "ad": "Uzayan Çekiç Stres Oyuncağı - Çek, uzasın; bas, toplansın",
    "aciklama": "Uzayan Çekiç Stres Oyuncağı, atölyemizde 3D baskı ile özenle üretilir; Kırmızı-Sarı renk.",
-   "fiyat": "189.90",
+   "fiyat": "179.90",
    "stok": "SK-PCT-795",
    "gorsel": [
     "24401604-6d61-4c96-81f2-066dbe219d12",
@@ -1698,7 +1746,7 @@
   "duvara-monte-alet-tutucu-pense-ve-tornavida-yerli-yerinde": {
    "ad": "Duvara Monte Alet Tutucu - Pense ve tornavida yerli yerinde",
    "aciklama": "Duvara Monte Alet Tutucu, atölyemizde 3D baskı ile özenle üretilir; 5 renk seçeneği.",
-   "fiyat": "209.90",
+   "fiyat": "189.90",
    "stok": "SK-PCT-784",
    "gorsel": [
     "b3696089-b60b-4c86-bf4e-9a2c7bb3970e",
@@ -1770,6 +1818,18 @@
    ],
    "kat": "duvar-rafi-ve-askilar"
   },
+  "gorunmez-kitap-rafi-kitaplariniz-havada-asili-gibi": {
+   "ad": "Görünmez Kitap Rafı - Kitaplarınız havada asılı gibi",
+   "aciklama": "Görünmez Kitap Rafı, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "1219.90",
+   "stok": "SK-PCT-868",
+   "gorsel": [
+    "5eb6901d-0454-43bb-bc22-bcd8954a4263",
+    "2e1a4553-7829-4a37-8e45-993db8260fbf",
+    "979602d8-1a5a-4018-8c81-83ad02238fce"
+   ],
+   "kat": "duvar-rafi-ve-askilar"
+  },
   "isimli-kopek-tasma-askisi-pati-motifli-duvar-askisi": {
    "ad": "İsimli Köpek Tasma Askısı - Pati Motifli Duvar Askısı",
    "aciklama": "Pati motifli, isim yazılabilen, 3 kancalı tasma ve gezdirme askısı.",
@@ -1783,6 +1843,18 @@
     "6068f77c-51a3-4de1-9135-1dc6b5efa716",
     "641337e6-85ae-4722-abbd-a980304c46ed",
     "786d843f-161b-4c08-80ce-e079779d33c5"
+   ],
+   "kat": "duvar-rafi-ve-askilar"
+  },
+  "katlanir-duvar-askisi-gerektiginde-acilir-sonra-kaybolur": {
+   "ad": "Katlanır Duvar Askısı - Gerektiğinde açılır, sonra kaybolur",
+   "aciklama": "Katlanır Duvar Askısı, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "209.90",
+   "stok": "SK-PCT-829",
+   "gorsel": [
+    "ffcccc8a-56f8-4ff8-b7fb-479a43bbadfd",
+    "9e11be31-a1bf-4ae3-8381-678e83ed63b2",
+    "6ff42036-b8d2-4c00-82d0-31623f3a5c74"
    ],
    "kat": "duvar-rafi-ve-askilar"
   },
@@ -1847,6 +1919,18 @@
     "af1c54dc-3fb5-4a24-a7c8-c1e89139c908",
     "c0ad4af0-6669-41c6-8b4b-b50592f91d93",
     "8f0d2a0f-916b-4e49-80be-1499fda6d181"
+   ],
+   "kat": "duvar-rafi-ve-askilar"
+  },
+  "minimal-duvar-askisi-sade-cizgilerle-duzenli-duvarlar": {
+   "ad": "Minimal Duvar Askısı - Sade çizgilerle düzenli duvarlar",
+   "aciklama": "Minimal Duvar Askısı, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "209.90",
+   "stok": "SK-PCT-834",
+   "gorsel": [
+    "0ae30817-52c1-4aff-9072-b49def3bb9e5",
+    "6e688bc8-34fd-458b-82f5-8ebcab54d204",
+    "bf49f1f4-df61-4e9e-9fe9-b17f39fc36fa"
    ],
    "kat": "duvar-rafi-ve-askilar"
   },
@@ -2032,7 +2116,7 @@
   "boncuk-desenli-fotograf-cercevesi-masaustu-dekoratif-cerceve-dikey-yatay": {
    "ad": "Boncuk Desenli Fotoğraf Çerçevesi Masaüstü Dekoratif Çerçeve Dikey Yatay",
    "aciklama": "Boncuk desenli, dikey ve yatay kullanılabilen masaüstü fotoğraf çerçevesi.",
-   "fiyat": "329.90",
+   "fiyat": "319.90",
    "stok": "SK-ALB-04",
    "gorsel": [
     "4b1252f7-c3e7-4b50-8b89-a082bd1fd4fc",
@@ -2276,7 +2360,7 @@
   "kalpli-gul-biblo-solmayan-gul-hediye": {
    "ad": "Kalpli Gül Biblo - Solmayan Gül Hediye",
    "aciklama": "Kalp çerçevesi içinde saplı gül bulunan dekoratif biblo.",
-   "fiyat": "219.90",
+   "fiyat": "209.90",
    "stok": "SK-PCT-151",
    "gorsel": [
     "6c01713e-63c3-4197-bced-0d337fad6986",
@@ -2284,6 +2368,18 @@
     "96bcd814-4387-4d26-b0a3-2afbb5efdfd0",
     "f9b36093-b3d1-456c-8cfe-900e2420dfa7",
     "d922c2c4-eedf-43da-b124-861517807eb9"
+   ],
+   "kat": "ev-dekorasyonu"
+  },
+  "katmanli-zen-led-lamba-kagit-dokulu-huzur-veren-isik": {
+   "ad": "Katmanlı Zen LED Lamba - Kâğıt dokulu, huzur veren ışık",
+   "aciklama": "Katmanlı Zen LED Lamba, atölyemizde 3D baskı ile özenle üretilir; 1 renk seçeneği.",
+   "fiyat": "1719.90",
+   "stok": "SK-PCT-839",
+   "gorsel": [
+    "5dbd203c-949f-4686-b502-0e85b0809469",
+    "82c4ad79-c9f8-4662-924f-a39f19424022",
+    "3dcff193-b008-4172-b814-7ce729dd6c95"
    ],
    "kat": "ev-dekorasyonu"
   },
@@ -2424,6 +2520,18 @@
    ],
    "kat": "ev-dekorasyonu"
   },
+  "kure-desenli-led-lamba-duvarlara-yayilan-buyuleyici-desen": {
+   "ad": "Küre Desenli LED Lamba - Duvarlara yayılan büyüleyici desen",
+   "aciklama": "Küre Desenli LED Lamba, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "1129.90",
+   "stok": "SK-PCT-833",
+   "gorsel": [
+    "0a663844-fbe0-4729-b477-ef0256c8c00c",
+    "dbe86ec8-5a0e-4d1b-8164-5ecbce98244a",
+    "647a9030-38b4-428f-a0e9-2ff20692dec9"
+   ],
+   "kat": "ev-dekorasyonu"
+  },
   "led-mumluk-agaclar-3d-baski-yilbasi-dekoru": {
    "ad": "LED Mumluk Ağaçlar - 3D Baskı Yılbaşı Dekoru",
    "aciklama": "LED Mumluk Ağaçlar, içine yerleştirilen LED mum ile sıcak ve yumuşak bir ışık veren dekoratif mumluktur. Atölyemizde 3D baskı ile özenle üretilir; 4 renk seçeneği.",
@@ -2465,6 +2573,26 @@
     "f4cb2a67-4627-4d42-862a-b35e2658f63e",
     "f4d684ef-75fc-4e34-83fb-3e19a675b81a",
     "5ad04899-c1d1-4ed8-b6b7-0821921b75ad"
+   ],
+   "kat": "ev-dekorasyonu"
+  },
+  "mantar-ev-gece-lambasi-cocuk-odasina-masal-isigi": {
+   "ad": "Mantar Ev Gece Lambası - Çocuk odasına masal ışığı",
+   "aciklama": "Mantar Ev Gece Lambası, atölyemizde 3D baskı ile özenle üretilir; 2 renk seçeneği.",
+   "fiyat": "2189.90",
+   "stok": "SK-PCT-818",
+   "gorsel": [
+    "78a37143-203a-449d-9333-5c5e0659075e"
+   ],
+   "kat": "ev-dekorasyonu"
+  },
+  "mantar-led-lamba-evinize-sicak-bir-orman-isigi": {
+   "ad": "Mantar LED Lamba - Evinize sıcak bir orman ışığı",
+   "aciklama": "Mantar LED Lamba, atölyemizde 3D baskı ile özenle üretilir; 2 renk seçeneği.",
+   "fiyat": "1839.90",
+   "stok": "SK-PCT-819",
+   "gorsel": [
+    "d849b1fe-759c-4aac-bca1-8a48d2e9d521"
    ],
    "kat": "ev-dekorasyonu"
   },
@@ -2524,6 +2652,30 @@
     "054fd0c0-3454-4787-b316-c4fcc93d83d7",
     "f8e47241-373b-4350-81ec-1c645c2d7c62",
     "3721b27d-54b6-4a3a-a043-0dde1ca9c7e5"
+   ],
+   "kat": "ev-dekorasyonu"
+  },
+  "mini-led-gece-lambasi-kucuk-boyu-buyuk-sicaklik": {
+   "ad": "Mini LED Gece Lambası - Küçük boyu, büyük sıcaklık",
+   "aciklama": "Mini LED Gece Lambası, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "1079.90",
+   "stok": "SK-PCT-827",
+   "gorsel": [
+    "be7745e1-f871-4585-bc01-a1205e8bb11d",
+    "9cfe9699-1540-405f-92d6-d7030b2666f0",
+    "9f983b38-c6fd-4948-a9fa-f1027c82946d"
+   ],
+   "kat": "ev-dekorasyonu"
+  },
+  "mini-nervurlu-led-lamba-avuc-ici-boyutunda-sicak-isik": {
+   "ad": "Mini Nervürlü LED Lamba - Avuç içi boyutunda sıcak ışık",
+   "aciklama": "Mini Nervürlü LED Lamba, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "1319.90",
+   "stok": "SK-PCT-855",
+   "gorsel": [
+    "afeaff94-3565-4972-9695-895a327c065f",
+    "a449dad3-3184-4f11-bb2d-715404bebcf5",
+    "7a79bfca-cf0e-49a6-b0f8-94d713a11e01"
    ],
    "kat": "ev-dekorasyonu"
   },
@@ -2620,6 +2772,18 @@
    ],
    "kat": "ev-dekorasyonu"
   },
+  "nervurlu-led-masa-lambasi-odaya-yumusak-sicak-bir-isik": {
+   "ad": "Nervürlü LED Masa Lambası - Odaya yumuşak, sıcak bir ışık",
+   "aciklama": "Nervürlü LED Masa Lambası, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "1649.90",
+   "stok": "SK-PCT-823",
+   "gorsel": [
+    "78ec476e-a465-4310-aae1-240d31ccc76c",
+    "38bf8272-ad3f-4666-8508-71b53b210301",
+    "ed68b479-e2da-4eb4-a9d2-d74669bd192f"
+   ],
+   "kat": "ev-dekorasyonu"
+  },
   "nervurlu-led-mumluk-deniz-kabugu-formlu": {
    "ad": "Nervürlü LED Mumluk - Deniz Kabuğu Formlu",
    "aciklama": "Işınsal nervürlü, yuvarlak formlu LED tealight mumluk.",
@@ -2635,6 +2799,18 @@
    ],
    "kat": "ev-dekorasyonu"
   },
+  "nervurlu-sarkit-abajur-sicak-isik-buyuleyici-golgeler": {
+   "ad": "Nervürlü Sarkıt Abajur - Sıcak ışık, büyüleyici gölgeler",
+   "aciklama": "Nervürlü Sarkıt Abajur, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "429.90",
+   "stok": "SK-PCT-865",
+   "gorsel": [
+    "5b0a913c-1b2b-46e0-a413-bb1b994a058f",
+    "25998b71-8637-4356-afa1-ac231c5fd381",
+    "7506acb0-4837-4a81-9272-4e754722b803"
+   ],
+   "kat": "ev-dekorasyonu"
+  },
   "noel-baba-fener-led-mumluk-yilbasi-dekoru": {
    "ad": "Noel Baba Fener - LED Mumluk Yılbaşı Dekoru",
    "aciklama": "Noel Baba Fener, içine yerleştirilen LED mum ile sıcak ve yumuşak bir ışık veren dekoratif mumluktur. Atölyemizde 3D baskı ile özenle üretilir.",
@@ -2644,6 +2820,42 @@
     "6f36b587-4d48-4735-92d7-01a068acf806",
     "24e87bd7-f936-4f39-b3c0-79161253be74",
     "117140d3-dcc5-4179-bbb1-ba71476c789d"
+   ],
+   "kat": "ev-dekorasyonu"
+  },
+  "organik-desenli-sarkit-abajur-duvarlara-yayilan-organik-desen": {
+   "ad": "Organik Desenli Sarkıt Abajur - Duvarlara yayılan organik desen",
+   "aciklama": "Organik Desenli Sarkıt Abajur, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "1059.90",
+   "stok": "SK-PCT-866",
+   "gorsel": [
+    "5d5055a0-db9a-4717-87f2-6afe2a143ad5",
+    "48d67b35-4de7-4934-bba1-ba64a971903d",
+    "49a4aea0-40ce-40f4-bb7b-65cfae8c84ce"
+   ],
+   "kat": "ev-dekorasyonu"
+  },
+  "organik-formlu-tabure-sehpa-oturun-koyun-hayran-kalin": {
+   "ad": "Organik Formlu Tabure Sehpa - Oturun, koyun, hayran kalın",
+   "aciklama": "Organik Formlu Tabure Sehpa, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "3869.90",
+   "stok": "SK-PCT-871",
+   "gorsel": [
+    "545d5fdc-6805-43bc-aa26-705df81cf487",
+    "9dc1888f-9976-48e7-aff0-65d4c4236f51",
+    "06157b37-b95b-41dd-8005-ce67b9840e05"
+   ],
+   "kat": "ev-dekorasyonu"
+  },
+  "organik-yan-sehpa-mobilya-degil-bir-sanat-eseri": {
+   "ad": "Organik Yan Sehpa - Mobilya değil, bir sanat eseri",
+   "aciklama": "Organik Yan Sehpa, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "5479.90",
+   "stok": "SK-PCT-852",
+   "gorsel": [
+    "5cc0d0a1-f9f5-4fca-99ad-fbcadcfed3a2",
+    "bcb34c70-fe0f-4827-8bc9-f230306a0702",
+    "55b88a07-ddec-4123-a8c5-dc1ace0e9292"
    ],
    "kat": "ev-dekorasyonu"
   },
@@ -2742,6 +2954,18 @@
    ],
    "kat": "ev-dekorasyonu"
   },
+  "washi-stili-led-masa-lambasi-yumusak-sicak-sakin-isik": {
+   "ad": "Washi Stili LED Masa Lambası - Yumuşak, sıcak, sakin ışık",
+   "aciklama": "Washi Stili LED Masa Lambası, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "1709.90",
+   "stok": "SK-PCT-874",
+   "gorsel": [
+    "a66dcf4a-dbd9-4ffa-bffb-a93016df3285",
+    "38194d32-fd61-43e0-8b3d-4a21124b3681",
+    "25fd7077-ac97-4a60-8bf9-c2bc483fea07"
+   ],
+   "kat": "ev-dekorasyonu"
+  },
   "yildiz-mumluk-seti-3d-baski-yilbasi-dekoru": {
    "ad": "Yıldız Mumluk Seti - 3D Baskı Yılbaşı Dekoru",
    "aciklama": "Yıldız Mumluk Seti, içine yerleştirilen LED mum ile sıcak ve yumuşak bir ışık veren dekoratif mumluktur. Atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
@@ -2755,6 +2979,18 @@
     "4bda4de9-d22f-4b3a-b73a-3fc51f9623e4"
    ],
    "kat": "ev-dekorasyonu"
+  },
+  "aski-uzatma-kancasi-dolabinizda-iki-kat-fazla-alan": {
+   "ad": "Askı Uzatma Kancası - Dolabınızda iki kat fazla alan",
+   "aciklama": "Askı Uzatma Kancası, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "209.90",
+   "stok": "SK-PCT-845",
+   "gorsel": [
+    "4c2110fe-18f3-4601-a317-ec194d482a94",
+    "2f11b88b-9669-42d3-9b46-553a5f2c9020",
+    "981a8095-9b0e-4289-afd8-3628bbf7665d"
+   ],
+   "kat": "ev-duzeni-ve-saklama"
   },
   "dalga-desenli-kapakli-kutu-dekoratif-saklama-kutusu": {
    "ad": "Dalga Desenli Kapaklı Kutu - Dekoratif Saklama Kutusu",
@@ -2844,6 +3080,30 @@
    ],
    "kat": "ev-duzeni-ve-saklama"
   },
+  "istiflenebilir-duzenleyici-kutu-her-esyaya-duzenli-bir-yer": {
+   "ad": "İstiflenebilir Düzenleyici Kutu - Her eşyaya düzenli bir yer",
+   "aciklama": "İstiflenebilir Düzenleyici Kutu, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "659.90",
+   "stok": "SK-PCT-848",
+   "gorsel": [
+    "bc9dd9d8-9288-40ca-b322-f2c0ecb82688",
+    "2e6be27f-e0b6-4b9f-9279-a583967d58c9",
+    "d53a9390-8654-4243-a9ce-055c0dfa7904"
+   ],
+   "kat": "ev-duzeni-ve-saklama"
+  },
+  "istiflenebilir-duzenleyici-set-masanizda-her-sey-yerli-yerinde": {
+   "ad": "İstiflenebilir Düzenleyici Set - Masanızda her şey yerli yerinde",
+   "aciklama": "İstiflenebilir Düzenleyici Set, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "1239.90",
+   "stok": "SK-PCT-821",
+   "gorsel": [
+    "a43fb6c6-0467-432d-99c3-585bfee361f1",
+    "ecd591fe-ca4d-4a10-9682-2f4351aaaff3",
+    "ec6cba7a-29c9-4360-aaa1-9601c6a7785a"
+   ],
+   "kat": "ev-duzeni-ve-saklama"
+  },
   "istiflenebilir-saklama-kutusu-kapakli-duzenleyici-kutu": {
    "ad": "İstiflenebilir Saklama Kutusu - Kapaklı Düzenleyici Kutu",
    "aciklama": "İstiflenebilir Saklama Kutusu, atölyemizde 3D baskı ile özenle üretilir; 6 renk seçeneği.",
@@ -2853,6 +3113,18 @@
     "6aa7c686-5309-4cee-8fdb-dcaa15f7a047",
     "f530d9d8-ce65-493e-815a-44f650c9276e",
     "ee53d6f9-0ba8-4e3e-a419-6389eeb6cd22"
+   ],
+   "kat": "ev-duzeni-ve-saklama"
+  },
+  "kafes-desenli-saklama-sepeti-mutfakta-tazelik-ve-duzen": {
+   "ad": "Kafes Desenli Saklama Sepeti - Mutfakta tazelik ve düzen",
+   "aciklama": "Kafes Desenli Saklama Sepeti, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "429.90",
+   "stok": "SK-PCT-835",
+   "gorsel": [
+    "fc4a47fe-acb3-4592-818c-2dd489d9e7ca",
+    "5ac27461-f308-4db5-ab02-6ba23f182310",
+    "8f1131c8-ed32-44b1-9ffb-8a615b07ea28"
    ],
    "kat": "ev-duzeni-ve-saklama"
   },
@@ -2896,6 +3168,18 @@
    ],
    "kat": "ev-duzeni-ve-saklama"
   },
+  "kapakli-saklama-kutusu-esyalariniz-duzenli-ve-gizli": {
+   "ad": "Kapaklı Saklama Kutusu - Eşyalarınız düzenli ve gizli",
+   "aciklama": "Kapaklı Saklama Kutusu, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "869.90",
+   "stok": "SK-PCT-849",
+   "gorsel": [
+    "2b08a9c7-55b5-47e8-920e-dcd9d5f8c7a0",
+    "e4545b63-a61f-4afe-8eba-7f3decb63fce",
+    "9128dd66-d124-4d3a-803b-2437662131ac"
+   ],
+   "kat": "ev-duzeni-ve-saklama"
+  },
   "kapakli-saklama-kutusu-seti-2-kutu-ve-tepsi": {
    "ad": "Kapaklı Saklama Kutusu Seti - 2 Kutu ve Tepsi",
    "aciklama": "Pliseli iki kapaklı kutu ve tırtıllı oval tepsiden oluşan saklama seti.",
@@ -2908,6 +3192,30 @@
     "8eee7e9e-8149-4cc0-94ca-2f52541d1246",
     "16ba1e93-6c2c-4a7e-980e-c1427f6b82b3",
     "bfbf2b13-b64a-4443-8986-aa898db3c836"
+   ],
+   "kat": "ev-duzeni-ve-saklama"
+  },
+  "kose-duzenleyici-bos-koseler-artik-ise-yariyor": {
+   "ad": "Köşe Düzenleyici - Boş köşeler artık işe yarıyor",
+   "aciklama": "Köşe Düzenleyici, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "539.90",
+   "stok": "SK-PCT-846",
+   "gorsel": [
+    "c2966f76-fdee-4b34-b0b5-27b3b4ee27ae",
+    "a25e7f7b-7ea5-47be-8523-cb8686fe7ca2",
+    "683fb1a4-7252-4bed-8d9f-c1d4937b9011"
+   ],
+   "kat": "ev-duzeni-ve-saklama"
+  },
+  "kose-tipi-saklama-modulu-koseleri-degerlendiren-akilli-cozum": {
+   "ad": "Köşe Tipi Saklama Modülü - Köşeleri değerlendiren akıllı çözüm",
+   "aciklama": "Köşe Tipi Saklama Modülü, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "879.90",
+   "stok": "SK-PCT-832",
+   "gorsel": [
+    "102d6849-7215-4a38-83d8-20bc207f6ead",
+    "de2c54cb-d2a4-4a6a-a290-517971ae6b3e",
+    "18b8b070-51d2-4070-be1a-ebc919e8019d"
    ],
    "kat": "ev-duzeni-ve-saklama"
   },
@@ -2960,6 +3268,18 @@
     "f18ae3c4-7034-471d-ad0c-ac220948229a",
     "e130dc96-0c27-405c-8ec1-dbf695029194",
     "a57baafc-a57f-4328-b36f-adf1668c3b45"
+   ],
+   "kat": "ev-duzeni-ve-saklama"
+  },
+  "moduler-egimli-sepet-duvarda-da-masada-da-duzen": {
+   "ad": "Modüler Eğimli Sepet - Duvarda da masada da düzen",
+   "aciklama": "Modüler Eğimli Sepet, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "1279.90",
+   "stok": "SK-PCT-870",
+   "gorsel": [
+    "cc0429a5-cde7-4ea5-bd93-446977991632",
+    "e61af493-e0ff-4562-ad62-98ab0f826690",
+    "aabc6e8f-c70f-4d8a-8dd1-a1b69f8fbeb9"
    ],
    "kat": "ev-duzeni-ve-saklama"
   },
@@ -4032,6 +4352,16 @@
    ],
    "kat": "makyaj-ve-taki-duzenleyici"
   },
+  "gul-formlu-makyaj-fircaligi-makyaj-masanizda-acan-bir-gul": {
+   "ad": "Gül Formlu Makyaj Fırçalığı - Makyaj masanızda açan bir gül",
+   "aciklama": "Gül Formlu Makyaj Fırçalığı, atölyemizde 3D baskı ile özenle üretilir; 6 renk seçeneği.",
+   "fiyat": "569.90",
+   "stok": "SK-PCT-817",
+   "gorsel": [
+    "0ea0d686-73b4-4088-97db-69cb8676e879"
+   ],
+   "kat": "makyaj-ve-taki-duzenleyici"
+  },
   "guve-desenli-tarot-kutusu-kabartmali-kart-kutusu": {
    "ad": "Güve Desenli Tarot Kutusu - Kabartmalı Kart Kutusu",
    "aciklama": "Güve Desenli Tarot Kutusu, atölyemizde 3D baskı ile özenle üretilir; 5 renk seçeneği.",
@@ -4781,6 +5111,18 @@
    ],
    "kat": "makyaj-ve-taki-duzenleyici"
   },
+  "nervurlu-mucevher-kutusu-kucuk-degerlilerinize-zarif-bir-yuva": {
+   "ad": "Nervürlü Mücevher Kutusu - Küçük değerlilerinize zarif bir yuva",
+   "aciklama": "Nervürlü Mücevher Kutusu, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "249.90",
+   "stok": "SK-PCT-867",
+   "gorsel": [
+    "b9249e9d-d1fc-4d05-98c0-cb91b53c94dd",
+    "1093d91e-77d1-44e9-a5e9-b800d889cca9",
+    "e338694d-8203-4d2c-a817-ab63d08bf21f"
+   ],
+   "kat": "makyaj-ve-taki-duzenleyici"
+  },
   "peri-figurlu-fircalik-silk-parlak-makyaj-fircaligi": {
    "ad": "Peri Figürlü Fırçalık - Makyaj Fırçalığı",
    "aciklama": "Peri Figürlü Fırçalık, makyaj fırçalarınızı ve kalemlerinizi dik ve düzenli tutan dekoratif fırçalıktır. Atölyemizde 3D baskı ile özenle üretilir; 12 renk seçeneği.",
@@ -5194,7 +5536,7 @@
   "domino-seti-modern-tasarim-kutulu-domino": {
    "ad": "Domino Seti - Modern Tasarım Kutulu Domino",
    "aciklama": "Belirgin noktalı 28 taşlı, saklama kutulu modern domino seti.",
-   "fiyat": "829.90",
+   "fiyat": "819.90",
    "stok": "SK-PCT-222",
    "gorsel": [
     "d86b373f-48fd-460e-b524-eedcdc7ec976",
@@ -5230,7 +5572,7 @@
   "iskambil-karti-kutusu-miknatisli-kart-saklama-kutusu": {
    "ad": "İskambil Kartı Kutusu - Mıknatıslı Kart Saklama Kutusu",
    "aciklama": "İskambil Kartı Kutusu, atölyemizde 3D baskı ile özenle üretilir; 5 renk seçeneği.",
-   "fiyat": "229.90",
+   "fiyat": "219.90",
    "stok": "SK-PCT-724",
    "gorsel": [
     "0c3e0ef3-919e-4693-a09e-b1c656eae594",
@@ -5480,6 +5822,18 @@
    ],
    "kat": "masaustu-ve-ofis"
   },
+  "ayarlanabilir-tablet-standi-ekraniniz-istediginiz-acida": {
+   "ad": "Ayarlanabilir Tablet Standı - Ekranınız istediğiniz açıda",
+   "aciklama": "Ayarlanabilir Tablet Standı, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "659.90",
+   "stok": "SK-PCT-844",
+   "gorsel": [
+    "b439c7e5-7ee4-4fc3-9e62-1c6b36aa5212",
+    "7fa1e1ea-1652-4d2f-942e-e6b471f9c37c",
+    "dbb7dca7-2f90-46da-a7ce-0f94f383f7b3"
+   ],
+   "kat": "masaustu-ve-ofis"
+  },
   "bogumlu-kalemlik-masaustu-kalem-duzenleyici": {
    "ad": "Boğumlu Kalemlik - Masaüstü Kalem Düzenleyici",
    "aciklama": "Boğumlu Kalemlik, atölyemizde 3D baskı ile özenle üretilir; 6 renk seçeneği.",
@@ -5554,6 +5908,18 @@
    ],
    "kat": "masaustu-ve-ofis"
   },
+  "dokulu-kartvizitlik-masanizda-prestijli-bir-durus": {
+   "ad": "Dokulu Kartvizitlik - Masanızda prestijli bir duruş",
+   "aciklama": "Dokulu Kartvizitlik, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "209.90",
+   "stok": "SK-PCT-864",
+   "gorsel": [
+    "cd57cad2-fdcb-4041-bb17-b9723968b172",
+    "67daf2b1-412d-4411-affd-fdf9bdaf428b",
+    "0eb0b23c-46de-4a0e-945d-7b2603551b90"
+   ],
+   "kat": "masaustu-ve-ofis"
+  },
   "fermuarli-sisme-mont-kalemlik-silk-parlak-3d-baski": {
    "ad": "Fermuarlı Şişme Mont Kalemlik - 3D Baskı",
    "aciklama": "Fermuarlı Şişme Mont Kalemlik, kalem, makas ve masa gereçlerini bir arada tutan dekoratif kalemliktir; makyaj fırçalığı olarak da kullanılabilir. Atölyemizde 3D baskı ile özenle üretilir; 12 renk seçe",
@@ -5615,6 +5981,18 @@
     "93527f6c-12a5-499d-aa9a-532c038ea3c4",
     "2bc22b4e-b9b1-49ec-ba8e-27c247393c4f",
     "bfb60607-f1f4-429c-ae3b-7bf6759ddf4c"
+   ],
+   "kat": "masaustu-ve-ofis"
+  },
+  "istiflenebilir-mini-duzenleyici-atas-ve-raptiyelere-renkli-yuva": {
+   "ad": "İstiflenebilir Mini Düzenleyici - Ataş ve raptiyelere renkli yuva",
+   "aciklama": "İstiflenebilir Mini Düzenleyici, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "209.90",
+   "stok": "SK-PCT-858",
+   "gorsel": [
+    "5d0b076f-be90-49d0-bca0-5753f53dfa01",
+    "1ee6bef7-5656-4bd9-83aa-439b051fe35e",
+    "16e30a49-6f87-4166-9de4-366ad0bb0623"
    ],
    "kat": "masaustu-ve-ofis"
   },
@@ -5896,6 +6274,18 @@
    ],
    "kat": "masaustu-ve-ofis"
   },
+  "organik-kalemlik-masaniza-heykelsi-bir-dokunus": {
+   "ad": "Organik Kalemlik - Masanıza heykelsi bir dokunuş",
+   "aciklama": "Organik Kalemlik, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "389.90",
+   "stok": "SK-PCT-857",
+   "gorsel": [
+    "18b94c51-c108-40a1-9f81-ba77dfad6585",
+    "c6830e25-0d74-4df9-ba06-d768c6fc2c5c",
+    "971dc896-b116-4bdd-b14a-6228cd6b75aa"
+   ],
+   "kat": "masaustu-ve-ofis"
+  },
   "petek-delikli-kalemlik-kure-formlu-kalem-duzenleyici": {
    "ad": "Petek Delikli Kalemlik - Küre Formlu Kalem Düzenleyici",
    "aciklama": "Petek Delikli Kalemlik, atölyemizde 3D baskı ile özenle üretilir; 6 renk seçeneği.",
@@ -5956,6 +6346,18 @@
    ],
    "kat": "masaustu-ve-ofis"
   },
+  "surgu-kapakli-masa-duzenleyici-masanizda-sade-ve-duzenli-bir-alan": {
+   "ad": "Sürgü Kapaklı Masa Düzenleyici - Masanızda sade ve düzenli bir alan",
+   "aciklama": "Sürgü Kapaklı Masa Düzenleyici, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "419.90",
+   "stok": "SK-PCT-859",
+   "gorsel": [
+    "1c26ffb6-151c-453f-95fa-72b2027bf9c6",
+    "1cb7f8a5-7d2e-40c7-bf80-e5ab7abe5c9c",
+    "838dbdea-4bd3-4711-b471-394c4d22962e"
+   ],
+   "kat": "masaustu-ve-ofis"
+  },
   "tasarim-kulaklik-standi-agir-tabanli": {
    "ad": "Tasarım Kulaklık Standı - Ağır Tabanlı",
    "aciklama": "Yuvarlak tabanlı, kavisli askılı masaüstü kulaklık standı.",
@@ -5985,6 +6387,18 @@
     "420c1145-4f04-446a-bf59-9003d39c368d",
     "05125812-098c-4baa-873a-a701822259ec",
     "ffb6fa54-5c74-436b-8bf9-83543dc478ab"
+   ],
+   "kat": "masaustu-ve-ofis"
+  },
+  "voronoi-kalemlik-masaniza-dogadan-ilham": {
+   "ad": "Voronoi Kalemlik - Masanıza doğadan ilham",
+   "aciklama": "Voronoi Kalemlik, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "209.90",
+   "stok": "SK-PCT-869",
+   "gorsel": [
+    "6503fe48-8ad7-4a28-a429-9a73a97f318c",
+    "7ba36479-4a67-4e96-9828-c3796309e67e",
+    "d05e9f82-61cc-49b4-9bdb-3dfdb4b1f881"
    ],
    "kat": "masaustu-ve-ofis"
   },
@@ -6034,6 +6448,18 @@
    ],
    "kat": "mutfak-ve-sofra"
   },
+  "acik-dokulu-dekoratif-kase-havadar-tasarim-sik-sunum": {
+   "ad": "Açık Dokulu Dekoratif Kase - Havadar tasarım, şık sunum",
+   "aciklama": "Açık Dokulu Dekoratif Kase, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "509.90",
+   "stok": "SK-PCT-876",
+   "gorsel": [
+    "82cdbe8a-f675-4a08-b3e6-c828a5344f87",
+    "44cdc350-48f4-4cf2-af11-a69b24694b42",
+    "d9a5cc4a-acc8-4374-a1b7-59fae2e62359"
+   ],
+   "kat": "mutfak-ve-sofra"
+  },
   "agac-formlu-anahtarlik-kasesi-antre-ve-masa-icin-dekoratif-anahtar-ve-taki-kabi": {
    "ad": "Ağaç Formlu Anahtarlık Kasesi – Antre ve Masa İçin Dekoratif Anahtar ve Takı Kabı",
    "aciklama": "Ağaç formlu anahtarlık kasesi, zen desenli taban, kıvrımlı ağaç gövde ve dalgalı kenarlı kaseden oluşan özgün tasarımıyla antre, çalışma masası, komodin ve konsollarda dikkat çekici bir dekor sağlar.",
@@ -6049,7 +6475,7 @@
   "ahsap-dokulu-yuvarlak-tepsi-seti-3-lu-ic-ice": {
    "ad": "Ahşap Dokulu Yuvarlak Tepsi Seti - 3'lü İç İçe",
    "aciklama": "Ahşap damar ve yıllık halka dokulu, iç içe geçen 3'lü yuvarlak tepsi seti.",
-   "fiyat": "1159.90",
+   "fiyat": "1139.90",
    "stok": "SK-PCT-061",
    "gorsel": [
     "8dda98b0-fcd0-4808-8c97-f8933feb0993",
@@ -6059,6 +6485,18 @@
     "931bed3a-1fde-4e9c-8b28-b7a89bf54aee",
     "440d511c-fdf3-4ae0-9e4b-73876dffc75a",
     "73ba49e9-16ef-4108-bda4-5b204dfe661a"
+   ],
+   "kat": "mutfak-ve-sofra"
+  },
+  "ayakli-organik-meyvelik-meyveleriniz-sanat-eseri-gibi": {
+   "ad": "Ayaklı Organik Meyvelik - Meyveleriniz sanat eseri gibi",
+   "aciklama": "Ayaklı Organik Meyvelik, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "869.90",
+   "stok": "SK-PCT-856",
+   "gorsel": [
+    "303dbf4c-f432-42cc-a92e-5665cb0fbee0",
+    "6560bed4-754e-444e-8a9a-40470871f3b8",
+    "6fedafc9-b8d1-4f47-b454-c6bc5c71f6fb"
    ],
    "kat": "mutfak-ve-sofra"
   },
@@ -6132,6 +6570,18 @@
    ],
    "kat": "mutfak-ve-sofra"
   },
+  "cift-tabanli-catal-kasiklik-ister-lavaboya-akitin-ister-tepside-toplayin": {
+   "ad": "Çift Tabanlı Çatal Kaşıklık - İster lavaboya akıtın, ister tepside toplayın",
+   "aciklama": "Çift Tabanlı Çatal Kaşıklık, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "779.90",
+   "stok": "SK-PCT-860",
+   "gorsel": [
+    "d68a7166-ab89-45cf-b407-4a64e3f1be7c",
+    "f5ff86a6-cc29-4c4b-8457-fbb9ac8e26fd",
+    "6cf97c8e-c3b0-4cd6-9b1a-69d18f461b79"
+   ],
+   "kat": "mutfak-ve-sofra"
+  },
   "dalgali-desenli-kagit-mendil-kutusu-kapakli": {
    "ad": "Dalgalı Desenli Kağıt Mendil Kutusu - Kapaklı",
    "aciklama": "Dalga dokulu gövdeli, standart kutu mendillere uygun dekoratif mendil kutusu.",
@@ -6169,7 +6619,7 @@
   "dalgali-kenarli-pasta-ve-tatli-sunum-tabagi-24-cm": {
    "ad": "Dalgalı Kenarlı Pasta ve Tatlı Sunum Tabağı - 24 cm",
    "aciklama": "Fırfırlı dalga kenarlı, 24 cm çaplı pasta ve tatlı sunum tabağı.",
-   "fiyat": "559.90",
+   "fiyat": "549.90",
    "stok": "SK-PCT-055",
    "gorsel": [
     "17395c51-85c2-4642-81cf-08a6b9ac330d",
@@ -6277,6 +6727,18 @@
    ],
    "kat": "mutfak-ve-sofra"
   },
+  "egimli-tabanli-catal-kasiklik-icinde-su-birikmez": {
+   "ad": "Eğimli Tabanlı Çatal Kaşıklık - İçinde su birikmez",
+   "aciklama": "Eğimli Tabanlı Çatal Kaşıklık, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "629.90",
+   "stok": "SK-PCT-862",
+   "gorsel": [
+    "ff110ca9-cc03-407a-a76f-f0a7c79bd4a5",
+    "6856c8a4-2083-4f85-a75f-56d28c34bcc4",
+    "9fa82dcc-97ad-4c41-b220-fa8262fb014c"
+   ],
+   "kat": "mutfak-ve-sofra"
+  },
   "filte-kapakli-dekoratif-kase-ag-dokulu": {
    "ad": "Filte Kapaklı Dekoratif Kase - Ağ Dokulu",
    "aciklama": "Ağ örgü desenli gövdeli, topuz kapaklı modern dekoratif kase.",
@@ -6317,6 +6779,30 @@
     "c5928ba9-f434-47ea-973f-0cfd9448fa0e",
     "61cc76c7-bd83-44fe-9d7f-0da3db6ef422",
     "789cb21c-94e3-403e-8d3a-350875df4a08"
+   ],
+   "kat": "mutfak-ve-sofra"
+  },
+  "geometrik-antre-kasesi-anahtarlariniza-zarif-bir-durak": {
+   "ad": "Geometrik Antre Kasesi - Anahtarlarınıza zarif bir durak",
+   "aciklama": "Geometrik Antre Kasesi, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "499.90",
+   "stok": "SK-PCT-838",
+   "gorsel": [
+    "7402bd10-e69c-4946-a45a-fc0c923700f8",
+    "59144c48-84e3-4bf3-954a-19c4bbd0a9d2",
+    "c689fab5-7c64-4ca4-b370-eaff065bb761"
+   ],
+   "kat": "mutfak-ve-sofra"
+  },
+  "geometrik-kafes-tepsi-masaniza-mimari-bir-dokunus": {
+   "ad": "Geometrik Kafes Tepsi - Masanıza mimari bir dokunuş",
+   "aciklama": "Geometrik Kafes Tepsi, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "369.90",
+   "stok": "SK-PCT-831",
+   "gorsel": [
+    "1d74e7d8-c934-4ca7-a81c-53db5edbd9f5",
+    "20bcaa5a-53e7-4a56-8aa6-6ac8a13cbd4b",
+    "fbd66a32-b02d-4bfd-ae98-86aaf5a29e37"
    ],
    "kat": "mutfak-ve-sofra"
   },
@@ -6375,6 +6861,30 @@
     "e441762a-baea-46b3-a1de-ce57f82b3587",
     "bc914309-24b8-4b20-b472-4fb92298f325",
     "8273b010-3058-4eb9-8800-7cfa6f7ba835"
+   ],
+   "kat": "mutfak-ve-sofra"
+  },
+  "illuzyon-izgarali-oval-tepsi-bakis-acisina-gore-kaybolan-tepsi": {
+   "ad": "İllüzyon Izgaralı Oval Tepsi - Bakış açısına göre kaybolan tepsi",
+   "aciklama": "İllüzyon Izgaralı Oval Tepsi, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "539.90",
+   "stok": "SK-PCT-873",
+   "gorsel": [
+    "5cb7102d-773e-4a1d-80ae-5967de724db2",
+    "21f8c1e0-b80e-4e31-b27e-df50d1fdda04",
+    "4bc491ba-7b55-42dd-a96c-2fb667f73f40"
+   ],
+   "kat": "mutfak-ve-sofra"
+  },
+  "istiflenebilir-sebze-meyve-sepeti-meyve-ve-sebzeler-daha-uzun-taze": {
+   "ad": "İstiflenebilir Sebze Meyve Sepeti - Meyve ve sebzeler daha uzun taze",
+   "aciklama": "İstiflenebilir Sebze Meyve Sepeti, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "619.90",
+   "stok": "SK-PCT-828",
+   "gorsel": [
+    "399ef71e-6e0f-4c4e-a213-051f48ef29a3",
+    "914b8ab3-72d4-4110-89ea-419ab2faaf01",
+    "e9402e80-3e37-4f0d-bf08-d7173c8717c8"
    ],
    "kat": "mutfak-ve-sofra"
   },
@@ -6453,6 +6963,18 @@
    ],
    "kat": "mutfak-ve-sofra"
   },
+  "kafes-desenli-dekoratif-tepsi-kucuk-esyalara-sik-bir-yuva": {
+   "ad": "Kafes Desenli Dekoratif Tepsi - Küçük eşyalara şık bir yuva",
+   "aciklama": "Kafes Desenli Dekoratif Tepsi, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "359.90",
+   "stok": "SK-PCT-820",
+   "gorsel": [
+    "6b28a673-b56a-4f67-b014-5f9dd04022ea",
+    "453c5543-2884-4d4c-a76f-54c536efe55b",
+    "f831908d-4f1a-4786-bc9d-62aca07b68a9"
+   ],
+   "kat": "mutfak-ve-sofra"
+  },
   "kapakli-file-desenli-dekoratif-kase-anahtar-taki-ve-aksesuar-icin-saklama-kabi": {
    "ad": "Kapaklı File Desenli Dekoratif Kase – Anahtar, Takı ve Aksesuar İçin Saklama Kabı",
    "aciklama": "Kapaklı file desenli dekoratif kase, açık file desenli gövdesi ve tutamaklı düz kapağıyla salon, antre, yatak odası ve ofiste modern bir görünüm sağlar.",
@@ -6462,6 +6984,18 @@
     "b7e0e469-d23b-41a4-91cb-b84ac4096ccd",
     "62be6979-04c1-4a79-8c19-d8c0297b197a",
     "3367c68c-0b98-4bd0-b947-749eece8052a"
+   ],
+   "kat": "mutfak-ve-sofra"
+  },
+  "kapakli-file-meyvelik-meyveler-hem-korunur-hem-nefes-alir": {
+   "ad": "Kapaklı File Meyvelik - Meyveler hem korunur hem nefes alır",
+   "aciklama": "Kapaklı File Meyvelik, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "389.90",
+   "stok": "SK-PCT-841",
+   "gorsel": [
+    "12d2190e-b84c-4961-9444-905e443b3faa",
+    "c32ac3ee-636e-477c-92bd-1e28ca0c0475",
+    "84606146-c09e-4dd6-a39a-c610f7103d29"
    ],
    "kat": "mutfak-ve-sofra"
   },
@@ -6524,6 +7058,30 @@
    ],
    "kat": "mutfak-ve-sofra"
   },
+  "kendini-bosaltan-sungerlik-tezgahta-su-birikintisine-son": {
+   "ad": "Kendini Boşaltan Süngerlik - Tezgahta su birikintisine son",
+   "aciklama": "Kendini Boşaltan Süngerlik, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "279.90",
+   "stok": "SK-PCT-863",
+   "gorsel": [
+    "f5a03b8b-3ba9-425b-8b71-5c14571ee159",
+    "47f01508-ba30-41a5-bb39-e5b73778a429",
+    "367f976f-1856-494a-822d-db2014fd4abd"
+   ],
+   "kat": "mutfak-ve-sofra"
+  },
+  "koltuk-kolcak-tepsisi-kahveniz-koltukta-guvende": {
+   "ad": "Koltuk Kolçak Tepsisi - Kahveniz koltukta güvende",
+   "aciklama": "Koltuk Kolçak Tepsisi, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "459.90",
+   "stok": "SK-PCT-840",
+   "gorsel": [
+    "9b84ee14-fd78-46d8-9fc0-fc0797cfb462",
+    "e9f6d705-f1d4-4040-b316-94937b5f3e69",
+    "8b67c9d7-90f1-494b-82f0-c4709b906c3f"
+   ],
+   "kat": "mutfak-ve-sofra"
+  },
   "kulplu-kapitone-vanity-tepsisi-silk-parlak-makyaj-organizeri": {
    "ad": "Kulplu Kapitone Vanity Tepsisi - Makyaj Organizeri",
    "aciklama": "Kulplu Kapitone Vanity Tepsisi, makyaj ürünlerinizi, fırçalarınızı ve bakım ürünlerinizi tek yerde toplayan dekoratif makyaj düzenleyicidir. Atölyemizde 3D baskı ile özenle üretilir; 12 renk seçeneği.",
@@ -6565,6 +7123,18 @@
    ],
    "kat": "mutfak-ve-sofra"
   },
+  "lavabo-sungerligi-sungeriniz-hep-kuru-ve-hijyenik": {
+   "ad": "Lavabo Süngerliği - Süngeriniz hep kuru ve hijyenik",
+   "aciklama": "Lavabo Süngerliği, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "329.90",
+   "stok": "SK-PCT-822",
+   "gorsel": [
+    "c70f31ea-c066-4b67-b14a-f793cf080a00",
+    "5c75ac6d-bca2-4f4a-95d3-21a33e0565fa",
+    "6ddf2621-379f-4317-afa9-522cfee86038"
+   ],
+   "kat": "mutfak-ve-sofra"
+  },
   "limon-ayakli-pasta-standi-cupcake-sunum-standi": {
    "ad": "Limon Ayaklı Pasta Standı - Cupcake Sunum Standı",
    "aciklama": "Üç limon ayak üzerinde duran neşeli pasta ve cupcake standı.",
@@ -6574,6 +7144,18 @@
     "dcbe36b7-ea76-4609-8b14-685d35cf6f2a",
     "b6df68de-3245-45c6-b529-956913d69306",
     "69bf22a5-e279-4d93-b351-9207b041d4b5"
+   ],
+   "kat": "mutfak-ve-sofra"
+  },
+  "mercan-desenli-dekoratif-kase-iki-renk-tek-muhtesem-kase": {
+   "ad": "Mercan Desenli Dekoratif Kase - İki renk, tek muhteşem kase",
+   "aciklama": "Mercan Desenli Dekoratif Kase, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "1079.90",
+   "stok": "SK-PCT-878",
+   "gorsel": [
+    "4f846c9c-0484-4650-a735-83195ff4a5b3",
+    "9dd57acd-73b7-4856-833b-82a1bc6a66e9",
+    "334125fb-e792-4c3e-8b57-a27aef6ac2bd"
    ],
    "kat": "mutfak-ve-sofra"
   },
@@ -6589,6 +7171,18 @@
     "84168f07-db73-4bf3-b723-702ce13f299e",
     "8a35b32c-14f3-4665-b33d-586ae66a566e",
     "5856c2cc-7f14-4628-bf00-1c0f9f6159ba"
+   ],
+   "kat": "mutfak-ve-sofra"
+  },
+  "mutfak-bezi-tutucu-bezler-hep-elinizin-altinda": {
+   "ad": "Mutfak Bezi Tutucu - Bezler hep elinizin altında",
+   "aciklama": "Mutfak Bezi Tutucu, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "209.90",
+   "stok": "SK-PCT-830",
+   "gorsel": [
+    "2908e655-6d9b-4942-b0d0-aaf9feaec0f3",
+    "55e14de7-6f0e-4136-a7c5-27dc89c6eaab",
+    "f2821dea-fa7f-48b6-9495-d738d1cbe884"
    ],
    "kat": "mutfak-ve-sofra"
   },
@@ -6613,6 +7207,30 @@
     "f1a97882-64e8-4694-b54c-8729a869e0b2",
     "ec990d81-7af9-4d22-a7cd-8c9e13a79cf7",
     "16344ff6-020e-49f6-94e1-1d138f7d0aae"
+   ],
+   "kat": "mutfak-ve-sofra"
+  },
+  "nervurlu-bardak-dispenseri-kahve-koseniz-artik-duzenli": {
+   "ad": "Nervürlü Bardak Dispenseri - Kahve köşeniz artık düzenli",
+   "aciklama": "Nervürlü Bardak Dispenseri, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "299.90",
+   "stok": "SK-PCT-853",
+   "gorsel": [
+    "652c12dc-3414-4b98-bc8c-03326927eea2",
+    "889bb03a-be61-4492-a5d9-0c68c9bdf7f2",
+    "d0d48a59-c219-40a5-a10a-2240e88a5406"
+   ],
+   "kat": "mutfak-ve-sofra"
+  },
+  "nervurlu-catal-kasiklik-tezgahiniz-hep-kuru-kalsin": {
+   "ad": "Nervürlü Çatal Kaşıklık - Tezgahınız hep kuru kalsın",
+   "aciklama": "Nervürlü Çatal Kaşıklık, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "2649.90",
+   "stok": "SK-PCT-847",
+   "gorsel": [
+    "1ec200af-a408-43bf-a117-5f4e01381a53",
+    "47bd6c5c-edee-4cb9-b5bd-5d73944f37af",
+    "38119722-3e87-44e7-aa1f-d333de9d7f28"
    ],
    "kat": "mutfak-ve-sofra"
   },
@@ -6693,6 +7311,42 @@
    ],
    "kat": "mutfak-ve-sofra"
   },
+  "organik-desenli-pecetelik-sofraniza-zarif-bir-dokunus": {
+   "ad": "Organik Desenli Peçetelik - Sofranıza zarif bir dokunuş",
+   "aciklama": "Organik Desenli Peçetelik, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "559.90",
+   "stok": "SK-PCT-872",
+   "gorsel": [
+    "3dd58edd-1948-4489-a6fb-50a2d0571e58",
+    "92971178-c62a-4b5c-a638-4f461fa33d29",
+    "75159d93-d0c7-478f-81cb-e04a0b15e0c0"
+   ],
+   "kat": "mutfak-ve-sofra"
+  },
+  "petek-dokulu-yuvarlak-tepsi-isik-ve-golgeyle-oynayan-doku": {
+   "ad": "Petek Dokulu Yuvarlak Tepsi - Işık ve gölgeyle oynayan doku",
+   "aciklama": "Petek Dokulu Yuvarlak Tepsi, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "419.90",
+   "stok": "SK-PCT-861",
+   "gorsel": [
+    "de057ada-6b93-4dea-8d2c-d00dfc15d1cf",
+    "b88e21e8-68db-4393-a03a-8888f5595d35",
+    "185887be-d891-40ea-a5d1-7a48357c2e78"
+   ],
+   "kat": "mutfak-ve-sofra"
+  },
+  "pileli-dekoratif-kase-isikla-canlanan-ince-pileler": {
+   "ad": "Pileli Dekoratif Kase - Işıkla canlanan ince pileler",
+   "aciklama": "Pileli Dekoratif Kase, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "949.90",
+   "stok": "SK-PCT-854",
+   "gorsel": [
+    "aee6c1e4-a82c-4ba9-82e1-5db301cccbe7",
+    "94a61fa7-c7f8-4204-b18d-64f388bdeb4c",
+    "0049b890-2b2b-4631-8a20-5c8c70345e7c"
+   ],
+   "kat": "mutfak-ve-sofra"
+  },
   "pilili-ayakli-dekoratif-pasta-standi-23-cm": {
    "ad": "Pilili Ayaklı Dekoratif Pasta Standı - 23 cm",
    "aciklama": "Düz geniş tablalı, pilili ayaklı tek katlı pasta standı.",
@@ -6732,6 +7386,78 @@
     "2ef63d2a-916f-4c7d-85da-4db302b49964",
     "e723a562-bf16-4fd6-a971-640a147e75bf",
     "8a32ab7f-9f22-4fa8-998d-e0c2b6b0b708"
+   ],
+   "kat": "mutfak-ve-sofra"
+  },
+  "seffaf-etkili-kafes-kase-bakis-acisiyla-degisen-desen": {
+   "ad": "Şeffaf Etkili Kafes Kase - Bakış açısıyla değişen desen",
+   "aciklama": "Şeffaf Etkili Kafes Kase, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "279.90",
+   "stok": "SK-PCT-836",
+   "gorsel": [
+    "d6fe11fd-f69d-405c-9c22-e1e04a62c290",
+    "ab1f35a9-b7ce-41cc-abf6-bd10ab36eac6",
+    "67e18472-d5d4-4255-a04a-78e07b8248ba"
+   ],
+   "kat": "mutfak-ve-sofra"
+  },
+  "spiral-kafes-dekoratif-kase-masanizin-yeni-gozdesi": {
+   "ad": "Spiral Kafes Dekoratif Kase - Masanızın yeni gözdesi",
+   "aciklama": "Spiral Kafes Dekoratif Kase, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "489.90",
+   "stok": "SK-PCT-825",
+   "gorsel": [
+    "d81fccba-fba3-49ec-a599-fd625db0c16a",
+    "3e9ff696-135d-4b6e-b536-b4e6f69bd25d",
+    "41cdf4e7-627e-474f-af79-c75b56f1bf23"
+   ],
+   "kat": "mutfak-ve-sofra"
+  },
+  "suzgecli-catal-kasiklik-islak-catal-kasiklar-hep-kuru": {
+   "ad": "Süzgeçli Çatal Kaşıklık - Islak çatal kaşıklar hep kuru",
+   "aciklama": "Süzgeçli Çatal Kaşıklık, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "579.90",
+   "stok": "SK-PCT-826",
+   "gorsel": [
+    "9ef1dd49-4970-4678-b28a-57548809e886",
+    "cbbcb7fa-dc46-4340-8962-038976a6a0f9",
+    "00e88abb-c58b-4b46-b2d2-4a08464b86cc"
+   ],
+   "kat": "mutfak-ve-sofra"
+  },
+  "voronoi-desenli-pecetelik-dayanikli-zarif-kalici": {
+   "ad": "Voronoi Desenli Peçetelik - Dayanıklı, zarif, kalıcı",
+   "aciklama": "Voronoi Desenli Peçetelik, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "619.90",
+   "stok": "SK-PCT-877",
+   "gorsel": [
+    "7095df95-a4aa-4a57-b337-7b19e33fbd59",
+    "846f1a12-e102-492e-9a94-f1ac6aa3c6d5",
+    "0eabc58f-9215-47aa-a2ab-0bc1eb9bc664"
+   ],
+   "kat": "mutfak-ve-sofra"
+  },
+  "voronoi-pecetelik-sofraniza-modern-bir-dokunus": {
+   "ad": "Voronoi Peçetelik - Sofranıza modern bir dokunuş",
+   "aciklama": "Voronoi Peçetelik, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "269.90",
+   "stok": "SK-PCT-824",
+   "gorsel": [
+    "c3a13141-2012-48ea-88ef-e0717e698d15",
+    "bab468c0-072f-48b5-8656-f4b82ea2f82c",
+    "84d1ef85-62fe-4667-bc33-c3482668ecef"
+   ],
+   "kat": "mutfak-ve-sofra"
+  },
+  "yayli-tabanli-obje-tepsisi-esyalarinizi-yumusacik-karsilar": {
+   "ad": "Yaylı Tabanlı Obje Tepsisi - Eşyalarınızı yumuşacık karşılar",
+   "aciklama": "Yaylı Tabanlı Obje Tepsisi, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "289.90",
+   "stok": "SK-PCT-850",
+   "gorsel": [
+    "82981a5c-b340-40bd-b3b5-de6ed11c7878",
+    "2240e60a-48bb-4cca-98d5-d617cc67f627",
+    "861043d8-6a76-4fd2-9e2e-55c0b74d68ac"
    ],
    "kat": "mutfak-ve-sofra"
   },
@@ -8543,7 +9269,7 @@
   "japandi-vazo-seti-3-lu-nervurlu": {
    "ad": "Nervürlü Amfora Vazo Seti - 3'lü",
    "aciklama": "Üç farklı boyda, sık nervürlü Japandi vazo seti.",
-   "fiyat": "219.90",
+   "fiyat": "209.90",
    "stok": "SK-PCT-156",
    "gorsel": [
     "23d7da22-5e2b-4d91-b029-8166f03cb339",
@@ -10507,6 +11233,18 @@
    ],
    "kat": "vazo-ve-saksi"
   },
+  "voronoi-desenli-saksi-kabi-bitkiniz-icin-heykelsi-bir-kilif": {
+   "ad": "Voronoi Desenli Saksı Kabı - Bitkiniz için heykelsi bir kılıf",
+   "aciklama": "Voronoi Desenli Saksı Kabı, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.",
+   "fiyat": "489.90",
+   "stok": "SK-PCT-875",
+   "gorsel": [
+    "8bc98fad-7871-4198-85b4-5050f8da7137",
+    "d0bc815e-1225-4ab2-ab93-1809041334bb",
+    "b515fc73-26f6-43ff-9217-5601edb5c355"
+   ],
+   "kat": "vazo-ve-saksi"
+  },
   "voronoi-vazo-kuru-cicek-ve-pampas-vazosu": {
    "ad": "Voronoi Vazo - Kuru Çiçek ve Pampas Vazosu",
    "aciklama": "Voronoi Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için tasarlanmış dekoratif vazodur. Atölyemizde 3D baskı ile özenle üretilir; 8 renk seçeneği.",
@@ -10612,7 +11350,7 @@
   "yuvarlak-duvar-saksisi-halka-cerceveli-askili-saksi": {
    "ad": "Yuvarlak Duvar Saksısı - Halka Çerçeveli Askılı Saksı",
    "aciklama": "Halka çerçevenin alt yarısında saksısı bulunan yuvarlak duvar saksısı.",
-   "fiyat": "359.90",
+   "fiyat": "349.90",
    "stok": "SK-PCT-286",
    "gorsel": [
     "adb17865-6844-44aa-bb66-f3de86c06f85",
@@ -11312,7 +12050,7 @@
   "kis-kurabiye-kaliplari-yilbasi-sofra-dekoru": {
    "ad": "Kış Kurabiye Kalıpları - Yılbaşı Sofra Dekoru",
    "aciklama": "Kış Kurabiye Kalıpları, yılbaşı sofranıza ve ikramlarınıza neşeli bir dokunuş katan, sofra ve mutfakta kullanılabilen bir üründür. Atölyemizde 3D baskı ile özenle üretilir; 2 renk seçeneği.",
-   "fiyat": "339.90",
+   "fiyat": "329.90",
    "stok": "SK-PCT-363",
    "gorsel": [
     "c14be59e-f3d2-485e-89a8-0f4c3216fa30",
@@ -11419,7 +12157,7 @@
   "minimal-kutsal-aile-figuru-noel-dekoru-15-cm": {
    "ad": "Minimal Kutsal Aile Figürü - Noel Dekoru, 15 cm",
    "aciklama": "Meryem, Yusuf ve bebeği tek kompozisyonda birleştiren minimal Noel figürü.",
-   "fiyat": "989.90",
+   "fiyat": "979.90",
    "stok": "SK-PCT-086",
    "gorsel": [
     "7e77efef-9b5d-408d-80db-0591bc5ef49b",
