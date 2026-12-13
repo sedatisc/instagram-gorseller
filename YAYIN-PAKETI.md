@@ -34,54 +34,6 @@ Banyosunu toplamak isteyen birine yolla.
 #sermenkreatif #3dbaski #banyoduzeni #banyodekorasyonu
 ```
 
-## 13:20 · BASKI ÜRÜNLERİ
-
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-modern-kalemlik-silindir"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/nervurlu-modern-kalemlik-silindir/1.jpg" width="240"></a>
-
-**[urun/nervurlu-modern-kalemlik-silindir](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-modern-kalemlik-silindir)** · 6 kare · hikaye 14:00
-
-```
-Nervürlü Modern Kalemlik - Silindir
-
-İnce düz nervürlü, silindir formlu modern kalemlik.
-
-Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
-
-Stok kodu: SK-PCT-139
-
-Faturalı satış, Samsun'dan kargo.
-
-Ürün sayfası: sermenkreatif.com/urun/nervurlu-modern-kalemlik-silindir
-
-Masası dağınık olan arkadaşına yolla.
-
-#sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
-```
-
-## 17:10 · BASKI ÜRÜNLERİ
-
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-saksi-ve-vazo-modern-masaustu-saksi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/nervurlu-saksi-ve-vazo-modern-masaustu-saksi/1.jpg" width="240"></a>
-
-**[urun/nervurlu-saksi-ve-vazo-modern-masaustu-saksi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-saksi-ve-vazo-modern-masaustu-saksi)** · 8 kare · hikaye 17:50
-
-```
-Nervürlü Saksı ve Vazo - Modern Masaüstü Saksı
-
-Dikey nervür dokulu, modern yuvarlak saksı / vazo.
-
-Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
-
-Stok kodu: SK-PCT-068
-
-Faturalı satış, Samsun'dan kargo.
-
-Ürün sayfası: sermenkreatif.com/urun/nervurlu-saksi-ve-vazo-modern-masaustu-saksi
-
-Evi bitki dolu olan arkadaşına yolla.
-
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
-```
-
 ---
 
 # 2026-12-14 · Pazartesi

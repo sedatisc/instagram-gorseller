@@ -10,10 +10,8 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 |---|---|---|---|---|
 | 11:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/nervurlu-dis-fircaligi-seti-2-bardak-ve-tepsi` | 6 |
 | 11:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/nervurlu-dis-fircaligi-seti-2-bardak-ve-tepsi/hikaye.jpg` | 1 |
-| 13:20 | Gönderi | BASKI ÜRÜNLERİ | `urun/nervurlu-modern-kalemlik-silindir` | 6 |
-| 14:00 | Hikaye | BASKI ÜRÜNLERİ | `urun/nervurlu-modern-kalemlik-silindir/hikaye.jpg` | 1 |
-| 17:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/nervurlu-saksi-ve-vazo-modern-masaustu-saksi` | 8 |
-| 17:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/nervurlu-saksi-ve-vazo-modern-masaustu-saksi/hikaye.jpg` | 1 |
+| 13:20 | Yayınlandı | BASKI ÜRÜNLERİ | `urun/nervurlu-modern-kalemlik-silindir` | — |
+| 17:10 | Yayınlandı | BASKI ÜRÜNLERİ | `urun/nervurlu-modern-kalemlik-silindir` | — |
 | 19:50 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2026-12-14 · Pazartesi
