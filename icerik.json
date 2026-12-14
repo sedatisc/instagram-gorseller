@@ -1306,15 +1306,17 @@
    "klasor": "urun/buzgulu-kese-vazo-dekoratif-kuru-cicek-vazosu",
    "kategori": "baski",
    "konu": "buzgulu-kese-vazo-dekoratif-kuru-cicek-vazosu",
-   "durum": "hazir",
-   "kare": 4
+   "durum": "yayinlandi",
+   "kare": 4,
+   "tarih": "2026-12-15"
   },
   {
    "klasor": "urun/cicek-formlu-raf-cocuk-odasi-masaustu-ve-duvar-rafi",
    "kategori": "baski",
    "konu": "cicek-formlu-raf-cocuk-odasi-masaustu-ve-duvar-rafi",
-   "durum": "hazir",
-   "kare": 4
+   "durum": "yayinlandi",
+   "kare": 4,
+   "tarih": "2026-12-15"
   },
   {
    "klasor": "urun/dalgali-isimli-mama-kabi-tutucu-kedi-ve-kopek",
@@ -5851,9 +5853,10 @@
    "klasor": "2026-11-28-bambu-lab-h3c",
    "kategori": "magaza",
    "konu": "bambu-lab-h3c-9renk",
-   "durum": "hazir",
+   "durum": "yayinlandi",
    "kare": 1,
-   "baslik": "Bambu Lab H3C · 9 renk"
+   "baslik": "Bambu Lab H3C · 9 renk",
+   "tarih": "2026-12-15"
   },
   {
    "klasor": "2026-11-28-bambu-lab-p3c",

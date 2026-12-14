@@ -14,18 +14,6 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 | 17:24 | Yayınlandı | BASKI ÜRÜNLERİ | `urun/ayakli-kopek-mama-kabi-standi-japandi-isim-plakali` | — |
 | 19:40 | **Reels** | — | _boş — üretilecek_ | — |
 
-## 2026-12-15 · Salı
-
-| Saat | Tür | Slot | Klasör | Kare |
-|---|---|---|---|---|
-| 09:10 | Gönderi | ÜRÜN & MAĞAZA | `2026-11-28-bambu-lab-h3c` | 1 |
-| 09:50 | Hikaye | ÜRÜN & MAĞAZA | `2026-11-28-bambu-lab-h3c/hikaye.jpg` | 1 |
-| 12:38 | Gönderi | BASKI ÜRÜNLERİ | `urun/buzgulu-kese-vazo-dekoratif-kuru-cicek-vazosu` | 7 |
-| 13:18 | Hikaye | BASKI ÜRÜNLERİ | `urun/buzgulu-kese-vazo-dekoratif-kuru-cicek-vazosu/hikaye.jpg` | 1 |
-| 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/cicek-formlu-raf-cocuk-odasi-masaustu-ve-duvar-rafi` | 7 |
-| 18:04 | Hikaye | BASKI ÜRÜNLERİ | `urun/cicek-formlu-raf-cocuk-odasi-masaustu-ve-duvar-rafi/hikaye.jpg` | 1 |
-| 19:40 | **Reels** | — | _boş — üretilecek_ | — |
-
 ## 2026-12-16 · Çarşamba
 
 | Saat | Tür | Slot | Klasör | Kare |
@@ -3245,7 +3233,6 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 Bu slotlar için içerik henüz üretilmedi:
 
 - 2026-12-14 · REELS
-- 2026-12-15 · REELS
 - 2026-12-16 · REELS
 - 2026-12-17 · REELS
 - 2026-12-18 · REELS

@@ -1,12 +1,12 @@
 # Son Buffer gönderimi
 
-2026-12-14 · 0 hata
+2026-12-15 · 0 hata
 
 | Saat | İş | Durum |
 |---|---|---|
-| 2026-12-14T13:18 | urun/ayakli-kopek-mama-kabi-standi-japandi-isim-plakali|hikaye | planlandı |
-| 2026-12-14T17:24 | urun/bolmeli-antre-duzenleyici-rafli-5-askili-anahtarlik|gonderi | planlandı |
-| 2026-12-14T18:04 | urun/bolmeli-antre-duzenleyici-rafli-5-askili-anahtarlik|hikaye | planlandı |
-| 2026-12-14T09:10 | urun/pilili-ayakli-dekoratif-pasta-standi-23-cm|gonderi | atlandı: saati geçti |
-| 2026-12-14T09:50 | urun/pilili-ayakli-dekoratif-pasta-standi-23-cm|hikaye | atlandı: saati geçti |
-| 2026-12-14T12:38 | urun/ayakli-kopek-mama-kabi-standi-japandi-isim-plakali|gonderi | atlandı: saati geçti |
+| 2026-12-15T09:10 | 2026-11-28-bambu-lab-h3c|gonderi | planlandı |
+| 2026-12-15T09:50 | 2026-11-28-bambu-lab-h3c|hikaye | planlandı |
+| 2026-12-15T12:38 | urun/buzgulu-kese-vazo-dekoratif-kuru-cicek-vazosu|gonderi | planlandı |
+| 2026-12-15T13:18 | urun/buzgulu-kese-vazo-dekoratif-kuru-cicek-vazosu|hikaye | planlandı |
+| 2026-12-15T17:24 | urun/cicek-formlu-raf-cocuk-odasi-masaustu-ve-duvar-rafi|gonderi | planlandı |
+| 2026-12-15T18:04 | urun/cicek-formlu-raf-cocuk-odasi-masaustu-ve-duvar-rafi|hikaye | planlandı |
