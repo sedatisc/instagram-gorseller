@@ -34,54 +34,6 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 12:38 · BASKI ÜRÜNLERİ
-
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ayakli-kopek-mama-kabi-standi-japandi-isim-plakali"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ayakli-kopek-mama-kabi-standi-japandi-isim-plakali/1.jpg" width="240"></a>
-
-**[urun/ayakli-kopek-mama-kabi-standi-japandi-isim-plakali](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ayakli-kopek-mama-kabi-standi-japandi-isim-plakali)** · 7 kare · hikaye 13:18
-
-```
-Ayaklı Köpek Mama Kabı Standı - Japandi, İsim Plakalı
-
-Nervürlü gövdeli, konik ayaklı, 22,5 cm kase uyumlu yükseltilmiş mama standı.
-
-Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
-
-Stok kodu: SK-PCT-109
-
-Faturalı satış, Samsun'dan kargo.
-
-Ürün sayfası: sermenkreatif.com/urun/ayakli-kopek-mama-kabi-standi-japandi-isim-plakali
-
-Kedisi ya da köpeği olan birine yolla.
-
-#sermenkreatif #3dbaski #evcilhayvan #kedikopek
-```
-
-## 17:24 · BASKI ÜRÜNLERİ
-
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bolmeli-antre-duzenleyici-rafli-5-askili-anahtarlik"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/bolmeli-antre-duzenleyici-rafli-5-askili-anahtarlik/1.jpg" width="240"></a>
-
-**[urun/bolmeli-antre-duzenleyici-rafli-5-askili-anahtarlik](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bolmeli-antre-duzenleyici-rafli-5-askili-anahtarlik)** · 7 kare · hikaye 18:04
-
-```
-Bölmeli Antre Düzenleyici - Raflı 5 Askılı Anahtarlık
-
-Geniş ön bölmesi, üst rafı ve 5 anahtar askısıyla kapı önü düzenleyici.
-
-Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
-
-Stok kodu: SK-PCT-103
-
-Faturalı satış, Samsun'dan kargo.
-
-Ürün sayfası: sermenkreatif.com/urun/bolmeli-antre-duzenleyici-rafli-5-askili-anahtarlik
-
-Duvarına raf arayan arkadaşına yolla.
-
-#sermenkreatif #3dbaski #duvarrafi #duvaraskisi
-```
-
 ---
 
 # 2026-12-15 · Salı

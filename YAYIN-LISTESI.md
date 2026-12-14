@@ -10,10 +10,8 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 |---|---|---|---|---|
 | 09:10 | Gönderi | BASKI ÜRÜNLERİ | `urun/pilili-ayakli-dekoratif-pasta-standi-23-cm` | 8 |
 | 09:50 | Hikaye | BASKI ÜRÜNLERİ | `urun/pilili-ayakli-dekoratif-pasta-standi-23-cm/hikaye.jpg` | 1 |
-| 12:38 | Gönderi | BASKI ÜRÜNLERİ | `urun/ayakli-kopek-mama-kabi-standi-japandi-isim-plakali` | 7 |
-| 13:18 | Hikaye | BASKI ÜRÜNLERİ | `urun/ayakli-kopek-mama-kabi-standi-japandi-isim-plakali/hikaye.jpg` | 1 |
-| 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/bolmeli-antre-duzenleyici-rafli-5-askili-anahtarlik` | 7 |
-| 18:04 | Hikaye | BASKI ÜRÜNLERİ | `urun/bolmeli-antre-duzenleyici-rafli-5-askili-anahtarlik/hikaye.jpg` | 1 |
+| 12:38 | Yayınlandı | BASKI ÜRÜNLERİ | `urun/ayakli-kopek-mama-kabi-standi-japandi-isim-plakali` | — |
+| 17:24 | Yayınlandı | BASKI ÜRÜNLERİ | `urun/ayakli-kopek-mama-kabi-standi-japandi-isim-plakali` | — |
 | 19:40 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2026-12-15 · Salı
