@@ -1135,8 +1135,9 @@
    "klasor": "urun/japandi-ayakli-havlu-pecetelik-kulplu",
    "kategori": "baski",
    "konu": "japandi-ayakli-havlu-pecetelik-kulplu",
-   "durum": "hazir",
-   "kare": 4
+   "durum": "yayinlandi",
+   "kare": 4,
+   "tarih": "2026-12-16"
   },
   {
    "klasor": "urun/japandi-dalgali-yilbasi-agaci-minimal-masa-dekoru-15-cm",
@@ -1174,8 +1175,9 @@
    "klasor": "urun/bitki-sulama-kuresi-yavas-sulama-aparati",
    "kategori": "baski",
    "konu": "bitki-sulama-kuresi-yavas-sulama-aparati",
-   "durum": "hazir",
-   "kare": 4
+   "durum": "yayinlandi",
+   "kare": 4,
+   "tarih": "2026-12-16"
   },
   {
    "klasor": "urun/dis-macunu-standi-bas-asagi-tutucu",
@@ -5862,9 +5864,10 @@
    "klasor": "2026-11-28-bambu-lab-p3c",
    "kategori": "magaza",
    "konu": "bambu-lab-p3c",
-   "durum": "hazir",
+   "durum": "yayinlandi",
    "kare": 1,
-   "baslik": "Bambu Lab P3C · ön siparişte"
+   "baslik": "Bambu Lab P3C · ön siparişte",
+   "tarih": "2026-12-16"
   },
   {
    "klasor": "2026-11-28-creality-yazicilar",
