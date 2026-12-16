@@ -19760,7 +19760,7 @@ Mutfağını toplamayı seven birine yolla.
 **[urun/kapakli-file-meyvelik-meyveler-hem-korunur-hem-nefes-alir](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kapakli-file-meyvelik-meyveler-hem-korunur-hem-nefes-alir)** · 3 kare · hikaye 17:20
 
 ```
-Kapaklı File Meyvelik - Meyveler hem korunur hem nefes alır
+Kapaklı File Meyvelik
 
 Kapaklı File Meyvelik, atölyemizde 3D baskı ile özenle üretilir; 3 renk seçeneği.
 
