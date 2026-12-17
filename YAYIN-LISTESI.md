@@ -4,17 +4,6 @@ Günde **3 gönderi · 3 hikaye · 1 reels**. Hikaye, gönderiden 40 dakika sonr
 
 Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.json` içinde.
 
-## 2026-12-17 · Perşembe
-
-| Saat | Tür | Slot | Klasör | Kare |
-|---|---|---|---|---|
-| 09:05 | — | **boş** | _boş — üretilecek_ | — |
-| 12:38 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-isimli-mama-kabi-tutucu-kedi-ve-kopek` | 7 |
-| 13:18 | Hikaye | BASKI ÜRÜNLERİ | `urun/dalgali-isimli-mama-kabi-tutucu-kedi-ve-kopek/hikaye.jpg` | 1 |
-| 17:24 | Gönderi | BASKI ÜRÜNLERİ | `urun/isimli-kopek-tasma-askisi-pati-motifli-duvar-askisi` | 7 |
-| 18:04 | Hikaye | BASKI ÜRÜNLERİ | `urun/isimli-kopek-tasma-askisi-pati-motifli-duvar-askisi/hikaye.jpg` | 1 |
-| 19:40 | **Reels** | — | _boş — üretilecek_ | — |
-
 ## 2026-12-18 · Cuma
 
 | Saat | Tür | Slot | Klasör | Kare |
@@ -3196,8 +3185,6 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 
 Bu slotlar için içerik henüz üretilmedi:
 
-- 2026-12-17 · S1
-- 2026-12-17 · REELS
 - 2026-12-18 · REELS
 - 2026-12-19 · REELS
 - 2026-12-20 · REELS

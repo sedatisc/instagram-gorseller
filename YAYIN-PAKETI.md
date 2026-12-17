@@ -8,58 +8,6 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme.
 
 ---
 
-# 2026-12-17 · Perşembe
-
-## 12:38 · BASKI ÜRÜNLERİ
-
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-isimli-mama-kabi-tutucu-kedi-ve-kopek"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-isimli-mama-kabi-tutucu-kedi-ve-kopek/1.jpg" width="240"></a>
-
-**[urun/dalgali-isimli-mama-kabi-tutucu-kedi-ve-kopek](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-isimli-mama-kabi-tutucu-kedi-ve-kopek)** · 7 kare · hikaye 13:18
-
-```
-Dalgalı İsimli Mama Kabı Tutucu (Ø18 × 9 cm)
-
-İki renkli dalga geçişli, tutma yerli, isim yazılı mama kabı tutucu.
-
-Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
-
-Stok kodu: SK-PCT-107
-
-Faturalı satış, Samsun'dan kargo.
-
-Ürün sayfası: sermenkreatif.com/urun/dalgali-isimli-mama-kabi-tutucu-kedi-ve-kopek
-
-Kedisi ya da köpeği olan birine yolla.
-
-#sermenkreatif #3dbaski #evcilhayvan #kedikopek
-```
-
-## 17:24 · BASKI ÜRÜNLERİ
-
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/isimli-kopek-tasma-askisi-pati-motifli-duvar-askisi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/isimli-kopek-tasma-askisi-pati-motifli-duvar-askisi/1.jpg" width="240"></a>
-
-**[urun/isimli-kopek-tasma-askisi-pati-motifli-duvar-askisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/isimli-kopek-tasma-askisi-pati-motifli-duvar-askisi)** · 7 kare · hikaye 18:04
-
-```
-İsimli Köpek Tasma Askısı (15 × 14,8 cm)
-
-Pati motifli, isim yazılabilen, 3 kancalı tasma ve gezdirme askısı.
-
-Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
-
-Stok kodu: SK-PCT-108
-
-Faturalı satış, Samsun'dan kargo.
-
-Ürün sayfası: sermenkreatif.com/urun/isimli-kopek-tasma-askisi-pati-motifli-duvar-askisi
-
-Duvarına raf arayan arkadaşına yolla.
-
-#sermenkreatif #3dbaski #duvarrafi #duvaraskisi
-```
-
----
-
 # 2026-12-18 · Cuma
 
 ## 09:10 · BASKI ÜRÜNLERİ

@@ -774,6 +774,26 @@
    "anahtar": "urun/bitki-sulama-kuresi-yavas-sulama-aparati|hikaye",
    "buffer": "6b21d01296e59724dcbc28fe",
    "zaman": "2026-12-16T18:04"
+  },
+  {
+   "anahtar": "urun/dalgali-isimli-mama-kabi-tutucu-kedi-ve-kopek|gonderi",
+   "buffer": "6b2340a5b22d0a9fb23cfd07",
+   "zaman": "2026-12-17T12:38"
+  },
+  {
+   "anahtar": "urun/dalgali-isimli-mama-kabi-tutucu-kedi-ve-kopek|hikaye",
+   "buffer": "6b2340a6b22d0a9fb23cfd4a",
+   "zaman": "2026-12-17T13:18"
+  },
+  {
+   "anahtar": "urun/isimli-kopek-tasma-askisi-pati-motifli-duvar-askisi|gonderi",
+   "buffer": "6b2340a8b22d0a9fb23cfe5c",
+   "zaman": "2026-12-17T17:24"
+  },
+  {
+   "anahtar": "urun/isimli-kopek-tasma-askisi-pati-motifli-duvar-askisi|hikaye",
+   "buffer": "6b2340a8b22d0a9fb23cfe73",
+   "zaman": "2026-12-17T18:04"
   }
  ]
 }
