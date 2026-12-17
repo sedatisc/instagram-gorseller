@@ -134,6 +134,15 @@ def gundem():
                       "tur": "hikaye", "klasor": s["klasor"],
                       "kategori": s.get("kategori", ""),
                       "slot": s["slot"]})
+        # Önizleme hikayesi: aynı iş, gönderisinden bir gün önce. Günde
+        # üç gönderi + üç kendi hikayesi + üç "yarın çıkıyor" hikayesi.
+        onc = (date.fromisoformat(s["tarih"]) - timedelta(days=1)).isoformat()
+        if s["slot"] in sira.ONIZLEME:
+            isler.append({"anahtar": "%s|hikaye-onizleme" % s["klasor"],
+                          "zaman": "%sT%s" % (onc, sira.ONIZLEME[s["slot"]]),
+                          "tur": "hikaye", "klasor": s["klasor"],
+                          "kategori": s.get("kategori", ""),
+                          "slot": s["slot"], "onizleme": True})
     for k in sira.kampanyalar():
         if k["klasor"] in bekle:
             continue

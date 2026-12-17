@@ -587,6 +587,11 @@ def main():
                 # hikayede görünüyor.
                 metin = "" if HIKAYE_LINK_ALANI or not link else \
                     re.sub(r"^https?://", "", link).rstrip("/")
+                if is_.get("onizleme"):
+                    # Yarının gönderisinin önizlemesi: hikaye metni
+                    # bunu söylüyor, bağlantı yine ürün sayfasına gidiyor.
+                    metin = ("Yarın paylaşımda" + ("\n" + metin
+                                                   if metin else ""))
             else:
                 metin = metin_kur(is_["klasor"], ILK_YORUM_VAR,
                                   is_.get("kategori", ""))
