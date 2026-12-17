@@ -56,14 +56,13 @@ BASLIK = {"rehber": "AYAR & REHBER",
           "kampanya": "KAMPANYA"}
 
 # gün indeksi -> {slot: "SS:DD"}
+# Saatler her gün aynı. Önce güne göre birkaç dakika kaydırılıyordu;
+# düzensiz görünüyordu ve akşamın en yoğun saati (20.00–22.00) hiç
+# kullanılmıyordu, son gönderi 17.24'te kalıyordu. Üç saat sabit:
+# sabah işe başlarken, öğle arasında, akşam ekran başında.
 IZGARA = {
-    0: {"s1": "09:10", "s2": "12:38", "s3": "17:24", "reels": "19:40"},
-    1: {"s1": "09:10", "s2": "12:38", "s3": "17:24", "reels": "19:40"},
-    2: {"s1": "09:10", "s2": "12:10", "s3": "17:24", "reels": "19:40"},
-    3: {"s1": "09:05", "s2": "12:38", "s3": "17:24", "reels": "19:40"},
-    4: {"s1": "09:10", "s2": "12:38", "s3": "16:40", "reels": "19:20"},
-    5: {"s1": "11:10", "s2": "13:20", "s3": "17:10", "reels": "19:20"},
-    6: {"s1": "11:10", "s2": "13:20", "s3": "17:10", "reels": "19:50"},
+    g: {"s1": "09:00", "s2": "13:00", "s3": "20:00", "reels": "21:00"}
+    for g in range(7)
 }
 
 HIKAYE_GECIKME = 40      # gönderiden kaç dakika sonra
