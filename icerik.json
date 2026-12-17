@@ -1231,8 +1231,9 @@
    "klasor": "urun/kendinden-kilitli-havlu-askisi-nervurlu-duvar-kancasi",
    "kategori": "baski",
    "konu": "kendinden-kilitli-havlu-askisi-nervurlu-duvar-kancasi",
-   "durum": "hazir",
-   "kare": 4
+   "durum": "katalogdan-dustu",
+   "kare": 4,
+   "neden": "Üründen kaldırıldı ya da stokta yok"
   },
   {
    "klasor": "urun/kendinden-suzgecli-sabunluk-akitmali",
@@ -1590,8 +1591,9 @@
    "klasor": "urun/minimal-duvar-askisi-kavisli-kanca",
    "kategori": "baski",
    "konu": "minimal-duvar-askisi-kavisli-kanca",
-   "durum": "hazir",
-   "kare": 6
+   "durum": "katalogdan-dustu",
+   "kare": 6,
+   "neden": "Üründen kaldırıldı ya da stokta yok"
   },
   {
    "klasor": "urun/istiflenebilir-ayakkabilik-delikli-rafli",
@@ -3356,8 +3358,9 @@
    "klasor": "urun/kapusonlu-sisme-mont-kalemlik-silk-parlak-3d-baski",
    "kategori": "baski",
    "konu": "kapusonlu-sisme-mont-kalemlik-silk-parlak-3d-baski",
-   "durum": "hazir",
-   "kare": 6
+   "durum": "katalogdan-dustu",
+   "kare": 6,
+   "neden": "Üründen kaldırıldı ya da stokta yok"
   },
   {
    "klasor": "urun/kese-kalemlik-silk-parlak-makyaj-fircaligi",
@@ -3681,8 +3684,9 @@
    "klasor": "urun/retro-gizli-tabakli-saksi-ic-mekan-bitki-saksisi",
    "kategori": "baski",
    "konu": "retro-gizli-tabakli-saksi-ic-mekan-bitki-saksisi",
-   "durum": "hazir",
-   "kare": 6
+   "durum": "katalogdan-dustu",
+   "kare": 6,
+   "neden": "Üründen kaldırıldı ya da stokta yok"
   },
   {
    "klasor": "urun/sulamali-saksi-koleksiyonu-hazneli-dekoratif-saksi",
@@ -5191,8 +5195,9 @@
    "klasor": "urun/kabarcik-saksi-ic-mekan-bitki-saksisi",
    "kategori": "baski",
    "konu": "kabarcik-saksi-ic-mekan-bitki-saksisi",
-   "durum": "hazir",
-   "kare": 8
+   "durum": "katalogdan-dustu",
+   "kare": 8,
+   "neden": "Üründen kaldırıldı ya da stokta yok"
   },
   {
    "klasor": "urun/kademeli-spiral-vazo-kuru-cicek-ve-pampas-vazosu",
@@ -6543,8 +6548,9 @@
    "klasor": "urun/isikli-yilbasi-koyu-lambasi-masanizda-karli-bir-kasaba",
    "kategori": "baski",
    "konu": "isikli-yilbasi-koyu-lambasi-masanizda-karli-bir-kasaba",
-   "durum": "hazir",
-   "kare": 7
+   "durum": "katalogdan-dustu",
+   "kare": 7,
+   "neden": "Üründen kaldırıldı ya da stokta yok"
   },
   {
    "klasor": "urun/lotus-spiral-led-mumluk-evinize-sicak-bir-isik",
