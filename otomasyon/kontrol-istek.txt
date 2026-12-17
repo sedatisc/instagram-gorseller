@@ -1,4 +1,3 @@
-durum: 2026-12-16
+durum: 2026-12-17
 
-16 Aralik gonderilerinin gercekten yayinlanip yayinlanmadigi
-kontrol ediliyor.
+17 Aralik gonderilerinin yayin durumu kontrol ediliyor.
