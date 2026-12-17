@@ -1,3 +1,4 @@
-durum: 2026-11-27
+durum: 2026-12-16
 
-27 Kasim gonderilerinin yayin durumu kontrol ediliyor.
+16 Aralik gonderilerinin gercekten yayinlanip yayinlanmadigi
+kontrol ediliyor.
