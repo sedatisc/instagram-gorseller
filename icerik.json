@@ -1341,36 +1341,41 @@
    "klasor": "urun/nervurlu-cift-duvar-askisi-minimal-kanca",
    "kategori": "baski",
    "konu": "nervurlu-cift-duvar-askisi-minimal-kanca",
-   "durum": "hazir",
-   "kare": 4
+   "durum": "yayinlandi",
+   "kare": 4,
+   "tarih": "2026-12-18"
   },
   {
    "klasor": "urun/yildiz-kenarli-ayakli-pasta-standi-25-cm",
    "kategori": "baski",
    "konu": "yildiz-kenarli-ayakli-pasta-standi-25-cm",
-   "durum": "hazir",
-   "kare": 4
+   "durum": "yayinlandi",
+   "kare": 4,
+   "tarih": "2026-12-18"
   },
   {
    "klasor": "urun/agac-siluetli-duvar-tablosu-3-parca-dekoratif-pano",
    "kategori": "baski",
    "konu": "agac-siluetli-duvar-tablosu-3-parca-dekoratif-pano",
-   "durum": "hazir",
-   "kare": 4
+   "durum": "yayinlandi",
+   "kare": 4,
+   "tarih": "2026-12-18"
   },
   {
    "klasor": "urun/balon-kopek-biblo-modern-pop-art-dekor",
    "kategori": "baski",
    "konu": "balon-kopek-biblo-modern-pop-art-dekor",
-   "durum": "hazir",
-   "kare": 4
+   "durum": "yayinlandi",
+   "kare": 4,
+   "tarih": "2026-12-18"
   },
   {
    "klasor": "urun/filte-kapakli-dekoratif-kase-ag-dokulu",
    "kategori": "baski",
    "konu": "filte-kapakli-dekoratif-kase-ag-dokulu",
-   "durum": "hazir",
-   "kare": 4
+   "durum": "yayinlandi",
+   "kare": 4,
+   "tarih": "2026-12-18"
   },
   {
    "klasor": "urun/fiyonklu-yilbasi-celengi-kapi-ve-masa-susu-17-cm",
@@ -5880,9 +5885,10 @@
    "klasor": "2026-11-28-creality-yazicilar",
    "kategori": "magaza",
    "konu": "creality-yazici",
-   "durum": "hazir",
+   "durum": "yayinlandi",
    "kare": 1,
-   "baslik": "Creality 3D yazıcılar"
+   "baslik": "Creality 3D yazıcılar",
+   "tarih": "2026-12-18"
   },
   {
    "klasor": "2026-11-28-snapmaker-u1",
