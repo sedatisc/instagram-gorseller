@@ -34,30 +34,6 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
-
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/filte-kapakli-dekoratif-kase-ag-dokulu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/filte-kapakli-dekoratif-kase-ag-dokulu/1.jpg" width="240"></a>
-
-**[urun/filte-kapakli-dekoratif-kase-ag-dokulu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/filte-kapakli-dekoratif-kase-ag-dokulu)** · 6 kare · hikaye 20:40
-
-```
-Filte Kapaklı Dekoratif Kase
-
-Ağ örgü desenli gövdeli, topuz kapaklı modern dekoratif kase.
-
-Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
-
-Stok kodu: SK-PCT-143
-
-Faturalı satış, Samsun'dan kargo.
-
-Ürün sayfası: sermenkreatif.com/urun/filte-kapakli-dekoratif-kase-ag-dokulu
-
-Mutfağını toplamayı seven birine yolla.
-
-#sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
-```
-
 ---
 
 # 2026-12-21 · Pazartesi

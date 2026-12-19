@@ -8,9 +8,9 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Yayınlandı | BASKI ÜRÜNLERİ | `urun/fiyonklu-yilbasi-celengi-kapi-ve-masa-susu-17-cm` | — |
+| 09:00 | Yayınlandı | BASKI ÜRÜNLERİ | `urun/filte-kapakli-dekoratif-kase-ag-dokulu` | — |
 | 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/balon-kopek-biblo-modern-pop-art-dekor` | 6 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/filte-kapakli-dekoratif-kase-ag-dokulu` | 6 |
+| 20:00 | Yayınlandı | BASKI ÜRÜNLERİ | `urun/filte-kapakli-dekoratif-kase-ag-dokulu` | — |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2026-12-21 · Pazartesi
