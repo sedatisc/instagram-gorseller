@@ -10,17 +10,6 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme.
 
 # 2026-12-19 · Cumartesi
 
-## 09:00 · ÜRÜN & MAĞAZA
-
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/2026-11-28-creality-yazicilar"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/2026-11-28-creality-yazicilar/1.jpg" width="240"></a>
-
-**[2026-11-28-creality-yazicilar](https://github.com/sedatisc/instagram-gorseller/tree/main/2026-11-28-creality-yazicilar)** · 1 kare · hikaye 09:40
-
-```
-Atölyenizin yeni ustaları. K2 Plus Combo, Ender 3 V4 Combo ve tüm Creality serisi stoklarımızda.
-#creality #k2plus #ender3v4 #3dyazıcı #3dprinter #maker #atölye #sermenkreatif
-```
-
 ## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/balon-kopek-biblo-modern-pop-art-dekor"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/balon-kopek-biblo-modern-pop-art-dekor/1.jpg" width="240"></a>
