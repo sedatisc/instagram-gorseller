@@ -128,25 +128,30 @@ def gundem():
                       "tur": "gonderi", "klasor": s["klasor"],
                       "kategori": s.get("kategori", ""),
                       "slot": s["slot"]})
-        isler.append({"anahtar": "%s|hikaye" % s["klasor"],
-                      "zaman": "%sT%s" % (s["tarih"],
-                                          sira.arti(hhmm, sira.HIKAYE_GECIKME)),
-                      "tur": "hikaye", "klasor": s["klasor"],
-                      "kategori": s.get("kategori", ""),
-                      "slot": s["slot"]})
-        # Önizleme hikayesi: aynı iş, gönderisinden bir gün önce. Günde
-        # üç gönderi + üç kendi hikayesi + üç "yarın çıkıyor" hikayesi.
-        onc = (date.fromisoformat(s["tarih"]) - timedelta(days=1)).isoformat()
-        if s["slot"] in sira.ONIZLEME:
-            isler.append({"anahtar": "%s|hikaye-onizleme" % s["klasor"],
-                          "zaman": "%sT%s" % (onc, sira.ONIZLEME[s["slot"]]),
+        if sira.HIKAYE_ACIK:
+            isler.append({"anahtar": "%s|hikaye" % s["klasor"],
+                          "zaman": "%sT%s"
+                          % (s["tarih"],
+                             sira.arti(hhmm, sira.HIKAYE_GECIKME)),
                           "tur": "hikaye", "klasor": s["klasor"],
                           "kategori": s.get("kategori", ""),
-                          "slot": s["slot"], "onizleme": True})
+                          "slot": s["slot"]})
+            # Önizleme hikayesi: aynı iş, gönderisinden bir gün önce.
+            onc = (date.fromisoformat(s["tarih"])
+                   - timedelta(days=1)).isoformat()
+            if s["slot"] in sira.ONIZLEME:
+                isler.append({"anahtar": "%s|hikaye-onizleme" % s["klasor"],
+                              "zaman": "%sT%s" % (onc,
+                                                  sira.ONIZLEME[s["slot"]]),
+                              "tur": "hikaye", "klasor": s["klasor"],
+                              "kategori": s.get("kategori", ""),
+                              "slot": s["slot"], "onizleme": True})
     for k in sira.kampanyalar():
         if k["klasor"] in bekle:
             continue
         tur = k.get("tur", "gonderi")
+        if tur == "hikaye" and not sira.HIKAYE_ACIK:
+            continue
         # Aynı kampanya klasörü birkaç gün hatırlatma hikayesi olarak
         # dönüyor; anahtara gün sırası giriyor ki üst üste binmesin.
         et = "%s|kampanya-%s-%s" % (k["klasor"], k.get("gun", 0), tur)
@@ -155,7 +160,7 @@ def gundem():
                       "zaman": "%sT%s" % (k["tarih"], k["saat"]),
                       "tur": tur, "klasor": k["klasor"],
                       "kategori": kat, "slot": "kampanya"})
-        if tur == "gonderi":                   # kampanya gönderisinin hikayesi
+        if tur == "gonderi" and sira.HIKAYE_ACIK:   # kampanya hikayesi
             isler.append({"anahtar": et + "-hikaye",
                           "zaman": "%sT%s" % (k["tarih"],
                                               sira.arti(k["saat"],

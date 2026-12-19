@@ -25,6 +25,7 @@ import os
 import re
 import sys
 from datetime import date, datetime, timedelta
+from fnmatch import fnmatch
 
 import requests
 
@@ -379,10 +380,17 @@ def geri_al(onek):
     önek virgülle verilebiliyor; tek tek silmek için her seferinde ayrı
     çalıştırmak gerekmesin."""
     onekler = [o.strip() for o in onek.split(",") if o.strip()]
+
+    def uyar(anahtar):
+        """Önek, ya da '*' geçiyorsa kalıp. Anahtarın sonundaki türü
+        (…|hikaye) seçebilmek için: '*|hikaye*'."""
+        return any(fnmatch(anahtar, o) if "*" in o else anahtar.startswith(o)
+                   for o in onekler)
+
     defter = defter_oku()
     kalan, silinen, notlar = [], 0, []
     for g in defter["gonderilen"]:
-        if not any(g["anahtar"].startswith(o) for o in onekler):
+        if not uyar(g["anahtar"]):
             kalan.append(g)
             continue
         try:
@@ -483,6 +491,8 @@ def main():
     for i in yayinla.gundem():
         if not i["zaman"].startswith(gun_s) or i["anahtar"] in yapilan:
             continue
+        if i["tur"] == "hikaye" and not sira.HIKAYE_ACIK:
+            continue                 # hikaye yayını kapalı: yalnız gönderi
         if i.get("slot") != "kampanya" and gun_s not in onayli:
             print("Onaysız gün, atlandı: %s (%s)" % (i["anahtar"], gun_s))
             atlanan.append((i["zaman"], i["anahtar"], "onaysız gün"))
@@ -610,7 +620,12 @@ def main():
                                          "zaman": is_["zaman"]})
             json.dump(defter, open(DEFTER, "w", encoding="utf-8"),
                       ensure_ascii=False, indent=1)
-            klasorler.add(is_["klasor"])
+            if is_["tur"] != "hikaye":
+                # İçerik yalnız gönderisi/reels'i planlanınca "yayinlandi"
+                # oluyor. Hikayeden de işaretleniyordu: önizleme hikayesi
+                # gönderiden bir gün önce çıktığı için iş yayınlanmış
+                # sayılıyor, ertesi gün gönderisi hiç çıkmıyordu.
+                klasorler.add(is_["klasor"])
             satir.append("| %s | %s | planlandı |" % (is_["zaman"], anahtar))
         except Hata as e:
             hata += 1

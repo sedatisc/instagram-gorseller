@@ -1365,17 +1365,15 @@
    "klasor": "urun/balon-kopek-biblo-modern-pop-art-dekor",
    "kategori": "baski",
    "konu": "balon-kopek-biblo-modern-pop-art-dekor",
-   "durum": "yayinlandi",
-   "kare": 4,
-   "tarih": "2026-12-18"
+   "durum": "hazir",
+   "kare": 4
   },
   {
    "klasor": "urun/filte-kapakli-dekoratif-kase-ag-dokulu",
    "kategori": "baski",
    "konu": "filte-kapakli-dekoratif-kase-ag-dokulu",
-   "durum": "yayinlandi",
-   "kare": 4,
-   "tarih": "2026-12-18"
+   "durum": "hazir",
+   "kare": 4
   },
   {
    "klasor": "urun/fiyonklu-yilbasi-celengi-kapi-ve-masa-susu-17-cm",
@@ -5888,10 +5886,9 @@
    "klasor": "2026-11-28-creality-yazicilar",
    "kategori": "magaza",
    "konu": "creality-yazici",
-   "durum": "yayinlandi",
+   "durum": "hazir",
    "kare": 1,
-   "baslik": "Creality 3D yazıcılar",
-   "tarih": "2026-12-18"
+   "baslik": "Creality 3D yazıcılar"
   },
   {
    "klasor": "2026-11-28-snapmaker-u1",

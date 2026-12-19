@@ -66,11 +66,12 @@ IZGARA = {
 }
 
 HIKAYE_GECIKME = 40      # gönderiden kaç dakika sonra
-
-# Günde altı hikaye: üçü o günün gönderilerinin (gönderiden 40 dk sonra),
-# üçü ertesi günün gönderilerinin önizlemesi. Önizleme, işin kendi
-# gönderisinden bir gün önce bu saatte çıkıyor; slotu gönderinin slotu.
 ONIZLEME = {"s1": "11:30", "s2": "17:00", "s3": "22:00"}
+
+# Hikaye yayını kapalı: yalnız gönderi paylaşılıyor. Kapalıyken ne
+# gönderinin kendi hikayesi ne de ertesi günün önizleme hikayesi
+# üretiliyor; kampanya hikayeleri de çıkmıyor.
+HIKAYE_ACIK = False
 
 KOK = os.path.dirname(os.path.abspath(__file__))
 ICERIK = os.path.join(KOK, "icerik.json")
@@ -466,11 +467,7 @@ def liste():
             yayinlanan.setdefault(i["tarih"], []).append(i)
 
     sat = ["# YAYIN LİSTESİ", "",
-           "Günde **3 gönderi · 6 hikaye · 1 reels**. Üç hikaye o günün "
-           "gönderisinden %d dakika sonra, üçü ertesi günün gönderilerinin "
-           "önizlemesi (%s)."
-           % (HIKAYE_GECIKME,
-              ", ".join(ONIZLEME[s] for s in SLOTLAR if s in ONIZLEME)), "",
+           "Günde **3 gönderi**. Hikaye yayını kapalı.", "",
            "Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — "
            "içerik `icerik.json` içinde.", ""]
 
@@ -498,17 +495,6 @@ def liste():
                     else len(kare_adlari(s["klasor"])))
             satirlar.append((saat(g, ad), "Gönderi | %s | `%s` | %d"
                              % (BASLIK[s["kategori"]], s["klasor"], kare)))
-            satirlar.append((arti(saat(g, ad), HIKAYE_GECIKME),
-                             "Hikaye | %s | `%s/hikaye.jpg` | 1"
-                             % (BASLIK[s["kategori"]], s["klasor"])))
-            # Bir gün sonraki gönderinin önizleme hikayesi bu güne düşüyor.
-            yar = gun.get((date.fromisoformat(tarih)
-                           + timedelta(days=1)).isoformat(), {}).get(ad)
-            if yar and ad in ONIZLEME:
-                satirlar.append((ONIZLEME[ad],
-                                 "Hikaye (yarının önizlemesi) | %s | "
-                                 "`%s/hikaye.jpg` | 1"
-                                 % (BASLIK[yar["kategori"]], yar["klasor"])))
         for k in kamp:
             if k["tarih"] != tarih:
                 continue
