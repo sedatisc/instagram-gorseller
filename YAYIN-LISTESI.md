@@ -4,21 +4,6 @@ Günde **3 gönderi · 6 hikaye · 1 reels**. Üç hikaye o günün gönderisind
 
 Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.json` içinde.
 
-## 2026-12-20 · Pazar
-
-| Saat | Tür | Slot | Klasör | Kare |
-|---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/fiyonklu-yilbasi-celengi-kapi-ve-masa-susu-17-cm` | 6 |
-| 09:40 | Hikaye | BASKI ÜRÜNLERİ | `urun/fiyonklu-yilbasi-celengi-kapi-ve-masa-susu-17-cm/hikaye.jpg` | 1 |
-| 11:30 | Hikaye (yarının önizlemesi) | BASKI ÜRÜNLERİ | `urun/japandi-cuce-figuru-yilbasi-gnome-dekoru-12-cm/hikaye.jpg` | 1 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/geyikli-dekoratif-samdan-4-mumluk-iskandinav-tarzi` | 6 |
-| 13:40 | Hikaye | BASKI ÜRÜNLERİ | `urun/geyikli-dekoratif-samdan-4-mumluk-iskandinav-tarzi/hikaye.jpg` | 1 |
-| 17:00 | Hikaye (yarının önizlemesi) | BASKI ÜRÜNLERİ | `urun/japandi-oval-tepsi-minimal-duzenleyici/hikaye.jpg` | 1 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/isikli-iskandinav-yilbasi-agaci-delik-desenli-led-mumluk` | 6 |
-| 20:40 | Hikaye | BASKI ÜRÜNLERİ | `urun/isikli-iskandinav-yilbasi-agaci-delik-desenli-led-mumluk/hikaye.jpg` | 1 |
-| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
-| 22:00 | Hikaye (yarının önizlemesi) | BASKI ÜRÜNLERİ | `urun/kalp-elli-saksi-sevimli-bitki-saksisi/hikaye.jpg` | 1 |
-
 ## 2026-12-21 · Pazartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
@@ -3943,7 +3928,6 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 
 Bu slotlar için içerik henüz üretilmedi:
 
-- 2026-12-20 · REELS
 - 2026-12-21 · REELS
 - 2026-12-22 · REELS
 - 2026-12-23 · REELS
