@@ -491,7 +491,8 @@ def main():
     for i in yayinla.gundem():
         if not i["zaman"].startswith(gun_s) or i["anahtar"] in yapilan:
             continue
-        if i["tur"] == "hikaye" and not sira.HIKAYE_ACIK:
+        if (i["tur"] == "hikaye" and not sira.HIKAYE_ACIK
+                and not i.get("izinli")):
             continue                 # hikaye yayını kapalı: yalnız gönderi
         if i.get("slot") != "kampanya" and gun_s not in onayli:
             print("Onaysız gün, atlandı: %s (%s)" % (i["anahtar"], gun_s))

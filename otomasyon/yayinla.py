@@ -150,7 +150,10 @@ def gundem():
         if k["klasor"] in bekle:
             continue
         tur = k.get("tur", "gonderi")
-        if tur == "hikaye" and not sira.HIKAYE_ACIK:
+        # Hikaye yayını kapalı; yalnız kaydında "hikaye_izin" yazan
+        # kampanya işi hikaye olarak çıkabiliyor (tek seferlik izin).
+        izin = bool(k.get("hikaye_izin"))
+        if tur == "hikaye" and not (sira.HIKAYE_ACIK or izin):
             continue
         # Aynı kampanya klasörü birkaç gün hatırlatma hikayesi olarak
         # dönüyor; anahtara gün sırası giriyor ki üst üste binmesin.
@@ -159,7 +162,8 @@ def gundem():
         isler.append({"anahtar": et,
                       "zaman": "%sT%s" % (k["tarih"], k["saat"]),
                       "tur": tur, "klasor": k["klasor"],
-                      "kategori": kat, "slot": "kampanya"})
+                      "kategori": kat, "slot": "kampanya",
+                      "izinli": izin})
         if tur == "gonderi" and sira.HIKAYE_ACIK:   # kampanya hikayesi
             isler.append({"anahtar": et + "-hikaye",
                           "zaman": "%sT%s" % (k["tarih"],

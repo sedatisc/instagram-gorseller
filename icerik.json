@@ -7226,6 +7226,14 @@
    "konu": "voronoi-desenli-saksi-kabi-bitkiniz-icin-heykelsi-bir-kilif",
    "durum": "hazir",
    "kare": 3
+  },
+  {
+   "klasor": "2026-12-21-creality-k3",
+   "kategori": "magaza",
+   "konu": "creality-k3",
+   "durum": "hazir",
+   "kare": 1,
+   "baslik": "Creality K3"
   }
  ],
  "kampanya": [
@@ -7250,6 +7258,23 @@
    "saat": "12:10",
    "kategori": "uygulama",
    "not": "BaskiHesap V2 duyurusu"
+  },
+  {
+   "klasor": "2026-12-21-creality-k3",
+   "kategori": "magaza",
+   "tarih": "2026-12-21",
+   "saat": "11:00",
+   "tur": "gonderi",
+   "not": "Creality K3 tanitimi"
+  },
+  {
+   "klasor": "2026-12-21-creality-k3",
+   "kategori": "magaza",
+   "tarih": "2026-12-21",
+   "saat": "11:40",
+   "tur": "hikaye",
+   "hikaye_izin": true,
+   "not": "Creality K3 hikayesi"
   }
  ]
 }
