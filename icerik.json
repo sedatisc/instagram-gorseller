@@ -1404,22 +1404,25 @@
    "klasor": "urun/japandi-cuce-figuru-yilbasi-gnome-dekoru-12-cm",
    "kategori": "baski",
    "konu": "japandi-cuce-figuru-yilbasi-gnome-dekoru-12-cm",
-   "durum": "hazir",
-   "kare": 4
+   "durum": "yayinlandi",
+   "kare": 4,
+   "tarih": "2026-12-21"
   },
   {
    "klasor": "urun/japandi-oval-tepsi-minimal-duzenleyici",
    "kategori": "baski",
    "konu": "japandi-oval-tepsi-minimal-duzenleyici",
-   "durum": "hazir",
-   "kare": 4
+   "durum": "yayinlandi",
+   "kare": 4,
+   "tarih": "2026-12-21"
   },
   {
    "klasor": "urun/kalp-elli-saksi-sevimli-bitki-saksisi",
    "kategori": "baski",
    "konu": "kalp-elli-saksi-sevimli-bitki-saksisi",
-   "durum": "hazir",
-   "kare": 4
+   "durum": "yayinlandi",
+   "kare": 4,
+   "tarih": "2026-12-21"
   },
   {
    "klasor": "urun/katmanli-yilbasi-agaci-led-mumluk-2-li",
@@ -7256,9 +7259,10 @@
    "klasor": "2026-12-21-creality-k3",
    "kategori": "magaza",
    "konu": "creality-k3",
-   "durum": "hazir",
+   "durum": "yayinlandi",
    "kare": 1,
-   "baslik": "Creality K3"
+   "baslik": "Creality K3",
+   "tarih": "2026-12-21"
   }
  ],
  "kampanya": [
