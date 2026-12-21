@@ -1,46 +1,157 @@
 # ÇALIŞMA TALİMATI
 
-Bu depo @sermenkreatif Instagram hesabının içerik üretim hattıdır. Bu dosyayı okuyan oturumun önceki konuşmalardan haberi yoktur; ihtiyacı olan her şey bu depodadır.
+Bu depo @sermenkreatif Instagram hesabının içerik üretim hattıdır. Bu
+dosyayı okuyan oturumun önceki konuşmalardan haberi yoktur; ihtiyacı olan
+her şey bu depodadır.
+
+> **22 Aralık 2026'da yeniden yazıldı.** Önceki hâli `DURUM.json`,
+> Metricool ve 08.12/12.38/20.42 ızgarasıyla çalışan eski hattı
+> anlatıyordu; o hat yürürlükte değil. `DURUM.json` diye bir dosya artık
+> yok, Metricool'dan planlama yapılmıyor, yayını Buffer yapıyor.
+> Mimarinin tamamı `YAPI.md` içinde; burası günlük çalışmanın ne yapacağını
+> anlatıyor.
 
 ## Görev
 
-Metricool kuyruğunda **her zaman 5 günlük gönderi** bulunacak şekilde eksikleri tamamla. Her gün 3 gönderi: sabah 3D baskı ve üretim donanımı (yazıcı, filament, lazer), öğle elektronik, akşam proje. Günlük gönderi sayısı 3'tür, artırılmaz.
+Hat büyük ölçüde kendi kendine dönüyor: plan `icerik.json`'dan türüyor,
+onaylı günler `otomasyon/hafta-kilit.json`'da kilitli, her gece Buffer o
+günün gönderilerini alıp saatiyle planlıyor. **Günlük çalışmanın işi
+üretmek değil, hattın aksadığı yeri bulmak ve kuyruğu beslemek.**
 
-Her gönderinin **bir de hikayesi** var: gönderiden 40 dakika sonra yayınlanan, ona yönlendiren tek kare.
+Her gün 3 gönderi: 09.00, 13.00, 20.00. Sayı artırılmaz. Hikaye yayını
+**kapalı** (`sira.HIKAYE_ACIK = False`) — ne gönderi hikayesi ne önizleme
+hikayesi üretiliyor; yalnız kampanya kayıtlarının kendi hikayesi çıkıyor.
 
 ## Sabitler
 
-- Metricool blogId: `7137084`
+- Depo: `sedatisc/instagram-gorseller`, dal `main`
 - Zaman dilimi: `Europe/Istanbul`
-- Instagram: `@sermenkreatif` (işletme hesabı, Facebook sayfasına bağlı)
-- Görsel barındırma: bu depo. Adres kalıbı:
-  `https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/<klasör>/<n>.jpg`
+- Instagram: `@sermenkreatif` (işletme hesabı, Buffer'a bağlı)
+- Görsel barındırma: bu depo. Adres kalıbı commit'e sabitli:
+  `https://raw.githubusercontent.com/sedatisc/instagram-gorseller/<sha>/<yol>`
+  (`yayinla.ham()` üretiyor; dalı değil commit'i veriyor ki kare sonradan
+  değişse bile planlanmış gönderi aynı kalsın)
 - **Çıktı biçimi JPEG.** Instagram Graph API'si `/media` ucunda yalnız JPEG
   kabul ediyor, PNG'de kap oluşturma hata veriyor; reels kabında da ses
-  akışı zorunlu. `uret.py` sRGB profilli JPEG yazıyor (`yaz()`), `reels.py`
-  videoya sessiz AAC yolu ekliyor. PNG yazan bir yol açma.
+  akışı zorunlu. `uret.py` ve `arac/html/sistem.py` sRGB profilli JPEG
+  yazıyor, `reels.py` videoya sessiz AAC yolu ekliyor. PNG yazan bir yol
+  açma. Sitenin `.webp` adresleri de doğrudan verilmiyor — Instagram
+  indiremiyor; `arac/urun_gorsel_aktar.py` JPEG kopyasını depoya aktarıyor.
+- Metricool **kullanılmıyor.** Hesap duruyor ve `getScheduledPosts` boş
+  dönüyor. Oraya gönderi eklenmeyecek: aynı gönderi hem Buffer'dan hem
+  Metricool'dan çıkar ve iki kez yayınlanır.
 
 ## Ortam
 
-`uret.py` yalnız Pillow'a ihtiyaç duyar. Yoksa: `pip install pillow --break-system-packages`. Yazı tipleri ve logo depoda (`fonts/`, `marka/`), indirmeye gerek yok.
+`uret.py` yalnız Pillow'a ihtiyaç duyar. Yoksa:
+`pip install pillow --break-system-packages`. Yazı tipleri ve logo depoda
+(`fonts/`, `marka/`), indirmeye gerek yok. Ürün ve kampanya kareleri
+tarayıcıda basılıyor (`arac/html/sistem.py`, Chromium + Playwright).
+
+## Hat nasıl işliyor
+
+| Katman | Dosya | Ne yapıyor |
+|---|---|---|
+| Tek kaynak | `icerik.json` | Her gönderi bir satır. Durum: `hazir` · `yayinlandi` · `beklemede` · `iptal` · `katalogdan-dustu`. Tarih tutulmuyor. |
+| Takvim | `sira.py` | `hazir` işleri kategorisindeki sırayla günlere diziyor, `YAYIN-LISTESI.md` ve `yayin-paketi.html` üretiyor |
+| Onay | `otomasyon/hafta-kilit.json` | Onaylanmış günler. Kilitli gün kıpırdamaz; stoktan düşen ürün kilitli günde de atlanır |
+| Yayın | `otomasyon/buffer_gonder.py` | Günün işlerini Buffer'a saatiyle planlıyor, `otomasyon/buffer-defter.json`'a yazıyor |
+| Katalog | `arac/katalog_plan.py` | Mağazadaki yeni baskı ürünlerini plana sokuyor (her gece 23.40 TSİ) |
+
+Kategoriler: `rehber` · `baski` · `magaza` · `proje` · `uygulama` ·
+`kampanya`. Slotlar `s1` sabah, `s2` öğle, `s3` akşam; `s2` ve `s3` baskı
+ürününü tercih ediyor, `s1` dönen kategoriyi. Ayrıntı `YAPI.md`.
+
+`otomasyon/yayinla.py` (Instagram Graph API) ve `otomasyon/youtube.py`
+**uykuda** — gereken anahtarlar (`IG_USER_ID`, `IG_TOKEN`,
+`YT_REFRESH_TOKEN`) tanımlı değil. Yayını Buffer yapıyor; `yayinla.py`
+yalnız kare/metin/adres doğrulaması ve `ham()` adresleri için kullanılıyor.
 
 ## Adımlar
 
-**1. Kuyruğu oku.** `getScheduledPosts` ile bugünden 6 gün sonrasına kadar bak. Hangi gün hangi slotun boş olduğunu çıkar.
+**1. Durumu oku.** Sırayla:
 
-**2. Eksikleri belirle.** Bugün dahil 5 gün içinde boş olan her slot doldurulacak. Geçmiş saatler doldurulmaz. Bir çalışmada en fazla 9 gönderi üret; kalanı ertesi günün çalışması tamamlar.
-
-**3. Konu seç.** `DURUM.json` içindeki `kullanilan` listesine bak. `PLAN.md` içindeki ilgili kategori tablosundan **kullanılmamış en küçük numaralı** konuyu al.
-
-**4. Slayt üret.** Konuya göre bir spec JSON yaz (şema: `SEMA.md`), sonra:
 ```
-python3 uret.py <spec.json> <YYYY-AA-GG-slug>/
+git pull origin main
+cat otomasyon/SON-BUFFER.md          # gece gönderimi oldu mu
+python3 sira.py --eksik              # boş slot sayısı
+head -40 YAYIN-LISTESI.md            # önümüzdeki günler
 ```
-Slaytlar `1.jpg`, `2.jpg` … diye çıkar. Slayt sayısı `PLAN.md`'deki tür sütununa uyacak: rehber 4, liste ise başlıktaki sayı + kapak + kapanış.
 
-**4b. Spec'i sakla.** Yazdığın spec JSON'unu gönderi klasörüne `spec.json` olarak koy. Sonradan yeniden üretmek gerekirse bu şart.
+`SON-BUFFER.md`'nin tarihi bugün değilse gece gönderimi yapılmamıştır —
+2. adıma bak.
 
-**4c. Metni de klasöre yaz.** Gönderi metnini ve ilk yorumu gönderi klasörüne `metin.md` olarak kaydet — Metricool'a yazmadan önce, her gönderi için. Biçim:
+**2. Gece gönderimi kaçtıysa elle başlat.** GitHub'ın zamanlayıcısı
+güvenilir değil (23 Kasım'da 4, 24 Kasım'da 8 saat gecikti, 25 Kasım
+gecesi hiç tetiklenmedi); bu yüzden gecede beş deneme var. Hepsi kaçmışsa
+ve günün ilk gönderi saati (09.00) gelmemişse:
+
+```
+gh api -X POST repos/sedatisc/instagram-gorseller/actions/workflows/buffer.yml/dispatches \
+  -f ref=main -f "inputs[kuru]=false" -f "inputs[kontrol]=false" -f "inputs[gun]="
+```
+
+`inputs[kuru]` varsayılanı `true`'dur; `false` yazmazsan hiçbir şey
+göndermez.
+
+> **`otomasyon/TETIK`'i bunun için kullanma.** Dosyanın yanındaki yorum
+> "o günün henüz gönderilmemiş işleri Buffer'a gider" diyor ama iş akışının
+> push yolu `buffer_gonder.py --zorla --sadece-kampanya` çalıştırıyor:
+> yalnız kampanya kayıtlarını gönderiyor. Kampanyası olmayan bir günde
+> "bu gün için iş yok" deyip boş dönüyor. 22 Aralık 2026'da bu yanılgı
+> yaşandı. TETIK gün içinde **kampanya** eklemek içindir; ilk satırına
+> `geri-al:`, `yeniden:` ya da `simdi:` yazılarak dar işler de yapılıyor.
+
+Gönderim ikiye katlanmaz: `buffer-defter.json` gönderilmiş anahtarı
+atlıyor ve gönderilen iş `icerik.json`'da `yayinlandi` oluyor.
+
+**3. Kuyruğu kontrol et.** Kilit (`otomasyon/hafta-kilit.json`) kaç güne
+yetiyor? Beş günün altına düştüyse haftayı onaya hazırla:
+
+```
+python3 arac/hafta_onay.py            # yarından 7 gün → otomasyon/hafta-onay.json
+```
+
+Tabloyu "Haftalık onay tablosu" iş akışı çiziyor (internet gerekiyor).
+**Kilidi kendiliğinden yazma** — `arac/hafta_kilitle.py` yalnız İlhan onay
+verdikten sonra çalıştırılıyor.
+
+**4. Boş slot gerçekten boş mu, bak.** `YAYIN-LISTESI.md`'de "boş" görünen
+bir slotun iki sebebi olabilir:
+
+- **Katalogdan düşmüş ürün.** `icerik.json`'da durumu `katalogdan-dustu`
+  ise ürün stokta yok; kilitli günde bilerek atlanıyor, satılmayan ürün
+  paylaşılmıyor. **Doldurma.**
+- **Kuyruk kurumuş.** Kategoride `hazir` iş kalmamışsa 5. adıma geç.
+
+**5. Eksik varsa üret.** `rehber`, `proje` ve `uygulama` kuyrukları elle
+besleniyor; `baski` ve `magaza` katalogdan geliyor. Üretim yolu konuya göre:
+
+- **Rehber/teknik gönderi** — `PLAN.md`'deki ilgili kategori tablosundan
+  kullanılmamış en küçük numaralı konuyu al, spec JSON yaz (şema:
+  `SEMA.md`), sonra `python3 uret.py <spec.json> <YYYY-AA-GG-slug>/`.
+  Slayt sayısı `PLAN.md`'deki tür sütununa uyacak: rehber 4, liste ise
+  başlıktaki sayı + kapak + kapanış.
+  *(`PLAN.md`'nin başlığı hâlâ "4 gönderi" ve `DURUM.json` diyor; konu
+  tabloları geçerli, baştaki kuyruk tarifi değil.)*
+- **Ürün kartı** — `python3 arac/kart_html.py <spec.json> <klasor>`;
+  ad, fotoğraf ve özellikler `otomasyon/urun-bilgi.json`'dan geliyor.
+  Ayrıntı `arac/BENIOKU.md`.
+- **Cihaz tanıtımı** — `cihazlar/` altında 37 cihaz doğrulanmış veriyle
+  duruyor, spec'i elle yazma: `python3 cihaz.py --sira` ile sıra,
+  `python3 cihaz.py cihazlar/<marka>/<ad>.json <klasor>` ile spec + metin.
+  Sıra ve fotoğraf durumu `cihazlar/BENIOKU.md`'de. Fotoğrafı olmayan
+  cihaz planlanmıyor.
+- **Pano gönderisi** — malzeme/ürün karşılaştırmalarında `pano` kapak tipi
+  (bkz. `SEMA.md`): tek karede açık zeminli üç sütunlu bilgi panosu.
+  Karusel değil. Sütun görselleri arka planı temizlenmiş PNG olmalı,
+  `arac/BENIOKU.md` anlatıyor. `slaytlar` boş, `kapanis` null.
+
+**5b. Spec'i sakla.** Yazdığın spec JSON'unu gönderi klasörüne `spec.json`
+olarak koy. Sonradan yeniden üretmek gerekirse bu şart.
+
+**5c. Metni de klasöre yaz.** Gönderi metnini ve ilk yorumu klasöre
+`metin.md` olarak kaydet — her gönderi için, planlamadan önce. Biçim:
 
 ```
 ## Gönderi metni
@@ -52,92 +163,66 @@ Slaytlar `1.jpg`, `2.jpg` … diye çıkar. Slayt sayısı `PLAN.md`'deki tür s
 <tek cümle>
 ```
 
-Metin yalnız Metricool'da kalırsa, planlama durduğu anda o günün metni kayboluyor; 10-11 Ekim'de bu oldu. `metin.md` olmayan klasör tamamlanmış sayılmıyor.
+Metin yalnız yayın aracında kalırsa, planlama durduğu anda o günün metni
+kayboluyor; 10-11 Ekim'de bu oldu. `metin.md` olmayan klasör tamamlanmış
+sayılmıyor.
 
-**4d. Reels gerekiyorsa üret.** Aynı spec'ten dikey video çıkıyor:
+**5d. Reels gerekiyorsa üret.** Aynı spec'ten dikey video çıkıyor:
 
 ```
 python3 reels.py <klasor>/spec.json <klasor>/reels.mp4
 ```
 
-1080 × 1920, 30 fps, ~23 saniye, sessiz. Ses Instagram'da eklenir; uygulamadaki trend sesi hem kolay hem erişime yarıyor. Sahne sırası: kanca → künye şeridi → her slayttan bir kart sahnesi (en çok 3) → kapanış. `kapak.gorsel` dosyasının yanında `<ad>-reels.jpg` varsa video onu kullanıyor — kapak karesi bandın oranına uymuyor, Reels için ayrı hazırlanıyor (1080 × 1240, konu alta yakın).
+1080 × 1920, 30 fps, ~23 saniye, sessiz. Ses Instagram'da ekleniyor.
+Sahne sırası: kanca → künye şeridi → her slayttan bir kart sahnesi (en çok
+3) → kapanış. `kapak.gorsel` dosyasının yanında `<ad>-reels.jpg` varsa
+video onu kullanıyor (1080 × 1240, konu alta yakın). Cihaz tanıtımlarında
+Reels zorunlu. **Şu an kuyrukta hiç reels yok** — `icerik.json`'daki 18
+reels kaydının hiçbiri `hazir` değil, 21.00 slotu her gün boş.
 
-**Cihaz tanıtımlarında Reels zorunlu.** Karusel + hikaye + Reels üçü birlikte yayınlanıyor. Diğer gönderilerde haftada 3 Reels yeterli, gerisi karusel kalıyor.
+**6. Ürettiğini kontrol et.** Her gönderinin 1. slaydını, son slaydını ve
+varsa `hikaye.jpg`'yi `Read` ile aç ve bak: yazı taşmış mı, öğeler üst
+üste binmiş mi, etiket kırpılmış mı, panel boş mu duruyor. Sorun varsa
+spec'i düzelt ve yeniden üret. Kontrol etmeden kuyruğa ekleme.
 
-**4e. Cihaz tanıtımı ise kaydı kullan.** Creality, Bambu Lab, Anycubic, Prusa ve Snapmaker'ın 37 cihazı `cihazlar/` altında doğrulanmış veriyle duruyor. Spec'i elle yazma:
+**7. Depoya yükle ve adresleri doğrula.** Klasörü commit edip push et,
+sonra her kare adresini `curl -sI` ile doğrula; hepsi 200 dönmeli. 200
+dönmeyen kare kuyruğa girmez, sonraki çalışmaya kalır.
 
-```
-python3 cihaz.py --sira                                  # yayın sırası
-python3 cihaz.py cihazlar/bambu-lab/x2d.json <klasor>    # spec + metin
-```
-
-Sıra, fotoğraf durumu ve veriyle ilgili uyarılar `cihazlar/BENIOKU.md` dosyasında. Fotoğrafı olmayan cihaz planlanmıyor.
-
-**4f. Pano gönderisi.** Malzeme/ürün karşılaştırmalarında `pano` kapak tipi kullanılıyor: tek karede açık zeminli, üç sütunlu bilgi panosu (bkz. `SEMA.md`). Karusel değil tek kare; kaydedilip yakınlaştırılan tip. Sütun görselleri arka planı temizlenmiş PNG olmalı, `arac/BENIOKU.md` nasıl yapılacağını anlatıyor. Pano gönderisinde `slaytlar` boş, `kapanis` null, hikaye otomatik olarak pano düzeninde çıkıyor.
-
-**5. Depoya yükle.** Klasörü commit edip push et. Sonra her adresi `curl -sI` ile doğrula, hepsi 200 dönmeli.
-
-**6. Kuyruğa ekle.** Kuyruk `DURUM.json` → `kuyruk_bekleyen` içinde:
-`slotlar` listesine `{"tarih", "slot", "klasor"}`, reels gerekiyorsa
-`reels` listesine `{"tarih", "klasor"}`. Sonra `python3 sira.py` çalıştır —
-saat ızgarasını uygulayıp `YAYIN-LISTESI.md`'yi yeniden üretiyor.
-
-Yayını **`otomasyon/yayinla.py` yapıyor**: GitHub Actions 20 dakikada bir
-bakıyor, ızgaradaki saati gelen gönderiyi/hikayeyi/reels'i Instagram Graph
-API ile kendisi atıyor ve `otomasyon/yayinlanan.json` defterine yazıyor.
-Ayrıntı: `otomasyon/YAYIN-KURULUM.md`.
-
-Kuyruğa eklemeden önce **kuru çalışma ile doğrula**:
+**8. Kuyruğa al.** `icerik.json`'a kaydı ekle (`klasor`, `kategori`,
+`konu`, `durum: "hazir"`, `kare`, varsa `reels: true`), sonra:
 
 ```
-python3 otomasyon/yayinla.py --kuru --zorla "2026-10-11|3dbaski|gonderi"
+python3 sira.py                                   # listeyi ve paketi üret
+python3 otomasyon/buffer_gonder.py --kuru --gun <YYYY-AA-GG>
 ```
 
-Kare sayısı, metin uzunluğu ve adresler doğru çıkmalı. `metin.md` yoksa ya
-da klasörde `.jpg` kare yoksa kuru çalışma hata veriyor — yayın anında
-değil, şimdi görülmesi gereken hata budur.
+Kuru çalışma kare sayısını, metin uzunluğunu ve adresleri doğruluyor;
+`metin.md` yoksa ya da klasörde JPEG kare yoksa hata veriyor — yayın
+anında değil, şimdi görülmesi gereken hata budur. Kuru çalışma
+`otomasyon/SON-BUFFER.md`'nin üzerine yazıyor; commit etme, `git checkout`
+ile geri al.
 
-Üretilen her şey **JPEG** olacak (uret.py zaten böyle yazıyor) ve reels'in
-**ses yolu** olacak (reels.py zaten ekliyor). Graph API PNG'yi ve sessiz
-kabı reddediyor; elle dosya koyarken bunu bozma.
+Commit edip push et. Gece gönderimi gerisini hallediyor.
 
-### Metricool (yedek yol, şu an kullanılmıyor)
-
-Kota dolu olduğu için Metricool'dan planlama yapılmıyor. Kota açılırsa
-aynı kuyruk oradan da planlanabilir; kayıt biçimi şöyleydi.
-
-Gönderi — `createScheduledPost` ile:
-- `media`: raw adresler, slayt sırasıyla
-- `mediaAltText`: her slayt için ayrı alt metin, aynı sırada
-- `providers`: `[{"network": "instagram"}]`
-- `instagramData`: `{"type": "POST", "showReelOnFeed": true}`
-- `autoPublish`: `true`
-- `publicationDate`: `{"dateTime": "...", "timezone": "Europe/Istanbul"}`
-- `firstCommentText`: konuyu bir adım ileri taşıyan tek cümle
-
-Hikaye — aynı araçla, gönderiden **40 dakika sonrasına**:
-- `media`: yalnız `hikaye.jpg` adresi
-- `mediaAltText`: tek satır
-- `instagramData`: `{"type": "STORY"}`
-- `text` **gönderme** — hikayede açıklama alanı yok, tek ağ hikayeyse metin hata veriyor
-- `firstCommentText` de gönderme
-
-**Görseli sonradan değiştirdiysen planlanmış gönderiyi de güncelle.** Metricool, gönderiyi planlarken görseli kendi sunucusuna kopyalıyor (`static.metricool.com/...`). GitHub'daki dosyayı değiştirmek planlanmış gönderiyi değiştirmiyor; eski görsel yayınlanıyor. Bir klasörü yeniden ürettiysen `getScheduledPosts` ile o gönderiyi bul, `updateScheduledPost` ile `media` alanına GitHub ham bağlantılarını yeniden ver — hem gönderiyi hem hikayesini. Metricool bağlantıları o anda yeniden çekiyor. Yayınlanmış gönderinin görseli değiştirilemiyor.
-
-**Planlamadan önce kotayı kontrol et.** `getScheduledPosts` ile son iki günü çek. Herhangi bir gönderinin durumu `ERROR` ve sebebi "You have reached your Metricool account limit" ise kota dolmuş demektir: **yeni gönderi planlama**, görselleri üret ve depoya push et, sonra dur. Kotası dolu hesaba gönderi eklemek kuyruğu şişiriyor, hiçbiri yayınlanmıyor. Durumu kullanıcıya bildir; kota ay başında sıfırlanıyor.
-
-**7. Durumu güncelle.** `DURUM.json` içindeki `kullanilan` listesine konu numarasını ekle, commit ve push et. Bu adım atlanırsa ertesi gün aynı konu tekrar üretilir.
+**9. Elle paylaşılan işi düş.** Bir iş plan dışında paylaşıldıysa
+`python3 sira.py yayinlandi <klasor> [gg.aa.yyyy]` — yoksa konu kuyrukta
+kalıp ikinci kez paylaşılıyor. Beklemeye almak için
+`sira.py beklet <klasor> <neden>`, geri almak için `sira.py geri <klasor>`.
 
 ## Paylaşım saatleri
 
-| Slot | Kategori | Hafta içi | Cumartesi | Pazar |
-|---|---|---|---|---|
-| Sabah | 3dbaski | 08.12 | 11.10 | 11.40 |
-| Öğle | elektronik | 12.38 | 12.20 | 12.20 |
-| Akşam | proje | 20.42 | 20.10 | 21.00 |
+| Slot | Saat | Tercih |
+|---|---|---|
+| `s1` sabah | 09.00 | dönen kategori (rehber → mağaza → proje → uygulama), arada baskı |
+| `s2` öğle | 13.00 | baskı ürünü |
+| `s3` akşam | 20.00 | baskı ürünü |
+| reels | 21.00 | günde tek video |
 
-Gün bazlı kaymalar: pazartesi akşamı 19.40 · cuma akşamı 18.10 · çarşamba akşamı haftanın en iyi slotu, oraya listenin en iddialı konusu gelsin.
-
+Saatler her gün aynı; `sira.IZGARA` içinde duruyor. Önce güne göre birkaç
+dakika kaydırılıyordu, düzensiz görünüyordu ve akşamın en yoğun saati
+(20.00–22.00) hiç kullanılmıyordu. Anma günlerinde (`sira.ANMA`) sabah
+ticari gönderi çıkmıyor.
 ## Görsel kuralları
 
 Görsel dil `uret.py` içinde kodlanmış; bozma. İstenen his: dev başlık, yoğun bilgi, canlı renk. Dikkat çekici olacak, sakin ve editoryal değil.
@@ -283,7 +368,7 @@ var, üçü de tükendi" satırı görüldükten sonra yazıldı.
 Bu hesap Sermen Kreatif'in hesabı, AR-GE biriminin değil.
 
 - **BİLGE** kurumun projesi; bu hesapta anlatılmaz. Sesli asistan konusu **ATLAS** üzerinden işlenir.
-- `DURUM.json` içindeki `yayinlanmis_disarida` listesi, plan dışında elle yayınlanmış konuları tutar. Oradaki konular tekrar üretilmez.
+- Plan dışında elle yayınlanmış konular `icerik.json`'da `durum: "yayinlandi"` taşır; kuyruk `yayinlandi` olanların konu listesiyle başladığı için tekrar üretilmez. Eski `DURUM.json`'daki `yayinlanmis_disarida` listesi `arac/icerik_kur.py` ile buraya aktarıldı.
 
 ## Topluluk gönderileri
 
@@ -303,7 +388,9 @@ Bu hesap Sermen Kreatif'in hesabı, AR-GE biriminin değil.
 ## Sınırlar
 
 - Konu listesi bittiğinde yeni gönderi üretme. Çalışmayı bitir ve listenin tükendiğini bildir.
-- Bir slotu asla iki kez doldurma; önce `getScheduledPosts` ile kontrol et.
+- Metricool'a gönderi ekleme. Yayını Buffer yapıyor; ikisi birden planlanırsa gönderi iki kez çıkar.
+- `arac/hafta_kilitle.py`'yi kendiliğinden çalıştırma; kilit yalnız onay alındıktan sonra yazılıyor.
+- Bir slotu asla iki kez doldurma; önce `YAYIN-LISTESI.md` ile `otomasyon/buffer-defter.json`'a bak. Gönderilmiş anahtar defterde durur.
 - Görsel adresi 200 dönmüyorsa o gönderiyi kuyruğa ekleme, sonraki çalışmaya bırak.
 - Yayınlanmış gönderiyi silme veya değiştirme.
 - Spec'i olmayan eski bir gönderiye hikaye gerekirse `python3 hikaye_kapaktan.py <klasor> <kategori>` kullan; kapaktan üretiyor.
