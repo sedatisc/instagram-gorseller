@@ -1428,15 +1428,17 @@
    "klasor": "urun/katmanli-yilbasi-agaci-led-mumluk-2-li",
    "kategori": "baski",
    "konu": "katmanli-yilbasi-agaci-led-mumluk-2-li",
-   "durum": "hazir",
-   "kare": 4
+   "durum": "yayinlandi",
+   "kare": 4,
+   "tarih": "2026-12-22"
   },
   {
    "klasor": "urun/kendinden-sulamali-saksi-su-seviye-gostergeli",
    "kategori": "baski",
    "konu": "kendinden-sulamali-saksi-su-seviye-gostergeli",
-   "durum": "hazir",
-   "kare": 4
+   "durum": "yayinlandi",
+   "kare": 4,
+   "tarih": "2026-12-22"
   },
   {
    "klasor": "urun/kozalak-ev-tealight-mumluk-isikli-yilbasi-dekoru",
@@ -5922,9 +5924,10 @@
    "klasor": "2026-11-28-snapmaker-u1",
    "kategori": "magaza",
    "konu": "snapmaker-u1",
-   "durum": "hazir",
+   "durum": "yayinlandi",
    "kare": 1,
-   "baslik": "Snapmaker U1 · 4 renk"
+   "baslik": "Snapmaker U1 · 4 renk",
+   "tarih": "2026-12-22"
   },
   {
    "klasor": "2026-11-28-phrozen-sonic-mega-8k-v2",

@@ -4,15 +4,6 @@ Günde **3 gönderi**. Hikaye yayını kapalı.
 
 Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.json` içinde.
 
-## 2026-12-22 · Salı
-
-| Saat | Tür | Slot | Klasör | Kare |
-|---|---|---|---|---|
-| 09:00 | Gönderi | ÜRÜN & MAĞAZA | `2026-11-28-snapmaker-u1` | 1 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/katmanli-yilbasi-agaci-led-mumluk-2-li` | 6 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kendinden-sulamali-saksi-su-seviye-gostergeli` | 6 |
-| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
-
 ## 2026-12-23 · Çarşamba
 
 | Saat | Tür | Slot | Klasör | Kare |
@@ -2303,7 +2294,6 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 
 Bu slotlar için içerik henüz üretilmedi:
 
-- 2026-12-22 · REELS
 - 2026-12-23 · REELS
 - 2026-12-24 · S3
 - 2026-12-24 · REELS
