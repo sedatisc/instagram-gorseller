@@ -1,0 +1,49 @@
+{
+  "kategori": "proje",
+  "zemin": "indigo",
+  "kapak": {
+    "tip": "klasik",
+    "satir1": "ÇİZDİĞİN PARÇA",
+    "satir2": "BİRİNİN İŞİNE YARIYOR",
+    "spot": "SK 3D Topluluğu — ücretsiz WhatsApp grubu. Çizdiğin modeli paylaş, başkasının bastığından öğren. Profildeki linkten katılabilirsin.",
+    "rozetler": [
+      ["Ücretsiz katılım", "tema"],
+      ["STL paylaşımı", "yesil"],
+      ["Herkese açık", "turuncu"]
+    ],
+    "tablo": [
+      ["PAYLAŞIM", "kendi çizdiğin STL"],
+      ["GERİ BİLDİRİM", "basan sonucu söylüyor"],
+      ["AYAR", "hangi profille çıktığı"],
+      ["İSTEK", "aranan parça soruluyor"],
+      ["TEDARİK", "yazıcı ve filament temini"]
+    ]
+  },
+  "slaytlar": [
+    {
+      "baslik": "Model klasörde durunca kimseye yaramıyor",
+      "aciklama": "Çizdiğin parçayı gruba atınca bir başkası basıyor ve sonucu geri söylüyor. Tek başına çizerken göremediğin şey, ikinci bir yazıcıdan çıkınca görünüyor.",
+      "vurgu": [100, 100, 1810, 400]
+    },
+    {
+      "baslik": "Paylaşılan model ayarıyla birlikte geliyor",
+      "aciklama": "Dosyanın yanında hangi profille basıldığı da yazılıyor: duvar sayısı, dolgu, destek gerekip gerekmediği. İlk denemeyi çöpe atmadan doğru çıkmasını sağlayan kısım bu.",
+      "vurgu": [100, 250, 1810, 550]
+    },
+    {
+      "baslik": "Aradığın parçayı sormak da paylaşmak",
+      "aciklama": "Kırılan bir tutamağın ya da bulunamayan bir aparatın modelini soranlar oluyor; çizen de basan da aynı grupta. Yazıcı ya da filament lazımsa aynı yerden hallolur.",
+      "vurgu": [100, 550, 1810, 880]
+    }
+  ],
+  "kapanis": {
+    "satir1": "NASIL",
+    "satir2": "KATILIRSIN?",
+    "kriterler": [
+      ["1", "Profile git"],
+      ["2", "Bio'daki linke dokun"],
+      ["3", "WhatsApp açılır, katıl"]
+    ],
+    "not": "Ücretsiz. İstediğin an çıkabilirsin."
+  }
+}
