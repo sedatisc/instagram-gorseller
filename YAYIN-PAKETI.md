@@ -8,58 +8,6 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme.
 
 ---
 
-# 2026-12-24 · Perşembe
-
-## 09:00 · BASKI ÜRÜNLERİ
-
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-desenli-kalp-kutu-gul-detayli"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/orgu-desenli-kalp-kutu-gul-detayli/1.jpg" width="240"></a>
-
-**[urun/orgu-desenli-kalp-kutu-gul-detayli](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-desenli-kalp-kutu-gul-detayli)** · 6 kare · hikaye 09:40
-
-```
-Örgü Desenli Kalp Kutu (9 × 6 cm)
-
-Kapağında gül bulunan, örgü dokulu kalp şeklinde hediye kutusu.
-
-Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
-
-Stok kodu: SK-PCT-169
-
-Faturalı satış, Samsun'dan kargo.
-
-Ürün sayfası: sermenkreatif.com/urun/orgu-desenli-kalp-kutu-gul-detayli
-
-Evini toplamayı seven bir arkadaşına yolla.
-
-#sermenkreatif #3dbaski #evduzeni #saklamakutusu
-```
-
-## 13:00 · BASKI ÜRÜNLERİ
-
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/spiral-anahtarlik-donen-cekirdekli"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/spiral-anahtarlik-donen-cekirdekli/1.jpg" width="240"></a>
-
-**[urun/spiral-anahtarlik-donen-cekirdekli](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/spiral-anahtarlik-donen-cekirdekli)** · 6 kare · hikaye 13:40
-
-```
-Spiral Anahtarlık (Ø3 × 7 cm)
-
-Ortasındaki spiral çekirdeği dönen, halkalı şık anahtarlık.
-
-Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
-
-Stok kodu: SK-PCT-179
-
-Faturalı satış, Samsun'dan kargo.
-
-Ürün sayfası: sermenkreatif.com/urun/spiral-anahtarlik-donen-cekirdekli
-
-Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
-
-#sermenkreatif #3dbaski #anahtarlik #cantasusu
-```
-
----
-
 # 2026-12-25 · Cuma
 
 ## 09:00 · ÜRÜN & MAĞAZA

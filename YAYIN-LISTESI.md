@@ -4,15 +4,6 @@ Günde **3 gönderi**. Hikaye yayını kapalı.
 
 Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.json` içinde.
 
-## 2026-12-24 · Perşembe
-
-| Saat | Tür | Slot | Klasör | Kare |
-|---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/orgu-desenli-kalp-kutu-gul-detayli` | 6 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/spiral-anahtarlik-donen-cekirdekli` | 6 |
-| 20:00 | — | **boş** | _boş — üretilecek_ | — |
-| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
-
 ## 2026-12-25 · Cuma
 
 | Saat | Tür | Slot | Klasör | Kare |
@@ -2312,8 +2303,6 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 
 Bu slotlar için içerik henüz üretilmedi:
 
-- 2026-12-24 · S3
-- 2026-12-24 · REELS
 - 2026-12-25 · REELS
 - 2026-12-26 · REELS
 - 2026-12-27 · S3
