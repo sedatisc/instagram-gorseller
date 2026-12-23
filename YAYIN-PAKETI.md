@@ -1271,6 +1271,82 @@ Mutfağını toplamayı seven birine yolla.
 
 # 2027-01-13 · Çarşamba
 
+## 09:00 · BASKI ÜRÜNLERİ
+
+<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-dis-fircaligi-seti-2-bardak-ve-tepsi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/nervurlu-dis-fircaligi-seti-2-bardak-ve-tepsi/1.jpg" width="240"></a>
+
+**[urun/nervurlu-dis-fircaligi-seti-2-bardak-ve-tepsi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-dis-fircaligi-seti-2-bardak-ve-tepsi)** · 6 kare · hikaye 09:40
+
+```
+Nervürlü Diş Fırçalığı Seti (16 × 11 cm)
+
+Nervürlü iki bardak ve uyumlu tepsiden oluşan banyo seti.
+
+Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
+
+Stok kodu: SK-PCT-159
+
+Faturalı satış, Samsun'dan kargo.
+
+Ürün sayfası: sermenkreatif.com/urun/nervurlu-dis-fircaligi-seti-2-bardak-ve-tepsi
+
+Banyosunu toplamak isteyen birine yolla.
+
+#sermenkreatif #3dbaski #banyoduzeni #banyodekorasyonu
+```
+
+## 13:00 · BASKI ÜRÜNLERİ
+
+<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/pilili-ayakli-dekoratif-pasta-standi-23-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/pilili-ayakli-dekoratif-pasta-standi-23-cm/1.jpg" width="240"></a>
+
+**[urun/pilili-ayakli-dekoratif-pasta-standi-23-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/pilili-ayakli-dekoratif-pasta-standi-23-cm)** · 8 kare · hikaye 13:40
+
+```
+Pilili Ayaklı Dekoratif Pasta Standı
+
+Düz geniş tablalı, pilili ayaklı tek katlı pasta standı.
+
+Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
+
+Stok kodu: SK-PCT-047
+
+Faturalı satış, Samsun'dan kargo.
+
+Ürün sayfası: sermenkreatif.com/urun/pilili-ayakli-dekoratif-pasta-standi-23-cm
+
+Mutfağını toplamayı seven birine yolla.
+
+#sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
+```
+
+## 20:00 · BASKI ÜRÜNLERİ
+
+<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/balon-kopek-biblo-modern-pop-art-dekor"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/balon-kopek-biblo-modern-pop-art-dekor/1.jpg" width="240"></a>
+
+**[urun/balon-kopek-biblo-modern-pop-art-dekor](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/balon-kopek-biblo-modern-pop-art-dekor)** · 6 kare · hikaye 20:40
+
+```
+Balon Köpek Biblo
+
+Şişirilmiş balon görünümlü, pop art tarzı modern köpek biblo.
+
+Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
+
+Stok kodu: SK-PCT-124
+
+Faturalı satış, Samsun'dan kargo.
+
+Ürün sayfası: sermenkreatif.com/urun/balon-kopek-biblo-modern-pop-art-dekor
+
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
+
+#sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
+```
+
+---
+
+# 2027-01-14 · Perşembe
+
 ## 09:00 · PROJE & ATÖLYE
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/2026-12-23-toplulukta-model-paylasimi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/2026-12-23-toplulukta-model-paylasimi/1.jpg" width="240"></a>
@@ -1291,82 +1367,6 @@ Katılmak için profildeki linkten gruba geçebilirsin.
 Çizdiği modeli kimseye gösteremeyen bir arkadaşın varsa bu gönderiyi ona yolla.
 
 #sermenkreatif #maker #3dprinting #stl #makerturkiye
-```
-
-## 13:00 · BASKI ÜRÜNLERİ
-
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-dis-fircaligi-seti-2-bardak-ve-tepsi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/nervurlu-dis-fircaligi-seti-2-bardak-ve-tepsi/1.jpg" width="240"></a>
-
-**[urun/nervurlu-dis-fircaligi-seti-2-bardak-ve-tepsi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-dis-fircaligi-seti-2-bardak-ve-tepsi)** · 6 kare · hikaye 13:40
-
-```
-Nervürlü Diş Fırçalığı Seti (16 × 11 cm)
-
-Nervürlü iki bardak ve uyumlu tepsiden oluşan banyo seti.
-
-Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
-
-Stok kodu: SK-PCT-159
-
-Faturalı satış, Samsun'dan kargo.
-
-Ürün sayfası: sermenkreatif.com/urun/nervurlu-dis-fircaligi-seti-2-bardak-ve-tepsi
-
-Banyosunu toplamak isteyen birine yolla.
-
-#sermenkreatif #3dbaski #banyoduzeni #banyodekorasyonu
-```
-
-## 20:00 · BASKI ÜRÜNLERİ
-
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/pilili-ayakli-dekoratif-pasta-standi-23-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/pilili-ayakli-dekoratif-pasta-standi-23-cm/1.jpg" width="240"></a>
-
-**[urun/pilili-ayakli-dekoratif-pasta-standi-23-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/pilili-ayakli-dekoratif-pasta-standi-23-cm)** · 8 kare · hikaye 20:40
-
-```
-Pilili Ayaklı Dekoratif Pasta Standı
-
-Düz geniş tablalı, pilili ayaklı tek katlı pasta standı.
-
-Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
-
-Stok kodu: SK-PCT-047
-
-Faturalı satış, Samsun'dan kargo.
-
-Ürün sayfası: sermenkreatif.com/urun/pilili-ayakli-dekoratif-pasta-standi-23-cm
-
-Mutfağını toplamayı seven birine yolla.
-
-#sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
-```
-
----
-
-# 2027-01-14 · Perşembe
-
-## 09:00 · BASKI ÜRÜNLERİ
-
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/balon-kopek-biblo-modern-pop-art-dekor"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/balon-kopek-biblo-modern-pop-art-dekor/1.jpg" width="240"></a>
-
-**[urun/balon-kopek-biblo-modern-pop-art-dekor](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/balon-kopek-biblo-modern-pop-art-dekor)** · 6 kare · hikaye 09:40
-
-```
-Balon Köpek Biblo
-
-Şişirilmiş balon görünümlü, pop art tarzı modern köpek biblo.
-
-Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
-
-Stok kodu: SK-PCT-124
-
-Faturalı satış, Samsun'dan kargo.
-
-Ürün sayfası: sermenkreatif.com/urun/balon-kopek-biblo-modern-pop-art-dekor
-
-Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
-
-#sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ

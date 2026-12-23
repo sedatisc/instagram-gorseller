@@ -179,16 +179,16 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | PROJE & ATÖLYE | `2026-12-23-toplulukta-model-paylasimi` | 5 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/nervurlu-dis-fircaligi-seti-2-bardak-ve-tepsi` | 6 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/pilili-ayakli-dekoratif-pasta-standi-23-cm` | 8 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/nervurlu-dis-fircaligi-seti-2-bardak-ve-tepsi` | 6 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/pilili-ayakli-dekoratif-pasta-standi-23-cm` | 8 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/balon-kopek-biblo-modern-pop-art-dekor` | 6 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-01-14 · Perşembe
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/balon-kopek-biblo-modern-pop-art-dekor` | 6 |
+| 09:00 | Gönderi | PROJE & ATÖLYE | `2026-12-23-toplulukta-model-paylasimi` | 5 |
 | 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/limon-ayakli-pasta-standi-cupcake-sunum-standi` | 3 |
 | 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/buyuk-dunya-haritasi-duvar-dekoru-50-x-100-cm` | 6 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
