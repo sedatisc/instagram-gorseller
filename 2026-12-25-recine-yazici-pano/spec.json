@@ -1,0 +1,133 @@
+{
+  "kategori": "3dbaski",
+  "zemin": "acik",
+  "kapak": {
+    "tip": "pano",
+    "marka_alt": "Reçine Yazıcı Seçim Rehberi",
+    "ust_sol": "MSLA · MONO LCD",
+    "ust_sag": "MARS 5 ULTRA · M7 PRO · M7 MAX",
+    "satir1": "HANGİ REÇİNE",
+    "satir2": "YAZICISI?",
+    "spot": "Üçü de mono LCD reçine yazıcı. Karar tek bir takasta: piksel ne kadar küçükse detay o kadar ince, hacim ne kadar büyükse piksel o kadar kaba. Rakamlar üretici beyanı.",
+    "sutunlar": [
+      {
+        "baslik": "MARS 5 ULTRA",
+        "alt": "18 µM KARE PİKSEL · GİRİŞ",
+        "renk": "yesil",
+        "gorsel": "urun/kesik-elegoo-mars5-ultra.png",
+        "ozellikler": [
+          [
+            "olcu",
+            "153,36 × 77,76 × 165 mm"
+          ],
+          [
+            "dis",
+            "7 inç 9K mono LCD · 8.520 × 4.320 px"
+          ],
+          [
+            "hiz",
+            "En çok 150 mm/sa"
+          ],
+          [
+            "kalkan",
+            "Eğimli kalkış, tek tuş tesviye, kamera"
+          ]
+        ],
+        "kullanim": [
+          [
+            "kup",
+            "28 mm minyatür ve tek figür"
+          ],
+          [
+            "ev",
+            "Masada en az yer kaplayan gövde: 8,8 kg"
+          ],
+          [
+            "terazi",
+            "Reçineye ilk giriş"
+          ]
+        ]
+      },
+      {
+        "baslik": "M7 PRO",
+        "alt": "16,8 µM · EN İNCE DETAY",
+        "renk": "mavi",
+        "gorsel": "urun/kesik-anycubic-mono-m7-pro.png",
+        "ozellikler": [
+          [
+            "olcu",
+            "223 × 126 × 230 mm"
+          ],
+          [
+            "dis",
+            "10,1 inç 14K mono LCD · 13.312 × 5.120 px"
+          ],
+          [
+            "hiz",
+            "1,3–1,7 s/katman · 170 mm/sa hızlı reçinede"
+          ],
+          [
+            "isi",
+            "Isıtmalı hazne 25–40 °C, otomatik besleme"
+          ]
+        ],
+        "kullanim": [
+          [
+            "kup",
+            "Yüz hatları, zırh dokusu, takı modeli"
+          ],
+          [
+            "isi",
+            "Soğuk atölye: hazne ısıtması kıvamı sabit tutuyor"
+          ],
+          [
+            "olcu",
+            "16,8 × 24,8 µm — üçünün en ince pikseli"
+          ]
+        ]
+      },
+      {
+        "baslik": "M7 MAX",
+        "alt": "14,7 LİTRE · EN BÜYÜK HACİM",
+        "renk": "kiraz",
+        "gorsel": "urun/kesik-anycubic-mono-m7-max.png",
+        "ozellikler": [
+          [
+            "olcu",
+            "298 × 164 × 300 mm — 14,7 L"
+          ],
+          [
+            "dis",
+            "13,6 inç 7K mono LCD · 6.480 × 3.600 px"
+          ],
+          [
+            "hiz",
+            "4 s/katman · 31 mm/sa (0,05 mm katman)"
+          ],
+          [
+            "damla",
+            "Tabla 5° eğilip fazla reçineyi hazneye döküyor"
+          ]
+        ],
+        "kullanim": [
+          [
+            "kutu",
+            "Kask, büst, bölmeden basılan büyük maket"
+          ],
+          [
+            "uyari",
+            "46 × 46 µm piksel: ince minyatür için kaba"
+          ],
+          [
+            "terazi",
+            "24 kg — sağlam masa ve havalandırma şart"
+          ]
+        ]
+      }
+    ],
+    "ipucu": "Minyatür basıyorsan M7 Pro — 16,8 µm en ince piksel. Parça sığmıyorsa M7 Max, 46 µm'yi kabul ederek. İlkinse Mars 5 Ultra.",
+    "alt_cagri": "Reçine yazıcıları keşfet"
+  },
+  "slaytlar": [],
+  "kapanis": null
+}
