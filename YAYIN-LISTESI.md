@@ -4,15 +4,6 @@ Günde **3 gönderi**. Hikaye yayını kapalı.
 
 Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.json` içinde.
 
-## 2026-12-25 · Cuma
-
-| Saat | Tür | Slot | Klasör | Kare |
-|---|---|---|---|---|
-| 09:00 | Gönderi | ÜRÜN & MAĞAZA | `2026-11-28-phrozen-sonic-mega-8k-v2` | 1 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/atkili-kahverengi-ayicik-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu` | 5 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/atkili-mavi-penguen-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu` | 4 |
-| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
-
 ## 2026-12-26 · Cumartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
@@ -2474,7 +2465,6 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 
 Bu slotlar için içerik henüz üretilmedi:
 
-- 2026-12-25 · REELS
 - 2026-12-26 · REELS
 - 2026-12-27 · S3
 - 2026-12-27 · REELS

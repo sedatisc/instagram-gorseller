@@ -1491,15 +1491,17 @@
    "klasor": "urun/atkili-kahverengi-ayicik-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu",
    "kategori": "baski",
    "konu": "atkili-kahverengi-ayicik-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu",
-   "durum": "hazir",
-   "kare": 3
+   "durum": "yayinlandi",
+   "kare": 3,
+   "tarih": "2026-12-25"
   },
   {
    "klasor": "urun/atkili-mavi-penguen-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu",
    "kategori": "baski",
    "konu": "atkili-mavi-penguen-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu",
-   "durum": "hazir",
-   "kare": 3
+   "durum": "yayinlandi",
+   "kare": 3,
+   "tarih": "2026-12-25"
   },
   {
    "klasor": "urun/bambulu-beyaz-ayicik-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu",
@@ -5929,9 +5931,10 @@
    "klasor": "2026-11-28-phrozen-sonic-mega-8k-v2",
    "kategori": "magaza",
    "konu": "phrozen-mega-8k",
-   "durum": "hazir",
+   "durum": "yayinlandi",
    "kare": 1,
-   "baslik": "Phrozen Sonic Mega 8K V2"
+   "baslik": "Phrozen Sonic Mega 8K V2",
+   "tarih": "2026-12-25"
   },
   {
    "klasor": "2026-11-28-sunlu-filament-serisi",
