@@ -2304,8 +2304,170 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
 | 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/voronoi-desenli-saksi-kabi-bitkiniz-icin-heykelsi-bir-kilif` | 3 |
-| 13:00 | — | **boş** | _boş — üretilecek_ | — |
-| 20:00 | — | **boş** | _boş — üretilecek_ | — |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/spiral-dis-fircaligi-ve-macunluk-16-cm` | 3 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dugmeli-klik-fidget` | 3 |
+| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-09-08 · Çarşamba
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ejderha-yumurtasi-fidget-9-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/esnek-geko-bileklik` | 3 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/esnek-hareketli-kedi-18-cm` | 3 |
+| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-09-09 · Perşembe
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/genisleyen-halka-fidget` | 3 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/hareketli-esnek-iguana-30-cm` | 3 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kristal-pullu-esnek-bebek-dinozor-20-cm` | 3 |
+| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-09-10 · Cuma
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kus-seklinde-duduk-6-5-cm` | 3 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/mini-esnek-ahtapot-8-cm` | 3 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/petek-desenli-esnek-yildiz-fidget-12-cm` | 3 |
+| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-09-11 · Cumartesi
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sok-tak-is-makinesi-kepce-tornavidali` | 3 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sonsuz-ucgen-kup-fidget` | 3 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sut-kutusu-fidget` | 3 |
+| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-09-12 · Pazar
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/saglam-duvar-askisi-8-6-cm` | 3 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/alev-formlu-botanik-led-mumluk-11-cm` | 3 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/bebek-ren-geyigi-figuru-30-cm` | 3 |
+| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-09-13 · Pazartesi
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/bonsai-agacli-tealight-mumluk-15-cm` | 3 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cam-kozalagi-ev-tealight-mumluk-12-cm` | 3 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cicek-yaprakli-masa-lambasi-15-cm` | 3 |
+| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-09-14 · Salı
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/deniz-feneri-ve-kulube-led-mumluk-17-cm` | 3 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/deniz-yosunu-masa-lambasi-25-cm` | 3 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kardelen-cicekli-tealight-mumluk` | 3 |
+| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-09-15 · Çarşamba
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kizakli-noel-baba-desenli-led-fener-15-cm` | 3 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kocaman-gozlu-ordek-figuru-2-li` | 3 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/meryem-ana-heykelli-mumluk-seti` | 3 |
+| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-09-16 · Perşembe
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/orgu-desenli-cicek-biblo-seti-ataturk-cicegi-ve-kamelya` | 3 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/vitray-desenli-baykus-biblo-12-cm` | 3 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/vitray-desenli-ejderha-biblo-15-cm` | 3 |
+| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-09-17 · Cuma
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/yilbasi-cuce-led-mumluk-2-li-set` | 3 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zamansiz-ask-kum-saati-figuru-15-cm` | 3 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kardan-adam-labirentli-hediye-kutusu-16-cm` | 3 |
+| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-09-18 · Cumartesi
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kilitli-saglam-saklama-kutusu-13-5-cm` | 3 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/makara-formlu-igne-kutusu-seti` | 3 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/para-labirenti-hediye-silindiri` | 3 |
+| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-09-19 · Pazar
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/para-saklamali-hediye-kutusu-8-cm` | 3 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cicek-desenli-makyaj-duzenleyici-24-cm` | 3 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/fiyonk-desenli-3-bolmeli-makyaj-duzenleyici-20-cm` | 3 |
+| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-09-20 · Pazartesi
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/el-isaretli-kablo-tutucu-4-lu-set` | 3 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/hediye-paketi-kesici-ve-bant-tutucu` | 3 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/isimli-kalem-kutusu-18-cm` | 3 |
+| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-09-21 · Salı
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kademeli-parca-kutusu-3-lu-etiketli` | 3 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kuzu-yun-yumagi-tutucu-buyuk` | 3 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kuzu-yun-yumagi-tutucu-kucuk` | 3 |
+| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-09-22 · Çarşamba
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/oyun-kolu-standi-akiskan-model` | 3 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/oyun-kolu-standi-genis-sakiz-model` | 3 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/oyun-kolu-standi-sakiz-model` | 3 |
+| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-09-23 · Perşembe
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dekoratif-tepsi-seti-3-lu` | 3 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kedi-siluetli-poset-cay-tutucu` | 3 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kepce-ve-tencere-kapagi-altligi` | 3 |
+| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-09-24 · Cuma
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/miknatisli-suzgecli-lavabo-duzenleyici-20-cm` | 3 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ocak-yani-kasiklik-2-bolmeli` | 3 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ajur-desenli-kurdele-vazo-22-cm` | 3 |
+| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
+
+## 2027-09-25 · Cumartesi
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/2027-yilbasi-tac-yildizli` | 3 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/isimli-yilbasi-agac-susu-6-li-set-7-6-cm` | 3 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/oynar-gozlu-yilbasi-yildizi-figuru` | 3 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## Boş slotlar
@@ -2571,7 +2733,23 @@ Bu slotlar için içerik henüz üretilmedi:
 - 2027-09-04 · REELS
 - 2027-09-05 · REELS
 - 2027-09-06 · REELS
-- 2027-09-07 · S2
-- 2027-09-07 · S3
 - 2027-09-07 · REELS
+- 2027-09-08 · REELS
+- 2027-09-09 · REELS
+- 2027-09-10 · REELS
+- 2027-09-11 · REELS
+- 2027-09-12 · REELS
+- 2027-09-13 · REELS
+- 2027-09-14 · REELS
+- 2027-09-15 · REELS
+- 2027-09-16 · REELS
+- 2027-09-17 · REELS
+- 2027-09-18 · REELS
+- 2027-09-19 · REELS
+- 2027-09-20 · REELS
+- 2027-09-21 · REELS
+- 2027-09-22 · REELS
+- 2027-09-23 · REELS
+- 2027-09-24 · REELS
+- 2027-09-25 · REELS
 
