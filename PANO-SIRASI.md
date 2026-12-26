@@ -10,7 +10,7 @@ duruyor, ürün karesi her zaman daha iyi.
 |---|---|---|---|
 | ✓ | Filament kurutucu | S2 · S4 · E2 | tamam |
 | ✓ | HT-PLA serisi | HT-PLA · Gradient · GF | tamam |
-| 1 | Temel üçlü | PLA · PETG · ABS | 3 makara |
+| ✓ | Temel üçlü | PLA+ 2.0 · PETG · ABS | tamam — 27 Aralık 2026 |
 | 2 | ASA ne zaman tercih edilir | UV · dış mekân · sıcaklık | 1 makara + 2 basılmış parça |
 | 3 | Elyaf takviyeliler | PLA-CF · PETG-CF · PA-CF | 3 makara |
 | 4 | TPU sertlikleri | 95A · 85A · yumuşak | 3 makara ya da 3 esnek parça |
