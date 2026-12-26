@@ -2105,8 +2105,9 @@
    "klasor": "urun/led-kanalli-kose-duvar-rafi-nervurlu-kenarli",
    "kategori": "baski",
    "konu": "led-kanalli-kose-duvar-rafi-nervurlu-kenarli",
-   "durum": "hazir",
-   "kare": 7
+   "durum": "katalogdan-dustu",
+   "kare": 7,
+   "neden": "Üründen kaldırıldı ya da stokta yok"
   },
   {
    "klasor": "urun/papatyali-duvar-duzenleyici-rafli-ve-4-askili",
@@ -7669,6 +7670,3429 @@
    "konu": "oynar-gozlu-yilbasi-yildizi-figuru",
    "durum": "hazir",
    "kare": 3
+  },
+  {
+   "klasor": "urun/dalgali-sabunluk-12-cm",
+   "kategori": "baski",
+   "konu": "dalgali-sabunluk-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ikili-saklama-kutusu-19-cm",
+   "kategori": "baski",
+   "konu": "ikili-saklama-kutusu-19-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-sabunluk-12-cm",
+   "kategori": "baski",
+   "konu": "modern-sabunluk-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-saklama-kutusu-14-cm",
+   "kategori": "baski",
+   "konu": "modern-saklama-kutusu-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-oyuncak-10-cm",
+   "kategori": "baski",
+   "konu": "modern-oyuncak-10-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-duvar-rafi-14-cm",
+   "kategori": "baski",
+   "konu": "modern-duvar-rafi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/agac-led-mumluk-7-cm",
+   "kategori": "baski",
+   "konu": "agac-led-mumluk-7-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/agac-mumluk-9-cm",
+   "kategori": "baski",
+   "konu": "agac-mumluk-9-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/basik-modern-masa-lambasi-13-cm",
+   "kategori": "baski",
+   "konu": "basik-modern-masa-lambasi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/bulut-led-mumluk-11-cm",
+   "kategori": "baski",
+   "konu": "bulut-led-mumluk-11-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-led-mumluk-8-cm",
+   "kategori": "baski",
+   "konu": "burgulu-led-mumluk-8-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-led-mumluk-9-cm",
+   "kategori": "baski",
+   "konu": "burgulu-led-mumluk-9-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-masa-lambasi-12-cm",
+   "kategori": "baski",
+   "konu": "burgulu-masa-lambasi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-masa-lambasi-14-cm",
+   "kategori": "baski",
+   "konu": "burgulu-masa-lambasi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-masa-lambasi-17-cm",
+   "kategori": "baski",
+   "konu": "burgulu-masa-lambasi-17-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-masa-lambasi-9-cm",
+   "kategori": "baski",
+   "konu": "burgulu-masa-lambasi-9-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-mini-led-mumluk-8-cm",
+   "kategori": "baski",
+   "konu": "burgulu-mini-led-mumluk-8-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-mumluk-8-cm",
+   "kategori": "baski",
+   "konu": "burgulu-mumluk-8-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-sarkit-abajur-17-cm",
+   "kategori": "baski",
+   "konu": "burgulu-sarkit-abajur-17-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/cicek-led-mumluk-11-cm",
+   "kategori": "baski",
+   "konu": "cicek-led-mumluk-11-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/cicek-led-mumluk-8-cm",
+   "kategori": "baski",
+   "konu": "cicek-led-mumluk-8-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/cicek-mumluk-12-cm",
+   "kategori": "baski",
+   "konu": "cicek-mumluk-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/cizgili-led-mumluk-6-cm",
+   "kategori": "baski",
+   "konu": "cizgili-led-mumluk-6-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/cizgili-led-mumluk-8-cm",
+   "kategori": "baski",
+   "konu": "cizgili-led-mumluk-8-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/cizgili-masa-lambasi-14-cm",
+   "kategori": "baski",
+   "konu": "cizgili-masa-lambasi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/cizgili-masa-lambasi-16-cm",
+   "kategori": "baski",
+   "konu": "cizgili-masa-lambasi-16-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/cizgili-masa-lambasi-17-cm",
+   "kategori": "baski",
+   "konu": "cizgili-masa-lambasi-17-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/cizgili-masa-lambasi-21-cm",
+   "kategori": "baski",
+   "konu": "cizgili-masa-lambasi-21-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/cizgili-mumluk-7-cm",
+   "kategori": "baski",
+   "konu": "cizgili-mumluk-7-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-cizgili-masa-lambasi-20-cm",
+   "kategori": "baski",
+   "konu": "dalgali-cizgili-masa-lambasi-20-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-dekor-objesi-12-cm",
+   "kategori": "baski",
+   "konu": "dalgali-dekor-objesi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-dekor-objesi-8-cm",
+   "kategori": "baski",
+   "konu": "dalgali-dekor-objesi-8-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-dolap-kulpu-8-cm",
+   "kategori": "baski",
+   "konu": "dalgali-dolap-kulpu-8-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-fotograf-cercevesi-14-cm",
+   "kategori": "baski",
+   "konu": "dalgali-fotograf-cercevesi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-masa-lambasi-12-cm",
+   "kategori": "baski",
+   "konu": "dalgali-masa-lambasi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-masa-lambasi-13-cm",
+   "kategori": "baski",
+   "konu": "dalgali-masa-lambasi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-masa-lambasi-16-cm",
+   "kategori": "baski",
+   "konu": "dalgali-masa-lambasi-16-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-masa-lambasi-17-cm",
+   "kategori": "baski",
+   "konu": "dalgali-masa-lambasi-17-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-masa-lambasi-19-cm",
+   "kategori": "baski",
+   "konu": "dalgali-masa-lambasi-19-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-masa-lambasi-20-cm",
+   "kategori": "baski",
+   "konu": "dalgali-masa-lambasi-20-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-organik-masa-lambasi-15-cm",
+   "kategori": "baski",
+   "konu": "dalgali-organik-masa-lambasi-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-sarkit-abajur-15-cm",
+   "kategori": "baski",
+   "konu": "dalgali-sarkit-abajur-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-sarkit-abajur-16-cm",
+   "kategori": "baski",
+   "konu": "dalgali-sarkit-abajur-16-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/damla-led-mumluk-11-cm",
+   "kategori": "baski",
+   "konu": "damla-led-mumluk-11-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/damla-masa-lambasi-13-cm",
+   "kategori": "baski",
+   "konu": "damla-masa-lambasi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/damla-masa-lambasi-14-cm",
+   "kategori": "baski",
+   "konu": "damla-masa-lambasi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ev-formlu-dekor-objesi-12-cm",
+   "kategori": "baski",
+   "konu": "ev-formlu-dekor-objesi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ev-formlu-kus-evi-20-cm",
+   "kategori": "baski",
+   "konu": "ev-formlu-kus-evi-20-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ev-formlu-masa-lambasi-11-cm",
+   "kategori": "baski",
+   "konu": "ev-formlu-masa-lambasi-11-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ev-formlu-masa-lambasi-18-cm",
+   "kategori": "baski",
+   "konu": "ev-formlu-masa-lambasi-18-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/fener-masa-lambasi-15-cm",
+   "kategori": "baski",
+   "konu": "fener-masa-lambasi-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/fener-masa-lambasi-17-cm",
+   "kategori": "baski",
+   "konu": "fener-masa-lambasi-17-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/genis-modern-masa-lambasi-13-cm",
+   "kategori": "baski",
+   "konu": "genis-modern-masa-lambasi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/genis-modern-masa-lambasi-15-cm",
+   "kategori": "baski",
+   "konu": "genis-modern-masa-lambasi-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/geometrik-masa-lambasi-17-cm",
+   "kategori": "baski",
+   "konu": "geometrik-masa-lambasi-17-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/geometrik-masa-lambasi-7-cm",
+   "kategori": "baski",
+   "konu": "geometrik-masa-lambasi-7-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/gul-led-mumluk-10-cm",
+   "kategori": "baski",
+   "konu": "gul-led-mumluk-10-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ikili-led-mumluk-11-cm",
+   "kategori": "baski",
+   "konu": "ikili-led-mumluk-11-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ikili-masa-lambasi-15-cm",
+   "kategori": "baski",
+   "konu": "ikili-masa-lambasi-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ikili-masa-lambasi-19-cm",
+   "kategori": "baski",
+   "konu": "ikili-masa-lambasi-19-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ikili-mumluk-9-cm",
+   "kategori": "baski",
+   "konu": "ikili-mumluk-9-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ince-modern-masa-lambasi-13-cm",
+   "kategori": "baski",
+   "konu": "ince-modern-masa-lambasi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ince-modern-masa-lambasi-14-cm",
+   "kategori": "baski",
+   "konu": "ince-modern-masa-lambasi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ince-modern-masa-lambasi-15-cm",
+   "kategori": "baski",
+   "konu": "ince-modern-masa-lambasi-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/kabarcik-masa-lambasi-13-cm",
+   "kategori": "baski",
+   "konu": "kabarcik-masa-lambasi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/kabarcik-masa-lambasi-20-cm",
+   "kategori": "baski",
+   "konu": "kabarcik-masa-lambasi-20-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/kaktus-masa-lambasi-17-cm",
+   "kategori": "baski",
+   "konu": "kaktus-masa-lambasi-17-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/kale-dekor-objesi-20-cm",
+   "kategori": "baski",
+   "konu": "kale-dekor-objesi-20-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/kale-masa-lambasi-14-cm",
+   "kategori": "baski",
+   "konu": "kale-masa-lambasi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/kalpli-led-mumluk-6-cm",
+   "kategori": "baski",
+   "konu": "kalpli-led-mumluk-6-cm",
+   "durum": "hazir",
+   "kare": 1
+  },
+  {
+   "klasor": "urun/kare-masa-lambasi-15-cm",
+   "kategori": "baski",
+   "konu": "kare-masa-lambasi-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/kare-masa-saati-16-cm",
+   "kategori": "baski",
+   "konu": "kare-masa-saati-16-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/katedral-led-mumluk-15-cm",
+   "kategori": "baski",
+   "konu": "katedral-led-mumluk-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/katedral-masa-lambasi-17-cm",
+   "kategori": "baski",
+   "konu": "katedral-masa-lambasi-17-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/katedral-masa-lambasi-18-cm",
+   "kategori": "baski",
+   "konu": "katedral-masa-lambasi-18-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/katedral-minimal-masa-lambasi-17-cm",
+   "kategori": "baski",
+   "konu": "katedral-minimal-masa-lambasi-17-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/klasik-modern-masa-lambasi-13-cm",
+   "kategori": "baski",
+   "konu": "klasik-modern-masa-lambasi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/klasik-modern-masa-lambasi-15-cm",
+   "kategori": "baski",
+   "konu": "klasik-modern-masa-lambasi-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/kompakt-modern-masa-lambasi-13-cm",
+   "kategori": "baski",
+   "konu": "kompakt-modern-masa-lambasi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/kompakt-modern-masa-lambasi-15-cm",
+   "kategori": "baski",
+   "konu": "kompakt-modern-masa-lambasi-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/kristal-led-mumluk-11-cm",
+   "kategori": "baski",
+   "konu": "kristal-led-mumluk-11-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/kristal-masa-lambasi-12-cm",
+   "kategori": "baski",
+   "konu": "kristal-masa-lambasi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/kum-saati-formlu-masa-lambasi-16-cm",
+   "kategori": "baski",
+   "konu": "kum-saati-formlu-masa-lambasi-16-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/kure-led-mumluk-14-cm",
+   "kategori": "baski",
+   "konu": "kure-led-mumluk-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/kure-masa-lambasi-14-cm",
+   "kategori": "baski",
+   "konu": "kure-masa-lambasi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/kure-minimal-masa-lambasi-18-cm",
+   "kategori": "baski",
+   "konu": "kure-minimal-masa-lambasi-18-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/kure-sicak-masa-lambasi-18-cm",
+   "kategori": "baski",
+   "konu": "kure-sicak-masa-lambasi-18-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/lale-led-mumluk-7-cm",
+   "kategori": "baski",
+   "konu": "lale-led-mumluk-7-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/lotus-cicek-led-mumluk-9-cm",
+   "kategori": "baski",
+   "konu": "lotus-cicek-led-mumluk-9-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/lotus-led-mumluk-13-cm",
+   "kategori": "baski",
+   "konu": "lotus-led-mumluk-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/lotus-masa-lambasi-17-cm",
+   "kategori": "baski",
+   "konu": "lotus-masa-lambasi-17-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/mercan-dolap-kulpu-9-cm",
+   "kategori": "baski",
+   "konu": "mercan-dolap-kulpu-9-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/mini-kus-evi-13-cm",
+   "kategori": "baski",
+   "konu": "mini-kus-evi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/mini-masa-lambasi-12-cm",
+   "kategori": "baski",
+   "konu": "mini-masa-lambasi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/mini-masa-lambasi-13-cm",
+   "kategori": "baski",
+   "konu": "mini-masa-lambasi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/mini-masa-saati-13-cm",
+   "kategori": "baski",
+   "konu": "mini-masa-saati-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/minimal-dolap-kulpu-8-cm",
+   "kategori": "baski",
+   "konu": "minimal-dolap-kulpu-8-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/minimal-duvar-saati-17-cm",
+   "kategori": "baski",
+   "konu": "minimal-duvar-saati-17-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/minimal-duvar-saati-18-cm",
+   "kategori": "baski",
+   "konu": "minimal-duvar-saati-18-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/minimal-led-mumluk-7-cm",
+   "kategori": "baski",
+   "konu": "minimal-led-mumluk-7-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/minimal-masa-lambasi-14-cm",
+   "kategori": "baski",
+   "konu": "minimal-masa-lambasi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/minimal-masa-lambasi-15-cm",
+   "kategori": "baski",
+   "konu": "minimal-masa-lambasi-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/minimal-masa-lambasi-18-cm",
+   "kategori": "baski",
+   "konu": "minimal-masa-lambasi-18-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/minimal-masa-lambasi-25-cm",
+   "kategori": "baski",
+   "konu": "minimal-masa-lambasi-25-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/minimal-masa-lambasi-26-cm",
+   "kategori": "baski",
+   "konu": "minimal-masa-lambasi-26-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/minimal-masa-saati-11-cm",
+   "kategori": "baski",
+   "konu": "minimal-masa-saati-11-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/minimal-masa-saati-14-cm",
+   "kategori": "baski",
+   "konu": "minimal-masa-saati-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/minimal-masa-saati-19-cm",
+   "kategori": "baski",
+   "konu": "minimal-masa-saati-19-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/minimal-mumluk-10-cm",
+   "kategori": "baski",
+   "konu": "minimal-mumluk-10-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/minimal-zarif-masa-lambasi-14-cm",
+   "kategori": "baski",
+   "konu": "minimal-zarif-masa-lambasi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-biblo-16-cm",
+   "kategori": "baski",
+   "konu": "modern-biblo-16-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-dekor-objesi-10-cm",
+   "kategori": "baski",
+   "konu": "modern-dekor-objesi-10-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-dekor-objesi-16-cm",
+   "kategori": "baski",
+   "konu": "modern-dekor-objesi-16-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-dekor-objesi-7-cm",
+   "kategori": "baski",
+   "konu": "modern-dekor-objesi-7-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-led-mumluk-10-cm",
+   "kategori": "baski",
+   "konu": "modern-led-mumluk-10-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-led-mumluk-11-cm",
+   "kategori": "baski",
+   "konu": "modern-led-mumluk-11-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-led-mumluk-6-cm",
+   "kategori": "baski",
+   "konu": "modern-led-mumluk-6-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-led-mumluk-7-cm",
+   "kategori": "baski",
+   "konu": "modern-led-mumluk-7-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-led-mumluk-8-cm",
+   "kategori": "baski",
+   "konu": "modern-led-mumluk-8-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-led-mumluk-9-cm",
+   "kategori": "baski",
+   "konu": "modern-led-mumluk-9-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-masa-lambasi-10-cm",
+   "kategori": "baski",
+   "konu": "modern-masa-lambasi-10-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-masa-lambasi-11-cm",
+   "kategori": "baski",
+   "konu": "modern-masa-lambasi-11-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-masa-lambasi-12-cm",
+   "kategori": "baski",
+   "konu": "modern-masa-lambasi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-masa-lambasi-13-cm",
+   "kategori": "baski",
+   "konu": "modern-masa-lambasi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-masa-lambasi-14-cm",
+   "kategori": "baski",
+   "konu": "modern-masa-lambasi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-masa-lambasi-15-cm",
+   "kategori": "baski",
+   "konu": "modern-masa-lambasi-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-masa-lambasi-16-cm",
+   "kategori": "baski",
+   "konu": "modern-masa-lambasi-16-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-masa-lambasi-17-cm",
+   "kategori": "baski",
+   "konu": "modern-masa-lambasi-17-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-masa-lambasi-18-cm",
+   "kategori": "baski",
+   "konu": "modern-masa-lambasi-18-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-masa-lambasi-19-cm",
+   "kategori": "baski",
+   "konu": "modern-masa-lambasi-19-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-masa-lambasi-20-cm",
+   "kategori": "baski",
+   "konu": "modern-masa-lambasi-20-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-masa-lambasi-7-cm",
+   "kategori": "baski",
+   "konu": "modern-masa-lambasi-7-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-masa-lambasi-8-cm",
+   "kategori": "baski",
+   "konu": "modern-masa-lambasi-8-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-masa-saati-12-cm",
+   "kategori": "baski",
+   "konu": "modern-masa-saati-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-masa-saati-15-cm",
+   "kategori": "baski",
+   "konu": "modern-masa-saati-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-masa-saati-17-cm",
+   "kategori": "baski",
+   "konu": "modern-masa-saati-17-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-sarkit-abajur-10-cm",
+   "kategori": "baski",
+   "konu": "modern-sarkit-abajur-10-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-sarkit-abajur-14-cm",
+   "kategori": "baski",
+   "konu": "modern-sarkit-abajur-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-sarkit-abajur-16-cm",
+   "kategori": "baski",
+   "konu": "modern-sarkit-abajur-16-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-sarkit-abajur-17-cm",
+   "kategori": "baski",
+   "konu": "modern-sarkit-abajur-17-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-sarkit-abajur-20-cm",
+   "kategori": "baski",
+   "konu": "modern-sarkit-abajur-20-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/moduler-masa-lambasi-16-cm",
+   "kategori": "baski",
+   "konu": "moduler-masa-lambasi-16-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/moduler-masa-lambasi-17-cm",
+   "kategori": "baski",
+   "konu": "moduler-masa-lambasi-17-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/moduler-masa-saati-11-cm",
+   "kategori": "baski",
+   "konu": "moduler-masa-saati-11-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/moduler-masa-saati-13-cm",
+   "kategori": "baski",
+   "konu": "moduler-masa-saati-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/moduler-masa-saati-14-cm",
+   "kategori": "baski",
+   "konu": "moduler-masa-saati-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/moduler-masa-saati-15-cm",
+   "kategori": "baski",
+   "konu": "moduler-masa-saati-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/moduler-masa-saati-16-cm",
+   "kategori": "baski",
+   "konu": "moduler-masa-saati-16-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/moduler-mini-masa-saati-13-cm",
+   "kategori": "baski",
+   "konu": "moduler-mini-masa-saati-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/moduler-mini-masa-saati-16-cm",
+   "kategori": "baski",
+   "konu": "moduler-mini-masa-saati-16-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/moduler-minimal-masa-saati-12-cm",
+   "kategori": "baski",
+   "konu": "moduler-minimal-masa-saati-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/organik-masa-lambasi-12-cm",
+   "kategori": "baski",
+   "konu": "organik-masa-lambasi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/organik-masa-lambasi-14-cm",
+   "kategori": "baski",
+   "konu": "organik-masa-lambasi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/organik-minimal-masa-lambasi-14-cm",
+   "kategori": "baski",
+   "konu": "organik-minimal-masa-lambasi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/orgu-led-mumluk-6-cm",
+   "kategori": "baski",
+   "konu": "orgu-led-mumluk-6-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/orgu-led-mumluk-8-cm",
+   "kategori": "baski",
+   "konu": "orgu-led-mumluk-8-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/oval-modern-masa-lambasi-13-cm",
+   "kategori": "baski",
+   "konu": "oval-modern-masa-lambasi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/sade-dalgali-organik-masa-lambasi-15-cm",
+   "kategori": "baski",
+   "konu": "sade-dalgali-organik-masa-lambasi-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/sade-mini-masa-saati-13-cm",
+   "kategori": "baski",
+   "konu": "sade-mini-masa-saati-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/sade-modern-led-mumluk-10-cm",
+   "kategori": "baski",
+   "konu": "sade-modern-led-mumluk-10-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/sade-modern-led-mumluk-6-cm",
+   "kategori": "baski",
+   "konu": "sade-modern-led-mumluk-6-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/sade-modern-led-mumluk-8-cm",
+   "kategori": "baski",
+   "konu": "sade-modern-led-mumluk-8-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/sade-modern-led-mumluk-9-cm",
+   "kategori": "baski",
+   "konu": "sade-modern-led-mumluk-9-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/sade-modern-masa-lambasi-12-cm",
+   "kategori": "baski",
+   "konu": "sade-modern-masa-lambasi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/sade-modern-masa-lambasi-13-cm",
+   "kategori": "baski",
+   "konu": "sade-modern-masa-lambasi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/sade-modern-masa-lambasi-14-cm",
+   "kategori": "baski",
+   "konu": "sade-modern-masa-lambasi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/sade-modern-masa-lambasi-15-cm",
+   "kategori": "baski",
+   "konu": "sade-modern-masa-lambasi-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/sade-modern-masa-lambasi-19-cm",
+   "kategori": "baski",
+   "konu": "sade-modern-masa-lambasi-19-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/sade-modern-masa-lambasi-20-cm",
+   "kategori": "baski",
+   "konu": "sade-modern-masa-lambasi-20-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/sade-modern-sarkit-abajur-17-cm",
+   "kategori": "baski",
+   "konu": "sade-modern-sarkit-abajur-17-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/sik-modern-masa-lambasi-13-cm",
+   "kategori": "baski",
+   "konu": "sik-modern-masa-lambasi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/tapinak-masa-lambasi-16-cm",
+   "kategori": "baski",
+   "konu": "tapinak-masa-lambasi-16-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/yaprak-led-mumluk-8-cm",
+   "kategori": "baski",
+   "konu": "yaprak-led-mumluk-8-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/yuksek-modern-masa-lambasi-13-cm",
+   "kategori": "baski",
+   "konu": "yuksek-modern-masa-lambasi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/yumusak-hatli-modern-led-mumluk-9-cm",
+   "kategori": "baski",
+   "konu": "yumusak-hatli-modern-led-mumluk-9-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/yumusak-hatli-modern-masa-lambasi-13-cm",
+   "kategori": "baski",
+   "konu": "yumusak-hatli-modern-masa-lambasi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/yumusak-hatli-modern-masa-lambasi-14-cm",
+   "kategori": "baski",
+   "konu": "yumusak-hatli-modern-masa-lambasi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/yumusak-hatli-modern-masa-lambasi-15-cm",
+   "kategori": "baski",
+   "konu": "yumusak-hatli-modern-masa-lambasi-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-cicek-led-mumluk-8-cm",
+   "kategori": "baski",
+   "konu": "zarif-cicek-led-mumluk-8-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-dalgali-masa-lambasi-16-cm",
+   "kategori": "baski",
+   "konu": "zarif-dalgali-masa-lambasi-16-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-dalgali-organik-masa-lambasi-15-cm",
+   "kategori": "baski",
+   "konu": "zarif-dalgali-organik-masa-lambasi-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-kure-sicak-masa-lambasi-18-cm",
+   "kategori": "baski",
+   "konu": "zarif-kure-sicak-masa-lambasi-18-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-led-mumluk-10-cm",
+   "kategori": "baski",
+   "konu": "zarif-led-mumluk-10-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-led-mumluk-6-cm",
+   "kategori": "baski",
+   "konu": "zarif-led-mumluk-6-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-led-mumluk-7-cm",
+   "kategori": "baski",
+   "konu": "zarif-led-mumluk-7-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-led-mumluk-9-cm",
+   "kategori": "baski",
+   "konu": "zarif-led-mumluk-9-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-lotus-cicek-led-mumluk-9-cm",
+   "kategori": "baski",
+   "konu": "zarif-lotus-cicek-led-mumluk-9-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-masa-lambasi-12-cm",
+   "kategori": "baski",
+   "konu": "zarif-masa-lambasi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-masa-lambasi-13-cm",
+   "kategori": "baski",
+   "konu": "zarif-masa-lambasi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-mini-masa-saati-13-cm",
+   "kategori": "baski",
+   "konu": "zarif-mini-masa-saati-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-minimal-masa-saati-11-cm",
+   "kategori": "baski",
+   "konu": "zarif-minimal-masa-saati-11-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-led-mumluk-10-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-led-mumluk-10-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-led-mumluk-6-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-led-mumluk-6-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-led-mumluk-7-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-led-mumluk-7-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-led-mumluk-8-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-led-mumluk-8-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-led-mumluk-9-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-led-mumluk-9-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-masa-lambasi-11-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-masa-lambasi-11-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-masa-lambasi-12-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-masa-lambasi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-masa-lambasi-13-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-masa-lambasi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-masa-lambasi-14-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-masa-lambasi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-masa-lambasi-15-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-masa-lambasi-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-masa-lambasi-17-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-masa-lambasi-17-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-masa-lambasi-18-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-masa-lambasi-18-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-masa-lambasi-19-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-masa-lambasi-19-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-masa-lambasi-20-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-masa-lambasi-20-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-sarkit-abajur-17-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-sarkit-abajur-17-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-moduler-masa-saati-14-cm",
+   "kategori": "baski",
+   "konu": "zarif-moduler-masa-saati-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-moduler-minimal-masa-saati-12-cm",
+   "kategori": "baski",
+   "konu": "zarif-moduler-minimal-masa-saati-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-sarkit-abajur-16-cm",
+   "kategori": "baski",
+   "konu": "zarif-sarkit-abajur-16-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-sarkit-abajur-17-cm",
+   "kategori": "baski",
+   "konu": "zarif-sarkit-abajur-17-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-tapinak-masa-lambasi-16-cm",
+   "kategori": "baski",
+   "konu": "zarif-tapinak-masa-lambasi-16-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-zarif-sarkit-abajur-17-cm",
+   "kategori": "baski",
+   "konu": "zarif-zarif-sarkit-abajur-17-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-saklama-kutusu-21-cm",
+   "kategori": "baski",
+   "konu": "dalgali-saklama-kutusu-21-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/agac-tablet-standi-7-cm",
+   "kategori": "baski",
+   "konu": "agac-tablet-standi-7-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/baykus-telefon-standi-12-cm",
+   "kategori": "baski",
+   "konu": "baykus-telefon-standi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-akilli-saat-standi-5-cm",
+   "kategori": "baski",
+   "konu": "dalgali-akilli-saat-standi-5-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-akilli-saat-standi-8-cm",
+   "kategori": "baski",
+   "konu": "dalgali-akilli-saat-standi-8-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-dizustu-standi-13-cm",
+   "kategori": "baski",
+   "konu": "dalgali-dizustu-standi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-dizustu-standi-14-cm",
+   "kategori": "baski",
+   "konu": "dalgali-dizustu-standi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-dizustu-standi-23-cm",
+   "kategori": "baski",
+   "konu": "dalgali-dizustu-standi-23-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-duzenleyici-15-cm",
+   "kategori": "baski",
+   "konu": "dalgali-duzenleyici-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-fotograf-standi-11-cm",
+   "kategori": "baski",
+   "konu": "dalgali-fotograf-standi-11-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-oyun-konsolu-standi-11-cm",
+   "kategori": "baski",
+   "konu": "dalgali-oyun-konsolu-standi-11-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-tablet-standi-15-cm",
+   "kategori": "baski",
+   "konu": "dalgali-tablet-standi-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-telefon-standi-10-cm",
+   "kategori": "baski",
+   "konu": "dalgali-telefon-standi-10-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/genis-modern-telefon-standi-9-cm",
+   "kategori": "baski",
+   "konu": "genis-modern-telefon-standi-9-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ikili-dizustu-standi-14-cm",
+   "kategori": "baski",
+   "konu": "ikili-dizustu-standi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ikili-telefon-ve-saat-standi-10-cm",
+   "kategori": "baski",
+   "konu": "ikili-telefon-ve-saat-standi-10-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ince-modern-telefon-standi-11-cm",
+   "kategori": "baski",
+   "konu": "ince-modern-telefon-standi-11-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ince-modern-telefon-standi-9-cm",
+   "kategori": "baski",
+   "konu": "ince-modern-telefon-standi-9-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/kalpli-fotograf-standi-11-cm",
+   "kategori": "baski",
+   "konu": "kalpli-fotograf-standi-11-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/klasik-modern-telefon-standi-9-cm",
+   "kategori": "baski",
+   "konu": "klasik-modern-telefon-standi-9-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/kompakt-modern-telefon-standi-9-cm",
+   "kategori": "baski",
+   "konu": "kompakt-modern-telefon-standi-9-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/minimal-duzenleyici-20-cm",
+   "kategori": "baski",
+   "konu": "minimal-duzenleyici-20-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/minimal-kalemlik-13-cm",
+   "kategori": "baski",
+   "konu": "minimal-kalemlik-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/minimal-kulaklik-standi-14-cm",
+   "kategori": "baski",
+   "konu": "minimal-kulaklik-standi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/minimal-telefon-standi-10-cm",
+   "kategori": "baski",
+   "konu": "minimal-telefon-standi-10-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/minimal-telefon-standi-6-cm",
+   "kategori": "baski",
+   "konu": "minimal-telefon-standi-6-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/minimal-telefon-standi-7-cm",
+   "kategori": "baski",
+   "konu": "minimal-telefon-standi-7-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/minimal-telefon-standi-8-cm",
+   "kategori": "baski",
+   "konu": "minimal-telefon-standi-8-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/minimal-telefon-standi-9-cm",
+   "kategori": "baski",
+   "konu": "minimal-telefon-standi-9-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-akilli-saat-standi-11-cm",
+   "kategori": "baski",
+   "konu": "modern-akilli-saat-standi-11-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-akilli-saat-standi-6-cm",
+   "kategori": "baski",
+   "konu": "modern-akilli-saat-standi-6-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-akilli-saat-standi-7-cm",
+   "kategori": "baski",
+   "konu": "modern-akilli-saat-standi-7-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-akilli-saat-standi-9-cm",
+   "kategori": "baski",
+   "konu": "modern-akilli-saat-standi-9-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-dizustu-standi-11-cm",
+   "kategori": "baski",
+   "konu": "modern-dizustu-standi-11-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-duzenleyici-22-cm",
+   "kategori": "baski",
+   "konu": "modern-duzenleyici-22-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-duzenleyici-26-cm",
+   "kategori": "baski",
+   "konu": "modern-duzenleyici-26-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-fotograf-standi-10-cm",
+   "kategori": "baski",
+   "konu": "modern-fotograf-standi-10-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-fotograf-standi-19-cm",
+   "kategori": "baski",
+   "konu": "modern-fotograf-standi-19-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-fotograf-standi-8-cm",
+   "kategori": "baski",
+   "konu": "modern-fotograf-standi-8-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-telefon-standi-10-cm",
+   "kategori": "baski",
+   "konu": "modern-telefon-standi-10-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-telefon-standi-11-cm",
+   "kategori": "baski",
+   "konu": "modern-telefon-standi-11-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-telefon-standi-12-cm",
+   "kategori": "baski",
+   "konu": "modern-telefon-standi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-telefon-standi-13-cm",
+   "kategori": "baski",
+   "konu": "modern-telefon-standi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-telefon-standi-9-cm",
+   "kategori": "baski",
+   "konu": "modern-telefon-standi-9-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-telefon-ve-saat-standi-10-cm",
+   "kategori": "baski",
+   "konu": "modern-telefon-ve-saat-standi-10-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-telefon-ve-saat-standi-13-cm",
+   "kategori": "baski",
+   "konu": "modern-telefon-ve-saat-standi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/retro-oyun-konsolu-standi-8-cm",
+   "kategori": "baski",
+   "konu": "retro-oyun-konsolu-standi-8-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/sade-modern-telefon-standi-10-cm",
+   "kategori": "baski",
+   "konu": "sade-modern-telefon-standi-10-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/sade-modern-telefon-standi-11-cm",
+   "kategori": "baski",
+   "konu": "sade-modern-telefon-standi-11-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/sade-modern-telefon-standi-9-cm",
+   "kategori": "baski",
+   "konu": "sade-modern-telefon-standi-9-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/yumusak-hatli-modern-telefon-standi-11-cm",
+   "kategori": "baski",
+   "konu": "yumusak-hatli-modern-telefon-standi-11-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/yumusak-hatli-modern-telefon-standi-9-cm",
+   "kategori": "baski",
+   "konu": "yumusak-hatli-modern-telefon-standi-9-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-akilli-saat-standi-7-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-akilli-saat-standi-7-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-akilli-saat-standi-9-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-akilli-saat-standi-9-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-fotograf-standi-8-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-fotograf-standi-8-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-telefon-standi-10-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-telefon-standi-10-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-telefon-standi-11-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-telefon-standi-11-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-telefon-standi-12-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-telefon-standi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-telefon-standi-13-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-telefon-standi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-telefon-standi-9-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-telefon-standi-9-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/baykus-dalgali-dekoratif-tabak-15-cm",
+   "kategori": "baski",
+   "konu": "baykus-dalgali-dekoratif-tabak-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/baykus-dekoratif-tabak-14-cm",
+   "kategori": "baski",
+   "konu": "baykus-dekoratif-tabak-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/baykus-dekoratif-tabak-16-cm",
+   "kategori": "baski",
+   "konu": "baykus-dekoratif-tabak-16-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/baykus-dekoratif-tabak-21-cm",
+   "kategori": "baski",
+   "konu": "baykus-dekoratif-tabak-21-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/baykus-kapsul-standi-12-cm",
+   "kategori": "baski",
+   "konu": "baykus-kapsul-standi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/cizgili-dekoratif-tabak-19-cm",
+   "kategori": "baski",
+   "konu": "cizgili-dekoratif-tabak-19-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-bardak-altligi-15-cm",
+   "kategori": "baski",
+   "konu": "dalgali-bardak-altligi-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-dekoratif-tabak-11-cm",
+   "kategori": "baski",
+   "konu": "dalgali-dekoratif-tabak-11-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-dekoratif-tabak-12-cm",
+   "kategori": "baski",
+   "konu": "dalgali-dekoratif-tabak-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-dekoratif-tabak-15-cm",
+   "kategori": "baski",
+   "konu": "dalgali-dekoratif-tabak-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-dekoratif-tabak-16-cm",
+   "kategori": "baski",
+   "konu": "dalgali-dekoratif-tabak-16-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-dekoratif-tabak-18-cm",
+   "kategori": "baski",
+   "konu": "dalgali-dekoratif-tabak-18-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ikili-dekoratif-tabak-19-cm",
+   "kategori": "baski",
+   "konu": "ikili-dekoratif-tabak-19-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/kedi-bardak-altligi-10-cm",
+   "kategori": "baski",
+   "konu": "kedi-bardak-altligi-10-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/mercan-bardak-altligi-14-cm",
+   "kategori": "baski",
+   "konu": "mercan-bardak-altligi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/minimal-kapsul-standi-18-cm",
+   "kategori": "baski",
+   "konu": "minimal-kapsul-standi-18-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-bardak-altligi-13-cm",
+   "kategori": "baski",
+   "konu": "modern-bardak-altligi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-bardak-altligi-14-cm",
+   "kategori": "baski",
+   "konu": "modern-bardak-altligi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-bardak-altligi-21-cm",
+   "kategori": "baski",
+   "konu": "modern-bardak-altligi-21-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-dekoratif-tabak-14-cm",
+   "kategori": "baski",
+   "konu": "modern-dekoratif-tabak-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-dekoratif-tabak-17-cm",
+   "kategori": "baski",
+   "konu": "modern-dekoratif-tabak-17-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-dekoratif-tabak-23-cm",
+   "kategori": "baski",
+   "konu": "modern-dekoratif-tabak-23-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-kapsul-standi-20-cm",
+   "kategori": "baski",
+   "konu": "modern-kapsul-standi-20-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/sade-baykus-dalgali-dekoratif-tabak-15-cm",
+   "kategori": "baski",
+   "konu": "sade-baykus-dalgali-dekoratif-tabak-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/yaprak-bardak-altligi-16-cm",
+   "kategori": "baski",
+   "konu": "yaprak-bardak-altligi-16-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-baykus-dalgali-dekoratif-tabak-15-cm",
+   "kategori": "baski",
+   "konu": "zarif-baykus-dalgali-dekoratif-tabak-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-bardak-altligi-13-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-bardak-altligi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-bardak-altligi-21-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-bardak-altligi-21-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/agac-saksi-15-cm",
+   "kategori": "baski",
+   "konu": "agac-saksi-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ahtapot-saksi-10-cm",
+   "kategori": "baski",
+   "konu": "ahtapot-saksi-10-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/balina-saksi-10-cm",
+   "kategori": "baski",
+   "konu": "balina-saksi-10-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/basik-modern-saksi-12-cm",
+   "kategori": "baski",
+   "konu": "basik-modern-saksi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-geometrik-vazo-29-cm",
+   "kategori": "baski",
+   "konu": "burgulu-geometrik-vazo-29-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-ikili-saksi-13-cm",
+   "kategori": "baski",
+   "konu": "burgulu-ikili-saksi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-ikili-vazo-29-cm",
+   "kategori": "baski",
+   "konu": "burgulu-ikili-vazo-29-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-minimal-vazo-14-cm",
+   "kategori": "baski",
+   "konu": "burgulu-minimal-vazo-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-minimal-vazo-17-cm",
+   "kategori": "baski",
+   "konu": "burgulu-minimal-vazo-17-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-organik-vazo-17-cm",
+   "kategori": "baski",
+   "konu": "burgulu-organik-vazo-17-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-organik-vazo-24-cm",
+   "kategori": "baski",
+   "konu": "burgulu-organik-vazo-24-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-saksi-13-cm",
+   "kategori": "baski",
+   "konu": "burgulu-saksi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-saksi-14-cm",
+   "kategori": "baski",
+   "konu": "burgulu-saksi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-saksi-17-cm",
+   "kategori": "baski",
+   "konu": "burgulu-saksi-17-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-vazo-16-cm",
+   "kategori": "baski",
+   "konu": "burgulu-vazo-16-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-vazo-19-cm",
+   "kategori": "baski",
+   "konu": "burgulu-vazo-19-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-vazo-21-cm",
+   "kategori": "baski",
+   "konu": "burgulu-vazo-21-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-vazo-22-cm",
+   "kategori": "baski",
+   "konu": "burgulu-vazo-22-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-vazo-23-cm",
+   "kategori": "baski",
+   "konu": "burgulu-vazo-23-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-vazo-24-cm",
+   "kategori": "baski",
+   "konu": "burgulu-vazo-24-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-vazo-27-cm",
+   "kategori": "baski",
+   "konu": "burgulu-vazo-27-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-vazo-28-cm",
+   "kategori": "baski",
+   "konu": "burgulu-vazo-28-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-vazo-30-cm",
+   "kategori": "baski",
+   "konu": "burgulu-vazo-30-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-vazo-31-cm",
+   "kategori": "baski",
+   "konu": "burgulu-vazo-31-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-vazo-37-cm",
+   "kategori": "baski",
+   "konu": "burgulu-vazo-37-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-vazo-40-cm",
+   "kategori": "baski",
+   "konu": "burgulu-vazo-40-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-zarif-vazo-14-cm",
+   "kategori": "baski",
+   "konu": "burgulu-zarif-vazo-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-zarif-vazo-21-cm",
+   "kategori": "baski",
+   "konu": "burgulu-zarif-vazo-21-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/burgulu-zarif-vazo-26-cm",
+   "kategori": "baski",
+   "konu": "burgulu-zarif-vazo-26-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/cicek-vazo-15-cm",
+   "kategori": "baski",
+   "konu": "cicek-vazo-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/cicek-vazo-20-cm",
+   "kategori": "baski",
+   "konu": "cicek-vazo-20-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/cicek-vazo-24-cm",
+   "kategori": "baski",
+   "konu": "cicek-vazo-24-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/cicek-vazo-25-cm",
+   "kategori": "baski",
+   "konu": "cicek-vazo-25-cm",
+   "durum": "hazir",
+   "kare": 1
+  },
+  {
+   "klasor": "urun/cicek-vazo-27-cm",
+   "kategori": "baski",
+   "konu": "cicek-vazo-27-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/cicek-vazo-33-cm",
+   "kategori": "baski",
+   "konu": "cicek-vazo-33-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/cizgili-saksi-10-cm",
+   "kategori": "baski",
+   "konu": "cizgili-saksi-10-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/cizgili-saksi-12-cm",
+   "kategori": "baski",
+   "konu": "cizgili-saksi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/cizgili-saksi-13-cm",
+   "kategori": "baski",
+   "konu": "cizgili-saksi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/cizgili-saksi-20-cm",
+   "kategori": "baski",
+   "konu": "cizgili-saksi-20-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/cizgili-vazo-27-cm",
+   "kategori": "baski",
+   "konu": "cizgili-vazo-27-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/cizgili-vazo-33-cm",
+   "kategori": "baski",
+   "konu": "cizgili-vazo-33-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-organik-vazo-26-cm",
+   "kategori": "baski",
+   "konu": "dalgali-organik-vazo-26-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-retro-saksi-12-cm",
+   "kategori": "baski",
+   "konu": "dalgali-retro-saksi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-saksi-13-cm",
+   "kategori": "baski",
+   "konu": "dalgali-saksi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-vazo-16-cm",
+   "kategori": "baski",
+   "konu": "dalgali-vazo-16-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-vazo-26-cm",
+   "kategori": "baski",
+   "konu": "dalgali-vazo-26-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-vazo-28-cm",
+   "kategori": "baski",
+   "konu": "dalgali-vazo-28-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-vazo-29-cm",
+   "kategori": "baski",
+   "konu": "dalgali-vazo-29-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-vazo-31-cm",
+   "kategori": "baski",
+   "konu": "dalgali-vazo-31-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-vazo-35-cm",
+   "kategori": "baski",
+   "konu": "dalgali-vazo-35-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-vazo-36-cm",
+   "kategori": "baski",
+   "konu": "dalgali-vazo-36-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-vazo-37-cm",
+   "kategori": "baski",
+   "konu": "dalgali-vazo-37-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-vazo-38-cm",
+   "kategori": "baski",
+   "konu": "dalgali-vazo-38-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-zarif-saksi-12-cm",
+   "kategori": "baski",
+   "konu": "dalgali-zarif-saksi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-zarif-vazo-22-cm",
+   "kategori": "baski",
+   "konu": "dalgali-zarif-vazo-22-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/dalgali-zarif-vazo-26-cm",
+   "kategori": "baski",
+   "konu": "dalgali-zarif-vazo-26-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ev-formlu-saksi-11-cm",
+   "kategori": "baski",
+   "konu": "ev-formlu-saksi-11-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ev-formlu-saksi-12-cm",
+   "kategori": "baski",
+   "konu": "ev-formlu-saksi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ev-formlu-saksi-14-cm",
+   "kategori": "baski",
+   "konu": "ev-formlu-saksi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ev-formlu-vazo-20-cm",
+   "kategori": "baski",
+   "konu": "ev-formlu-vazo-20-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ev-formlu-vazo-22-cm",
+   "kategori": "baski",
+   "konu": "ev-formlu-vazo-22-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ev-formlu-vazo-25-cm",
+   "kategori": "baski",
+   "konu": "ev-formlu-vazo-25-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/genis-modern-saksi-12-cm",
+   "kategori": "baski",
+   "konu": "genis-modern-saksi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/geometrik-saksi-11-cm",
+   "kategori": "baski",
+   "konu": "geometrik-saksi-11-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/geometrik-vazo-18-cm",
+   "kategori": "baski",
+   "konu": "geometrik-vazo-18-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/geometrik-vazo-23-cm",
+   "kategori": "baski",
+   "konu": "geometrik-vazo-23-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/geometrik-vazo-27-cm",
+   "kategori": "baski",
+   "konu": "geometrik-vazo-27-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/geometrik-vazo-29-cm",
+   "kategori": "baski",
+   "konu": "geometrik-vazo-29-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/geometrik-vazo-33-cm",
+   "kategori": "baski",
+   "konu": "geometrik-vazo-33-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ikili-saksi-13-cm",
+   "kategori": "baski",
+   "konu": "ikili-saksi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ikili-saksi-14-cm",
+   "kategori": "baski",
+   "konu": "ikili-saksi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ikili-saksi-15-cm",
+   "kategori": "baski",
+   "konu": "ikili-saksi-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ikili-saksi-18-cm",
+   "kategori": "baski",
+   "konu": "ikili-saksi-18-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ikili-vazo-20-cm",
+   "kategori": "baski",
+   "konu": "ikili-vazo-20-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ikili-vazo-25-cm",
+   "kategori": "baski",
+   "konu": "ikili-vazo-25-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ikili-vazo-29-cm",
+   "kategori": "baski",
+   "konu": "ikili-vazo-29-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ikili-vazo-31-cm",
+   "kategori": "baski",
+   "konu": "ikili-vazo-31-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ince-modern-saksi-12-cm",
+   "kategori": "baski",
+   "konu": "ince-modern-saksi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/ince-modern-saksi-15-cm",
+   "kategori": "baski",
+   "konu": "ince-modern-saksi-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/kalpli-saksi-17-cm",
+   "kategori": "baski",
+   "konu": "kalpli-saksi-17-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/kalpli-vazo-23-cm",
+   "kategori": "baski",
+   "konu": "kalpli-vazo-23-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/kalpli-vazo-27-cm",
+   "kategori": "baski",
+   "konu": "kalpli-vazo-27-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/katedral-saksi-12-cm",
+   "kategori": "baski",
+   "konu": "katedral-saksi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/katedral-saksi-16-cm",
+   "kategori": "baski",
+   "konu": "katedral-saksi-16-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/kedi-saksi-12-cm",
+   "kategori": "baski",
+   "konu": "kedi-saksi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/kedi-saksi-9-cm",
+   "kategori": "baski",
+   "konu": "kedi-saksi-9-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/kemer-vazo-33-cm",
+   "kategori": "baski",
+   "konu": "kemer-vazo-33-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/klasik-modern-saksi-12-cm",
+   "kategori": "baski",
+   "konu": "klasik-modern-saksi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/kompakt-modern-saksi-12-cm",
+   "kategori": "baski",
+   "konu": "kompakt-modern-saksi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/kure-saksi-13-cm",
+   "kategori": "baski",
+   "konu": "kure-saksi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/lale-saksi-14-cm",
+   "kategori": "baski",
+   "konu": "lale-saksi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/lale-vazo-23-cm",
+   "kategori": "baski",
+   "konu": "lale-vazo-23-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/mercan-saksi-13-cm",
+   "kategori": "baski",
+   "konu": "mercan-saksi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/mini-vazo-34-cm",
+   "kategori": "baski",
+   "konu": "mini-vazo-34-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/minimal-saksi-12-cm",
+   "kategori": "baski",
+   "konu": "minimal-saksi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/minimal-saksi-13-cm",
+   "kategori": "baski",
+   "konu": "minimal-saksi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/minimal-saksi-14-cm",
+   "kategori": "baski",
+   "konu": "minimal-saksi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/minimal-vazo-18-cm",
+   "kategori": "baski",
+   "konu": "minimal-vazo-18-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/minimal-vazo-26-cm",
+   "kategori": "baski",
+   "konu": "minimal-vazo-26-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-saksi-10-cm",
+   "kategori": "baski",
+   "konu": "modern-saksi-10-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-saksi-11-cm",
+   "kategori": "baski",
+   "konu": "modern-saksi-11-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-saksi-12-cm",
+   "kategori": "baski",
+   "konu": "modern-saksi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-saksi-13-cm",
+   "kategori": "baski",
+   "konu": "modern-saksi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-saksi-14-cm",
+   "kategori": "baski",
+   "konu": "modern-saksi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-saksi-15-cm",
+   "kategori": "baski",
+   "konu": "modern-saksi-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-saksi-16-cm",
+   "kategori": "baski",
+   "konu": "modern-saksi-16-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-saksi-17-cm",
+   "kategori": "baski",
+   "konu": "modern-saksi-17-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-saksi-19-cm",
+   "kategori": "baski",
+   "konu": "modern-saksi-19-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-vazo-19-cm",
+   "kategori": "baski",
+   "konu": "modern-vazo-19-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-vazo-24-cm",
+   "kategori": "baski",
+   "konu": "modern-vazo-24-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-vazo-25-cm",
+   "kategori": "baski",
+   "konu": "modern-vazo-25-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-vazo-27-cm",
+   "kategori": "baski",
+   "konu": "modern-vazo-27-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-vazo-28-cm",
+   "kategori": "baski",
+   "konu": "modern-vazo-28-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-vazo-29-cm",
+   "kategori": "baski",
+   "konu": "modern-vazo-29-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-vazo-30-cm",
+   "kategori": "baski",
+   "konu": "modern-vazo-30-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-vazo-33-cm",
+   "kategori": "baski",
+   "konu": "modern-vazo-33-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/modern-vazo-35-cm",
+   "kategori": "baski",
+   "konu": "modern-vazo-35-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/organik-saksi-14-cm",
+   "kategori": "baski",
+   "konu": "organik-saksi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/organik-vazo-16-cm",
+   "kategori": "baski",
+   "konu": "organik-vazo-16-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/organik-vazo-21-cm",
+   "kategori": "baski",
+   "konu": "organik-vazo-21-cm",
+   "durum": "hazir",
+   "kare": 1
+  },
+  {
+   "klasor": "urun/organik-vazo-22-cm",
+   "kategori": "baski",
+   "konu": "organik-vazo-22-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/organik-vazo-23-cm",
+   "kategori": "baski",
+   "konu": "organik-vazo-23-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/organik-vazo-24-cm",
+   "kategori": "baski",
+   "konu": "organik-vazo-24-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/organik-vazo-26-cm",
+   "kategori": "baski",
+   "konu": "organik-vazo-26-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/organik-vazo-31-cm",
+   "kategori": "baski",
+   "konu": "organik-vazo-31-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/organik-vazo-32-cm",
+   "kategori": "baski",
+   "konu": "organik-vazo-32-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/organik-vazo-34-cm",
+   "kategori": "baski",
+   "konu": "organik-vazo-34-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/organik-zarif-vazo-30-cm",
+   "kategori": "baski",
+   "konu": "organik-zarif-vazo-30-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/orgu-saksi-13-cm",
+   "kategori": "baski",
+   "konu": "orgu-saksi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/orgu-saksi-15-cm",
+   "kategori": "baski",
+   "konu": "orgu-saksi-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/orgu-vazo-22-cm",
+   "kategori": "baski",
+   "konu": "orgu-vazo-22-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/sade-burgulu-zarif-vazo-26-cm",
+   "kategori": "baski",
+   "konu": "sade-burgulu-zarif-vazo-26-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/sade-modern-saksi-11-cm",
+   "kategori": "baski",
+   "konu": "sade-modern-saksi-11-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/sade-modern-saksi-12-cm",
+   "kategori": "baski",
+   "konu": "sade-modern-saksi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/sade-modern-saksi-14-cm",
+   "kategori": "baski",
+   "konu": "sade-modern-saksi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/sade-modern-saksi-15-cm",
+   "kategori": "baski",
+   "konu": "sade-modern-saksi-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/sade-modern-saksi-17-cm",
+   "kategori": "baski",
+   "konu": "sade-modern-saksi-17-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/sade-modern-vazo-24-cm",
+   "kategori": "baski",
+   "konu": "sade-modern-vazo-24-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/sade-organik-vazo-23-cm",
+   "kategori": "baski",
+   "konu": "sade-organik-vazo-23-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/sik-modern-saksi-12-cm",
+   "kategori": "baski",
+   "konu": "sik-modern-saksi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/uzun-vazo-28-cm",
+   "kategori": "baski",
+   "konu": "uzun-vazo-28-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/yaprak-saksi-12-cm",
+   "kategori": "baski",
+   "konu": "yaprak-saksi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/yaprak-saksi-15-cm",
+   "kategori": "baski",
+   "konu": "yaprak-saksi-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/yaprak-saksi-17-cm",
+   "kategori": "baski",
+   "konu": "yaprak-saksi-17-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/yaprak-saksi-20-cm",
+   "kategori": "baski",
+   "konu": "yaprak-saksi-20-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/yaprak-vazo-21-cm",
+   "kategori": "baski",
+   "konu": "yaprak-vazo-21-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/yaprak-vazo-22-cm",
+   "kategori": "baski",
+   "konu": "yaprak-vazo-22-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/yaprak-vazo-27-cm",
+   "kategori": "baski",
+   "konu": "yaprak-vazo-27-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/yaprak-zarif-saksi-12-cm",
+   "kategori": "baski",
+   "konu": "yaprak-zarif-saksi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/yaprak-zarif-vazo-22-cm",
+   "kategori": "baski",
+   "konu": "yaprak-zarif-vazo-22-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/yuksek-modern-saksi-12-cm",
+   "kategori": "baski",
+   "konu": "yuksek-modern-saksi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/yumurta-saksi-13-cm",
+   "kategori": "baski",
+   "konu": "yumurta-saksi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/yumusak-hatli-modern-saksi-12-cm",
+   "kategori": "baski",
+   "konu": "yumusak-hatli-modern-saksi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/yumusak-hatli-modern-saksi-15-cm",
+   "kategori": "baski",
+   "konu": "yumusak-hatli-modern-saksi-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/yumusak-hatli-modern-vazo-24-cm",
+   "kategori": "baski",
+   "konu": "yumusak-hatli-modern-vazo-24-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-burgulu-saksi-14-cm",
+   "kategori": "baski",
+   "konu": "zarif-burgulu-saksi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-burgulu-zarif-vazo-14-cm",
+   "kategori": "baski",
+   "konu": "zarif-burgulu-zarif-vazo-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-burgulu-zarif-vazo-26-cm",
+   "kategori": "baski",
+   "konu": "zarif-burgulu-zarif-vazo-26-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-cicek-vazo-25-cm",
+   "kategori": "baski",
+   "konu": "zarif-cicek-vazo-25-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-dalgali-saksi-13-cm",
+   "kategori": "baski",
+   "konu": "zarif-dalgali-saksi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-dalgali-zarif-vazo-22-cm",
+   "kategori": "baski",
+   "konu": "zarif-dalgali-zarif-vazo-22-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-dalgali-zarif-vazo-26-cm",
+   "kategori": "baski",
+   "konu": "zarif-dalgali-zarif-vazo-26-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-ikili-saksi-13-cm",
+   "kategori": "baski",
+   "konu": "zarif-ikili-saksi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-minimal-saksi-12-cm",
+   "kategori": "baski",
+   "konu": "zarif-minimal-saksi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-saksi-11-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-saksi-11-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-saksi-12-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-saksi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-saksi-14-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-saksi-14-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-saksi-15-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-saksi-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-saksi-16-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-saksi-16-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-saksi-17-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-saksi-17-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-vazo-24-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-vazo-24-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-modern-vazo-29-cm",
+   "kategori": "baski",
+   "konu": "zarif-modern-vazo-29-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-organik-vazo-23-cm",
+   "kategori": "baski",
+   "konu": "zarif-organik-vazo-23-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-organik-zarif-vazo-30-cm",
+   "kategori": "baski",
+   "konu": "zarif-organik-zarif-vazo-30-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-orgu-saksi-15-cm",
+   "kategori": "baski",
+   "konu": "zarif-orgu-saksi-15-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-saksi-13-cm",
+   "kategori": "baski",
+   "konu": "zarif-saksi-13-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-saksi-9-cm",
+   "kategori": "baski",
+   "konu": "zarif-saksi-9-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-vazo-32-cm",
+   "kategori": "baski",
+   "konu": "zarif-vazo-32-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-vazo-33-cm",
+   "kategori": "baski",
+   "konu": "zarif-vazo-33-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-yaprak-saksi-12-cm",
+   "kategori": "baski",
+   "konu": "zarif-yaprak-saksi-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-yaprak-vazo-27-cm",
+   "kategori": "baski",
+   "konu": "zarif-yaprak-vazo-27-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/agac-minimal-yilbasi-susu-12-cm",
+   "kategori": "baski",
+   "konu": "agac-minimal-yilbasi-susu-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/agac-yilbasi-susu-10-cm",
+   "kategori": "baski",
+   "konu": "agac-yilbasi-susu-10-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/agac-yilbasi-susu-12-cm",
+   "kategori": "baski",
+   "konu": "agac-yilbasi-susu-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/agac-yilbasi-susu-8-cm",
+   "kategori": "baski",
+   "konu": "agac-yilbasi-susu-8-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/agac-yilbasi-susu-9-cm",
+   "kategori": "baski",
+   "konu": "agac-yilbasi-susu-9-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/kalpli-yilbasi-susu-8-cm",
+   "kategori": "baski",
+   "konu": "kalpli-yilbasi-susu-8-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-agac-yilbasi-susu-12-cm",
+   "kategori": "baski",
+   "konu": "zarif-agac-yilbasi-susu-12-cm",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/zarif-yilbasi-susu-12-cm",
+   "kategori": "baski",
+   "konu": "zarif-yilbasi-susu-12-cm",
+   "durum": "hazir",
+   "kare": 2
   }
  ],
  "kampanya": [
