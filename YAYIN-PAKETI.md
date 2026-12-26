@@ -1080,6 +1080,82 @@ Mutfağını toplamayı seven birine yolla.
 
 # 2027-01-13 · Çarşamba
 
+## 09:00 · BASKI ÜRÜNLERİ
+
+<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-dis-fircaligi-seti-2-bardak-ve-tepsi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/nervurlu-dis-fircaligi-seti-2-bardak-ve-tepsi/1.jpg" width="240"></a>
+
+**[urun/nervurlu-dis-fircaligi-seti-2-bardak-ve-tepsi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-dis-fircaligi-seti-2-bardak-ve-tepsi)** · 6 kare · hikaye 09:40
+
+```
+Nervürlü Diş Fırçalığı Seti (16 × 11 cm)
+
+Nervürlü iki bardak ve uyumlu tepsiden oluşan banyo seti.
+
+Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
+
+Stok kodu: SK-PCT-159
+
+Faturalı satış, Samsun'dan kargo.
+
+Ürün sayfası: sermenkreatif.com/urun/nervurlu-dis-fircaligi-seti-2-bardak-ve-tepsi
+
+Banyosunu toplamak isteyen birine yolla.
+
+#sermenkreatif #3dbaski #banyoduzeni #banyodekorasyonu
+```
+
+## 13:00 · BASKI ÜRÜNLERİ
+
+<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/pilili-ayakli-dekoratif-pasta-standi-23-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/pilili-ayakli-dekoratif-pasta-standi-23-cm/1.jpg" width="240"></a>
+
+**[urun/pilili-ayakli-dekoratif-pasta-standi-23-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/pilili-ayakli-dekoratif-pasta-standi-23-cm)** · 8 kare · hikaye 13:40
+
+```
+Pilili Ayaklı Dekoratif Pasta Standı
+
+Düz geniş tablalı, pilili ayaklı tek katlı pasta standı.
+
+Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
+
+Stok kodu: SK-PCT-047
+
+Faturalı satış, Samsun'dan kargo.
+
+Ürün sayfası: sermenkreatif.com/urun/pilili-ayakli-dekoratif-pasta-standi-23-cm
+
+Mutfağını toplamayı seven birine yolla.
+
+#sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
+```
+
+## 20:00 · BASKI ÜRÜNLERİ
+
+<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/balon-kopek-biblo-modern-pop-art-dekor"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/balon-kopek-biblo-modern-pop-art-dekor/1.jpg" width="240"></a>
+
+**[urun/balon-kopek-biblo-modern-pop-art-dekor](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/balon-kopek-biblo-modern-pop-art-dekor)** · 6 kare · hikaye 20:40
+
+```
+Balon Köpek Biblo
+
+Şişirilmiş balon görünümlü, pop art tarzı modern köpek biblo.
+
+Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
+
+Stok kodu: SK-PCT-124
+
+Faturalı satış, Samsun'dan kargo.
+
+Ürün sayfası: sermenkreatif.com/urun/balon-kopek-biblo-modern-pop-art-dekor
+
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
+
+#sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
+```
+
+---
+
+# 2027-01-14 · Perşembe
+
 ## 09:00 · AYAR & REHBER
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/2026-11-19-gecme-toleransi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/2026-11-19-gecme-toleransi/1.jpg" width="240"></a>
@@ -1100,86 +1176,6 @@ Yeni makinede ya da yeni filamentte tahmin yürütmenin anlamı yok. Kademeli te
 Bastığı kutunun kapağı bir türlü oturmayan bir arkadaşın varsa bu gönderiyi ona yolla.
 
 #sermenkreatif #3dbaski #3dprinting #tolerans #3dbaskiturkiye
-```
-
-## 13:00 · BASKI ÜRÜNLERİ
-
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-dis-fircaligi-seti-2-bardak-ve-tepsi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/nervurlu-dis-fircaligi-seti-2-bardak-ve-tepsi/1.jpg" width="240"></a>
-
-**[urun/nervurlu-dis-fircaligi-seti-2-bardak-ve-tepsi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-dis-fircaligi-seti-2-bardak-ve-tepsi)** · 6 kare · hikaye 13:40
-
-```
-Nervürlü Diş Fırçalığı Seti (16 × 11 cm)
-
-Nervürlü iki bardak ve uyumlu tepsiden oluşan banyo seti.
-
-Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
-
-Stok kodu: SK-PCT-159
-
-Faturalı satış, Samsun'dan kargo.
-
-Ürün sayfası: sermenkreatif.com/urun/nervurlu-dis-fircaligi-seti-2-bardak-ve-tepsi
-
-Banyosunu toplamak isteyen birine yolla.
-
-#sermenkreatif #3dbaski #banyoduzeni #banyodekorasyonu
-```
-
-## 20:00 · BASKI ÜRÜNLERİ
-
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/pilili-ayakli-dekoratif-pasta-standi-23-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/pilili-ayakli-dekoratif-pasta-standi-23-cm/1.jpg" width="240"></a>
-
-**[urun/pilili-ayakli-dekoratif-pasta-standi-23-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/pilili-ayakli-dekoratif-pasta-standi-23-cm)** · 8 kare · hikaye 20:40
-
-```
-Pilili Ayaklı Dekoratif Pasta Standı
-
-Düz geniş tablalı, pilili ayaklı tek katlı pasta standı.
-
-Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
-
-Stok kodu: SK-PCT-047
-
-Faturalı satış, Samsun'dan kargo.
-
-Ürün sayfası: sermenkreatif.com/urun/pilili-ayakli-dekoratif-pasta-standi-23-cm
-
-Mutfağını toplamayı seven birine yolla.
-
-#sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
-```
-
-## 21:00 · REELS — [2026-11-19-gecme-toleransi/reels.mp4](https://github.com/sedatisc/instagram-gorseller/tree/main/2026-11-19-gecme-toleransi)
-
-Açıklama gönderi metniyle aynı.
-
----
-
-# 2027-01-14 · Perşembe
-
-## 09:00 · BASKI ÜRÜNLERİ
-
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/balon-kopek-biblo-modern-pop-art-dekor"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/balon-kopek-biblo-modern-pop-art-dekor/1.jpg" width="240"></a>
-
-**[urun/balon-kopek-biblo-modern-pop-art-dekor](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/balon-kopek-biblo-modern-pop-art-dekor)** · 6 kare · hikaye 09:40
-
-```
-Balon Köpek Biblo
-
-Şişirilmiş balon görünümlü, pop art tarzı modern köpek biblo.
-
-Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
-
-Stok kodu: SK-PCT-124
-
-Faturalı satış, Samsun'dan kargo.
-
-Ürün sayfası: sermenkreatif.com/urun/balon-kopek-biblo-modern-pop-art-dekor
-
-Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
-
-#sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -1229,6 +1225,10 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
+
+## 21:00 · REELS — [2026-11-19-gecme-toleransi/reels.mp4](https://github.com/sedatisc/instagram-gorseller/tree/main/2026-11-19-gecme-toleransi)
+
+Açıklama gönderi metniyle aynı.
 
 ---
 
@@ -1310,6 +1310,82 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
 # 2027-01-16 · Cumartesi
 
+## 09:00 · BASKI ÜRÜNLERİ
+
+<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/isikli-katedral-kitap-arasi-gotik-kitaplik-dekoru"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/isikli-katedral-kitap-arasi-gotik-kitaplik-dekoru/1.jpg" width="240"></a>
+
+**[urun/isikli-katedral-kitap-arasi-gotik-kitaplik-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/isikli-katedral-kitap-arasi-gotik-kitaplik-dekoru)** · 5 kare · hikaye 09:40
+
+```
+Işıklı Katedral Kitap Arası
+
+Kitapların arasında duran, pencereleri içten aydınlanan ince gotik katedral.
+
+Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
+
+Stok kodu: SK-PCT-299
+
+Faturalı satış, Samsun'dan kargo.
+
+Ürün sayfası: sermenkreatif.com/urun/isikli-katedral-kitap-arasi-gotik-kitaplik-dekoru
+
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
+
+#sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
+```
+
+## 13:00 · BASKI ÜRÜNLERİ
+
+<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-gul-biblo-solmayan-gul-hediye"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kalpli-gul-biblo-solmayan-gul-hediye/1.jpg" width="240"></a>
+
+**[urun/kalpli-gul-biblo-solmayan-gul-hediye](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-gul-biblo-solmayan-gul-hediye)** · 5 kare · hikaye 13:40
+
+```
+Kalpli Gül Biblo
+
+Kalp çerçevesi içinde saplı gül bulunan dekoratif biblo.
+
+Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
+
+Stok kodu: SK-PCT-151
+
+Faturalı satış, Samsun'dan kargo.
+
+Ürün sayfası: sermenkreatif.com/urun/kalpli-gul-biblo-solmayan-gul-hediye
+
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
+
+#sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
+```
+
+## 20:00 · BASKI ÜRÜNLERİ
+
+<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kitap-okuyan-ejderha-raf-kenari-biblo"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kitap-okuyan-ejderha-raf-kenari-biblo/1.jpg" width="240"></a>
+
+**[urun/kitap-okuyan-ejderha-raf-kenari-biblo](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kitap-okuyan-ejderha-raf-kenari-biblo)** · 5 kare · hikaye 20:40
+
+```
+Kitap Okuyan Ejderha
+
+Raf kenarına uzanmış, kuyruğu sarkan ve kitap okuyan ejderha figürü.
+
+Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
+
+Stok kodu: SK-PCT-303
+
+Faturalı satış, Samsun'dan kargo.
+
+Ürün sayfası: sermenkreatif.com/urun/kitap-okuyan-ejderha-raf-kenari-biblo
+
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
+
+#sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
+```
+
+---
+
+# 2027-01-17 · Pazar
+
 ## 09:00 · PROJE & ATÖLYE
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/2026-12-23-toplulukta-model-paylasimi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/2026-12-23-toplulukta-model-paylasimi/1.jpg" width="240"></a>
@@ -1330,82 +1406,6 @@ Katılmak için profildeki linkten gruba geçebilirsin.
 Çizdiği modeli kimseye gösteremeyen bir arkadaşın varsa bu gönderiyi ona yolla.
 
 #sermenkreatif #maker #3dprinting #stl #makerturkiye
-```
-
-## 13:00 · BASKI ÜRÜNLERİ
-
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/isikli-katedral-kitap-arasi-gotik-kitaplik-dekoru"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/isikli-katedral-kitap-arasi-gotik-kitaplik-dekoru/1.jpg" width="240"></a>
-
-**[urun/isikli-katedral-kitap-arasi-gotik-kitaplik-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/isikli-katedral-kitap-arasi-gotik-kitaplik-dekoru)** · 5 kare · hikaye 13:40
-
-```
-Işıklı Katedral Kitap Arası
-
-Kitapların arasında duran, pencereleri içten aydınlanan ince gotik katedral.
-
-Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
-
-Stok kodu: SK-PCT-299
-
-Faturalı satış, Samsun'dan kargo.
-
-Ürün sayfası: sermenkreatif.com/urun/isikli-katedral-kitap-arasi-gotik-kitaplik-dekoru
-
-Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
-
-#sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
-```
-
-## 20:00 · BASKI ÜRÜNLERİ
-
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-gul-biblo-solmayan-gul-hediye"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kalpli-gul-biblo-solmayan-gul-hediye/1.jpg" width="240"></a>
-
-**[urun/kalpli-gul-biblo-solmayan-gul-hediye](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-gul-biblo-solmayan-gul-hediye)** · 5 kare · hikaye 20:40
-
-```
-Kalpli Gül Biblo
-
-Kalp çerçevesi içinde saplı gül bulunan dekoratif biblo.
-
-Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
-
-Stok kodu: SK-PCT-151
-
-Faturalı satış, Samsun'dan kargo.
-
-Ürün sayfası: sermenkreatif.com/urun/kalpli-gul-biblo-solmayan-gul-hediye
-
-Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
-
-#sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
-```
-
----
-
-# 2027-01-17 · Pazar
-
-## 09:00 · BASKI ÜRÜNLERİ
-
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kitap-okuyan-ejderha-raf-kenari-biblo"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kitap-okuyan-ejderha-raf-kenari-biblo/1.jpg" width="240"></a>
-
-**[urun/kitap-okuyan-ejderha-raf-kenari-biblo](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kitap-okuyan-ejderha-raf-kenari-biblo)** · 5 kare · hikaye 09:40
-
-```
-Kitap Okuyan Ejderha
-
-Raf kenarına uzanmış, kuyruğu sarkan ve kitap okuyan ejderha figürü.
-
-Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
-
-Stok kodu: SK-PCT-303
-
-Faturalı satış, Samsun'dan kargo.
-
-Ürün sayfası: sermenkreatif.com/urun/kitap-okuyan-ejderha-raf-kenari-biblo
-
-Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
-
-#sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -1536,6 +1536,82 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
 # 2027-01-19 · Salı
 
+## 09:00 · BASKI ÜRÜNLERİ
+
+<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sinek-kusu-ve-gul-duvar-susu-dairesel-duvar-dekoru"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/sinek-kusu-ve-gul-duvar-susu-dairesel-duvar-dekoru/1.jpg" width="240"></a>
+
+**[urun/sinek-kusu-ve-gul-duvar-susu-dairesel-duvar-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sinek-kusu-ve-gul-duvar-susu-dairesel-duvar-dekoru)** · 6 kare · hikaye 09:40
+
+```
+Sinek Kuşu ve Gül Duvar Süsü
+
+Güller arasında sinek kuşu motifli, ince işçilikli dairesel duvar süsü.
+
+Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
+
+Stok kodu: SK-PCT-098
+
+Faturalı satış, Samsun'dan kargo.
+
+Ürün sayfası: sermenkreatif.com/urun/sinek-kusu-ve-gul-duvar-susu-dairesel-duvar-dekoru
+
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
+
+#sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
+```
+
+## 13:00 · BASKI ÜRÜNLERİ
+
+<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/agac-formlu-anahtarlik-kasesi-antre-ve-masa-icin-dekoratif-anahtar-ve-taki-kabi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/agac-formlu-anahtarlik-kasesi-antre-ve-masa-icin-dekoratif-anahtar-ve-taki-kabi/1.jpg" width="240"></a>
+
+**[urun/agac-formlu-anahtarlik-kasesi-antre-ve-masa-icin-dekoratif-anahtar-ve-taki-kabi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/agac-formlu-anahtarlik-kasesi-antre-ve-masa-icin-dekoratif-anahtar-ve-taki-kabi)** · 3 kare · hikaye 13:40
+
+```
+Ağaç Formlu Anahtarlık Kasesi – Antre ve Masa İçin Dekoratif Anahtar ve Takı Kabı
+
+Ağaç formlu anahtarlık kasesi, zen desenli taban, kıvrımlı ağaç gövde ve dalgalı kenarlı kaseden oluşan özgün tasarımıyla antre, çalışma masası, komodin ve konsollarda dikkat çekici bir dekor sağlar.
+
+Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
+
+Stok kodu: SK-PCT-044
+
+Faturalı satış, Samsun'dan kargo.
+
+Ürün sayfası: sermenkreatif.com/urun/agac-formlu-anahtarlik-kasesi-antre-ve-masa-icin-dekoratif-anahtar-ve-taki-kabi
+
+Mutfağını toplamayı seven birine yolla.
+
+#sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
+```
+
+## 20:00 · BASKI ÜRÜNLERİ
+
+<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/boncuklu-dekoratif-tepsi-taki-mum-ve-aksesuar-icin-yuvarlak-duzenleyici-sehpa-te"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/boncuklu-dekoratif-tepsi-taki-mum-ve-aksesuar-icin-yuvarlak-duzenleyici-sehpa-te/1.jpg" width="240"></a>
+
+**[urun/boncuklu-dekoratif-tepsi-taki-mum-ve-aksesuar-icin-yuvarlak-duzenleyici-sehpa-te](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/boncuklu-dekoratif-tepsi-taki-mum-ve-aksesuar-icin-yuvarlak-duzenleyici-sehpa-te)** · 3 kare · hikaye 20:40
+
+```
+Boncuklu Dekoratif Tepsi – Takı, Mum ve Aksesuar İçin Yuvarlak Düzenleyici Sehpa Tepsisi
+
+Boncuklu dekoratif tepsi, iki sıra dokulu boncuk kenarı ve düz, geniş tabanıyla salon, banyo, yatak odası ve antrede modern bir görünüm sağlar.
+
+Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
+
+Stok kodu: SK-PCT-038
+
+Faturalı satış, Samsun'dan kargo.
+
+Ürün sayfası: sermenkreatif.com/urun/boncuklu-dekoratif-tepsi-taki-mum-ve-aksesuar-icin-yuvarlak-duzenleyici-sehpa-te
+
+Mutfağını toplamayı seven birine yolla.
+
+#sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
+```
+
+---
+
+# 2027-01-20 · Çarşamba
+
 ## 09:00 · AYAR & REHBER
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/2026-12-25-recine-yazici-pano"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/2026-12-25-recine-yazici-pano/1.jpg" width="240"></a>
@@ -1556,82 +1632,6 @@ Rakamların tamamı üretici beyanı, bağımsız ölçüm değil. Karar sıras�
 Reçine yazıcı almayı düşünen bir arkadaşın varsa ona yolla.
 
 #sermenkreatif #3dbaski #3dprinting #recine #makerturkiye
-```
-
-## 13:00 · BASKI ÜRÜNLERİ
-
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sinek-kusu-ve-gul-duvar-susu-dairesel-duvar-dekoru"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/sinek-kusu-ve-gul-duvar-susu-dairesel-duvar-dekoru/1.jpg" width="240"></a>
-
-**[urun/sinek-kusu-ve-gul-duvar-susu-dairesel-duvar-dekoru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sinek-kusu-ve-gul-duvar-susu-dairesel-duvar-dekoru)** · 6 kare · hikaye 13:40
-
-```
-Sinek Kuşu ve Gül Duvar Süsü
-
-Güller arasında sinek kuşu motifli, ince işçilikli dairesel duvar süsü.
-
-Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
-
-Stok kodu: SK-PCT-098
-
-Faturalı satış, Samsun'dan kargo.
-
-Ürün sayfası: sermenkreatif.com/urun/sinek-kusu-ve-gul-duvar-susu-dairesel-duvar-dekoru
-
-Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
-
-#sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
-```
-
-## 20:00 · BASKI ÜRÜNLERİ
-
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/agac-formlu-anahtarlik-kasesi-antre-ve-masa-icin-dekoratif-anahtar-ve-taki-kabi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/agac-formlu-anahtarlik-kasesi-antre-ve-masa-icin-dekoratif-anahtar-ve-taki-kabi/1.jpg" width="240"></a>
-
-**[urun/agac-formlu-anahtarlik-kasesi-antre-ve-masa-icin-dekoratif-anahtar-ve-taki-kabi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/agac-formlu-anahtarlik-kasesi-antre-ve-masa-icin-dekoratif-anahtar-ve-taki-kabi)** · 3 kare · hikaye 20:40
-
-```
-Ağaç Formlu Anahtarlık Kasesi – Antre ve Masa İçin Dekoratif Anahtar ve Takı Kabı
-
-Ağaç formlu anahtarlık kasesi, zen desenli taban, kıvrımlı ağaç gövde ve dalgalı kenarlı kaseden oluşan özgün tasarımıyla antre, çalışma masası, komodin ve konsollarda dikkat çekici bir dekor sağlar.
-
-Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
-
-Stok kodu: SK-PCT-044
-
-Faturalı satış, Samsun'dan kargo.
-
-Ürün sayfası: sermenkreatif.com/urun/agac-formlu-anahtarlik-kasesi-antre-ve-masa-icin-dekoratif-anahtar-ve-taki-kabi
-
-Mutfağını toplamayı seven birine yolla.
-
-#sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
-```
-
----
-
-# 2027-01-20 · Çarşamba
-
-## 09:00 · BASKI ÜRÜNLERİ
-
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/boncuklu-dekoratif-tepsi-taki-mum-ve-aksesuar-icin-yuvarlak-duzenleyici-sehpa-te"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/boncuklu-dekoratif-tepsi-taki-mum-ve-aksesuar-icin-yuvarlak-duzenleyici-sehpa-te/1.jpg" width="240"></a>
-
-**[urun/boncuklu-dekoratif-tepsi-taki-mum-ve-aksesuar-icin-yuvarlak-duzenleyici-sehpa-te](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/boncuklu-dekoratif-tepsi-taki-mum-ve-aksesuar-icin-yuvarlak-duzenleyici-sehpa-te)** · 3 kare · hikaye 09:40
-
-```
-Boncuklu Dekoratif Tepsi – Takı, Mum ve Aksesuar İçin Yuvarlak Düzenleyici Sehpa Tepsisi
-
-Boncuklu dekoratif tepsi, iki sıra dokulu boncuk kenarı ve düz, geniş tabanıyla salon, banyo, yatak odası ve antrede modern bir görünüm sağlar.
-
-Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
-
-Stok kodu: SK-PCT-038
-
-Faturalı satış, Samsun'dan kargo.
-
-Ürün sayfası: sermenkreatif.com/urun/boncuklu-dekoratif-tepsi-taki-mum-ve-aksesuar-icin-yuvarlak-duzenleyici-sehpa-te
-
-Mutfağını toplamayı seven birine yolla.
-
-#sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -29342,6 +29342,76 @@ Stok kodu: SK-PCT-1330
 Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ince-modern-saksi-15-cm
+
+Evi bitki dolu olan arkadaşına yolla.
+
+#sermenkreatif #3dbaski #dekoratifvazo #saksi
+```
+
+---
+
+# 2028-01-30 · Pazar
+
+## 09:00 · BASKI ÜRÜNLERİ
+
+<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-saksi-17-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kalpli-saksi-17-cm/1.jpg" width="240"></a>
+
+**[urun/kalpli-saksi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-saksi-17-cm)** · 2 kare · hikaye 09:40
+
+```
+Kalpli Saksı (17 cm)
+
+Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
+
+Stok kodu: SK-PCT-1081
+
+Faturalı satış, Samsun'dan kargo.
+
+Ürün sayfası: sermenkreatif.com/urun/kalpli-saksi-17-cm
+
+Evi bitki dolu olan arkadaşına yolla.
+
+#sermenkreatif #3dbaski #dekoratifvazo #saksi
+```
+
+## 13:00 · BASKI ÜRÜNLERİ
+
+<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-vazo-23-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kalpli-vazo-23-cm/1.jpg" width="240"></a>
+
+**[urun/kalpli-vazo-23-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-vazo-23-cm)** · 2 kare · hikaye 13:40
+
+```
+Kalpli Vazo (23 cm)
+
+Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
+
+Stok kodu: SK-PCT-1023
+
+Faturalı satış, Samsun'dan kargo.
+
+Ürün sayfası: sermenkreatif.com/urun/kalpli-vazo-23-cm
+
+Evi bitki dolu olan arkadaşına yolla.
+
+#sermenkreatif #3dbaski #dekoratifvazo #saksi
+```
+
+## 20:00 · BASKI ÜRÜNLERİ
+
+<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-vazo-27-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kalpli-vazo-27-cm/1.jpg" width="240"></a>
+
+**[urun/kalpli-vazo-27-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-vazo-27-cm)** · 2 kare · hikaye 20:40
+
+```
+Kalpli Vazo (27 cm)
+
+Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
+
+Stok kodu: SK-PCT-1344
+
+Faturalı satış, Samsun'dan kargo.
+
+Ürün sayfası: sermenkreatif.com/urun/kalpli-vazo-27-cm
 
 Evi bitki dolu olan arkadaşına yolla.
 
