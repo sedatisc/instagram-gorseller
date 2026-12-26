@@ -1,0 +1,133 @@
+{
+  "kategori": "3dbaski",
+  "zemin": "acik",
+  "kapak": {
+    "tip": "pano",
+    "marka_alt": "Filament Seçim Rehberi",
+    "ust_sol": "GÜNLÜK · DIŞ MEKÂN · ISI",
+    "ust_sag": "PLA+ 2.0 · PETG · ABS",
+    "satir1": "HANGİ PARÇAYA",
+    "satir2": "HANGİ FİLAMENT?",
+    "spot": "Üçü de 1,75 mm ve ±0,02 mm toleranslı. Ayrım renkte değil, parçanın ne kadar ısınacağında: ısı direnci sırasıyla ≈60 °C, ≈70 °C ve ≈100 °C. Rakamlar ürün sayfalarından.",
+    "sutunlar": [
+      {
+        "baslik": "PLA+ 2.0",
+        "alt": "GÜNLÜK BASKI · EN TOK",
+        "renk": "mavi",
+        "gorsel": "urun/kesik-sunlu-pla-plus-2.png",
+        "ozellikler": [
+          [
+            "isi",
+            "Nozul 205-225 °C · tabla 55-65 °C"
+          ],
+          [
+            "hiz",
+            "50-200 mm/s · fan %80-100"
+          ],
+          [
+            "kalkan",
+            "Çekme ≈60 MPa · yoğunluk 1,25 g/cm³"
+          ],
+          [
+            "olcu",
+            "Isı direnci ≈60 °C · kapalı hazne gerekmez"
+          ]
+        ],
+        "kullanim": [
+          [
+            "kup",
+            "Prototip, maket, günlük baskının geneli"
+          ],
+          [
+            "duvar",
+            "Üçünün en yüksek çekme dayanımı: ≈60 MPa"
+          ],
+          [
+            "uyari",
+            "Güneşte ya da araç içinde kalan parçada değil"
+          ]
+        ]
+      },
+      {
+        "baslik": "PETG",
+        "alt": "DIŞ MEKÂN · SU VE KİMYASAL",
+        "renk": "yesil",
+        "gorsel": "urun/kesik-sunlu-petg.png",
+        "ozellikler": [
+          [
+            "isi",
+            "Nozul 230-250 °C · tabla 70-90 °C"
+          ],
+          [
+            "hiz",
+            "50-250 mm/s · fan %30-50"
+          ],
+          [
+            "kalkan",
+            "Çekme ≈45 MPa · yoğunluk 1,27 g/cm³"
+          ],
+          [
+            "olcu",
+            "Isı direnci ≈70 °C · hazne opsiyonel"
+          ]
+        ],
+        "kullanim": [
+          [
+            "yagmur",
+            "Dış mekân, su ve nem"
+          ],
+          [
+            "gunes",
+            "Isı direnci PLA+ 2.0'ın 10 °C üstünde"
+          ],
+          [
+            "hiz",
+            "Üçünün en hızlısı: 250 mm/s'ye kadar"
+          ]
+        ]
+      },
+      {
+        "baslik": "ABS",
+        "alt": "ISIYA DAYANIM · KAPALI KABİN",
+        "renk": "kiraz",
+        "gorsel": "urun/kesik-sunlu-abs.png",
+        "ozellikler": [
+          [
+            "isi",
+            "Nozul 240-260 °C · tabla 90-110 °C"
+          ],
+          [
+            "hiz",
+            "40-150 mm/s · fan kapalı ya da %20"
+          ],
+          [
+            "kalkan",
+            "Çekme ≈40 MPa · yoğunluk 1,04 g/cm³"
+          ],
+          [
+            "ev",
+            "Isı direnci ≈100 °C · kapalı hazne gerekli"
+          ]
+        ],
+        "kullanim": [
+          [
+            "arac",
+            "Araç içi, motor yanı, ısınan ortam"
+          ],
+          [
+            "terazi",
+            "1,04 g/cm³ — aynı parça en hafif çıkıyor"
+          ],
+          [
+            "uyari",
+            "Açık kabinde köşeler kalkıyor"
+          ]
+        ]
+      }
+    ],
+    "ipucu": "60 °C'yi geçmeyecekse PLA+ 2.0. Dışarıda duracak ya da ıslanacaksa PETG. 100 °C'ye dayanacaksa ABS — kapalı kabin şart.",
+    "alt_cagri": "Filamentleri keşfet"
+  },
+  "slaytlar": [],
+  "kapanis": null
+}
