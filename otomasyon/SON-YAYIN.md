@@ -1,6 +1,6 @@
 # Son yayın
 
-2026-12-27 14:33 (kuru) · 0 yayın · 0 hata
+2026-12-27 20:29 (kuru) · 0 yayın · 0 hata
 
 | İş | Durum | Not |
 |---|---|---|
