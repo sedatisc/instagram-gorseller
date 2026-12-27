@@ -4,15 +4,6 @@ Günde **3 gönderi**. Hikaye yayını kapalı.
 
 Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.json` içinde.
 
-## 2026-12-27 · Pazar
-
-| Saat | Tür | Slot | Klasör | Kare |
-|---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/gulumseyen-turuncu-tilki-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu` | 5 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/havuclu-pembe-tavsan-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu` | 5 |
-| 20:00 | — | **boş** | _boş — üretilecek_ | — |
-| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
-
 ## 2026-12-28 · Pazartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
@@ -3599,8 +3590,6 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 
 Bu slotlar için içerik henüz üretilmedi:
 
-- 2026-12-27 · S3
-- 2026-12-27 · REELS
 - 2026-12-28 · S2
 - 2026-12-28 · REELS
 - 2026-12-30 · S1
