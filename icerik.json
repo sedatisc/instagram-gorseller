@@ -1563,8 +1563,9 @@
    "klasor": "urun/kivircik-kuzu-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu",
    "kategori": "baski",
    "konu": "kivircik-kuzu-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu",
-   "durum": "hazir",
-   "kare": 3
+   "durum": "yayinlandi",
+   "kare": 3,
+   "tarih": "2026-12-28"
   },
   {
    "klasor": "urun/mektupluklu-anahtar-askisi-dalga-desenli-4-askili-duvara-monte-posta-rafi-ve-ana",
@@ -5946,9 +5947,10 @@
    "klasor": "2026-11-28-sunlu-filament-serisi",
    "kategori": "magaza",
    "konu": "sunlu-filament-seri",
-   "durum": "hazir",
+   "durum": "yayinlandi",
    "kare": 1,
-   "baslik": "Sunlu filament"
+   "baslik": "Sunlu filament",
+   "tarih": "2026-12-28"
   },
   {
    "klasor": "2026-11-28-creality-filament",

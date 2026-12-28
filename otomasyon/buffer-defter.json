@@ -959,6 +959,16 @@
    "anahtar": "urun/havuclu-pembe-tavsan-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu|gonderi",
    "buffer": "6b3063326a8dfd2bf777d78d",
    "zaman": "2026-12-27T13:00"
+  },
+  {
+   "anahtar": "2026-11-28-sunlu-filament-serisi|gonderi",
+   "buffer": "6b31bc44463a1e3678a6e4a7",
+   "zaman": "2026-12-28T09:00"
+  },
+  {
+   "anahtar": "urun/kivircik-kuzu-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu|gonderi",
+   "buffer": "6b31bc44463a1e3678a6e4a8",
+   "zaman": "2026-12-28T20:00"
   }
  ]
 }

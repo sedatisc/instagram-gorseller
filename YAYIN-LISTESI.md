@@ -4,15 +4,6 @@ Günde **3 gönderi**. Hikaye yayını kapalı.
 
 Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.json` içinde.
 
-## 2026-12-28 · Pazartesi
-
-| Saat | Tür | Slot | Klasör | Kare |
-|---|---|---|---|---|
-| 09:00 | Gönderi | ÜRÜN & MAĞAZA | `2026-11-28-sunlu-filament-serisi` | 1 |
-| 13:00 | — | **boş** | _boş — üretilecek_ | — |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kivircik-kuzu-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu` | 5 |
-| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
-
 ## 2026-12-30 · Çarşamba
 
 | Saat | Tür | Slot | Klasör | Kare |
@@ -3599,8 +3590,6 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 
 Bu slotlar için içerik henüz üretilmedi:
 
-- 2026-12-28 · S2
-- 2026-12-28 · REELS
 - 2026-12-30 · S1
 - 2026-12-30 · REELS
 - 2026-12-31 · S3
