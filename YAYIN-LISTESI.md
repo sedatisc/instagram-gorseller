@@ -134,52 +134,52 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/nervurlu-dis-fircaligi-seti-2-bardak-ve-tepsi` | 6 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/pilili-ayakli-dekoratif-pasta-standi-23-cm` | 8 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/balon-kopek-biblo-modern-pop-art-dekor` | 6 |
-| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
+| 09:00 | Gönderi | AYAR & REHBER | `2026-11-19-gecme-toleransi` | 4 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/nervurlu-dis-fircaligi-seti-2-bardak-ve-tepsi` | 6 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/pilili-ayakli-dekoratif-pasta-standi-23-cm` | 8 |
+| 21:00 | **Reels** | — | `2026-11-19-gecme-toleransi/reels.mp4` | video |
 
 ## 2027-01-14 · Perşembe
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/limon-ayakli-pasta-standi-cupcake-sunum-standi` | 3 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/buyuk-dunya-haritasi-duvar-dekoru-50-x-100-cm` | 6 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ejderhali-kitap-destegi-kanatli-ejderha-kitaplik-ayraci` | 5 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/balon-kopek-biblo-modern-pop-art-dekor` | 6 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/limon-ayakli-pasta-standi-cupcake-sunum-standi` | 3 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/buyuk-dunya-haritasi-duvar-dekoru-50-x-100-cm` | 6 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-01-15 · Cuma
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | AYAR & REHBER | `2026-11-19-gecme-toleransi` | 4 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ejderhali-kitap-destegi-kanatli-ejderha-kitaplik-ayraci` | 5 |
 | 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/gala-zambagi-cicek-biblo-sapli-dekoratif-cicek` | 6 |
 | 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/gotik-sato-okuma-takipcisi-isikli-kitaplik-dekoru` | 5 |
-| 21:00 | **Reels** | — | `2026-11-19-gecme-toleransi/reels.mp4` | video |
+| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-01-16 · Cumartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/isikli-katedral-kitap-arasi-gotik-kitaplik-dekoru` | 5 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kalpli-gul-biblo-solmayan-gul-hediye` | 5 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kitap-okuyan-ejderha-raf-kenari-biblo` | 5 |
+| 09:00 | Gönderi | PROJE & ATÖLYE | `2026-12-23-toplulukta-model-paylasimi` | 5 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/isikli-katedral-kitap-arasi-gotik-kitaplik-dekoru` | 5 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kalpli-gul-biblo-solmayan-gul-hediye` | 5 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-01-17 · Pazar
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kitap-okuyan-gargoyle-kitaplik-bekcisi-biblo` | 5 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-tavsan-biblo-nervurlu` | 6 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-aile-heykeli-anne-baba-ve-cocuklar-biblo` | 6 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kitap-okuyan-ejderha-raf-kenari-biblo` | 5 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kitap-okuyan-gargoyle-kitaplik-bekcisi-biblo` | 5 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-tavsan-biblo-nervurlu` | 6 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-01-18 · Pazartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | PROJE & ATÖLYE | `2026-12-23-toplulukta-model-paylasimi` | 5 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-aile-heykeli-anne-baba-ve-cocuklar-biblo` | 6 |
 | 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-geometrik-duvar-cerceve-seti-3-lu` | 6 |
 | 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/raftan-cikan-ejderha-kitaplik-dekoru-2-li` | 5 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
@@ -188,25 +188,25 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sinek-kusu-ve-gul-duvar-susu-dairesel-duvar-dekoru` | 6 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/agac-formlu-anahtarlik-kasesi-antre-ve-masa-icin-dekoratif-anahtar-ve-taki-kabi` | 3 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/boncuklu-dekoratif-tepsi-taki-mum-ve-aksesuar-icin-yuvarlak-duzenleyici-sehpa-te` | 3 |
+| 09:00 | Gönderi | AYAR & REHBER | `2026-12-25-recine-yazici-pano` | 1 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sinek-kusu-ve-gul-duvar-susu-dairesel-duvar-dekoru` | 6 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/agac-formlu-anahtarlik-kasesi-antre-ve-masa-icin-dekoratif-anahtar-ve-taki-kabi` | 3 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-01-20 · Çarşamba
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/deniz-temali-taki-kasesi-mercan-ve-deniz-kabuklu-dekoratif-yuzukluk-ve-taki-taba` | 3 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kapakli-file-desenli-dekoratif-kase-anahtar-taki-ve-aksesuar-icin-saklama-kabi` | 3 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kumas-dokulu-duzenleyici-tepsi-taki-anahtar-ve-aksesuar-icin-dekoratif-organizer` | 3 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/boncuklu-dekoratif-tepsi-taki-mum-ve-aksesuar-icin-yuvarlak-duzenleyici-sehpa-te` | 3 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/deniz-temali-taki-kasesi-mercan-ve-deniz-kabuklu-dekoratif-yuzukluk-ve-taki-taba` | 3 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kapakli-file-desenli-dekoratif-kase-anahtar-taki-ve-aksesuar-icin-saklama-kabi` | 3 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-01-21 · Perşembe
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | AYAR & REHBER | `2026-12-25-recine-yazici-pano` | 1 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kumas-dokulu-duzenleyici-tepsi-taki-anahtar-ve-aksesuar-icin-dekoratif-organizer` | 3 |
 | 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/nervurlu-ayakli-dekoratif-kase-meyvelik-orta-sehpa-ve-mutfak-dekorasyonu-icin-mo` | 3 |
 | 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/nervurlu-ayakli-sunum-standi-mum-bitki-ve-parfum-icin-dekoratif-yukseltici-tabla` | 3 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
@@ -215,25 +215,25 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/nervurlu-oval-dekoratif-tepsi-mum-taki-ve-aksesuar-icin-modern-duzenleyici-sehpa` | 3 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zikzak-kenarli-dekoratif-tepsi-orta-sehpa-ve-sunum-icin-yuvarlak-modern-servis-t` | 3 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ahsap-panel-gorunumlu-duvar-rafi-2-rafli-duzenleyici` | 6 |
+| 09:00 | Gönderi | AYAR & REHBER | `2026-12-27-temel-filament-pano` | 1 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/nervurlu-oval-dekoratif-tepsi-mum-taki-ve-aksesuar-icin-modern-duzenleyici-sehpa` | 3 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zikzak-kenarli-dekoratif-tepsi-orta-sehpa-ve-sunum-icin-yuvarlak-modern-servis-t` | 3 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-01-23 · Cumartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/anahtarlikli-duvar-rafi-7-askili-2-bolmeli` | 6 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalga-formlu-parametrik-duvar-rafi-heykelsi-buyuk-raf` | 6 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-duvar-rafi-ayakkabilik-ve-dekor-rafi` | 6 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ahsap-panel-gorunumlu-duvar-rafi-2-rafli-duzenleyici` | 6 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/anahtarlikli-duvar-rafi-7-askili-2-bolmeli` | 6 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalga-formlu-parametrik-duvar-rafi-heykelsi-buyuk-raf` | 6 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-01-24 · Pazar
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | AYAR & REHBER | `2026-12-27-temel-filament-pano` | 1 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-duvar-rafi-ayakkabilik-ve-dekor-rafi` | 6 |
 | 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/elmas-formlu-duvar-rafi-geometrik-bitki-rafi` | 6 |
 | 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/garaj-kapili-anahtarlik-duvar-anahtar-askisi` | 4 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
@@ -3586,6 +3586,15 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 | 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/katedral-saksi-16-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
+## 2028-02-01 · Salı
+
+| Saat | Tür | Slot | Klasör | Kare |
+|---|---|---|---|---|
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kedi-saksi-12-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kedi-saksi-9-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kemer-vazo-33-cm` | 2 |
+| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
+
 ## Boş slotlar
 
 Bu slotlar için içerik henüz üretilmedi:
@@ -3607,8 +3616,8 @@ Bu slotlar için içerik henüz üretilmedi:
 - 2027-01-10 · REELS
 - 2027-01-11 · REELS
 - 2027-01-12 · REELS
-- 2027-01-13 · REELS
 - 2027-01-14 · REELS
+- 2027-01-15 · REELS
 - 2027-01-16 · REELS
 - 2027-01-17 · REELS
 - 2027-01-18 · REELS
@@ -3990,4 +3999,5 @@ Bu slotlar için içerik henüz üretilmedi:
 - 2028-01-29 · REELS
 - 2028-01-30 · REELS
 - 2028-01-31 · REELS
+- 2028-02-01 · REELS
 
