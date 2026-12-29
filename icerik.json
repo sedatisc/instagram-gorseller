@@ -9985,8 +9985,9 @@
    "klasor": "urun/cicek-vazo-15-cm",
    "kategori": "baski",
    "konu": "cicek-vazo-15-cm",
-   "durum": "hazir",
-   "kare": 2
+   "durum": "katalogdan-dustu",
+   "kare": 2,
+   "neden": "Üründen kaldırıldı ya da stokta yok"
   },
   {
    "klasor": "urun/cicek-vazo-20-cm",
@@ -11107,6 +11108,20 @@
    "konu": "temel-filament",
    "durum": "hazir",
    "kare": 1
+  },
+  {
+   "klasor": "urun/arapca-alfabe-tepsisi-29-harf",
+   "kategori": "baski",
+   "konu": "arapca-alfabe-tepsisi-29-harf",
+   "durum": "hazir",
+   "kare": 3
+  },
+  {
+   "klasor": "urun/hayvan-yumak-tutucu",
+   "kategori": "baski",
+   "konu": "hayvan-yumak-tutucu",
+   "durum": "hazir",
+   "kare": 8
   }
  ],
  "kampanya": [

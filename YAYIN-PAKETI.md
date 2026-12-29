@@ -14,7 +14,7 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme.
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sevimli-gri-fil-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/sevimli-gri-fil-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu/1.jpg" width="240"></a>
 
-**[urun/sevimli-gri-fil-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sevimli-gri-fil-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu)** · 5 kare · hikaye 13:40
+**[urun/sevimli-gri-fil-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sevimli-gri-fil-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu)** · 4 kare · hikaye 13:40
 
 ```
 Sevimli Gri Fil Anahtarlık – Örgü Görünümlü 3D Baskı Çanta Süsü
@@ -38,7 +38,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yeleli-sari-aslan-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/yeleli-sari-aslan-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu/1.jpg" width="240"></a>
 
-**[urun/yeleli-sari-aslan-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yeleli-sari-aslan-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu)** · 5 kare · hikaye 20:40
+**[urun/yeleli-sari-aslan-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yeleli-sari-aslan-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu)** · 4 kare · hikaye 20:40
 
 ```
 Yeleli Sarı Aslan Anahtarlık – Örgü Görünümlü 3D Baskı Çanta Süsü
@@ -77,7 +77,7 @@ Hyper, CR ve Soleyin serileri. Hızlı baskıya hazır PLA, PETG ve ABS filament
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yesil-koala-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/yesil-koala-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu/1.jpg" width="240"></a>
 
-**[urun/yesil-koala-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yesil-koala-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu)** · 5 kare · hikaye 13:40
+**[urun/yesil-koala-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yesil-koala-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu)** · 4 kare · hikaye 13:40
 
 ```
 Yeşil Koala Anahtarlık – Örgü Görünümlü 3D Baskı Çanta Süsü
@@ -561,7 +561,7 @@ Küçük çocuğu olan bir arkadaşına yolla.
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/oyuncak-market-kasa-seti-yazarkasali-egitici-rol-yapma-oyunu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/oyuncak-market-kasa-seti-yazarkasali-egitici-rol-yapma-oyunu/1.jpg" width="240"></a>
 
-**[urun/oyuncak-market-kasa-seti-yazarkasali-egitici-rol-yapma-oyunu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/oyuncak-market-kasa-seti-yazarkasali-egitici-rol-yapma-oyunu)** · 5 kare · hikaye 13:40
+**[urun/oyuncak-market-kasa-seti-yazarkasali-egitici-rol-yapma-oyunu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/oyuncak-market-kasa-seti-yazarkasali-egitici-rol-yapma-oyunu)** · 8 kare · hikaye 13:40
 
 ```
 Oyuncak Market Kasa Seti Yazarkasalı Eğitici Rol Yapma Oyunu
@@ -4046,7 +4046,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -4070,7 +4070,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -4094,7 +4094,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -4122,7 +4122,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -4146,7 +4146,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -4170,7 +4170,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -4198,7 +4198,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -4222,7 +4222,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -4246,7 +4246,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -4274,7 +4274,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -4474,7 +4474,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -4502,7 +4502,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -4578,7 +4578,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -4600,9 +4600,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/bulut-halkali-vazo-modern-dekoratif-vazo
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -4624,9 +4624,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalga-desenli-dekoratif-vazo-20-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -4652,9 +4652,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dekoratif-vazo-ve-mumluk-seti-tepsili-5-parca
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -4676,9 +4676,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/felicia-vazo-spiral-nervurlu-dekoratif-vazo
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -4700,9 +4700,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/iskandinav-vazo-seti-2-li-minimal-dekoratif-vazo
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -4728,9 +4728,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-mini-vazo-seti-3-lu-nervurlu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -4752,9 +4752,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-vazo-seti-2-li-nervurlu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -4776,9 +4776,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-vazo-seti-3-lu-nervurlu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -4804,9 +4804,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/lino-oluklu-vazo-iki-renkli-minimal-dekoratif-vazo
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -4828,9 +4828,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/mcm-retro-vazo-fasetli
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -4852,9 +4852,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-ince-vazo-seti-2-li-uzun-ve-kisa
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -4880,9 +4880,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/shizu-japandi-vazo-damla-formlu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -4904,9 +4904,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/vanta-kafes-desenli-vazo
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -5217,7 +5217,7 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yilbasi-agaci-3-lu-set-yildizli-sus-toplu-masaustu-dekoratif-cam-agaci"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/yilbasi-agaci-3-lu-set-yildizli-sus-toplu-masaustu-dekoratif-cam-agaci/1.jpg" width="240"></a>
 
-**[urun/yilbasi-agaci-3-lu-set-yildizli-sus-toplu-masaustu-dekoratif-cam-agaci](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yilbasi-agaci-3-lu-set-yildizli-sus-toplu-masaustu-dekoratif-cam-agaci)** · 6 kare · hikaye 20:40
+**[urun/yilbasi-agaci-3-lu-set-yildizli-sus-toplu-masaustu-dekoratif-cam-agaci](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yilbasi-agaci-3-lu-set-yildizli-sus-toplu-masaustu-dekoratif-cam-agaci)** · 5 kare · hikaye 20:40
 
 ```
 Yılbaşı Ağacı 3'lü Set Yıldızlı Süs Toplu Masaüstü Dekoratif Çam Ağacı
@@ -6706,7 +6706,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -6716,9 +6716,9 @@ Evi bitki dolu olan arkadaşına yolla.
 **[urun/akustik-panel-icin-duvar-vazosu-dekoratif-duvar-saksisi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/akustik-panel-icin-duvar-vazosu-dekoratif-duvar-saksisi)** · 8 kare · hikaye 13:40
 
 ```
-Akustik Panel İçin Duvar Vazosu
+Akustik Panel İçin Duvar Saksısı
 
-Akustik Panel İçin Duvar Vazosu, duvara monte edilen dekoratif saksıdır. Atölyemizde 3D baskı ile özenle üretilir; 6 renk seçeneği.
+Akustik Panel İçin Duvar Saksısı, duvara monte edilen dekoratif saksıdır. Atölyemizde 3D baskı ile özenle üretilir; 6 renk seçeneği.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -6730,7 +6730,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -6754,7 +6754,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -6782,7 +6782,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -6806,7 +6806,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -6830,7 +6830,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -6858,7 +6858,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -6882,7 +6882,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -6906,7 +6906,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -6934,7 +6934,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -6958,7 +6958,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -6982,7 +6982,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -7010,7 +7010,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -7034,7 +7034,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -7058,7 +7058,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -7086,7 +7086,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -7110,7 +7110,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -7134,7 +7134,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -7162,7 +7162,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -7186,7 +7186,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -7210,7 +7210,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -7238,7 +7238,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -7512,9 +7512,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/akiskan-heykel-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -7540,9 +7540,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalga-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -7564,9 +7564,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/drapeli-modern-vazo-silk-parlak-3d-baski
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -7588,9 +7588,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/fiyonklu-vazo-silk-parlak-3d-baski
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -7616,9 +7616,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/halat-dokulu-vazo-silk-parlak-3d-baski
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -7640,9 +7640,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/iki-parcali-heykel-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -7664,9 +7664,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ikili-zarif-vazo-seti-dekoratif-vazo-seti
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -7692,9 +7692,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ince-spiral-modern-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -7716,9 +7716,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ince-zarif-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -7740,9 +7740,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-vazo-uclusu-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -7768,9 +7768,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kabarcik-vazo-silk-parlak-3d-baski
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -7792,9 +7792,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kagit-torba-vazo-silk-parlak-3d-baski
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -7816,9 +7816,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kapitone-fiyonklu-vazo-silk-parlak-3d-baski
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -7844,9 +7844,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kelebek-fiyonklu-vazo-silk-parlak-3d-baski
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -7868,9 +7868,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/klasik-kivrim-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -7892,9 +7892,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kumas-kese-gorunumlu-vazo-silk-parlak-3d-baski
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -7920,9 +7920,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kurdele-vazo-silk-parlak-3d-baski
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -7944,9 +7944,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-modern-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -7968,9 +7968,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nilufer-spiral-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -7996,9 +7996,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/orgu-dokulu-fiyonklu-vazo-silk-parlak-3d-baski
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -8020,9 +8020,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/orgu-dokulu-vazo-silk-parlak-3d-baski
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -8044,9 +8044,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/zarif-spiral-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -8072,9 +8072,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/zeytin-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -8728,9 +8728,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/buzgulu-kese-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -8758,7 +8758,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -10756,9 +10756,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/akantus-yapragi-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -10782,7 +10782,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -10810,7 +10810,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -10832,9 +10832,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/akiskan-dilimli-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -10858,7 +10858,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -10886,7 +10886,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -10908,9 +10908,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ay-formlu-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -10934,7 +10934,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -10962,7 +10962,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -10986,7 +10986,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -11008,9 +11008,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/bohem-halka-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -11038,7 +11038,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -11060,9 +11060,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/bosluklu-nordik-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -11084,9 +11084,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgulu-akiskan-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -11112,9 +11112,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgulu-ince-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -11136,9 +11136,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgulu-modern-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -11160,9 +11160,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgulu-spiral-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -11190,7 +11190,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -11212,9 +11212,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/cakil-halka-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -11236,9 +11236,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/can-formlu-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -11264,9 +11264,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/cicek-pusulasi-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -11290,7 +11290,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -11314,7 +11314,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -11340,9 +11340,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalgali-heykel-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -11364,9 +11364,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalgali-nervurlu-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -11388,9 +11388,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalgali-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -11416,9 +11416,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/damla-formlu-japandi-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -11440,9 +11440,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dekoratif-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -11464,9 +11464,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/deniz-kabugu-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -11494,7 +11494,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -11518,7 +11518,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -11540,9 +11540,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/desenli-silindir-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -11568,9 +11568,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dilimli-zeytin-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -11592,9 +11592,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dokulu-sade-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -11618,7 +11618,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -11646,7 +11646,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -11670,7 +11670,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -11692,9 +11692,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ev-formlu-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -11720,9 +11720,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/fraktal-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -11746,7 +11746,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -11770,7 +11770,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -11796,9 +11796,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/halkali-ikiz-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -11820,9 +11820,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/heykelsi-akis-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -11844,9 +11844,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/hilal-dekor-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -11874,7 +11874,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -11898,7 +11898,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -11922,7 +11922,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -11948,9 +11948,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ince-nervurlu-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -11972,9 +11972,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ince-uzun-burgu-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -11996,9 +11996,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/isinsal-dokulu-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -12026,7 +12026,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -12048,9 +12048,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/iskandinav-zarif-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -12072,9 +12072,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-amfora-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -12100,9 +12100,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-boyun-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -12124,9 +12124,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-ikili-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -12148,9 +12148,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-kure-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -12178,7 +12178,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -12200,9 +12200,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/japandi-vazo-no-2-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -12224,9 +12224,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kademeli-spiral-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -12252,9 +12252,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kafes-desenli-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -12276,9 +12276,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kafes-dokulu-uzun-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -12300,9 +12300,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kare-halka-nervurlu-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -12330,7 +12330,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -12354,7 +12354,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -12376,9 +12376,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/karo-desenli-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -12406,7 +12406,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -12430,7 +12430,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -12454,7 +12454,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -12482,7 +12482,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -12506,7 +12506,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -12528,9 +12528,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kivrimli-cicek-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -12558,7 +12558,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -12582,7 +12582,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -12604,9 +12604,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kristal-kesim-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -12632,9 +12632,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/lale-yapragi-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -12656,9 +12656,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/low-poly-vorteks-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -12680,9 +12680,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/mini-tuylu-vazo-seti-dekoratif-vazo-seti
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -12708,9 +12708,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/minimal-2-si-1-arada-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -12734,7 +12734,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -12756,9 +12756,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/modern-japandi-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -12784,9 +12784,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/modern-kivrim-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -12808,9 +12808,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/modern-saksi-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -12832,9 +12832,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-ikili-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -12862,7 +12862,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -12884,9 +12884,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-kemer-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -12908,9 +12908,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-minimal-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -12936,9 +12936,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-oval-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -12962,7 +12962,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -12986,7 +12986,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -13000,9 +13000,9 @@ Evi bitki dolu olan arkadaşına yolla.
 **[urun/nervurlu-saksi-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/nervurlu-saksi-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 09:40
 
 ```
-Nervürlü Saksı-Vazo
+Nervürlü Saksı
 
-Nervürlü Saksı-Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için tasarlanmış dekoratif vazodur. Atölyemizde 3D baskı ile özenle üretilir; 9 renk seçeneği.
+Nervürlü Saksı, iç mekân bitkileri için tasarlanmış dekoratif saksıdır. Atölyemizde 3D baskı ile özenle üretilir; 9 renk seçeneği.
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -13014,7 +13014,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -13036,9 +13036,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nervurlu-sutun-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -13062,7 +13062,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -13088,9 +13088,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/nordik-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -13114,7 +13114,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -13136,9 +13136,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/oluklu-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -13164,9 +13164,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/orgu-desenli-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -13190,7 +13190,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -13214,7 +13214,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -13242,7 +13242,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -13266,7 +13266,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -13290,7 +13290,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -13318,7 +13318,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -13342,7 +13342,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -13366,7 +13366,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -13394,7 +13394,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -13416,9 +13416,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/sade-form-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -13442,7 +13442,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -13468,9 +13468,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/sade-vazo-koleksiyonu-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -13492,9 +13492,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/seramik-gorunumlu-dalga-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -13516,9 +13516,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/sonsuz-dalga-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -13544,9 +13544,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/sonsuzluk-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -13568,9 +13568,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/spiral-cicek-vazosu-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -13592,9 +13592,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/spiral-nervurlu-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -13622,7 +13622,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -13646,7 +13646,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -13670,7 +13670,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -13696,9 +13696,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/tasarim-vazo-no-10-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -13720,9 +13720,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/tasarim-vazo-no-18-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -13744,9 +13744,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/tavus-kusu-desenli-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -13772,9 +13772,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/tig-orgu-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -13798,7 +13798,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -13820,9 +13820,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/uclu-kure-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -13850,7 +13850,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -13872,9 +13872,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ufuk-burgu-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -13896,9 +13896,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/voronoi-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -13924,9 +13924,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/vorteks-masa-vazosu-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -13950,7 +13950,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -13974,7 +13974,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -14002,7 +14002,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -14026,7 +14026,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -14050,7 +14050,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -15446,7 +15446,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -15470,7 +15470,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -15494,7 +15494,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -15522,7 +15522,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -15546,7 +15546,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -15570,7 +15570,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -15598,7 +15598,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -15622,7 +15622,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -15644,9 +15644,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/damla-vazo-dokulu-kuru-cicek-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -15674,7 +15674,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -15698,7 +15698,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -15722,7 +15722,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -15750,7 +15750,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -15774,7 +15774,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -15798,7 +15798,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -15826,7 +15826,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -15850,7 +15850,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -15874,7 +15874,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -15900,9 +15900,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/katmanli-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -15924,9 +15924,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kivrimli-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -15950,7 +15950,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -15978,7 +15978,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -16002,7 +16002,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -16024,9 +16024,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/sarmal-desenli-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -16054,7 +16054,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -16076,9 +16076,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/spiral-burgulu-uzun-vazo-kuru-cicek-ve-pampas-vazosu
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -16102,7 +16102,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -16821,7 +16821,7 @@ Oyun gecesi kurduğun arkadaşına yolla.
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-kitaplik-heykel-formlu-masaustu-kitap-duzenleyici"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-kitaplik-heykel-formlu-masaustu-kitap-duzenleyici/1.jpg" width="240"></a>
 
-**[urun/dalgali-kitaplik-heykel-formlu-masaustu-kitap-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-kitaplik-heykel-formlu-masaustu-kitap-duzenleyici)** · 7 kare · hikaye 13:40
+**[urun/dalgali-kitaplik-heykel-formlu-masaustu-kitap-duzenleyici](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-kitaplik-heykel-formlu-masaustu-kitap-duzenleyici)** · 6 kare · hikaye 13:40
 
 ```
 Dalgalı Kitaplık (22 × 18 × 24 cm)
@@ -19018,7 +19018,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -20356,9 +20356,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ajur-desenli-kurdele-vazo-22-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -20518,7 +20518,7 @@ Banyosunu toplamak isteyen birine yolla.
 **[urun/modern-saklama-kutusu-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-saklama-kutusu-14-cm)** · 2 kare · hikaye 09:40
 
 ```
-Modern Saklama Kutusu (14 cm)
+Modern Saklama Kutusu (10 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -21520,7 +21520,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/ev-formlu-dekor-objesi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-dekor-objesi-12-cm)** · 2 kare · hikaye 13:40
 
 ```
-Ev Formlu Dekor Objesi (12 cm)
+Ev Formlu Dekor Objesi (13,4 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -25068,7 +25068,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/zarif-modern-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-masa-lambasi-13-cm)** · 2 kare · hikaye 09:40
 
 ```
-Zarif Modern Masa Lambası (13 cm)
+Zarif Modern Masa Lambası (23 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -27460,7 +27460,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -27482,7 +27482,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -27504,7 +27504,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -27518,7 +27518,7 @@ Evi bitki dolu olan arkadaşına yolla.
 **[urun/basik-modern-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/basik-modern-saksi-12-cm)** · 2 kare · hikaye 09:40
 
 ```
-Basık Modern Saksı (12 cm)
+Basık Modern Saksı (Ø9,2 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -27530,7 +27530,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -27540,7 +27540,7 @@ Evi bitki dolu olan arkadaşına yolla.
 **[urun/burgulu-geometrik-vazo-29-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-geometrik-vazo-29-cm)** · 2 kare · hikaye 13:40
 
 ```
-Burgulu Geometrik Vazo (29 cm)
+Burgulu Geometrik Vazo (18 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -27550,9 +27550,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgulu-geometrik-vazo-29-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -27574,7 +27574,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -27598,9 +27598,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgulu-ikili-vazo-29-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -27620,9 +27620,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgulu-minimal-vazo-14-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -27632,7 +27632,7 @@ Evi bitki dolu olan arkadaşına yolla.
 **[urun/burgulu-minimal-vazo-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-minimal-vazo-17-cm)** · 2 kare · hikaye 20:40
 
 ```
-Burgulu Minimal Vazo (17 cm)
+Burgulu Minimal Vazo (12 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -27642,9 +27642,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgulu-minimal-vazo-17-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -27668,9 +27668,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgulu-organik-vazo-17-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -27680,7 +27680,7 @@ Evi bitki dolu olan arkadaşına yolla.
 **[urun/burgulu-organik-vazo-24-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-organik-vazo-24-cm)** · 2 kare · hikaye 13:40
 
 ```
-Burgulu Organik Vazo (24 cm)
+Burgulu Organik Vazo (18 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -27690,9 +27690,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgulu-organik-vazo-24-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -27714,7 +27714,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ---
@@ -27740,7 +27740,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -27762,7 +27762,7 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -27782,9 +27782,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgulu-vazo-16-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -27808,9 +27808,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgulu-vazo-19-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -27830,9 +27830,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgulu-vazo-21-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -27852,9 +27852,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgulu-vazo-22-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -27868,7 +27868,7 @@ Evi bitki dolu olan arkadaşına yolla.
 **[urun/burgulu-vazo-23-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-23-cm)** · 2 kare · hikaye 09:40
 
 ```
-Burgulu Vazo (23 cm)
+Burgulu Vazo (13 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -27878,9 +27878,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgulu-vazo-23-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -27890,7 +27890,7 @@ Evi bitki dolu olan arkadaşına yolla.
 **[urun/burgulu-vazo-24-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-24-cm)** · 2 kare · hikaye 13:40
 
 ```
-Burgulu Vazo (24 cm)
+Burgulu Vazo (16 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -27900,9 +27900,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgulu-vazo-24-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -27922,9 +27922,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgulu-vazo-27-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -27948,9 +27948,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgulu-vazo-28-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -27960,7 +27960,7 @@ Evi bitki dolu olan arkadaşına yolla.
 **[urun/burgulu-vazo-30-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-30-cm)** · 2 kare · hikaye 13:40
 
 ```
-Burgulu Vazo (30 cm)
+Burgulu Vazo (18 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -27970,9 +27970,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgulu-vazo-30-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -27992,9 +27992,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgulu-vazo-31-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -28018,9 +28018,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgulu-vazo-37-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -28030,7 +28030,7 @@ Evi bitki dolu olan arkadaşına yolla.
 **[urun/burgulu-vazo-40-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-40-cm)** · 2 kare · hikaye 13:40
 
 ```
-Burgulu Vazo (40 cm)
+Burgulu Vazo (13 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28040,9 +28040,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgulu-vazo-40-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
@@ -28062,9 +28062,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgulu-zarif-vazo-14-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ---
@@ -28078,7 +28078,7 @@ Evi bitki dolu olan arkadaşına yolla.
 **[urun/burgulu-zarif-vazo-21-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-zarif-vazo-21-cm)** · 2 kare · hikaye 09:40
 
 ```
-Burgulu Zarif Vazo (21 cm)
+Burgulu Zarif Vazo (16 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28088,9 +28088,9 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgulu-zarif-vazo-21-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 13:00 · BASKI ÜRÜNLERİ
@@ -28100,7 +28100,7 @@ Evi bitki dolu olan arkadaşına yolla.
 **[urun/burgulu-zarif-vazo-26-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-zarif-vazo-26-cm)** · 2 kare · hikaye 13:40
 
 ```
-Burgulu Zarif Vazo (26 cm)
+Burgulu Zarif Vazo (18 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28110,42 +28110,16 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/burgulu-zarif-vazo-26-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
 ## 20:00 · BASKI ÜRÜNLERİ
 
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cicek-vazo-15-cm/1.jpg" width="240"></a>
-
-**[urun/cicek-vazo-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-15-cm)** · 2 kare · hikaye 20:40
-
-```
-Çiçek Vazo (15 cm)
-
-Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
-
-Stok kodu: SK-PCT-1366
-
-Faturalı satış, Samsun'dan kargo.
-
-Ürün sayfası: sermenkreatif.com/urun/cicek-vazo-15-cm
-
-Evi bitki dolu olan arkadaşına yolla.
-
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
-```
-
----
-
-# 2028-01-14 · Cuma
-
-## 09:00 · BASKI ÜRÜNLERİ
-
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-20-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cicek-vazo-20-cm/1.jpg" width="240"></a>
 
-**[urun/cicek-vazo-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-20-cm)** · 2 kare · hikaye 09:40
+**[urun/cicek-vazo-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-20-cm)** · 2 kare · hikaye 20:40
 
 ```
 Çiçek Vazo (20 cm)
@@ -28158,16 +28132,20 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/cicek-vazo-20-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-14 · Cuma
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-24-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cicek-vazo-24-cm/1.jpg" width="240"></a>
 
-**[urun/cicek-vazo-24-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-24-cm)** · 2 kare · hikaye 13:40
+**[urun/cicek-vazo-24-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-24-cm)** · 2 kare · hikaye 09:40
 
 ```
 Çiçek Vazo (24 cm)
@@ -28180,16 +28158,16 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/cicek-vazo-24-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-25-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cicek-vazo-25-cm/1.jpg" width="240"></a>
 
-**[urun/cicek-vazo-25-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-25-cm)** · 1 kare · hikaye 20:40
+**[urun/cicek-vazo-25-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-25-cm)** · 1 kare · hikaye 13:40
 
 ```
 Çiçek Vazo (25 cm)
@@ -28202,20 +28180,16 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/cicek-vazo-25-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
----
-
-# 2028-01-15 · Cumartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-27-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cicek-vazo-27-cm/1.jpg" width="240"></a>
 
-**[urun/cicek-vazo-27-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-27-cm)** · 2 kare · hikaye 09:40
+**[urun/cicek-vazo-27-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-27-cm)** · 2 kare · hikaye 20:40
 
 ```
 Çiçek Vazo (27 cm)
@@ -28228,16 +28202,20 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/cicek-vazo-27-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-15 · Cumartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-33-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cicek-vazo-33-cm/1.jpg" width="240"></a>
 
-**[urun/cicek-vazo-33-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-33-cm)** · 2 kare · hikaye 13:40
+**[urun/cicek-vazo-33-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-33-cm)** · 2 kare · hikaye 09:40
 
 ```
 Çiçek Vazo (33 cm)
@@ -28250,19 +28228,19 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/cicek-vazo-33-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-saksi-10-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cizgili-saksi-10-cm/1.jpg" width="240"></a>
 
-**[urun/cizgili-saksi-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-saksi-10-cm)** · 2 kare · hikaye 20:40
+**[urun/cizgili-saksi-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-saksi-10-cm)** · 2 kare · hikaye 13:40
 
 ```
-Çizgili Saksı (10 cm)
+Çizgili Saksı (Ø7,5 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28274,18 +28252,14 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
----
-
-# 2028-01-16 · Pazar
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-saksi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cizgili-saksi-12-cm/1.jpg" width="240"></a>
 
-**[urun/cizgili-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-saksi-12-cm)** · 2 kare · hikaye 09:40
+**[urun/cizgili-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-saksi-12-cm)** · 2 kare · hikaye 20:40
 
 ```
 Çizgili Saksı (12 cm)
@@ -28300,14 +28274,18 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-16 · Pazar
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-saksi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cizgili-saksi-13-cm/1.jpg" width="240"></a>
 
-**[urun/cizgili-saksi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-saksi-13-cm)** · 2 kare · hikaye 13:40
+**[urun/cizgili-saksi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-saksi-13-cm)** · 2 kare · hikaye 09:40
 
 ```
 Çizgili Saksı (13 cm)
@@ -28322,17 +28300,17 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-saksi-20-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cizgili-saksi-20-cm/1.jpg" width="240"></a>
 
-**[urun/cizgili-saksi-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-saksi-20-cm)** · 2 kare · hikaye 20:40
+**[urun/cizgili-saksi-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-saksi-20-cm)** · 2 kare · hikaye 13:40
 
 ```
-Çizgili Saksı (20 cm)
+Çizgili Saksı (16 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28344,18 +28322,14 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
----
-
-# 2028-01-17 · Pazartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-vazo-27-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cizgili-vazo-27-cm/1.jpg" width="240"></a>
 
-**[urun/cizgili-vazo-27-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-vazo-27-cm)** · 2 kare · hikaye 09:40
+**[urun/cizgili-vazo-27-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-vazo-27-cm)** · 2 kare · hikaye 20:40
 
 ```
 Çizgili Vazo (27 cm)
@@ -28368,16 +28342,20 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/cizgili-vazo-27-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-17 · Pazartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-vazo-33-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cizgili-vazo-33-cm/1.jpg" width="240"></a>
 
-**[urun/cizgili-vazo-33-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-vazo-33-cm)** · 2 kare · hikaye 13:40
+**[urun/cizgili-vazo-33-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-vazo-33-cm)** · 2 kare · hikaye 09:40
 
 ```
 Çizgili Vazo (33 cm)
@@ -28390,19 +28368,19 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/cizgili-vazo-33-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-organik-vazo-26-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-organik-vazo-26-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-organik-vazo-26-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-organik-vazo-26-cm)** · 2 kare · hikaye 20:40
+**[urun/dalgali-organik-vazo-26-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-organik-vazo-26-cm)** · 2 kare · hikaye 13:40
 
 ```
-Dalgalı Organik Vazo (26 cm)
+Dalgalı Organik Vazo (18 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28412,20 +28390,16 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalgali-organik-vazo-26-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
----
-
-# 2028-01-18 · Salı
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-retro-saksi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-retro-saksi-12-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-retro-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-retro-saksi-12-cm)** · 2 kare · hikaye 09:40
+**[urun/dalgali-retro-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-retro-saksi-12-cm)** · 2 kare · hikaye 20:40
 
 ```
 Dalgalı Retro Saksı (12 cm)
@@ -28440,14 +28414,18 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-18 · Salı
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-saksi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-saksi-13-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-saksi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-saksi-13-cm)** · 2 kare · hikaye 13:40
+**[urun/dalgali-saksi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-saksi-13-cm)** · 2 kare · hikaye 09:40
 
 ```
 Dalgalı Saksı (13 cm)
@@ -28462,14 +28440,14 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-16-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-vazo-16-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-vazo-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-16-cm)** · 2 kare · hikaye 20:40
+**[urun/dalgali-vazo-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-16-cm)** · 2 kare · hikaye 13:40
 
 ```
 Dalgalı Vazo (16 cm)
@@ -28482,20 +28460,16 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalgali-vazo-16-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
----
-
-# 2028-01-19 · Çarşamba
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-26-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-vazo-26-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-vazo-26-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-26-cm)** · 2 kare · hikaye 09:40
+**[urun/dalgali-vazo-26-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-26-cm)** · 2 kare · hikaye 20:40
 
 ```
 Dalgalı Vazo (26 cm)
@@ -28508,16 +28482,20 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalgali-vazo-26-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-19 · Çarşamba
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-28-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-vazo-28-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-vazo-28-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-28-cm)** · 2 kare · hikaye 13:40
+**[urun/dalgali-vazo-28-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-28-cm)** · 2 kare · hikaye 09:40
 
 ```
 Dalgalı Vazo (28 cm)
@@ -28530,16 +28508,16 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalgali-vazo-28-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-29-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-vazo-29-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-vazo-29-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-29-cm)** · 2 kare · hikaye 20:40
+**[urun/dalgali-vazo-29-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-29-cm)** · 2 kare · hikaye 13:40
 
 ```
 Dalgalı Vazo (29 cm)
@@ -28552,23 +28530,19 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalgali-vazo-29-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
----
-
-# 2028-01-20 · Perşembe
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-31-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-vazo-31-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-vazo-31-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-31-cm)** · 2 kare · hikaye 09:40
+**[urun/dalgali-vazo-31-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-31-cm)** · 2 kare · hikaye 20:40
 
 ```
-Dalgalı Vazo (31 cm)
+Dalgalı Vazo (18 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28578,16 +28552,20 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalgali-vazo-31-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-20 · Perşembe
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-35-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-vazo-35-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-vazo-35-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-35-cm)** · 2 kare · hikaye 13:40
+**[urun/dalgali-vazo-35-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-35-cm)** · 2 kare · hikaye 09:40
 
 ```
 Dalgalı Vazo (35 cm)
@@ -28600,16 +28578,16 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalgali-vazo-35-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-36-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-vazo-36-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-vazo-36-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-36-cm)** · 2 kare · hikaye 20:40
+**[urun/dalgali-vazo-36-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-36-cm)** · 2 kare · hikaye 13:40
 
 ```
 Dalgalı Vazo (36 cm)
@@ -28622,20 +28600,16 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalgali-vazo-36-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
----
-
-# 2028-01-21 · Cuma
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-37-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-vazo-37-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-vazo-37-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-37-cm)** · 2 kare · hikaye 09:40
+**[urun/dalgali-vazo-37-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-37-cm)** · 2 kare · hikaye 20:40
 
 ```
 Dalgalı Vazo (37 cm)
@@ -28648,16 +28622,20 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalgali-vazo-37-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-21 · Cuma
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-38-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-vazo-38-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-vazo-38-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-38-cm)** · 2 kare · hikaye 13:40
+**[urun/dalgali-vazo-38-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-38-cm)** · 2 kare · hikaye 09:40
 
 ```
 Dalgalı Vazo (38 cm)
@@ -28670,16 +28648,16 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalgali-vazo-38-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-zarif-saksi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-zarif-saksi-12-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-zarif-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-zarif-saksi-12-cm)** · 2 kare · hikaye 20:40
+**[urun/dalgali-zarif-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-zarif-saksi-12-cm)** · 2 kare · hikaye 13:40
 
 ```
 Dalgalı Zarif Saksı (12 cm)
@@ -28694,18 +28672,14 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
----
-
-# 2028-01-22 · Cumartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-zarif-vazo-22-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-zarif-vazo-22-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-zarif-vazo-22-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-zarif-vazo-22-cm)** · 2 kare · hikaye 09:40
+**[urun/dalgali-zarif-vazo-22-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-zarif-vazo-22-cm)** · 2 kare · hikaye 20:40
 
 ```
 Dalgalı Zarif Vazo (22 cm)
@@ -28718,16 +28692,20 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalgali-zarif-vazo-22-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-22 · Cumartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-zarif-vazo-26-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-zarif-vazo-26-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-zarif-vazo-26-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-zarif-vazo-26-cm)** · 2 kare · hikaye 13:40
+**[urun/dalgali-zarif-vazo-26-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-zarif-vazo-26-cm)** · 2 kare · hikaye 09:40
 
 ```
 Dalgalı Zarif Vazo (26 cm)
@@ -28740,16 +28718,16 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/dalgali-zarif-vazo-26-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-saksi-11-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ev-formlu-saksi-11-cm/1.jpg" width="240"></a>
 
-**[urun/ev-formlu-saksi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-saksi-11-cm)** · 2 kare · hikaye 20:40
+**[urun/ev-formlu-saksi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-saksi-11-cm)** · 2 kare · hikaye 13:40
 
 ```
 Ev Formlu Saksı (11 cm)
@@ -28764,21 +28742,17 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
----
-
-# 2028-01-23 · Pazar
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-saksi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ev-formlu-saksi-12-cm/1.jpg" width="240"></a>
 
-**[urun/ev-formlu-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-saksi-12-cm)** · 2 kare · hikaye 09:40
+**[urun/ev-formlu-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-saksi-12-cm)** · 2 kare · hikaye 20:40
 
 ```
-Ev Formlu Saksı (12 cm)
+Ev Formlu Saksı (Ø12,6 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28790,14 +28764,18 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-23 · Pazar
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-saksi-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ev-formlu-saksi-14-cm/1.jpg" width="240"></a>
 
-**[urun/ev-formlu-saksi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-saksi-14-cm)** · 2 kare · hikaye 13:40
+**[urun/ev-formlu-saksi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-saksi-14-cm)** · 2 kare · hikaye 09:40
 
 ```
 Ev Formlu Saksı (14 cm)
@@ -28812,17 +28790,17 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-vazo-20-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ev-formlu-vazo-20-cm/1.jpg" width="240"></a>
 
-**[urun/ev-formlu-vazo-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-vazo-20-cm)** · 2 kare · hikaye 20:40
+**[urun/ev-formlu-vazo-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-vazo-20-cm)** · 2 kare · hikaye 13:40
 
 ```
-Ev Formlu Vazo (20 cm)
+Ev Formlu Vazo (18 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28832,20 +28810,16 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ev-formlu-vazo-20-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
----
-
-# 2028-01-24 · Pazartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-vazo-22-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ev-formlu-vazo-22-cm/1.jpg" width="240"></a>
 
-**[urun/ev-formlu-vazo-22-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-vazo-22-cm)** · 2 kare · hikaye 09:40
+**[urun/ev-formlu-vazo-22-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-vazo-22-cm)** · 2 kare · hikaye 20:40
 
 ```
 Ev Formlu Vazo (22 cm)
@@ -28858,16 +28832,20 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ev-formlu-vazo-22-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-24 · Pazartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-vazo-25-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ev-formlu-vazo-25-cm/1.jpg" width="240"></a>
 
-**[urun/ev-formlu-vazo-25-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-vazo-25-cm)** · 2 kare · hikaye 13:40
+**[urun/ev-formlu-vazo-25-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-vazo-25-cm)** · 2 kare · hikaye 09:40
 
 ```
 Ev Formlu Vazo (25 cm)
@@ -28880,16 +28858,16 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ev-formlu-vazo-25-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/genis-modern-saksi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/genis-modern-saksi-12-cm/1.jpg" width="240"></a>
 
-**[urun/genis-modern-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/genis-modern-saksi-12-cm)** · 2 kare · hikaye 20:40
+**[urun/genis-modern-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/genis-modern-saksi-12-cm)** · 2 kare · hikaye 13:40
 
 ```
 Geniş Modern Saksı (12 cm)
@@ -28904,18 +28882,14 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
----
-
-# 2028-01-25 · Salı
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-saksi-11-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/geometrik-saksi-11-cm/1.jpg" width="240"></a>
 
-**[urun/geometrik-saksi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-saksi-11-cm)** · 2 kare · hikaye 09:40
+**[urun/geometrik-saksi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-saksi-11-cm)** · 2 kare · hikaye 20:40
 
 ```
 Geometrik Saksı (11 cm)
@@ -28930,14 +28904,18 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-25 · Salı
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-18-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/geometrik-vazo-18-cm/1.jpg" width="240"></a>
 
-**[urun/geometrik-vazo-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-18-cm)** · 2 kare · hikaye 13:40
+**[urun/geometrik-vazo-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-18-cm)** · 2 kare · hikaye 09:40
 
 ```
 Geometrik Vazo (18 cm)
@@ -28950,16 +28928,16 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/geometrik-vazo-18-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-23-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/geometrik-vazo-23-cm/1.jpg" width="240"></a>
 
-**[urun/geometrik-vazo-23-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-23-cm)** · 2 kare · hikaye 20:40
+**[urun/geometrik-vazo-23-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-23-cm)** · 2 kare · hikaye 13:40
 
 ```
 Geometrik Vazo (23 cm)
@@ -28972,20 +28950,16 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/geometrik-vazo-23-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
----
-
-# 2028-01-26 · Çarşamba
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-27-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/geometrik-vazo-27-cm/1.jpg" width="240"></a>
 
-**[urun/geometrik-vazo-27-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-27-cm)** · 2 kare · hikaye 09:40
+**[urun/geometrik-vazo-27-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-27-cm)** · 2 kare · hikaye 20:40
 
 ```
 Geometrik Vazo (27 cm)
@@ -28998,16 +28972,20 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/geometrik-vazo-27-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-26 · Çarşamba
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-29-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/geometrik-vazo-29-cm/1.jpg" width="240"></a>
 
-**[urun/geometrik-vazo-29-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-29-cm)** · 2 kare · hikaye 13:40
+**[urun/geometrik-vazo-29-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-29-cm)** · 2 kare · hikaye 09:40
 
 ```
 Geometrik Vazo (29 cm)
@@ -29020,16 +28998,16 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/geometrik-vazo-29-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-33-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/geometrik-vazo-33-cm/1.jpg" width="240"></a>
 
-**[urun/geometrik-vazo-33-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-33-cm)** · 2 kare · hikaye 20:40
+**[urun/geometrik-vazo-33-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-33-cm)** · 2 kare · hikaye 13:40
 
 ```
 Geometrik Vazo (33 cm)
@@ -29042,20 +29020,16 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/geometrik-vazo-33-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
----
-
-# 2028-01-27 · Perşembe
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-saksi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ikili-saksi-13-cm/1.jpg" width="240"></a>
 
-**[urun/ikili-saksi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-saksi-13-cm)** · 2 kare · hikaye 09:40
+**[urun/ikili-saksi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-saksi-13-cm)** · 2 kare · hikaye 20:40
 
 ```
 İkili Saksı (13 cm)
@@ -29070,14 +29044,18 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-27 · Perşembe
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-saksi-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ikili-saksi-14-cm/1.jpg" width="240"></a>
 
-**[urun/ikili-saksi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-saksi-14-cm)** · 2 kare · hikaye 13:40
+**[urun/ikili-saksi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-saksi-14-cm)** · 2 kare · hikaye 09:40
 
 ```
 İkili Saksı (14 cm)
@@ -29092,14 +29070,14 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-saksi-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ikili-saksi-15-cm/1.jpg" width="240"></a>
 
-**[urun/ikili-saksi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-saksi-15-cm)** · 2 kare · hikaye 20:40
+**[urun/ikili-saksi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-saksi-15-cm)** · 2 kare · hikaye 13:40
 
 ```
 İkili Saksı (15 cm)
@@ -29114,21 +29092,17 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
----
-
-# 2028-01-28 · Cuma
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-saksi-18-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ikili-saksi-18-cm/1.jpg" width="240"></a>
 
-**[urun/ikili-saksi-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-saksi-18-cm)** · 2 kare · hikaye 09:40
+**[urun/ikili-saksi-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-saksi-18-cm)** · 2 kare · hikaye 20:40
 
 ```
-İkili Saksı (18 cm)
+İkili Saksı (Ø15 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -29140,14 +29114,18 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-28 · Cuma
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-vazo-20-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ikili-vazo-20-cm/1.jpg" width="240"></a>
 
-**[urun/ikili-vazo-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-vazo-20-cm)** · 2 kare · hikaye 13:40
+**[urun/ikili-vazo-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-vazo-20-cm)** · 2 kare · hikaye 09:40
 
 ```
 İkili Vazo (20 cm)
@@ -29160,16 +29138,16 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ikili-vazo-20-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-vazo-25-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ikili-vazo-25-cm/1.jpg" width="240"></a>
 
-**[urun/ikili-vazo-25-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-vazo-25-cm)** · 2 kare · hikaye 20:40
+**[urun/ikili-vazo-25-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-vazo-25-cm)** · 2 kare · hikaye 13:40
 
 ```
 İkili Vazo (25 cm)
@@ -29182,23 +29160,19 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ikili-vazo-25-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
----
-
-# 2028-01-29 · Cumartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-vazo-29-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ikili-vazo-29-cm/1.jpg" width="240"></a>
 
-**[urun/ikili-vazo-29-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-vazo-29-cm)** · 2 kare · hikaye 09:40
+**[urun/ikili-vazo-29-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-vazo-29-cm)** · 2 kare · hikaye 20:40
 
 ```
-İkili Vazo (29 cm)
+İkili Vazo (16 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -29208,16 +29182,20 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ikili-vazo-29-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-29 · Cumartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-vazo-31-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ikili-vazo-31-cm/1.jpg" width="240"></a>
 
-**[urun/ikili-vazo-31-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-vazo-31-cm)** · 2 kare · hikaye 13:40
+**[urun/ikili-vazo-31-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-vazo-31-cm)** · 2 kare · hikaye 09:40
 
 ```
 İkili Vazo (31 cm)
@@ -29230,16 +29208,16 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/ikili-vazo-31-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-modern-saksi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ince-modern-saksi-12-cm/1.jpg" width="240"></a>
 
-**[urun/ince-modern-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-modern-saksi-12-cm)** · 2 kare · hikaye 20:40
+**[urun/ince-modern-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-modern-saksi-12-cm)** · 2 kare · hikaye 13:40
 
 ```
 İnce Modern Saksı (12 cm)
@@ -29254,18 +29232,14 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
----
-
-# 2028-01-30 · Pazar
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-modern-saksi-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ince-modern-saksi-15-cm/1.jpg" width="240"></a>
 
-**[urun/ince-modern-saksi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-modern-saksi-15-cm)** · 2 kare · hikaye 09:40
+**[urun/ince-modern-saksi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-modern-saksi-15-cm)** · 2 kare · hikaye 20:40
 
 ```
 İnce Modern Saksı (15 cm)
@@ -29280,14 +29254,18 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-30 · Pazar
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-saksi-17-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kalpli-saksi-17-cm/1.jpg" width="240"></a>
 
-**[urun/kalpli-saksi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-saksi-17-cm)** · 2 kare · hikaye 13:40
+**[urun/kalpli-saksi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-saksi-17-cm)** · 2 kare · hikaye 09:40
 
 ```
 Kalpli Saksı (17 cm)
@@ -29302,17 +29280,17 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-vazo-23-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kalpli-vazo-23-cm/1.jpg" width="240"></a>
 
-**[urun/kalpli-vazo-23-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-vazo-23-cm)** · 2 kare · hikaye 20:40
+**[urun/kalpli-vazo-23-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-vazo-23-cm)** · 2 kare · hikaye 13:40
 
 ```
-Kalpli Vazo (23 cm)
+Kalpli Vazo (16 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -29322,20 +29300,16 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kalpli-vazo-23-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
----
-
-# 2028-01-31 · Pazartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-vazo-27-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kalpli-vazo-27-cm/1.jpg" width="240"></a>
 
-**[urun/kalpli-vazo-27-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-vazo-27-cm)** · 2 kare · hikaye 09:40
+**[urun/kalpli-vazo-27-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-vazo-27-cm)** · 2 kare · hikaye 20:40
 
 ```
 Kalpli Vazo (27 cm)
@@ -29348,19 +29322,23 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kalpli-vazo-27-cm
 
-Evi bitki dolu olan arkadaşına yolla.
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-31 · Pazartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/katedral-saksi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/katedral-saksi-12-cm/1.jpg" width="240"></a>
 
-**[urun/katedral-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/katedral-saksi-12-cm)** · 2 kare · hikaye 13:40
+**[urun/katedral-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/katedral-saksi-12-cm)** · 2 kare · hikaye 09:40
 
 ```
-Katedral Saksı (12 cm)
+Katedral Saksı (Ø9 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -29372,14 +29350,14 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/katedral-saksi-16-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/katedral-saksi-16-cm/1.jpg" width="240"></a>
 
-**[urun/katedral-saksi-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/katedral-saksi-16-cm)** · 2 kare · hikaye 20:40
+**[urun/katedral-saksi-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/katedral-saksi-16-cm)** · 2 kare · hikaye 13:40
 
 ```
 Katedral Saksı (16 cm)
@@ -29394,18 +29372,14 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
----
-
-# 2028-02-01 · Salı
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kedi-saksi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kedi-saksi-12-cm/1.jpg" width="240"></a>
 
-**[urun/kedi-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kedi-saksi-12-cm)** · 2 kare · hikaye 09:40
+**[urun/kedi-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kedi-saksi-12-cm)** · 2 kare · hikaye 20:40
 
 ```
 Kedi Saksı (12 cm)
@@ -29420,14 +29394,18 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-02-01 · Salı
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kedi-saksi-9-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kedi-saksi-9-cm/1.jpg" width="240"></a>
 
-**[urun/kedi-saksi-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kedi-saksi-9-cm)** · 2 kare · hikaye 13:40
+**[urun/kedi-saksi-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kedi-saksi-9-cm)** · 2 kare · hikaye 09:40
 
 ```
 Kedi Saksı (9 cm)
@@ -29442,14 +29420,14 @@ Faturalı satış, Samsun'dan kargo.
 
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kemer-vazo-33-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kemer-vazo-33-cm/1.jpg" width="240"></a>
 
-**[urun/kemer-vazo-33-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kemer-vazo-33-cm)** · 2 kare · hikaye 20:40
+**[urun/kemer-vazo-33-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kemer-vazo-33-cm)** · 2 kare · hikaye 13:40
 
 ```
 Kemer Vazo (33 cm)
@@ -29462,8 +29440,30 @@ Faturalı satış, Samsun'dan kargo.
 
 Ürün sayfası: sermenkreatif.com/urun/kemer-vazo-33-cm
 
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
+
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
+```
+
+## 20:00 · BASKI ÜRÜNLERİ
+
+<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/klasik-modern-saksi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/klasik-modern-saksi-12-cm/1.jpg" width="240"></a>
+
+**[urun/klasik-modern-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/klasik-modern-saksi-12-cm)** · 2 kare · hikaye 20:40
+
+```
+Klasik Modern Saksı (Ø9 cm)
+
+Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
+
+Stok kodu: SK-PCT-1208
+
+Faturalı satış, Samsun'dan kargo.
+
+Ürün sayfası: sermenkreatif.com/urun/klasik-modern-saksi-12-cm
+
 Evi bitki dolu olan arkadaşına yolla.
 
-#sermenkreatif #3dbaski #dekoratifvazo #saksi
+#sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
