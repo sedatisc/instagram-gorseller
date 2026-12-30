@@ -1615,6 +1615,10 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
+## 21:00 · REELS — [2026-12-25-recine-yazici-pano/reels.mp4](https://github.com/sedatisc/instagram-gorseller/tree/main/2026-12-25-recine-yazici-pano)
+
+Açıklama gönderi metniyle aynı.
+
 ---
 
 # 2027-01-22 · Cuma
@@ -1840,6 +1844,10 @@ Duvarına raf arayan arkadaşına yolla.
 
 #sermenkreatif #3dbaski #duvarrafi #duvaraskisi
 ```
+
+## 21:00 · REELS — [2026-12-27-temel-filament-pano/reels.mp4](https://github.com/sedatisc/instagram-gorseller/tree/main/2026-12-27-temel-filament-pano)
+
+Açıklama gönderi metniyle aynı.
 
 ---
 

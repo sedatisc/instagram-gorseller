@@ -7286,7 +7286,8 @@
    "kategori": "rehber",
    "konu": "recine-yazici-secimi",
    "durum": "hazir",
-   "kare": 1
+   "kare": 1,
+   "reels": true
   },
   {
    "klasor": "urun/spiral-dis-fircaligi-ve-macunluk-16-cm",
@@ -11109,7 +11110,8 @@
    "kategori": "rehber",
    "konu": "temel-filament",
    "durum": "hazir",
-   "kare": 1
+   "kare": 1,
+   "reels": true
   },
   {
    "klasor": "urun/arapca-alfabe-tepsisi-29-harf",

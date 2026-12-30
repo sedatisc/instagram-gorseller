@@ -200,7 +200,7 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 | 09:00 | Gönderi | AYAR & REHBER | `2026-12-25-recine-yazici-pano` | 1 |
 | 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/nervurlu-ayakli-dekoratif-kase-meyvelik-orta-sehpa-ve-mutfak-dekorasyonu-icin-mo` | 3 |
 | 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/nervurlu-ayakli-sunum-standi-mum-bitki-ve-parfum-icin-dekoratif-yukseltici-tabla` | 3 |
-| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
+| 21:00 | **Reels** | — | `2026-12-25-recine-yazici-pano/reels.mp4` | video |
 
 ## 2027-01-22 · Cuma
 
@@ -227,7 +227,7 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 | 09:00 | Gönderi | AYAR & REHBER | `2026-12-27-temel-filament-pano` | 1 |
 | 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/elmas-formlu-duvar-rafi-geometrik-bitki-rafi` | 6 |
 | 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/garaj-kapili-anahtarlik-duvar-anahtar-askisi` | 4 |
-| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
+| 21:00 | **Reels** | — | `2026-12-27-temel-filament-pano/reels.mp4` | video |
 
 ## 2027-01-25 · Pazartesi
 
@@ -3630,10 +3630,8 @@ Bu slotlar için içerik henüz üretilmedi:
 - 2027-01-18 · REELS
 - 2027-01-19 · REELS
 - 2027-01-20 · REELS
-- 2027-01-21 · REELS
 - 2027-01-22 · REELS
 - 2027-01-23 · REELS
-- 2027-01-24 · REELS
 - 2027-01-25 · REELS
 - 2027-01-26 · REELS
 - 2027-01-27 · REELS
