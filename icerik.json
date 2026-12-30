@@ -11120,8 +11120,44 @@
    "klasor": "urun/hayvan-yumak-tutucu",
    "kategori": "baski",
    "konu": "hayvan-yumak-tutucu",
+   "durum": "katalogdan-dustu",
+   "kare": 8,
+   "neden": "Üründen kaldırıldı ya da stokta yok"
+  },
+  {
+   "klasor": "urun/esek-yumak-tutucu",
+   "kategori": "baski",
+   "konu": "esek-yumak-tutucu",
    "durum": "hazir",
-   "kare": 8
+   "kare": 2
+  },
+  {
+   "klasor": "urun/baykus-yumak-tutucu",
+   "kategori": "baski",
+   "konu": "baykus-yumak-tutucu",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/domuz-yumak-tutucu",
+   "kategori": "baski",
+   "konu": "domuz-yumak-tutucu",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/geyik-yumak-tutucu",
+   "kategori": "baski",
+   "konu": "geyik-yumak-tutucu",
+   "durum": "hazir",
+   "kare": 2
+  },
+  {
+   "klasor": "urun/salyangoz-yumak-tutucu",
+   "kategori": "baski",
+   "konu": "salyangoz-yumak-tutucu",
+   "durum": "hazir",
+   "kare": 2
   }
  ],
  "kampanya": [

@@ -11404,7 +11404,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/damla-formlu-japandi-vazo-kuru-cicek-ve-pampas-vazosu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/damla-formlu-japandi-vazo-kuru-cicek-ve-pampas-vazosu)** · 8 kare · hikaye 09:40
 
 ```
-Damla Formlu Japandi Vazo (Ø10,5 × 17,9 cm)
+Damla Formlu Japandi Vazo (20/25/30 cm)
 
 Damla Formlu Japandi Vazo, kuru çiçek, pampas ve yapay çiçek aranjmanları için tasarlanmış dekoratif vazodur. Atölyemizde 3D baskı ile özenle üretilir; 8 renk seçeneği.
 
@@ -20344,7 +20344,7 @@ Mutfağını toplamayı seven birine yolla.
 **[urun/ajur-desenli-kurdele-vazo-22-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ajur-desenli-kurdele-vazo-22-cm)** · 3 kare · hikaye 20:40
 
 ```
-Ajur Desenli Kurdele Vazo (22 cm)
+Ajur Desenli Kurdele Vazo (20/25/30 cm)
 
 Ajur Desenli Kurdele Vazo, atölyemizde 3D baskı ile özenle üretilir; 6 renk seçeneği.
 
@@ -27540,7 +27540,7 @@ Evi bitki dolu olan arkadaşına yolla.
 **[urun/burgulu-geometrik-vazo-29-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-geometrik-vazo-29-cm)** · 2 kare · hikaye 13:40
 
 ```
-Burgulu Geometrik Vazo (18 cm)
+Burgulu Geometrik Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -27588,7 +27588,7 @@ Evi bitki dolu olan arkadaşına yolla.
 **[urun/burgulu-ikili-vazo-29-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-ikili-vazo-29-cm)** · 2 kare · hikaye 09:40
 
 ```
-Burgulu İkili Vazo (29 cm)
+Burgulu İkili Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -27610,7 +27610,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/burgulu-minimal-vazo-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-minimal-vazo-14-cm)** · 2 kare · hikaye 13:40
 
 ```
-Burgulu Minimal Vazo (14 cm)
+Burgulu Minimal Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -27632,7 +27632,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/burgulu-minimal-vazo-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-minimal-vazo-17-cm)** · 2 kare · hikaye 20:40
 
 ```
-Burgulu Minimal Vazo (12 cm)
+Burgulu Minimal Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -27658,7 +27658,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/burgulu-organik-vazo-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-organik-vazo-17-cm)** · 2 kare · hikaye 09:40
 
 ```
-Burgulu Organik Vazo (17 cm)
+Burgulu Organik Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -27680,7 +27680,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/burgulu-organik-vazo-24-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-organik-vazo-24-cm)** · 2 kare · hikaye 13:40
 
 ```
-Burgulu Organik Vazo (18 cm)
+Burgulu Organik Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -27772,7 +27772,7 @@ Evi bitki dolu olan arkadaşına yolla.
 **[urun/burgulu-vazo-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-16-cm)** · 2 kare · hikaye 20:40
 
 ```
-Burgulu Vazo (16 cm)
+Burgulu Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -27798,7 +27798,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/burgulu-vazo-19-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-19-cm)** · 2 kare · hikaye 09:40
 
 ```
-Burgulu Vazo (19 cm)
+Burgulu Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -27820,7 +27820,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/burgulu-vazo-21-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-21-cm)** · 2 kare · hikaye 13:40
 
 ```
-Burgulu Vazo (21 cm)
+Burgulu Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -27842,7 +27842,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/burgulu-vazo-22-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-22-cm)** · 2 kare · hikaye 20:40
 
 ```
-Burgulu Vazo (22 cm)
+Burgulu Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -27868,7 +27868,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/burgulu-vazo-23-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-23-cm)** · 2 kare · hikaye 09:40
 
 ```
-Burgulu Vazo (13 cm)
+Burgulu Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -27890,7 +27890,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/burgulu-vazo-24-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-24-cm)** · 2 kare · hikaye 13:40
 
 ```
-Burgulu Vazo (16 cm)
+Burgulu Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -27912,7 +27912,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/burgulu-vazo-27-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-27-cm)** · 2 kare · hikaye 20:40
 
 ```
-Burgulu Vazo (27 cm)
+Burgulu Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -27938,7 +27938,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/burgulu-vazo-28-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-28-cm)** · 2 kare · hikaye 09:40
 
 ```
-Burgulu Vazo (28 cm)
+Burgulu Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -27960,7 +27960,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/burgulu-vazo-30-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-30-cm)** · 2 kare · hikaye 13:40
 
 ```
-Burgulu Vazo (18 cm)
+Burgulu Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -27982,7 +27982,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/burgulu-vazo-31-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-31-cm)** · 2 kare · hikaye 20:40
 
 ```
-Burgulu Vazo (31 cm)
+Burgulu Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28008,7 +28008,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/burgulu-vazo-37-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-37-cm)** · 2 kare · hikaye 09:40
 
 ```
-Burgulu Vazo (37 cm)
+Burgulu Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28030,7 +28030,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/burgulu-vazo-40-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-40-cm)** · 2 kare · hikaye 13:40
 
 ```
-Burgulu Vazo (13 cm)
+Burgulu Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28052,7 +28052,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/burgulu-zarif-vazo-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-zarif-vazo-14-cm)** · 2 kare · hikaye 20:40
 
 ```
-Burgulu Zarif Vazo (14 cm)
+Burgulu Zarif Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28078,7 +28078,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/burgulu-zarif-vazo-21-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-zarif-vazo-21-cm)** · 2 kare · hikaye 09:40
 
 ```
-Burgulu Zarif Vazo (16 cm)
+Burgulu Zarif Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28100,7 +28100,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/burgulu-zarif-vazo-26-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-zarif-vazo-26-cm)** · 2 kare · hikaye 13:40
 
 ```
-Burgulu Zarif Vazo (18 cm)
+Burgulu Zarif Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28122,7 +28122,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/cicek-vazo-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-20-cm)** · 2 kare · hikaye 20:40
 
 ```
-Çiçek Vazo (20 cm)
+Çiçek Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28148,7 +28148,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/cicek-vazo-24-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-24-cm)** · 2 kare · hikaye 09:40
 
 ```
-Çiçek Vazo (24 cm)
+Çiçek Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28170,7 +28170,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/cicek-vazo-25-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-25-cm)** · 1 kare · hikaye 13:40
 
 ```
-Çiçek Vazo (25 cm)
+Çiçek Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28192,7 +28192,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/cicek-vazo-27-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-27-cm)** · 2 kare · hikaye 20:40
 
 ```
-Çiçek Vazo (27 cm)
+Çiçek Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28218,7 +28218,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/cicek-vazo-33-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-33-cm)** · 2 kare · hikaye 09:40
 
 ```
-Çiçek Vazo (33 cm)
+Çiçek Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28332,7 +28332,7 @@ Evi bitki dolu olan arkadaşına yolla.
 **[urun/cizgili-vazo-27-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-vazo-27-cm)** · 2 kare · hikaye 20:40
 
 ```
-Çizgili Vazo (27 cm)
+Çizgili Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28358,7 +28358,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/cizgili-vazo-33-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-vazo-33-cm)** · 2 kare · hikaye 09:40
 
 ```
-Çizgili Vazo (33 cm)
+Çizgili Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28380,7 +28380,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/dalgali-organik-vazo-26-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-organik-vazo-26-cm)** · 2 kare · hikaye 13:40
 
 ```
-Dalgalı Organik Vazo (18 cm)
+Dalgalı Organik Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28450,7 +28450,7 @@ Evi bitki dolu olan arkadaşına yolla.
 **[urun/dalgali-vazo-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-16-cm)** · 2 kare · hikaye 13:40
 
 ```
-Dalgalı Vazo (16 cm)
+Dalgalı Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28472,7 +28472,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/dalgali-vazo-26-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-26-cm)** · 2 kare · hikaye 20:40
 
 ```
-Dalgalı Vazo (26 cm)
+Dalgalı Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28498,7 +28498,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/dalgali-vazo-28-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-28-cm)** · 2 kare · hikaye 09:40
 
 ```
-Dalgalı Vazo (28 cm)
+Dalgalı Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28520,7 +28520,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/dalgali-vazo-29-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-29-cm)** · 2 kare · hikaye 13:40
 
 ```
-Dalgalı Vazo (29 cm)
+Dalgalı Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28542,7 +28542,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/dalgali-vazo-31-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-31-cm)** · 2 kare · hikaye 20:40
 
 ```
-Dalgalı Vazo (18 cm)
+Dalgalı Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28568,7 +28568,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/dalgali-vazo-35-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-35-cm)** · 2 kare · hikaye 09:40
 
 ```
-Dalgalı Vazo (35 cm)
+Dalgalı Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28590,7 +28590,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/dalgali-vazo-36-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-36-cm)** · 2 kare · hikaye 13:40
 
 ```
-Dalgalı Vazo (36 cm)
+Dalgalı Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28612,7 +28612,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/dalgali-vazo-37-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-37-cm)** · 2 kare · hikaye 20:40
 
 ```
-Dalgalı Vazo (37 cm)
+Dalgalı Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28638,7 +28638,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/dalgali-vazo-38-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-38-cm)** · 2 kare · hikaye 09:40
 
 ```
-Dalgalı Vazo (38 cm)
+Dalgalı Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28682,7 +28682,7 @@ Evi bitki dolu olan arkadaşına yolla.
 **[urun/dalgali-zarif-vazo-22-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-zarif-vazo-22-cm)** · 2 kare · hikaye 20:40
 
 ```
-Dalgalı Zarif Vazo (22 cm)
+Dalgalı Zarif Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28708,7 +28708,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/dalgali-zarif-vazo-26-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-zarif-vazo-26-cm)** · 2 kare · hikaye 09:40
 
 ```
-Dalgalı Zarif Vazo (26 cm)
+Dalgalı Zarif Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28800,7 +28800,7 @@ Evi bitki dolu olan arkadaşına yolla.
 **[urun/ev-formlu-vazo-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-vazo-20-cm)** · 2 kare · hikaye 13:40
 
 ```
-Ev Formlu Vazo (18 cm)
+Ev Formlu Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28822,7 +28822,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/ev-formlu-vazo-22-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-vazo-22-cm)** · 2 kare · hikaye 20:40
 
 ```
-Ev Formlu Vazo (22 cm)
+Ev Formlu Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28848,7 +28848,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/ev-formlu-vazo-25-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-vazo-25-cm)** · 2 kare · hikaye 09:40
 
 ```
-Ev Formlu Vazo (25 cm)
+Ev Formlu Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28918,7 +28918,7 @@ Evi bitki dolu olan arkadaşına yolla.
 **[urun/geometrik-vazo-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-18-cm)** · 2 kare · hikaye 09:40
 
 ```
-Geometrik Vazo (18 cm)
+Geometrik Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28940,7 +28940,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/geometrik-vazo-23-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-23-cm)** · 2 kare · hikaye 13:40
 
 ```
-Geometrik Vazo (23 cm)
+Geometrik Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28962,7 +28962,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/geometrik-vazo-27-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-27-cm)** · 2 kare · hikaye 20:40
 
 ```
-Geometrik Vazo (27 cm)
+Geometrik Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -28988,7 +28988,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/geometrik-vazo-29-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-29-cm)** · 2 kare · hikaye 09:40
 
 ```
-Geometrik Vazo (29 cm)
+Geometrik Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -29010,7 +29010,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/geometrik-vazo-33-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-33-cm)** · 2 kare · hikaye 13:40
 
 ```
-Geometrik Vazo (33 cm)
+Geometrik Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -29128,7 +29128,7 @@ Evi bitki dolu olan arkadaşına yolla.
 **[urun/ikili-vazo-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-vazo-20-cm)** · 2 kare · hikaye 09:40
 
 ```
-İkili Vazo (20 cm)
+İkili Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -29150,7 +29150,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/ikili-vazo-25-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-vazo-25-cm)** · 2 kare · hikaye 13:40
 
 ```
-İkili Vazo (25 cm)
+İkili Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -29172,7 +29172,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/ikili-vazo-29-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-vazo-29-cm)** · 2 kare · hikaye 20:40
 
 ```
-İkili Vazo (16 cm)
+İkili Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -29198,7 +29198,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/ikili-vazo-31-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-vazo-31-cm)** · 2 kare · hikaye 09:40
 
 ```
-İkili Vazo (31 cm)
+İkili Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -29290,7 +29290,7 @@ Evi bitki dolu olan arkadaşına yolla.
 **[urun/kalpli-vazo-23-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-vazo-23-cm)** · 2 kare · hikaye 13:40
 
 ```
-Kalpli Vazo (16 cm)
+Kalpli Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -29312,7 +29312,7 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 **[urun/kalpli-vazo-27-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-vazo-27-cm)** · 2 kare · hikaye 20:40
 
 ```
-Kalpli Vazo (27 cm)
+Kalpli Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
@@ -29430,7 +29430,7 @@ Evi bitki dolu olan arkadaşına yolla.
 **[urun/kemer-vazo-33-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kemer-vazo-33-cm)** · 2 kare · hikaye 13:40
 
 ```
-Kemer Vazo (33 cm)
+Kemer Vazo (20/25/30 cm)
 
 Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
 
