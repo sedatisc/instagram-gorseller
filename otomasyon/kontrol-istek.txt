@@ -1,3 +1,4 @@
-durum: 2026-12-17
+durum: 2026-12-31
 
-17 Aralik gonderilerinin yayin durumu kontrol ediliyor.
+31 Aralik gonderilerinin Buffer'daki yayin durumu soruluyor; gonderiler
+hesapta gorunmuyor.
