@@ -1,8 +1,8 @@
 # Son Buffer gönderimi
 
-2026-12-30 · 0 hata
+2026-12-31 · 0 hata
 
 | Saat | İş | Durum |
 |---|---|---|
-| 2026-12-30T13:00 | urun/sevimli-gri-fil-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu|gonderi | planlandı |
-| 2026-12-30T20:00 | urun/yeleli-sari-aslan-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu|gonderi | planlandı |
+| 2026-12-31T09:00 | 2026-11-28-creality-filament|gonderi | planlandı |
+| 2026-12-31T13:00 | urun/yesil-koala-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu|gonderi | planlandı |

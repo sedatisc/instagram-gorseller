@@ -4,15 +4,6 @@ Günde **3 gönderi**. Hikaye yayını kapalı.
 
 Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.json` içinde.
 
-## 2026-12-31 · Perşembe
-
-| Saat | Tür | Slot | Klasör | Kare |
-|---|---|---|---|---|
-| 09:00 | Gönderi | ÜRÜN & MAĞAZA | `2026-11-28-creality-filament` | 1 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/yesil-koala-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu` | 4 |
-| 20:00 | — | **boş** | _boş — üretilecek_ | — |
-| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
-
 ## 2027-01-01 · Cuma
 
 | Saat | Tür | Slot | Klasör | Kare |
@@ -3608,8 +3599,6 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 
 Bu slotlar için içerik henüz üretilmedi:
 
-- 2026-12-31 · S3
-- 2026-12-31 · REELS
 - 2027-01-01 · REELS
 - 2027-01-02 · REELS
 - 2027-01-03 · REELS

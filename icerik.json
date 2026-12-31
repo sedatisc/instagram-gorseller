@@ -1619,8 +1619,9 @@
    "klasor": "urun/yesil-koala-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu",
    "kategori": "baski",
    "konu": "yesil-koala-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu",
-   "durum": "hazir",
-   "kare": 3
+   "durum": "yayinlandi",
+   "kare": 3,
+   "tarih": "2026-12-31"
   },
   {
    "klasor": "urun/minimal-duvar-askisi-kavisli-kanca",
@@ -5958,9 +5959,10 @@
    "klasor": "2026-11-28-creality-filament",
    "kategori": "magaza",
    "konu": "creality-filament",
-   "durum": "hazir",
+   "durum": "yayinlandi",
    "kare": 1,
-   "baslik": "Creality filament"
+   "baslik": "Creality filament",
+   "tarih": "2026-12-31"
   },
   {
    "klasor": "urun/dalga-desenli-masa-lambasi-fitilli-abajurlu-gece-lambasi",

@@ -8,45 +8,6 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme.
 
 ---
 
-# 2026-12-31 · Perşembe
-
-## 09:00 · ÜRÜN & MAĞAZA
-
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/2026-11-28-creality-filament"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/2026-11-28-creality-filament/1.jpg" width="240"></a>
-
-**[2026-11-28-creality-filament](https://github.com/sedatisc/instagram-gorseller/tree/main/2026-11-28-creality-filament)** · 1 kare · hikaye 09:40
-
-```
-Hyper, CR ve Soleyin serileri. Hızlı baskıya hazır PLA, PETG ve ABS filamentler stoklarımızda.
-#creality #hyperpla #soleyin #filament #pla #petg #3dbaskı #sermenkreatif
-```
-
-## 13:00 · BASKI ÜRÜNLERİ
-
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yesil-koala-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/yesil-koala-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu/1.jpg" width="240"></a>
-
-**[urun/yesil-koala-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yesil-koala-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu)** · 4 kare · hikaye 13:40
-
-```
-Yeşil Koala Anahtarlık – Örgü Görünümlü 3D Baskı Çanta Süsü
-
-Örgü (amigurumi) görünümlü dokulu yüzeyiyle sevimli yeşil koala figürlü anahtarlık.
-
-Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
-
-Stok kodu: SK-ANH-11
-
-Faturalı satış, Samsun'dan kargo.
-
-Ürün sayfası: sermenkreatif.com/urun/yesil-koala-anahtarlik-orgu-gorunumlu-3d-baski-canta-susu
-
-Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
-
-#sermenkreatif #3dbaski #anahtarlik #cantasusu
-```
-
----
-
 # 2027-01-01 · Cuma
 
 ## 09:00 · BASKI ÜRÜNLERİ
