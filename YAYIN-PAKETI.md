@@ -19928,61 +19928,9 @@ Masası dağınık olan arkadaşına yolla.
 
 ## 13:00 · BASKI ÜRÜNLERİ
 
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kuzu-yun-yumagi-tutucu-buyuk"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kuzu-yun-yumagi-tutucu-buyuk/1.jpg" width="240"></a>
-
-**[urun/kuzu-yun-yumagi-tutucu-buyuk](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kuzu-yun-yumagi-tutucu-buyuk)** · 3 kare · hikaye 13:40
-
-```
-Kuzu Yün Yumağı Tutucu Büyük
-
-Kuzu Yün Yumağı Tutucu Büyük, atölyemizde 3D baskı ile özenle üretilir; 6 renk seçeneği.
-
-Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
-
-Stok kodu: SK-PCT-907
-
-Faturalı satış, Samsun'dan kargo.
-
-Ürün sayfası: sermenkreatif.com/urun/kuzu-yun-yumagi-tutucu-buyuk
-
-Masası dağınık olan arkadaşına yolla.
-
-#sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
-```
-
-## 20:00 · BASKI ÜRÜNLERİ
-
-<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kuzu-yun-yumagi-tutucu-kucuk"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kuzu-yun-yumagi-tutucu-kucuk/1.jpg" width="240"></a>
-
-**[urun/kuzu-yun-yumagi-tutucu-kucuk](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kuzu-yun-yumagi-tutucu-kucuk)** · 3 kare · hikaye 20:40
-
-```
-Kuzu Yün Yumağı Tutucu Küçük
-
-Kuzu Yün Yumağı Tutucu Küçük, atölyemizde 3D baskı ile özenle üretilir; 6 renk seçeneği.
-
-Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
-
-Stok kodu: SK-PCT-918
-
-Faturalı satış, Samsun'dan kargo.
-
-Ürün sayfası: sermenkreatif.com/urun/kuzu-yun-yumagi-tutucu-kucuk
-
-Masası dağınık olan arkadaşına yolla.
-
-#sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
-```
-
----
-
-# 2027-09-22 · Çarşamba
-
-## 09:00 · BASKI ÜRÜNLERİ
-
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/oyun-kolu-standi-akiskan-model"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/oyun-kolu-standi-akiskan-model/1.jpg" width="240"></a>
 
-**[urun/oyun-kolu-standi-akiskan-model](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/oyun-kolu-standi-akiskan-model)** · 3 kare · hikaye 09:40
+**[urun/oyun-kolu-standi-akiskan-model](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/oyun-kolu-standi-akiskan-model)** · 3 kare · hikaye 13:40
 
 ```
 Oyun Kolu Standı Akışkan Model
@@ -20002,11 +19950,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/oyun-kolu-standi-genis-sakiz-model"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/oyun-kolu-standi-genis-sakiz-model/1.jpg" width="240"></a>
 
-**[urun/oyun-kolu-standi-genis-sakiz-model](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/oyun-kolu-standi-genis-sakiz-model)** · 3 kare · hikaye 13:40
+**[urun/oyun-kolu-standi-genis-sakiz-model](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/oyun-kolu-standi-genis-sakiz-model)** · 3 kare · hikaye 20:40
 
 ```
 Oyun Kolu Standı Geniş Sakız Model
@@ -20026,11 +19974,15 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-09-22 · Çarşamba
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/oyun-kolu-standi-sakiz-model"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/oyun-kolu-standi-sakiz-model/1.jpg" width="240"></a>
 
-**[urun/oyun-kolu-standi-sakiz-model](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/oyun-kolu-standi-sakiz-model)** · 3 kare · hikaye 20:40
+**[urun/oyun-kolu-standi-sakiz-model](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/oyun-kolu-standi-sakiz-model)** · 3 kare · hikaye 09:40
 
 ```
 Oyun Kolu Standı Sakız Model
@@ -20050,15 +20002,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
----
-
-# 2027-09-23 · Perşembe
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dekoratif-tepsi-seti-3-lu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dekoratif-tepsi-seti-3-lu/1.jpg" width="240"></a>
 
-**[urun/dekoratif-tepsi-seti-3-lu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dekoratif-tepsi-seti-3-lu)** · 3 kare · hikaye 09:40
+**[urun/dekoratif-tepsi-seti-3-lu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dekoratif-tepsi-seti-3-lu)** · 3 kare · hikaye 13:40
 
 ```
 Dekoratif Tepsi Seti 3'lü
@@ -20078,11 +20026,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kedi-siluetli-poset-cay-tutucu"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kedi-siluetli-poset-cay-tutucu/1.jpg" width="240"></a>
 
-**[urun/kedi-siluetli-poset-cay-tutucu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kedi-siluetli-poset-cay-tutucu)** · 3 kare · hikaye 13:40
+**[urun/kedi-siluetli-poset-cay-tutucu](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kedi-siluetli-poset-cay-tutucu)** · 3 kare · hikaye 20:40
 
 ```
 Kedi Silüetli Poşet Çay Tutucu
@@ -20102,11 +20050,15 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-09-23 · Perşembe
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kepce-ve-tencere-kapagi-altligi"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kepce-ve-tencere-kapagi-altligi/1.jpg" width="240"></a>
 
-**[urun/kepce-ve-tencere-kapagi-altligi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kepce-ve-tencere-kapagi-altligi)** · 3 kare · hikaye 20:40
+**[urun/kepce-ve-tencere-kapagi-altligi](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kepce-ve-tencere-kapagi-altligi)** · 3 kare · hikaye 09:40
 
 ```
 Kepçe ve Tencere Kapağı Altlığı
@@ -20126,15 +20078,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
----
-
-# 2027-09-24 · Cuma
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/miknatisli-suzgecli-lavabo-duzenleyici-20-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/miknatisli-suzgecli-lavabo-duzenleyici-20-cm/1.jpg" width="240"></a>
 
-**[urun/miknatisli-suzgecli-lavabo-duzenleyici-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/miknatisli-suzgecli-lavabo-duzenleyici-20-cm)** · 3 kare · hikaye 09:40
+**[urun/miknatisli-suzgecli-lavabo-duzenleyici-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/miknatisli-suzgecli-lavabo-duzenleyici-20-cm)** · 3 kare · hikaye 13:40
 
 ```
 Mıknatıslı Süzgeçli Lavabo Düzenleyici (20 cm)
@@ -20154,11 +20102,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ocak-yani-kasiklik-2-bolmeli"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ocak-yani-kasiklik-2-bolmeli/1.jpg" width="240"></a>
 
-**[urun/ocak-yani-kasiklik-2-bolmeli](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ocak-yani-kasiklik-2-bolmeli)** · 3 kare · hikaye 13:40
+**[urun/ocak-yani-kasiklik-2-bolmeli](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ocak-yani-kasiklik-2-bolmeli)** · 3 kare · hikaye 20:40
 
 ```
 Ocak Yanı Kaşıklık (2 Bölmeli)
@@ -20178,11 +20126,15 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-09-24 · Cuma
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ajur-desenli-kurdele-vazo-22-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ajur-desenli-kurdele-vazo-22-cm/1.jpg" width="240"></a>
 
-**[urun/ajur-desenli-kurdele-vazo-22-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ajur-desenli-kurdele-vazo-22-cm)** · 3 kare · hikaye 20:40
+**[urun/ajur-desenli-kurdele-vazo-22-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ajur-desenli-kurdele-vazo-22-cm)** · 3 kare · hikaye 09:40
 
 ```
 Ajur Desenli Kurdele Vazo (20/25/30 cm)
@@ -20202,15 +20154,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
----
-
-# 2027-09-25 · Cumartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/2027-yilbasi-tac-yildizli"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/2027-yilbasi-tac-yildizli/1.jpg" width="240"></a>
 
-**[urun/2027-yilbasi-tac-yildizli](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/2027-yilbasi-tac-yildizli)** · 3 kare · hikaye 09:40
+**[urun/2027-yilbasi-tac-yildizli](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/2027-yilbasi-tac-yildizli)** · 3 kare · hikaye 13:40
 
 ```
 2027 Yılbaşı Taç (Yıldızlı)
@@ -20230,11 +20178,11 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 #sermenkreatif #3dbaski #yilbasisusu #yilbasi
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/isimli-yilbasi-agac-susu-6-li-set-7-6-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/isimli-yilbasi-agac-susu-6-li-set-7-6-cm/1.jpg" width="240"></a>
 
-**[urun/isimli-yilbasi-agac-susu-6-li-set-7-6-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/isimli-yilbasi-agac-susu-6-li-set-7-6-cm)** · 3 kare · hikaye 13:40
+**[urun/isimli-yilbasi-agac-susu-6-li-set-7-6-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/isimli-yilbasi-agac-susu-6-li-set-7-6-cm)** · 3 kare · hikaye 20:40
 
 ```
 İsimli Yılbaşı Ağaç Süsü 6'lı Set (7,6 cm)
@@ -20254,11 +20202,15 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 #sermenkreatif #3dbaski #yilbasisusu #yilbasi
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-09-25 · Cumartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/oynar-gozlu-yilbasi-yildizi-figuru"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/oynar-gozlu-yilbasi-yildizi-figuru/1.jpg" width="240"></a>
 
-**[urun/oynar-gozlu-yilbasi-yildizi-figuru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/oynar-gozlu-yilbasi-yildizi-figuru)** · 3 kare · hikaye 20:40
+**[urun/oynar-gozlu-yilbasi-yildizi-figuru](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/oynar-gozlu-yilbasi-yildizi-figuru)** · 3 kare · hikaye 09:40
 
 ```
 Oynar Gözlü Yılbaşı Yıldızı Figürü
@@ -20278,15 +20230,11 @@ Yılbaşı hazırlığına başlayan arkadaşına yolla.
 #sermenkreatif #3dbaski #yilbasisusu #yilbasi
 ```
 
----
-
-# 2027-09-26 · Pazar
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-sabunluk-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-sabunluk-12-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-sabunluk-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-sabunluk-12-cm)** · 2 kare · hikaye 09:40
+**[urun/dalgali-sabunluk-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-sabunluk-12-cm)** · 2 kare · hikaye 13:40
 
 ```
 Dalgalı Sabunluk (12 cm)
@@ -20304,11 +20252,11 @@ Banyosunu toplamak isteyen birine yolla.
 #sermenkreatif #3dbaski #banyoduzeni #banyodekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-saklama-kutusu-19-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ikili-saklama-kutusu-19-cm/1.jpg" width="240"></a>
 
-**[urun/ikili-saklama-kutusu-19-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-saklama-kutusu-19-cm)** · 2 kare · hikaye 13:40
+**[urun/ikili-saklama-kutusu-19-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-saklama-kutusu-19-cm)** · 2 kare · hikaye 20:40
 
 ```
 İkili Saklama Kutusu (19 cm)
@@ -20326,11 +20274,15 @@ Banyosunu toplamak isteyen birine yolla.
 #sermenkreatif #3dbaski #banyoduzeni #banyodekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-09-26 · Pazar
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-sabunluk-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-sabunluk-12-cm/1.jpg" width="240"></a>
 
-**[urun/modern-sabunluk-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-sabunluk-12-cm)** · 2 kare · hikaye 20:40
+**[urun/modern-sabunluk-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-sabunluk-12-cm)** · 2 kare · hikaye 09:40
 
 ```
 Modern Sabunluk (12 cm)
@@ -20348,15 +20300,11 @@ Banyosunu toplamak isteyen birine yolla.
 #sermenkreatif #3dbaski #banyoduzeni #banyodekorasyonu
 ```
 
----
-
-# 2027-09-27 · Pazartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-saklama-kutusu-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-saklama-kutusu-14-cm/1.jpg" width="240"></a>
 
-**[urun/modern-saklama-kutusu-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-saklama-kutusu-14-cm)** · 2 kare · hikaye 09:40
+**[urun/modern-saklama-kutusu-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-saklama-kutusu-14-cm)** · 2 kare · hikaye 13:40
 
 ```
 Modern Saklama Kutusu (10 cm)
@@ -20374,11 +20322,11 @@ Banyosunu toplamak isteyen birine yolla.
 #sermenkreatif #3dbaski #banyoduzeni #banyodekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-oyuncak-10-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-oyuncak-10-cm/1.jpg" width="240"></a>
 
-**[urun/modern-oyuncak-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-oyuncak-10-cm)** · 2 kare · hikaye 13:40
+**[urun/modern-oyuncak-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-oyuncak-10-cm)** · 2 kare · hikaye 20:40
 
 ```
 Modern Oyuncak (10 cm)
@@ -20396,11 +20344,15 @@ Küçük çocuğu olan bir arkadaşına yolla.
 #sermenkreatif #3dbaski #egiticioyuncak #cocukoyuncagi
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-09-27 · Pazartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-duvar-rafi-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-duvar-rafi-14-cm/1.jpg" width="240"></a>
 
-**[urun/modern-duvar-rafi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-duvar-rafi-14-cm)** · 2 kare · hikaye 20:40
+**[urun/modern-duvar-rafi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-duvar-rafi-14-cm)** · 2 kare · hikaye 09:40
 
 ```
 Modern Duvar Rafı (14 cm)
@@ -20418,15 +20370,11 @@ Duvarına raf arayan arkadaşına yolla.
 #sermenkreatif #3dbaski #duvarrafi #duvaraskisi
 ```
 
----
-
-# 2027-09-28 · Salı
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/agac-led-mumluk-7-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/agac-led-mumluk-7-cm/1.jpg" width="240"></a>
 
-**[urun/agac-led-mumluk-7-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/agac-led-mumluk-7-cm)** · 2 kare · hikaye 09:40
+**[urun/agac-led-mumluk-7-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/agac-led-mumluk-7-cm)** · 2 kare · hikaye 13:40
 
 ```
 Ağaç LED Mumluk (7 cm)
@@ -20444,11 +20392,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/agac-mumluk-9-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/agac-mumluk-9-cm/1.jpg" width="240"></a>
 
-**[urun/agac-mumluk-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/agac-mumluk-9-cm)** · 2 kare · hikaye 13:40
+**[urun/agac-mumluk-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/agac-mumluk-9-cm)** · 2 kare · hikaye 20:40
 
 ```
 Ağaç Mumluk (9 cm)
@@ -20466,11 +20414,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-09-28 · Salı
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/basik-modern-masa-lambasi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/basik-modern-masa-lambasi-13-cm/1.jpg" width="240"></a>
 
-**[urun/basik-modern-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/basik-modern-masa-lambasi-13-cm)** · 2 kare · hikaye 20:40
+**[urun/basik-modern-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/basik-modern-masa-lambasi-13-cm)** · 2 kare · hikaye 09:40
 
 ```
 Basık Modern Masa Lambası (13 cm)
@@ -20488,15 +20440,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-09-29 · Çarşamba
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bulut-led-mumluk-11-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/bulut-led-mumluk-11-cm/1.jpg" width="240"></a>
 
-**[urun/bulut-led-mumluk-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bulut-led-mumluk-11-cm)** · 2 kare · hikaye 09:40
+**[urun/bulut-led-mumluk-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/bulut-led-mumluk-11-cm)** · 2 kare · hikaye 13:40
 
 ```
 Bulut LED Mumluk (11 cm)
@@ -20514,11 +20462,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-led-mumluk-8-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-led-mumluk-8-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-led-mumluk-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-led-mumluk-8-cm)** · 2 kare · hikaye 13:40
+**[urun/burgulu-led-mumluk-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-led-mumluk-8-cm)** · 2 kare · hikaye 20:40
 
 ```
 Burgulu LED Mumluk (8 cm)
@@ -20536,11 +20484,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-09-29 · Çarşamba
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-led-mumluk-9-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-led-mumluk-9-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-led-mumluk-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-led-mumluk-9-cm)** · 2 kare · hikaye 20:40
+**[urun/burgulu-led-mumluk-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-led-mumluk-9-cm)** · 2 kare · hikaye 09:40
 
 ```
 Burgulu LED Mumluk (9 cm)
@@ -20558,15 +20510,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-09-30 · Perşembe
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-masa-lambasi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-masa-lambasi-12-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-masa-lambasi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-masa-lambasi-12-cm)** · 2 kare · hikaye 09:40
+**[urun/burgulu-masa-lambasi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-masa-lambasi-12-cm)** · 2 kare · hikaye 13:40
 
 ```
 Burgulu Masa Lambası (12 cm)
@@ -20584,11 +20532,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-masa-lambasi-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-masa-lambasi-14-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-masa-lambasi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-masa-lambasi-14-cm)** · 2 kare · hikaye 13:40
+**[urun/burgulu-masa-lambasi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-masa-lambasi-14-cm)** · 2 kare · hikaye 20:40
 
 ```
 Burgulu Masa Lambası (14 cm)
@@ -20606,11 +20554,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-09-30 · Perşembe
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-masa-lambasi-17-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-masa-lambasi-17-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-masa-lambasi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-masa-lambasi-17-cm)** · 2 kare · hikaye 20:40
+**[urun/burgulu-masa-lambasi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-masa-lambasi-17-cm)** · 2 kare · hikaye 09:40
 
 ```
 Burgulu Masa Lambası (17 cm)
@@ -20628,15 +20580,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-01 · Cuma
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-masa-lambasi-9-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-masa-lambasi-9-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-masa-lambasi-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-masa-lambasi-9-cm)** · 2 kare · hikaye 09:40
+**[urun/burgulu-masa-lambasi-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-masa-lambasi-9-cm)** · 2 kare · hikaye 13:40
 
 ```
 Burgulu Masa Lambası (9 cm)
@@ -20654,11 +20602,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-mini-led-mumluk-8-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-mini-led-mumluk-8-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-mini-led-mumluk-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-mini-led-mumluk-8-cm)** · 2 kare · hikaye 13:40
+**[urun/burgulu-mini-led-mumluk-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-mini-led-mumluk-8-cm)** · 2 kare · hikaye 20:40
 
 ```
 Burgulu Mini LED Mumluk (8 cm)
@@ -20676,11 +20624,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-01 · Cuma
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-mumluk-8-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-mumluk-8-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-mumluk-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-mumluk-8-cm)** · 2 kare · hikaye 20:40
+**[urun/burgulu-mumluk-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-mumluk-8-cm)** · 2 kare · hikaye 09:40
 
 ```
 Burgulu Mumluk (8 cm)
@@ -20698,15 +20650,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-02 · Cumartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-sarkit-abajur-17-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-sarkit-abajur-17-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-sarkit-abajur-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-sarkit-abajur-17-cm)** · 2 kare · hikaye 09:40
+**[urun/burgulu-sarkit-abajur-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-sarkit-abajur-17-cm)** · 2 kare · hikaye 13:40
 
 ```
 Burgulu Sarkıt Abajur (17 cm)
@@ -20724,11 +20672,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-led-mumluk-11-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cicek-led-mumluk-11-cm/1.jpg" width="240"></a>
 
-**[urun/cicek-led-mumluk-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-led-mumluk-11-cm)** · 2 kare · hikaye 13:40
+**[urun/cicek-led-mumluk-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-led-mumluk-11-cm)** · 2 kare · hikaye 20:40
 
 ```
 Çiçek LED Mumluk (11 cm)
@@ -20746,11 +20694,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-02 · Cumartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-led-mumluk-8-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cicek-led-mumluk-8-cm/1.jpg" width="240"></a>
 
-**[urun/cicek-led-mumluk-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-led-mumluk-8-cm)** · 2 kare · hikaye 20:40
+**[urun/cicek-led-mumluk-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-led-mumluk-8-cm)** · 2 kare · hikaye 09:40
 
 ```
 Çiçek LED Mumluk (8 cm)
@@ -20768,15 +20720,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-03 · Pazar
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-mumluk-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cicek-mumluk-12-cm/1.jpg" width="240"></a>
 
-**[urun/cicek-mumluk-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-mumluk-12-cm)** · 2 kare · hikaye 09:40
+**[urun/cicek-mumluk-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-mumluk-12-cm)** · 2 kare · hikaye 13:40
 
 ```
 Çiçek Mumluk (12 cm)
@@ -20794,11 +20742,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-led-mumluk-6-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cizgili-led-mumluk-6-cm/1.jpg" width="240"></a>
 
-**[urun/cizgili-led-mumluk-6-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-led-mumluk-6-cm)** · 2 kare · hikaye 13:40
+**[urun/cizgili-led-mumluk-6-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-led-mumluk-6-cm)** · 2 kare · hikaye 20:40
 
 ```
 Çizgili LED Mumluk (6 cm)
@@ -20816,11 +20764,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-03 · Pazar
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-led-mumluk-8-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cizgili-led-mumluk-8-cm/1.jpg" width="240"></a>
 
-**[urun/cizgili-led-mumluk-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-led-mumluk-8-cm)** · 2 kare · hikaye 20:40
+**[urun/cizgili-led-mumluk-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-led-mumluk-8-cm)** · 2 kare · hikaye 09:40
 
 ```
 Çizgili LED Mumluk (8 cm)
@@ -20838,15 +20790,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-04 · Pazartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-masa-lambasi-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cizgili-masa-lambasi-14-cm/1.jpg" width="240"></a>
 
-**[urun/cizgili-masa-lambasi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-masa-lambasi-14-cm)** · 2 kare · hikaye 09:40
+**[urun/cizgili-masa-lambasi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-masa-lambasi-14-cm)** · 2 kare · hikaye 13:40
 
 ```
 Çizgili Masa Lambası (14 cm)
@@ -20864,11 +20812,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-masa-lambasi-16-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cizgili-masa-lambasi-16-cm/1.jpg" width="240"></a>
 
-**[urun/cizgili-masa-lambasi-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-masa-lambasi-16-cm)** · 2 kare · hikaye 13:40
+**[urun/cizgili-masa-lambasi-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-masa-lambasi-16-cm)** · 2 kare · hikaye 20:40
 
 ```
 Çizgili Masa Lambası (16 cm)
@@ -20886,11 +20834,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-04 · Pazartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-masa-lambasi-17-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cizgili-masa-lambasi-17-cm/1.jpg" width="240"></a>
 
-**[urun/cizgili-masa-lambasi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-masa-lambasi-17-cm)** · 2 kare · hikaye 20:40
+**[urun/cizgili-masa-lambasi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-masa-lambasi-17-cm)** · 2 kare · hikaye 09:40
 
 ```
 Çizgili Masa Lambası (17 cm)
@@ -20908,15 +20860,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-05 · Salı
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-masa-lambasi-21-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cizgili-masa-lambasi-21-cm/1.jpg" width="240"></a>
 
-**[urun/cizgili-masa-lambasi-21-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-masa-lambasi-21-cm)** · 2 kare · hikaye 09:40
+**[urun/cizgili-masa-lambasi-21-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-masa-lambasi-21-cm)** · 2 kare · hikaye 13:40
 
 ```
 Çizgili Masa Lambası (21 cm)
@@ -20934,11 +20882,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-mumluk-7-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cizgili-mumluk-7-cm/1.jpg" width="240"></a>
 
-**[urun/cizgili-mumluk-7-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-mumluk-7-cm)** · 2 kare · hikaye 13:40
+**[urun/cizgili-mumluk-7-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-mumluk-7-cm)** · 2 kare · hikaye 20:40
 
 ```
 Çizgili Mumluk (7 cm)
@@ -20956,11 +20904,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-05 · Salı
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-cizgili-masa-lambasi-20-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-cizgili-masa-lambasi-20-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-cizgili-masa-lambasi-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-cizgili-masa-lambasi-20-cm)** · 2 kare · hikaye 20:40
+**[urun/dalgali-cizgili-masa-lambasi-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-cizgili-masa-lambasi-20-cm)** · 2 kare · hikaye 09:40
 
 ```
 Dalgalı Çizgili Masa Lambası (20 cm)
@@ -20978,15 +20930,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-06 · Çarşamba
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dekor-objesi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-dekor-objesi-12-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-dekor-objesi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dekor-objesi-12-cm)** · 2 kare · hikaye 09:40
+**[urun/dalgali-dekor-objesi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dekor-objesi-12-cm)** · 2 kare · hikaye 13:40
 
 ```
 Dalgalı Dekor Objesi (12 cm)
@@ -21004,11 +20952,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dekor-objesi-8-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-dekor-objesi-8-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-dekor-objesi-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dekor-objesi-8-cm)** · 2 kare · hikaye 13:40
+**[urun/dalgali-dekor-objesi-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dekor-objesi-8-cm)** · 2 kare · hikaye 20:40
 
 ```
 Dalgalı Dekor Objesi (8 cm)
@@ -21026,11 +20974,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-06 · Çarşamba
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dolap-kulpu-8-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-dolap-kulpu-8-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-dolap-kulpu-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dolap-kulpu-8-cm)** · 2 kare · hikaye 20:40
+**[urun/dalgali-dolap-kulpu-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dolap-kulpu-8-cm)** · 2 kare · hikaye 09:40
 
 ```
 Dalgalı Dolap Kulpu (8 cm)
@@ -21048,15 +21000,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-07 · Perşembe
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-fotograf-cercevesi-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-fotograf-cercevesi-14-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-fotograf-cercevesi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-fotograf-cercevesi-14-cm)** · 2 kare · hikaye 09:40
+**[urun/dalgali-fotograf-cercevesi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-fotograf-cercevesi-14-cm)** · 2 kare · hikaye 13:40
 
 ```
 Dalgalı Fotoğraf Çerçevesi (14 cm)
@@ -21074,11 +21022,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-masa-lambasi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-masa-lambasi-12-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-masa-lambasi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-masa-lambasi-12-cm)** · 2 kare · hikaye 13:40
+**[urun/dalgali-masa-lambasi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-masa-lambasi-12-cm)** · 2 kare · hikaye 20:40
 
 ```
 Dalgalı Masa Lambası (12 cm)
@@ -21096,11 +21044,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-07 · Perşembe
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-masa-lambasi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-masa-lambasi-13-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-masa-lambasi-13-cm)** · 2 kare · hikaye 20:40
+**[urun/dalgali-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-masa-lambasi-13-cm)** · 2 kare · hikaye 09:40
 
 ```
 Dalgalı Masa Lambası (13 cm)
@@ -21118,15 +21070,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-08 · Cuma
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-masa-lambasi-16-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-masa-lambasi-16-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-masa-lambasi-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-masa-lambasi-16-cm)** · 2 kare · hikaye 09:40
+**[urun/dalgali-masa-lambasi-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-masa-lambasi-16-cm)** · 2 kare · hikaye 13:40
 
 ```
 Dalgalı Masa Lambası (16 cm)
@@ -21144,11 +21092,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-masa-lambasi-17-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-masa-lambasi-17-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-masa-lambasi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-masa-lambasi-17-cm)** · 2 kare · hikaye 13:40
+**[urun/dalgali-masa-lambasi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-masa-lambasi-17-cm)** · 2 kare · hikaye 20:40
 
 ```
 Dalgalı Masa Lambası (17 cm)
@@ -21166,11 +21114,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-08 · Cuma
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-masa-lambasi-19-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-masa-lambasi-19-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-masa-lambasi-19-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-masa-lambasi-19-cm)** · 2 kare · hikaye 20:40
+**[urun/dalgali-masa-lambasi-19-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-masa-lambasi-19-cm)** · 2 kare · hikaye 09:40
 
 ```
 Dalgalı Masa Lambası (19 cm)
@@ -21188,15 +21140,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-09 · Cumartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-masa-lambasi-20-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-masa-lambasi-20-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-masa-lambasi-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-masa-lambasi-20-cm)** · 2 kare · hikaye 09:40
+**[urun/dalgali-masa-lambasi-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-masa-lambasi-20-cm)** · 2 kare · hikaye 13:40
 
 ```
 Dalgalı Masa Lambası (20 cm)
@@ -21214,11 +21162,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-organik-masa-lambasi-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-organik-masa-lambasi-15-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-organik-masa-lambasi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-organik-masa-lambasi-15-cm)** · 2 kare · hikaye 13:40
+**[urun/dalgali-organik-masa-lambasi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-organik-masa-lambasi-15-cm)** · 2 kare · hikaye 20:40
 
 ```
 Dalgalı Organik Masa Lambası (15 cm)
@@ -21236,11 +21184,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-09 · Cumartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-sarkit-abajur-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-sarkit-abajur-15-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-sarkit-abajur-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-sarkit-abajur-15-cm)** · 2 kare · hikaye 20:40
+**[urun/dalgali-sarkit-abajur-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-sarkit-abajur-15-cm)** · 2 kare · hikaye 09:40
 
 ```
 Dalgalı Sarkıt Abajur (15 cm)
@@ -21258,15 +21210,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-10 · Pazar
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-sarkit-abajur-16-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-sarkit-abajur-16-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-sarkit-abajur-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-sarkit-abajur-16-cm)** · 2 kare · hikaye 09:40
+**[urun/dalgali-sarkit-abajur-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-sarkit-abajur-16-cm)** · 2 kare · hikaye 13:40
 
 ```
 Dalgalı Sarkıt Abajur (16 cm)
@@ -21284,11 +21232,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/damla-led-mumluk-11-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/damla-led-mumluk-11-cm/1.jpg" width="240"></a>
 
-**[urun/damla-led-mumluk-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/damla-led-mumluk-11-cm)** · 2 kare · hikaye 13:40
+**[urun/damla-led-mumluk-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/damla-led-mumluk-11-cm)** · 2 kare · hikaye 20:40
 
 ```
 Damla LED Mumluk (11 cm)
@@ -21306,11 +21254,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-10 · Pazar
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/damla-masa-lambasi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/damla-masa-lambasi-13-cm/1.jpg" width="240"></a>
 
-**[urun/damla-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/damla-masa-lambasi-13-cm)** · 2 kare · hikaye 20:40
+**[urun/damla-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/damla-masa-lambasi-13-cm)** · 2 kare · hikaye 09:40
 
 ```
 Damla Masa Lambası (13 cm)
@@ -21328,15 +21280,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-11 · Pazartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/damla-masa-lambasi-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/damla-masa-lambasi-14-cm/1.jpg" width="240"></a>
 
-**[urun/damla-masa-lambasi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/damla-masa-lambasi-14-cm)** · 2 kare · hikaye 09:40
+**[urun/damla-masa-lambasi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/damla-masa-lambasi-14-cm)** · 2 kare · hikaye 13:40
 
 ```
 Damla Masa Lambası (14 cm)
@@ -21354,11 +21302,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-dekor-objesi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ev-formlu-dekor-objesi-12-cm/1.jpg" width="240"></a>
 
-**[urun/ev-formlu-dekor-objesi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-dekor-objesi-12-cm)** · 2 kare · hikaye 13:40
+**[urun/ev-formlu-dekor-objesi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-dekor-objesi-12-cm)** · 2 kare · hikaye 20:40
 
 ```
 Ev Formlu Dekor Objesi (13,4 cm)
@@ -21376,11 +21324,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-11 · Pazartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-kus-evi-20-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ev-formlu-kus-evi-20-cm/1.jpg" width="240"></a>
 
-**[urun/ev-formlu-kus-evi-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-kus-evi-20-cm)** · 2 kare · hikaye 20:40
+**[urun/ev-formlu-kus-evi-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-kus-evi-20-cm)** · 2 kare · hikaye 09:40
 
 ```
 Ev Formlu Kuş Evi (20 cm)
@@ -21398,15 +21350,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-12 · Salı
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-masa-lambasi-11-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ev-formlu-masa-lambasi-11-cm/1.jpg" width="240"></a>
 
-**[urun/ev-formlu-masa-lambasi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-masa-lambasi-11-cm)** · 2 kare · hikaye 09:40
+**[urun/ev-formlu-masa-lambasi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-masa-lambasi-11-cm)** · 2 kare · hikaye 13:40
 
 ```
 Ev Formlu Masa Lambası (11 cm)
@@ -21424,11 +21372,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-masa-lambasi-18-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ev-formlu-masa-lambasi-18-cm/1.jpg" width="240"></a>
 
-**[urun/ev-formlu-masa-lambasi-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-masa-lambasi-18-cm)** · 2 kare · hikaye 13:40
+**[urun/ev-formlu-masa-lambasi-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-masa-lambasi-18-cm)** · 2 kare · hikaye 20:40
 
 ```
 Ev Formlu Masa Lambası (18 cm)
@@ -21446,11 +21394,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-12 · Salı
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fener-masa-lambasi-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/fener-masa-lambasi-15-cm/1.jpg" width="240"></a>
 
-**[urun/fener-masa-lambasi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fener-masa-lambasi-15-cm)** · 2 kare · hikaye 20:40
+**[urun/fener-masa-lambasi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fener-masa-lambasi-15-cm)** · 2 kare · hikaye 09:40
 
 ```
 Fener Masa Lambası (15 cm)
@@ -21468,15 +21420,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-13 · Çarşamba
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fener-masa-lambasi-17-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/fener-masa-lambasi-17-cm/1.jpg" width="240"></a>
 
-**[urun/fener-masa-lambasi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fener-masa-lambasi-17-cm)** · 2 kare · hikaye 09:40
+**[urun/fener-masa-lambasi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/fener-masa-lambasi-17-cm)** · 2 kare · hikaye 13:40
 
 ```
 Fener Masa Lambası (17 cm)
@@ -21494,11 +21442,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/genis-modern-masa-lambasi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/genis-modern-masa-lambasi-13-cm/1.jpg" width="240"></a>
 
-**[urun/genis-modern-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/genis-modern-masa-lambasi-13-cm)** · 2 kare · hikaye 13:40
+**[urun/genis-modern-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/genis-modern-masa-lambasi-13-cm)** · 2 kare · hikaye 20:40
 
 ```
 Geniş Modern Masa Lambası (13 cm)
@@ -21516,11 +21464,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-13 · Çarşamba
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/genis-modern-masa-lambasi-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/genis-modern-masa-lambasi-15-cm/1.jpg" width="240"></a>
 
-**[urun/genis-modern-masa-lambasi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/genis-modern-masa-lambasi-15-cm)** · 2 kare · hikaye 20:40
+**[urun/genis-modern-masa-lambasi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/genis-modern-masa-lambasi-15-cm)** · 2 kare · hikaye 09:40
 
 ```
 Geniş Modern Masa Lambası (15 cm)
@@ -21538,15 +21490,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-14 · Perşembe
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-masa-lambasi-17-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/geometrik-masa-lambasi-17-cm/1.jpg" width="240"></a>
 
-**[urun/geometrik-masa-lambasi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-masa-lambasi-17-cm)** · 2 kare · hikaye 09:40
+**[urun/geometrik-masa-lambasi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-masa-lambasi-17-cm)** · 2 kare · hikaye 13:40
 
 ```
 Geometrik Masa Lambası (17 cm)
@@ -21564,11 +21512,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-masa-lambasi-7-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/geometrik-masa-lambasi-7-cm/1.jpg" width="240"></a>
 
-**[urun/geometrik-masa-lambasi-7-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-masa-lambasi-7-cm)** · 2 kare · hikaye 13:40
+**[urun/geometrik-masa-lambasi-7-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-masa-lambasi-7-cm)** · 2 kare · hikaye 20:40
 
 ```
 Geometrik Masa Lambası (7 cm)
@@ -21586,11 +21534,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-14 · Perşembe
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/gul-led-mumluk-10-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/gul-led-mumluk-10-cm/1.jpg" width="240"></a>
 
-**[urun/gul-led-mumluk-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/gul-led-mumluk-10-cm)** · 2 kare · hikaye 20:40
+**[urun/gul-led-mumluk-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/gul-led-mumluk-10-cm)** · 2 kare · hikaye 09:40
 
 ```
 Gül LED Mumluk (10 cm)
@@ -21608,15 +21560,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-15 · Cuma
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-led-mumluk-11-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ikili-led-mumluk-11-cm/1.jpg" width="240"></a>
 
-**[urun/ikili-led-mumluk-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-led-mumluk-11-cm)** · 2 kare · hikaye 09:40
+**[urun/ikili-led-mumluk-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-led-mumluk-11-cm)** · 2 kare · hikaye 13:40
 
 ```
 İkili LED Mumluk (11 cm)
@@ -21634,11 +21582,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-masa-lambasi-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ikili-masa-lambasi-15-cm/1.jpg" width="240"></a>
 
-**[urun/ikili-masa-lambasi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-masa-lambasi-15-cm)** · 2 kare · hikaye 13:40
+**[urun/ikili-masa-lambasi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-masa-lambasi-15-cm)** · 2 kare · hikaye 20:40
 
 ```
 İkili Masa Lambası (15 cm)
@@ -21656,11 +21604,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-15 · Cuma
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-masa-lambasi-19-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ikili-masa-lambasi-19-cm/1.jpg" width="240"></a>
 
-**[urun/ikili-masa-lambasi-19-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-masa-lambasi-19-cm)** · 2 kare · hikaye 20:40
+**[urun/ikili-masa-lambasi-19-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-masa-lambasi-19-cm)** · 2 kare · hikaye 09:40
 
 ```
 İkili Masa Lambası (19 cm)
@@ -21678,15 +21630,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-16 · Cumartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-mumluk-9-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ikili-mumluk-9-cm/1.jpg" width="240"></a>
 
-**[urun/ikili-mumluk-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-mumluk-9-cm)** · 2 kare · hikaye 09:40
+**[urun/ikili-mumluk-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-mumluk-9-cm)** · 2 kare · hikaye 13:40
 
 ```
 İkili Mumluk (9 cm)
@@ -21704,11 +21652,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-modern-masa-lambasi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ince-modern-masa-lambasi-13-cm/1.jpg" width="240"></a>
 
-**[urun/ince-modern-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-modern-masa-lambasi-13-cm)** · 2 kare · hikaye 13:40
+**[urun/ince-modern-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-modern-masa-lambasi-13-cm)** · 2 kare · hikaye 20:40
 
 ```
 İnce Modern Masa Lambası (13 cm)
@@ -21726,11 +21674,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-16 · Cumartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-modern-masa-lambasi-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ince-modern-masa-lambasi-14-cm/1.jpg" width="240"></a>
 
-**[urun/ince-modern-masa-lambasi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-modern-masa-lambasi-14-cm)** · 2 kare · hikaye 20:40
+**[urun/ince-modern-masa-lambasi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-modern-masa-lambasi-14-cm)** · 2 kare · hikaye 09:40
 
 ```
 İnce Modern Masa Lambası (14 cm)
@@ -21748,15 +21700,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-17 · Pazar
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-modern-masa-lambasi-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ince-modern-masa-lambasi-15-cm/1.jpg" width="240"></a>
 
-**[urun/ince-modern-masa-lambasi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-modern-masa-lambasi-15-cm)** · 2 kare · hikaye 09:40
+**[urun/ince-modern-masa-lambasi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-modern-masa-lambasi-15-cm)** · 2 kare · hikaye 13:40
 
 ```
 İnce Modern Masa Lambası (15 cm)
@@ -21774,11 +21722,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kabarcik-masa-lambasi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kabarcik-masa-lambasi-13-cm/1.jpg" width="240"></a>
 
-**[urun/kabarcik-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kabarcik-masa-lambasi-13-cm)** · 2 kare · hikaye 13:40
+**[urun/kabarcik-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kabarcik-masa-lambasi-13-cm)** · 2 kare · hikaye 20:40
 
 ```
 Kabarcık Masa Lambası (13 cm)
@@ -21796,11 +21744,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-17 · Pazar
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kabarcik-masa-lambasi-20-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kabarcik-masa-lambasi-20-cm/1.jpg" width="240"></a>
 
-**[urun/kabarcik-masa-lambasi-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kabarcik-masa-lambasi-20-cm)** · 2 kare · hikaye 20:40
+**[urun/kabarcik-masa-lambasi-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kabarcik-masa-lambasi-20-cm)** · 2 kare · hikaye 09:40
 
 ```
 Kabarcık Masa Lambası (20 cm)
@@ -21818,15 +21770,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-18 · Pazartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kaktus-masa-lambasi-17-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kaktus-masa-lambasi-17-cm/1.jpg" width="240"></a>
 
-**[urun/kaktus-masa-lambasi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kaktus-masa-lambasi-17-cm)** · 2 kare · hikaye 09:40
+**[urun/kaktus-masa-lambasi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kaktus-masa-lambasi-17-cm)** · 2 kare · hikaye 13:40
 
 ```
 Kaktüs Masa Lambası (17 cm)
@@ -21844,11 +21792,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kale-dekor-objesi-20-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kale-dekor-objesi-20-cm/1.jpg" width="240"></a>
 
-**[urun/kale-dekor-objesi-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kale-dekor-objesi-20-cm)** · 2 kare · hikaye 13:40
+**[urun/kale-dekor-objesi-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kale-dekor-objesi-20-cm)** · 2 kare · hikaye 20:40
 
 ```
 Kale Dekor Objesi (20 cm)
@@ -21866,11 +21814,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-18 · Pazartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kale-masa-lambasi-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kale-masa-lambasi-14-cm/1.jpg" width="240"></a>
 
-**[urun/kale-masa-lambasi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kale-masa-lambasi-14-cm)** · 2 kare · hikaye 20:40
+**[urun/kale-masa-lambasi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kale-masa-lambasi-14-cm)** · 2 kare · hikaye 09:40
 
 ```
 Kale Masa Lambası (14 cm)
@@ -21888,15 +21840,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-19 · Salı
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-led-mumluk-6-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kalpli-led-mumluk-6-cm/1.jpg" width="240"></a>
 
-**[urun/kalpli-led-mumluk-6-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-led-mumluk-6-cm)** · 1 kare · hikaye 09:40
+**[urun/kalpli-led-mumluk-6-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-led-mumluk-6-cm)** · 1 kare · hikaye 13:40
 
 ```
 Kalpli LED Mumluk (6 cm)
@@ -21914,11 +21862,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kare-masa-lambasi-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kare-masa-lambasi-15-cm/1.jpg" width="240"></a>
 
-**[urun/kare-masa-lambasi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kare-masa-lambasi-15-cm)** · 2 kare · hikaye 13:40
+**[urun/kare-masa-lambasi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kare-masa-lambasi-15-cm)** · 2 kare · hikaye 20:40
 
 ```
 Kare Masa Lambası (15 cm)
@@ -21936,11 +21884,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-19 · Salı
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kare-masa-saati-16-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kare-masa-saati-16-cm/1.jpg" width="240"></a>
 
-**[urun/kare-masa-saati-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kare-masa-saati-16-cm)** · 2 kare · hikaye 20:40
+**[urun/kare-masa-saati-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kare-masa-saati-16-cm)** · 2 kare · hikaye 09:40
 
 ```
 Kare Masa Saati (16 cm)
@@ -21958,15 +21910,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-20 · Çarşamba
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/katedral-led-mumluk-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/katedral-led-mumluk-15-cm/1.jpg" width="240"></a>
 
-**[urun/katedral-led-mumluk-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/katedral-led-mumluk-15-cm)** · 2 kare · hikaye 09:40
+**[urun/katedral-led-mumluk-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/katedral-led-mumluk-15-cm)** · 2 kare · hikaye 13:40
 
 ```
 Katedral LED Mumluk (15 cm)
@@ -21984,11 +21932,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/katedral-masa-lambasi-17-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/katedral-masa-lambasi-17-cm/1.jpg" width="240"></a>
 
-**[urun/katedral-masa-lambasi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/katedral-masa-lambasi-17-cm)** · 2 kare · hikaye 13:40
+**[urun/katedral-masa-lambasi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/katedral-masa-lambasi-17-cm)** · 2 kare · hikaye 20:40
 
 ```
 Katedral Masa Lambası (17 cm)
@@ -22006,11 +21954,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-20 · Çarşamba
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/katedral-masa-lambasi-18-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/katedral-masa-lambasi-18-cm/1.jpg" width="240"></a>
 
-**[urun/katedral-masa-lambasi-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/katedral-masa-lambasi-18-cm)** · 2 kare · hikaye 20:40
+**[urun/katedral-masa-lambasi-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/katedral-masa-lambasi-18-cm)** · 2 kare · hikaye 09:40
 
 ```
 Katedral Masa Lambası (18 cm)
@@ -22028,15 +21980,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-21 · Perşembe
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/katedral-minimal-masa-lambasi-17-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/katedral-minimal-masa-lambasi-17-cm/1.jpg" width="240"></a>
 
-**[urun/katedral-minimal-masa-lambasi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/katedral-minimal-masa-lambasi-17-cm)** · 2 kare · hikaye 09:40
+**[urun/katedral-minimal-masa-lambasi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/katedral-minimal-masa-lambasi-17-cm)** · 2 kare · hikaye 13:40
 
 ```
 Katedral Minimal Masa Lambası (17 cm)
@@ -22054,11 +22002,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/klasik-modern-masa-lambasi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/klasik-modern-masa-lambasi-13-cm/1.jpg" width="240"></a>
 
-**[urun/klasik-modern-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/klasik-modern-masa-lambasi-13-cm)** · 2 kare · hikaye 13:40
+**[urun/klasik-modern-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/klasik-modern-masa-lambasi-13-cm)** · 2 kare · hikaye 20:40
 
 ```
 Klasik Modern Masa Lambası (13 cm)
@@ -22076,11 +22024,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-21 · Perşembe
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/klasik-modern-masa-lambasi-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/klasik-modern-masa-lambasi-15-cm/1.jpg" width="240"></a>
 
-**[urun/klasik-modern-masa-lambasi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/klasik-modern-masa-lambasi-15-cm)** · 2 kare · hikaye 20:40
+**[urun/klasik-modern-masa-lambasi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/klasik-modern-masa-lambasi-15-cm)** · 2 kare · hikaye 09:40
 
 ```
 Klasik Modern Masa Lambası (15 cm)
@@ -22098,15 +22050,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-22 · Cuma
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kompakt-modern-masa-lambasi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kompakt-modern-masa-lambasi-13-cm/1.jpg" width="240"></a>
 
-**[urun/kompakt-modern-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kompakt-modern-masa-lambasi-13-cm)** · 2 kare · hikaye 09:40
+**[urun/kompakt-modern-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kompakt-modern-masa-lambasi-13-cm)** · 2 kare · hikaye 13:40
 
 ```
 Kompakt Modern Masa Lambası (13 cm)
@@ -22124,11 +22072,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kompakt-modern-masa-lambasi-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kompakt-modern-masa-lambasi-15-cm/1.jpg" width="240"></a>
 
-**[urun/kompakt-modern-masa-lambasi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kompakt-modern-masa-lambasi-15-cm)** · 2 kare · hikaye 13:40
+**[urun/kompakt-modern-masa-lambasi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kompakt-modern-masa-lambasi-15-cm)** · 2 kare · hikaye 20:40
 
 ```
 Kompakt Modern Masa Lambası (15 cm)
@@ -22146,11 +22094,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-22 · Cuma
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kristal-led-mumluk-11-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kristal-led-mumluk-11-cm/1.jpg" width="240"></a>
 
-**[urun/kristal-led-mumluk-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kristal-led-mumluk-11-cm)** · 2 kare · hikaye 20:40
+**[urun/kristal-led-mumluk-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kristal-led-mumluk-11-cm)** · 2 kare · hikaye 09:40
 
 ```
 Kristal LED Mumluk (11 cm)
@@ -22168,15 +22120,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-23 · Cumartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kristal-masa-lambasi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kristal-masa-lambasi-12-cm/1.jpg" width="240"></a>
 
-**[urun/kristal-masa-lambasi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kristal-masa-lambasi-12-cm)** · 2 kare · hikaye 09:40
+**[urun/kristal-masa-lambasi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kristal-masa-lambasi-12-cm)** · 2 kare · hikaye 13:40
 
 ```
 Kristal Masa Lambası (12 cm)
@@ -22194,11 +22142,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kum-saati-formlu-masa-lambasi-16-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kum-saati-formlu-masa-lambasi-16-cm/1.jpg" width="240"></a>
 
-**[urun/kum-saati-formlu-masa-lambasi-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kum-saati-formlu-masa-lambasi-16-cm)** · 2 kare · hikaye 13:40
+**[urun/kum-saati-formlu-masa-lambasi-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kum-saati-formlu-masa-lambasi-16-cm)** · 2 kare · hikaye 20:40
 
 ```
 Kum Saati Formlu Masa Lambası (16 cm)
@@ -22216,11 +22164,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-23 · Cumartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kure-led-mumluk-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kure-led-mumluk-14-cm/1.jpg" width="240"></a>
 
-**[urun/kure-led-mumluk-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kure-led-mumluk-14-cm)** · 2 kare · hikaye 20:40
+**[urun/kure-led-mumluk-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kure-led-mumluk-14-cm)** · 2 kare · hikaye 09:40
 
 ```
 Küre LED Mumluk (14 cm)
@@ -22238,15 +22190,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-24 · Pazar
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kure-masa-lambasi-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kure-masa-lambasi-14-cm/1.jpg" width="240"></a>
 
-**[urun/kure-masa-lambasi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kure-masa-lambasi-14-cm)** · 2 kare · hikaye 09:40
+**[urun/kure-masa-lambasi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kure-masa-lambasi-14-cm)** · 2 kare · hikaye 13:40
 
 ```
 Küre Masa Lambası (14 cm)
@@ -22264,11 +22212,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kure-minimal-masa-lambasi-18-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kure-minimal-masa-lambasi-18-cm/1.jpg" width="240"></a>
 
-**[urun/kure-minimal-masa-lambasi-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kure-minimal-masa-lambasi-18-cm)** · 2 kare · hikaye 13:40
+**[urun/kure-minimal-masa-lambasi-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kure-minimal-masa-lambasi-18-cm)** · 2 kare · hikaye 20:40
 
 ```
 Küre Minimal Masa Lambası (18 cm)
@@ -22286,11 +22234,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-24 · Pazar
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kure-sicak-masa-lambasi-18-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kure-sicak-masa-lambasi-18-cm/1.jpg" width="240"></a>
 
-**[urun/kure-sicak-masa-lambasi-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kure-sicak-masa-lambasi-18-cm)** · 2 kare · hikaye 20:40
+**[urun/kure-sicak-masa-lambasi-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kure-sicak-masa-lambasi-18-cm)** · 2 kare · hikaye 09:40
 
 ```
 Küre Sıcak Masa Lambası (18 cm)
@@ -22308,15 +22260,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-25 · Pazartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/lale-led-mumluk-7-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/lale-led-mumluk-7-cm/1.jpg" width="240"></a>
 
-**[urun/lale-led-mumluk-7-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/lale-led-mumluk-7-cm)** · 2 kare · hikaye 09:40
+**[urun/lale-led-mumluk-7-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/lale-led-mumluk-7-cm)** · 2 kare · hikaye 13:40
 
 ```
 Lale LED Mumluk (7 cm)
@@ -22334,11 +22282,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/lotus-cicek-led-mumluk-9-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/lotus-cicek-led-mumluk-9-cm/1.jpg" width="240"></a>
 
-**[urun/lotus-cicek-led-mumluk-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/lotus-cicek-led-mumluk-9-cm)** · 2 kare · hikaye 13:40
+**[urun/lotus-cicek-led-mumluk-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/lotus-cicek-led-mumluk-9-cm)** · 2 kare · hikaye 20:40
 
 ```
 Lotus Çiçek LED Mumluk (9 cm)
@@ -22356,11 +22304,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-25 · Pazartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/lotus-led-mumluk-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/lotus-led-mumluk-13-cm/1.jpg" width="240"></a>
 
-**[urun/lotus-led-mumluk-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/lotus-led-mumluk-13-cm)** · 2 kare · hikaye 20:40
+**[urun/lotus-led-mumluk-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/lotus-led-mumluk-13-cm)** · 2 kare · hikaye 09:40
 
 ```
 Lotus LED Mumluk (13 cm)
@@ -22378,15 +22330,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-26 · Salı
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/lotus-masa-lambasi-17-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/lotus-masa-lambasi-17-cm/1.jpg" width="240"></a>
 
-**[urun/lotus-masa-lambasi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/lotus-masa-lambasi-17-cm)** · 2 kare · hikaye 09:40
+**[urun/lotus-masa-lambasi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/lotus-masa-lambasi-17-cm)** · 2 kare · hikaye 13:40
 
 ```
 Lotus Masa Lambası (17 cm)
@@ -22404,11 +22352,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mercan-dolap-kulpu-9-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/mercan-dolap-kulpu-9-cm/1.jpg" width="240"></a>
 
-**[urun/mercan-dolap-kulpu-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mercan-dolap-kulpu-9-cm)** · 2 kare · hikaye 13:40
+**[urun/mercan-dolap-kulpu-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mercan-dolap-kulpu-9-cm)** · 2 kare · hikaye 20:40
 
 ```
 Mercan Dolap Kulpu (9 cm)
@@ -22426,11 +22374,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-26 · Salı
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mini-kus-evi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/mini-kus-evi-13-cm/1.jpg" width="240"></a>
 
-**[urun/mini-kus-evi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mini-kus-evi-13-cm)** · 2 kare · hikaye 20:40
+**[urun/mini-kus-evi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mini-kus-evi-13-cm)** · 2 kare · hikaye 09:40
 
 ```
 Mini Kuş Evi (13 cm)
@@ -22448,15 +22400,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-27 · Çarşamba
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mini-masa-lambasi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/mini-masa-lambasi-12-cm/1.jpg" width="240"></a>
 
-**[urun/mini-masa-lambasi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mini-masa-lambasi-12-cm)** · 2 kare · hikaye 09:40
+**[urun/mini-masa-lambasi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mini-masa-lambasi-12-cm)** · 2 kare · hikaye 13:40
 
 ```
 Mini Masa Lambası (12 cm)
@@ -22474,11 +22422,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mini-masa-lambasi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/mini-masa-lambasi-13-cm/1.jpg" width="240"></a>
 
-**[urun/mini-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mini-masa-lambasi-13-cm)** · 2 kare · hikaye 13:40
+**[urun/mini-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mini-masa-lambasi-13-cm)** · 2 kare · hikaye 20:40
 
 ```
 Mini Masa Lambası (13 cm)
@@ -22496,11 +22444,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-27 · Çarşamba
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mini-masa-saati-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/mini-masa-saati-13-cm/1.jpg" width="240"></a>
 
-**[urun/mini-masa-saati-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mini-masa-saati-13-cm)** · 2 kare · hikaye 20:40
+**[urun/mini-masa-saati-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mini-masa-saati-13-cm)** · 2 kare · hikaye 09:40
 
 ```
 Mini Masa Saati (13 cm)
@@ -22518,15 +22470,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-28 · Perşembe
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-dolap-kulpu-8-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-dolap-kulpu-8-cm/1.jpg" width="240"></a>
 
-**[urun/minimal-dolap-kulpu-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-dolap-kulpu-8-cm)** · 2 kare · hikaye 09:40
+**[urun/minimal-dolap-kulpu-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-dolap-kulpu-8-cm)** · 2 kare · hikaye 13:40
 
 ```
 Minimal Dolap Kulpu (8 cm)
@@ -22544,11 +22492,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-duvar-saati-17-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-duvar-saati-17-cm/1.jpg" width="240"></a>
 
-**[urun/minimal-duvar-saati-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-duvar-saati-17-cm)** · 2 kare · hikaye 13:40
+**[urun/minimal-duvar-saati-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-duvar-saati-17-cm)** · 2 kare · hikaye 20:40
 
 ```
 Minimal Duvar Saati (17 cm)
@@ -22566,11 +22514,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-28 · Perşembe
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-duvar-saati-18-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-duvar-saati-18-cm/1.jpg" width="240"></a>
 
-**[urun/minimal-duvar-saati-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-duvar-saati-18-cm)** · 2 kare · hikaye 20:40
+**[urun/minimal-duvar-saati-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-duvar-saati-18-cm)** · 2 kare · hikaye 09:40
 
 ```
 Minimal Duvar Saati (18 cm)
@@ -22588,15 +22540,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-29 · Cuma
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-led-mumluk-7-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-led-mumluk-7-cm/1.jpg" width="240"></a>
 
-**[urun/minimal-led-mumluk-7-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-led-mumluk-7-cm)** · 2 kare · hikaye 09:40
+**[urun/minimal-led-mumluk-7-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-led-mumluk-7-cm)** · 2 kare · hikaye 13:40
 
 ```
 Minimal LED Mumluk (7 cm)
@@ -22614,11 +22562,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-masa-lambasi-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-masa-lambasi-14-cm/1.jpg" width="240"></a>
 
-**[urun/minimal-masa-lambasi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-masa-lambasi-14-cm)** · 2 kare · hikaye 13:40
+**[urun/minimal-masa-lambasi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-masa-lambasi-14-cm)** · 2 kare · hikaye 20:40
 
 ```
 Minimal Masa Lambası (14 cm)
@@ -22636,11 +22584,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-29 · Cuma
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-masa-lambasi-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-masa-lambasi-15-cm/1.jpg" width="240"></a>
 
-**[urun/minimal-masa-lambasi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-masa-lambasi-15-cm)** · 2 kare · hikaye 20:40
+**[urun/minimal-masa-lambasi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-masa-lambasi-15-cm)** · 2 kare · hikaye 09:40
 
 ```
 Minimal Masa Lambası (15 cm)
@@ -22658,15 +22610,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-30 · Cumartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-masa-lambasi-18-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-masa-lambasi-18-cm/1.jpg" width="240"></a>
 
-**[urun/minimal-masa-lambasi-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-masa-lambasi-18-cm)** · 2 kare · hikaye 09:40
+**[urun/minimal-masa-lambasi-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-masa-lambasi-18-cm)** · 2 kare · hikaye 13:40
 
 ```
 Minimal Masa Lambası (18 cm)
@@ -22684,11 +22632,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-masa-lambasi-25-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-masa-lambasi-25-cm/1.jpg" width="240"></a>
 
-**[urun/minimal-masa-lambasi-25-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-masa-lambasi-25-cm)** · 2 kare · hikaye 13:40
+**[urun/minimal-masa-lambasi-25-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-masa-lambasi-25-cm)** · 2 kare · hikaye 20:40
 
 ```
 Minimal Masa Lambası (25 cm)
@@ -22706,11 +22654,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-30 · Cumartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-masa-lambasi-26-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-masa-lambasi-26-cm/1.jpg" width="240"></a>
 
-**[urun/minimal-masa-lambasi-26-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-masa-lambasi-26-cm)** · 2 kare · hikaye 20:40
+**[urun/minimal-masa-lambasi-26-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-masa-lambasi-26-cm)** · 2 kare · hikaye 09:40
 
 ```
 Minimal Masa Lambası (26 cm)
@@ -22728,15 +22680,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-10-31 · Pazar
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-masa-saati-11-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-masa-saati-11-cm/1.jpg" width="240"></a>
 
-**[urun/minimal-masa-saati-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-masa-saati-11-cm)** · 2 kare · hikaye 09:40
+**[urun/minimal-masa-saati-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-masa-saati-11-cm)** · 2 kare · hikaye 13:40
 
 ```
 Minimal Masa Saati (11 cm)
@@ -22754,11 +22702,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-masa-saati-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-masa-saati-14-cm/1.jpg" width="240"></a>
 
-**[urun/minimal-masa-saati-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-masa-saati-14-cm)** · 2 kare · hikaye 13:40
+**[urun/minimal-masa-saati-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-masa-saati-14-cm)** · 2 kare · hikaye 20:40
 
 ```
 Minimal Masa Saati (14 cm)
@@ -22776,11 +22724,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-10-31 · Pazar
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-masa-saati-19-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-masa-saati-19-cm/1.jpg" width="240"></a>
 
-**[urun/minimal-masa-saati-19-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-masa-saati-19-cm)** · 2 kare · hikaye 20:40
+**[urun/minimal-masa-saati-19-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-masa-saati-19-cm)** · 2 kare · hikaye 09:40
 
 ```
 Minimal Masa Saati (19 cm)
@@ -22798,15 +22750,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-11-01 · Pazartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-mumluk-10-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-mumluk-10-cm/1.jpg" width="240"></a>
 
-**[urun/minimal-mumluk-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-mumluk-10-cm)** · 2 kare · hikaye 09:40
+**[urun/minimal-mumluk-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-mumluk-10-cm)** · 2 kare · hikaye 13:40
 
 ```
 Minimal Mumluk (10 cm)
@@ -22824,11 +22772,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-zarif-masa-lambasi-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-zarif-masa-lambasi-14-cm/1.jpg" width="240"></a>
 
-**[urun/minimal-zarif-masa-lambasi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-zarif-masa-lambasi-14-cm)** · 2 kare · hikaye 13:40
+**[urun/minimal-zarif-masa-lambasi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-zarif-masa-lambasi-14-cm)** · 2 kare · hikaye 20:40
 
 ```
 Minimal Zarif Masa Lambası (14 cm)
@@ -22846,11 +22794,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-11-01 · Pazartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-biblo-16-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-biblo-16-cm/1.jpg" width="240"></a>
 
-**[urun/modern-biblo-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-biblo-16-cm)** · 2 kare · hikaye 20:40
+**[urun/modern-biblo-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-biblo-16-cm)** · 2 kare · hikaye 09:40
 
 ```
 Modern Biblo (16 cm)
@@ -22868,15 +22820,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-11-02 · Salı
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-dekor-objesi-10-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-dekor-objesi-10-cm/1.jpg" width="240"></a>
 
-**[urun/modern-dekor-objesi-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-dekor-objesi-10-cm)** · 2 kare · hikaye 09:40
+**[urun/modern-dekor-objesi-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-dekor-objesi-10-cm)** · 2 kare · hikaye 13:40
 
 ```
 Modern Dekor Objesi (10 cm)
@@ -22894,11 +22842,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-dekor-objesi-16-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-dekor-objesi-16-cm/1.jpg" width="240"></a>
 
-**[urun/modern-dekor-objesi-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-dekor-objesi-16-cm)** · 2 kare · hikaye 13:40
+**[urun/modern-dekor-objesi-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-dekor-objesi-16-cm)** · 2 kare · hikaye 20:40
 
 ```
 Modern Dekor Objesi (16 cm)
@@ -22916,11 +22864,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-11-02 · Salı
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-dekor-objesi-7-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-dekor-objesi-7-cm/1.jpg" width="240"></a>
 
-**[urun/modern-dekor-objesi-7-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-dekor-objesi-7-cm)** · 2 kare · hikaye 20:40
+**[urun/modern-dekor-objesi-7-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-dekor-objesi-7-cm)** · 2 kare · hikaye 09:40
 
 ```
 Modern Dekor Objesi (7 cm)
@@ -22938,15 +22890,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-11-03 · Çarşamba
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-led-mumluk-10-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-led-mumluk-10-cm/1.jpg" width="240"></a>
 
-**[urun/modern-led-mumluk-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-led-mumluk-10-cm)** · 2 kare · hikaye 09:40
+**[urun/modern-led-mumluk-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-led-mumluk-10-cm)** · 2 kare · hikaye 13:40
 
 ```
 Modern LED Mumluk (10 cm)
@@ -22964,11 +22912,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-led-mumluk-11-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-led-mumluk-11-cm/1.jpg" width="240"></a>
 
-**[urun/modern-led-mumluk-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-led-mumluk-11-cm)** · 2 kare · hikaye 13:40
+**[urun/modern-led-mumluk-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-led-mumluk-11-cm)** · 2 kare · hikaye 20:40
 
 ```
 Modern LED Mumluk (11 cm)
@@ -22986,11 +22934,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-11-03 · Çarşamba
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-led-mumluk-6-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-led-mumluk-6-cm/1.jpg" width="240"></a>
 
-**[urun/modern-led-mumluk-6-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-led-mumluk-6-cm)** · 2 kare · hikaye 20:40
+**[urun/modern-led-mumluk-6-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-led-mumluk-6-cm)** · 2 kare · hikaye 09:40
 
 ```
 Modern LED Mumluk (6 cm)
@@ -23008,15 +22960,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-11-04 · Perşembe
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-led-mumluk-7-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-led-mumluk-7-cm/1.jpg" width="240"></a>
 
-**[urun/modern-led-mumluk-7-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-led-mumluk-7-cm)** · 2 kare · hikaye 09:40
+**[urun/modern-led-mumluk-7-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-led-mumluk-7-cm)** · 2 kare · hikaye 13:40
 
 ```
 Modern LED Mumluk (7 cm)
@@ -23034,11 +22982,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-led-mumluk-8-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-led-mumluk-8-cm/1.jpg" width="240"></a>
 
-**[urun/modern-led-mumluk-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-led-mumluk-8-cm)** · 2 kare · hikaye 13:40
+**[urun/modern-led-mumluk-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-led-mumluk-8-cm)** · 2 kare · hikaye 20:40
 
 ```
 Modern LED Mumluk (8 cm)
@@ -23056,11 +23004,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-11-04 · Perşembe
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-led-mumluk-9-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-led-mumluk-9-cm/1.jpg" width="240"></a>
 
-**[urun/modern-led-mumluk-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-led-mumluk-9-cm)** · 2 kare · hikaye 20:40
+**[urun/modern-led-mumluk-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-led-mumluk-9-cm)** · 2 kare · hikaye 09:40
 
 ```
 Modern LED Mumluk (9 cm)
@@ -23078,15 +23030,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-11-05 · Cuma
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-10-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-masa-lambasi-10-cm/1.jpg" width="240"></a>
 
-**[urun/modern-masa-lambasi-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-10-cm)** · 2 kare · hikaye 09:40
+**[urun/modern-masa-lambasi-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-10-cm)** · 2 kare · hikaye 13:40
 
 ```
 Modern Masa Lambası (10 cm)
@@ -23104,11 +23052,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-11-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-masa-lambasi-11-cm/1.jpg" width="240"></a>
 
-**[urun/modern-masa-lambasi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-11-cm)** · 2 kare · hikaye 13:40
+**[urun/modern-masa-lambasi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-11-cm)** · 2 kare · hikaye 20:40
 
 ```
 Modern Masa Lambası (11 cm)
@@ -23126,11 +23074,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-11-05 · Cuma
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-masa-lambasi-12-cm/1.jpg" width="240"></a>
 
-**[urun/modern-masa-lambasi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-12-cm)** · 2 kare · hikaye 20:40
+**[urun/modern-masa-lambasi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-12-cm)** · 2 kare · hikaye 09:40
 
 ```
 Modern Masa Lambası (12 cm)
@@ -23148,15 +23100,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-11-06 · Cumartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-masa-lambasi-13-cm/1.jpg" width="240"></a>
 
-**[urun/modern-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-13-cm)** · 2 kare · hikaye 09:40
+**[urun/modern-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-13-cm)** · 2 kare · hikaye 13:40
 
 ```
 Modern Masa Lambası (13 cm)
@@ -23174,11 +23122,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-masa-lambasi-14-cm/1.jpg" width="240"></a>
 
-**[urun/modern-masa-lambasi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-14-cm)** · 2 kare · hikaye 13:40
+**[urun/modern-masa-lambasi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-14-cm)** · 2 kare · hikaye 20:40
 
 ```
 Modern Masa Lambası (14 cm)
@@ -23196,11 +23144,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-11-06 · Cumartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-masa-lambasi-15-cm/1.jpg" width="240"></a>
 
-**[urun/modern-masa-lambasi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-15-cm)** · 2 kare · hikaye 20:40
+**[urun/modern-masa-lambasi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-15-cm)** · 2 kare · hikaye 09:40
 
 ```
 Modern Masa Lambası (15 cm)
@@ -23218,15 +23170,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-11-07 · Pazar
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-16-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-masa-lambasi-16-cm/1.jpg" width="240"></a>
 
-**[urun/modern-masa-lambasi-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-16-cm)** · 2 kare · hikaye 09:40
+**[urun/modern-masa-lambasi-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-16-cm)** · 2 kare · hikaye 13:40
 
 ```
 Modern Masa Lambası (16 cm)
@@ -23244,11 +23192,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-17-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-masa-lambasi-17-cm/1.jpg" width="240"></a>
 
-**[urun/modern-masa-lambasi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-17-cm)** · 2 kare · hikaye 13:40
+**[urun/modern-masa-lambasi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-17-cm)** · 2 kare · hikaye 20:40
 
 ```
 Modern Masa Lambası (17 cm)
@@ -23266,11 +23214,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-11-07 · Pazar
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-18-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-masa-lambasi-18-cm/1.jpg" width="240"></a>
 
-**[urun/modern-masa-lambasi-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-18-cm)** · 2 kare · hikaye 20:40
+**[urun/modern-masa-lambasi-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-18-cm)** · 2 kare · hikaye 09:40
 
 ```
 Modern Masa Lambası (18 cm)
@@ -23288,15 +23240,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-11-08 · Pazartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-19-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-masa-lambasi-19-cm/1.jpg" width="240"></a>
 
-**[urun/modern-masa-lambasi-19-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-19-cm)** · 2 kare · hikaye 09:40
+**[urun/modern-masa-lambasi-19-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-19-cm)** · 2 kare · hikaye 13:40
 
 ```
 Modern Masa Lambası (19 cm)
@@ -23314,11 +23262,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-20-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-masa-lambasi-20-cm/1.jpg" width="240"></a>
 
-**[urun/modern-masa-lambasi-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-20-cm)** · 2 kare · hikaye 13:40
+**[urun/modern-masa-lambasi-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-20-cm)** · 2 kare · hikaye 20:40
 
 ```
 Modern Masa Lambası (20 cm)
@@ -23336,11 +23284,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-11-08 · Pazartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-7-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-masa-lambasi-7-cm/1.jpg" width="240"></a>
 
-**[urun/modern-masa-lambasi-7-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-7-cm)** · 2 kare · hikaye 20:40
+**[urun/modern-masa-lambasi-7-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-7-cm)** · 2 kare · hikaye 09:40
 
 ```
 Modern Masa Lambası (7 cm)
@@ -23358,15 +23310,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-11-09 · Salı
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-8-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-masa-lambasi-8-cm/1.jpg" width="240"></a>
 
-**[urun/modern-masa-lambasi-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-8-cm)** · 2 kare · hikaye 09:40
+**[urun/modern-masa-lambasi-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-lambasi-8-cm)** · 2 kare · hikaye 13:40
 
 ```
 Modern Masa Lambası (8 cm)
@@ -23384,11 +23332,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-saati-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-masa-saati-12-cm/1.jpg" width="240"></a>
 
-**[urun/modern-masa-saati-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-saati-12-cm)** · 2 kare · hikaye 13:40
+**[urun/modern-masa-saati-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-saati-12-cm)** · 2 kare · hikaye 20:40
 
 ```
 Modern Masa Saati (12 cm)
@@ -23406,11 +23354,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-11-09 · Salı
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-saati-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-masa-saati-15-cm/1.jpg" width="240"></a>
 
-**[urun/modern-masa-saati-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-saati-15-cm)** · 2 kare · hikaye 20:40
+**[urun/modern-masa-saati-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-saati-15-cm)** · 2 kare · hikaye 09:40
 
 ```
 Modern Masa Saati (15 cm)
@@ -23428,15 +23380,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-11-10 · Çarşamba
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-saati-17-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-masa-saati-17-cm/1.jpg" width="240"></a>
 
-**[urun/modern-masa-saati-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-saati-17-cm)** · 2 kare · hikaye 09:40
+**[urun/modern-masa-saati-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-masa-saati-17-cm)** · 2 kare · hikaye 13:40
 
 ```
 Modern Masa Saati (17 cm)
@@ -23454,11 +23402,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-sarkit-abajur-10-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-sarkit-abajur-10-cm/1.jpg" width="240"></a>
 
-**[urun/modern-sarkit-abajur-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-sarkit-abajur-10-cm)** · 2 kare · hikaye 13:40
+**[urun/modern-sarkit-abajur-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-sarkit-abajur-10-cm)** · 2 kare · hikaye 20:40
 
 ```
 Modern Sarkıt Abajur (10 cm)
@@ -23476,11 +23424,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-11-10 · Çarşamba
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-sarkit-abajur-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-sarkit-abajur-14-cm/1.jpg" width="240"></a>
 
-**[urun/modern-sarkit-abajur-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-sarkit-abajur-14-cm)** · 2 kare · hikaye 20:40
+**[urun/modern-sarkit-abajur-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-sarkit-abajur-14-cm)** · 2 kare · hikaye 09:40
 
 ```
 Modern Sarkıt Abajur (14 cm)
@@ -23498,15 +23450,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-11-11 · Perşembe
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-sarkit-abajur-16-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-sarkit-abajur-16-cm/1.jpg" width="240"></a>
 
-**[urun/modern-sarkit-abajur-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-sarkit-abajur-16-cm)** · 2 kare · hikaye 09:40
+**[urun/modern-sarkit-abajur-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-sarkit-abajur-16-cm)** · 2 kare · hikaye 13:40
 
 ```
 Modern Sarkıt Abajur (16 cm)
@@ -23524,11 +23472,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-sarkit-abajur-17-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-sarkit-abajur-17-cm/1.jpg" width="240"></a>
 
-**[urun/modern-sarkit-abajur-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-sarkit-abajur-17-cm)** · 2 kare · hikaye 13:40
+**[urun/modern-sarkit-abajur-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-sarkit-abajur-17-cm)** · 2 kare · hikaye 20:40
 
 ```
 Modern Sarkıt Abajur (17 cm)
@@ -23546,11 +23494,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-11-11 · Perşembe
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-sarkit-abajur-20-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-sarkit-abajur-20-cm/1.jpg" width="240"></a>
 
-**[urun/modern-sarkit-abajur-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-sarkit-abajur-20-cm)** · 2 kare · hikaye 20:40
+**[urun/modern-sarkit-abajur-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-sarkit-abajur-20-cm)** · 2 kare · hikaye 09:40
 
 ```
 Modern Sarkıt Abajur (20 cm)
@@ -23568,15 +23520,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-11-12 · Cuma
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-masa-lambasi-16-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/moduler-masa-lambasi-16-cm/1.jpg" width="240"></a>
 
-**[urun/moduler-masa-lambasi-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-masa-lambasi-16-cm)** · 2 kare · hikaye 09:40
+**[urun/moduler-masa-lambasi-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-masa-lambasi-16-cm)** · 2 kare · hikaye 13:40
 
 ```
 Modüler Masa Lambası (16 cm)
@@ -23594,11 +23542,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-masa-lambasi-17-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/moduler-masa-lambasi-17-cm/1.jpg" width="240"></a>
 
-**[urun/moduler-masa-lambasi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-masa-lambasi-17-cm)** · 2 kare · hikaye 13:40
+**[urun/moduler-masa-lambasi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-masa-lambasi-17-cm)** · 2 kare · hikaye 20:40
 
 ```
 Modüler Masa Lambası (17 cm)
@@ -23616,11 +23564,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-11-12 · Cuma
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-masa-saati-11-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/moduler-masa-saati-11-cm/1.jpg" width="240"></a>
 
-**[urun/moduler-masa-saati-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-masa-saati-11-cm)** · 2 kare · hikaye 20:40
+**[urun/moduler-masa-saati-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-masa-saati-11-cm)** · 2 kare · hikaye 09:40
 
 ```
 Modüler Masa Saati (11 cm)
@@ -23638,15 +23590,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-11-13 · Cumartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-masa-saati-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/moduler-masa-saati-13-cm/1.jpg" width="240"></a>
 
-**[urun/moduler-masa-saati-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-masa-saati-13-cm)** · 2 kare · hikaye 09:40
+**[urun/moduler-masa-saati-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-masa-saati-13-cm)** · 2 kare · hikaye 13:40
 
 ```
 Modüler Masa Saati (13 cm)
@@ -23664,11 +23612,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-masa-saati-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/moduler-masa-saati-14-cm/1.jpg" width="240"></a>
 
-**[urun/moduler-masa-saati-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-masa-saati-14-cm)** · 2 kare · hikaye 13:40
+**[urun/moduler-masa-saati-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-masa-saati-14-cm)** · 2 kare · hikaye 20:40
 
 ```
 Modüler Masa Saati (14 cm)
@@ -23686,11 +23634,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-11-13 · Cumartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-masa-saati-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/moduler-masa-saati-15-cm/1.jpg" width="240"></a>
 
-**[urun/moduler-masa-saati-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-masa-saati-15-cm)** · 2 kare · hikaye 20:40
+**[urun/moduler-masa-saati-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-masa-saati-15-cm)** · 2 kare · hikaye 09:40
 
 ```
 Modüler Masa Saati (15 cm)
@@ -23708,15 +23660,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-11-14 · Pazar
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-masa-saati-16-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/moduler-masa-saati-16-cm/1.jpg" width="240"></a>
 
-**[urun/moduler-masa-saati-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-masa-saati-16-cm)** · 2 kare · hikaye 09:40
+**[urun/moduler-masa-saati-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-masa-saati-16-cm)** · 2 kare · hikaye 13:40
 
 ```
 Modüler Masa Saati (16 cm)
@@ -23734,11 +23682,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-mini-masa-saati-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/moduler-mini-masa-saati-13-cm/1.jpg" width="240"></a>
 
-**[urun/moduler-mini-masa-saati-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-mini-masa-saati-13-cm)** · 2 kare · hikaye 13:40
+**[urun/moduler-mini-masa-saati-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-mini-masa-saati-13-cm)** · 2 kare · hikaye 20:40
 
 ```
 Modüler Mini Masa Saati (13 cm)
@@ -23756,11 +23704,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-11-14 · Pazar
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-mini-masa-saati-16-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/moduler-mini-masa-saati-16-cm/1.jpg" width="240"></a>
 
-**[urun/moduler-mini-masa-saati-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-mini-masa-saati-16-cm)** · 2 kare · hikaye 20:40
+**[urun/moduler-mini-masa-saati-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-mini-masa-saati-16-cm)** · 2 kare · hikaye 09:40
 
 ```
 Modüler Mini Masa Saati (16 cm)
@@ -23778,15 +23730,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-11-15 · Pazartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-minimal-masa-saati-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/moduler-minimal-masa-saati-12-cm/1.jpg" width="240"></a>
 
-**[urun/moduler-minimal-masa-saati-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-minimal-masa-saati-12-cm)** · 2 kare · hikaye 09:40
+**[urun/moduler-minimal-masa-saati-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/moduler-minimal-masa-saati-12-cm)** · 2 kare · hikaye 13:40
 
 ```
 Modüler Minimal Masa Saati (12 cm)
@@ -23804,11 +23752,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/organik-masa-lambasi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/organik-masa-lambasi-12-cm/1.jpg" width="240"></a>
 
-**[urun/organik-masa-lambasi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/organik-masa-lambasi-12-cm)** · 2 kare · hikaye 13:40
+**[urun/organik-masa-lambasi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/organik-masa-lambasi-12-cm)** · 2 kare · hikaye 20:40
 
 ```
 Organik Masa Lambası (12 cm)
@@ -23826,11 +23774,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-11-15 · Pazartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/organik-masa-lambasi-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/organik-masa-lambasi-14-cm/1.jpg" width="240"></a>
 
-**[urun/organik-masa-lambasi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/organik-masa-lambasi-14-cm)** · 2 kare · hikaye 20:40
+**[urun/organik-masa-lambasi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/organik-masa-lambasi-14-cm)** · 2 kare · hikaye 09:40
 
 ```
 Organik Masa Lambası (14 cm)
@@ -23848,15 +23800,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-11-16 · Salı
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/organik-minimal-masa-lambasi-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/organik-minimal-masa-lambasi-14-cm/1.jpg" width="240"></a>
 
-**[urun/organik-minimal-masa-lambasi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/organik-minimal-masa-lambasi-14-cm)** · 2 kare · hikaye 09:40
+**[urun/organik-minimal-masa-lambasi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/organik-minimal-masa-lambasi-14-cm)** · 2 kare · hikaye 13:40
 
 ```
 Organik Minimal Masa Lambası (14 cm)
@@ -23874,11 +23822,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-led-mumluk-6-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/orgu-led-mumluk-6-cm/1.jpg" width="240"></a>
 
-**[urun/orgu-led-mumluk-6-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-led-mumluk-6-cm)** · 2 kare · hikaye 13:40
+**[urun/orgu-led-mumluk-6-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-led-mumluk-6-cm)** · 2 kare · hikaye 20:40
 
 ```
 Örgü LED Mumluk (6 cm)
@@ -23896,11 +23844,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-11-16 · Salı
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-led-mumluk-8-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/orgu-led-mumluk-8-cm/1.jpg" width="240"></a>
 
-**[urun/orgu-led-mumluk-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-led-mumluk-8-cm)** · 2 kare · hikaye 20:40
+**[urun/orgu-led-mumluk-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/orgu-led-mumluk-8-cm)** · 2 kare · hikaye 09:40
 
 ```
 Örgü LED Mumluk (8 cm)
@@ -23918,15 +23870,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-11-17 · Çarşamba
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/oval-modern-masa-lambasi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/oval-modern-masa-lambasi-13-cm/1.jpg" width="240"></a>
 
-**[urun/oval-modern-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/oval-modern-masa-lambasi-13-cm)** · 2 kare · hikaye 09:40
+**[urun/oval-modern-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/oval-modern-masa-lambasi-13-cm)** · 2 kare · hikaye 13:40
 
 ```
 Oval Modern Masa Lambası (13 cm)
@@ -23944,11 +23892,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-dalgali-organik-masa-lambasi-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/sade-dalgali-organik-masa-lambasi-15-cm/1.jpg" width="240"></a>
 
-**[urun/sade-dalgali-organik-masa-lambasi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-dalgali-organik-masa-lambasi-15-cm)** · 2 kare · hikaye 13:40
+**[urun/sade-dalgali-organik-masa-lambasi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-dalgali-organik-masa-lambasi-15-cm)** · 2 kare · hikaye 20:40
 
 ```
 Sade Dalgalı Organik Masa Lambası (15 cm)
@@ -23966,11 +23914,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-11-17 · Çarşamba
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-mini-masa-saati-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/sade-mini-masa-saati-13-cm/1.jpg" width="240"></a>
 
-**[urun/sade-mini-masa-saati-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-mini-masa-saati-13-cm)** · 2 kare · hikaye 20:40
+**[urun/sade-mini-masa-saati-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-mini-masa-saati-13-cm)** · 2 kare · hikaye 09:40
 
 ```
 Sade Mini Masa Saati (13 cm)
@@ -23988,15 +23940,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-11-18 · Perşembe
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-led-mumluk-10-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/sade-modern-led-mumluk-10-cm/1.jpg" width="240"></a>
 
-**[urun/sade-modern-led-mumluk-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-led-mumluk-10-cm)** · 2 kare · hikaye 09:40
+**[urun/sade-modern-led-mumluk-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-led-mumluk-10-cm)** · 2 kare · hikaye 13:40
 
 ```
 Sade Modern LED Mumluk (10 cm)
@@ -24014,11 +23962,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-led-mumluk-6-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/sade-modern-led-mumluk-6-cm/1.jpg" width="240"></a>
 
-**[urun/sade-modern-led-mumluk-6-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-led-mumluk-6-cm)** · 2 kare · hikaye 13:40
+**[urun/sade-modern-led-mumluk-6-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-led-mumluk-6-cm)** · 2 kare · hikaye 20:40
 
 ```
 Sade Modern LED Mumluk (6 cm)
@@ -24036,11 +23984,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-11-18 · Perşembe
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-led-mumluk-8-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/sade-modern-led-mumluk-8-cm/1.jpg" width="240"></a>
 
-**[urun/sade-modern-led-mumluk-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-led-mumluk-8-cm)** · 2 kare · hikaye 20:40
+**[urun/sade-modern-led-mumluk-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-led-mumluk-8-cm)** · 2 kare · hikaye 09:40
 
 ```
 Sade Modern LED Mumluk (8 cm)
@@ -24058,15 +24010,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-11-19 · Cuma
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-led-mumluk-9-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/sade-modern-led-mumluk-9-cm/1.jpg" width="240"></a>
 
-**[urun/sade-modern-led-mumluk-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-led-mumluk-9-cm)** · 2 kare · hikaye 09:40
+**[urun/sade-modern-led-mumluk-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-led-mumluk-9-cm)** · 2 kare · hikaye 13:40
 
 ```
 Sade Modern LED Mumluk (9 cm)
@@ -24084,11 +24032,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-masa-lambasi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/sade-modern-masa-lambasi-12-cm/1.jpg" width="240"></a>
 
-**[urun/sade-modern-masa-lambasi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-masa-lambasi-12-cm)** · 2 kare · hikaye 13:40
+**[urun/sade-modern-masa-lambasi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-masa-lambasi-12-cm)** · 2 kare · hikaye 20:40
 
 ```
 Sade Modern Masa Lambası (12 cm)
@@ -24106,11 +24054,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-11-19 · Cuma
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-masa-lambasi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/sade-modern-masa-lambasi-13-cm/1.jpg" width="240"></a>
 
-**[urun/sade-modern-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-masa-lambasi-13-cm)** · 2 kare · hikaye 20:40
+**[urun/sade-modern-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-masa-lambasi-13-cm)** · 2 kare · hikaye 09:40
 
 ```
 Sade Modern Masa Lambası (13 cm)
@@ -24128,15 +24080,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-11-20 · Cumartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-masa-lambasi-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/sade-modern-masa-lambasi-14-cm/1.jpg" width="240"></a>
 
-**[urun/sade-modern-masa-lambasi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-masa-lambasi-14-cm)** · 2 kare · hikaye 09:40
+**[urun/sade-modern-masa-lambasi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-masa-lambasi-14-cm)** · 2 kare · hikaye 13:40
 
 ```
 Sade Modern Masa Lambası (14 cm)
@@ -24154,11 +24102,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-masa-lambasi-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/sade-modern-masa-lambasi-15-cm/1.jpg" width="240"></a>
 
-**[urun/sade-modern-masa-lambasi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-masa-lambasi-15-cm)** · 2 kare · hikaye 13:40
+**[urun/sade-modern-masa-lambasi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-masa-lambasi-15-cm)** · 2 kare · hikaye 20:40
 
 ```
 Sade Modern Masa Lambası (15 cm)
@@ -24176,11 +24124,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-11-20 · Cumartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-masa-lambasi-19-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/sade-modern-masa-lambasi-19-cm/1.jpg" width="240"></a>
 
-**[urun/sade-modern-masa-lambasi-19-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-masa-lambasi-19-cm)** · 2 kare · hikaye 20:40
+**[urun/sade-modern-masa-lambasi-19-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-masa-lambasi-19-cm)** · 2 kare · hikaye 09:40
 
 ```
 Sade Modern Masa Lambası (19 cm)
@@ -24198,15 +24150,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-11-21 · Pazar
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-masa-lambasi-20-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/sade-modern-masa-lambasi-20-cm/1.jpg" width="240"></a>
 
-**[urun/sade-modern-masa-lambasi-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-masa-lambasi-20-cm)** · 2 kare · hikaye 09:40
+**[urun/sade-modern-masa-lambasi-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-masa-lambasi-20-cm)** · 2 kare · hikaye 13:40
 
 ```
 Sade Modern Masa Lambası (20 cm)
@@ -24224,11 +24172,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-sarkit-abajur-17-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/sade-modern-sarkit-abajur-17-cm/1.jpg" width="240"></a>
 
-**[urun/sade-modern-sarkit-abajur-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-sarkit-abajur-17-cm)** · 2 kare · hikaye 13:40
+**[urun/sade-modern-sarkit-abajur-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-sarkit-abajur-17-cm)** · 2 kare · hikaye 20:40
 
 ```
 Sade Modern Sarkıt Abajur (17 cm)
@@ -24246,11 +24194,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-11-21 · Pazar
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sik-modern-masa-lambasi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/sik-modern-masa-lambasi-13-cm/1.jpg" width="240"></a>
 
-**[urun/sik-modern-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sik-modern-masa-lambasi-13-cm)** · 2 kare · hikaye 20:40
+**[urun/sik-modern-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sik-modern-masa-lambasi-13-cm)** · 2 kare · hikaye 09:40
 
 ```
 Şık Modern Masa Lambası (13 cm)
@@ -24268,15 +24220,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-11-22 · Pazartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/tapinak-masa-lambasi-16-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/tapinak-masa-lambasi-16-cm/1.jpg" width="240"></a>
 
-**[urun/tapinak-masa-lambasi-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/tapinak-masa-lambasi-16-cm)** · 2 kare · hikaye 09:40
+**[urun/tapinak-masa-lambasi-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/tapinak-masa-lambasi-16-cm)** · 2 kare · hikaye 13:40
 
 ```
 Tapınak Masa Lambası (16 cm)
@@ -24294,11 +24242,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yaprak-led-mumluk-8-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/yaprak-led-mumluk-8-cm/1.jpg" width="240"></a>
 
-**[urun/yaprak-led-mumluk-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yaprak-led-mumluk-8-cm)** · 2 kare · hikaye 13:40
+**[urun/yaprak-led-mumluk-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yaprak-led-mumluk-8-cm)** · 2 kare · hikaye 20:40
 
 ```
 Yaprak LED Mumluk (8 cm)
@@ -24316,11 +24264,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-11-22 · Pazartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yuksek-modern-masa-lambasi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/yuksek-modern-masa-lambasi-13-cm/1.jpg" width="240"></a>
 
-**[urun/yuksek-modern-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yuksek-modern-masa-lambasi-13-cm)** · 2 kare · hikaye 20:40
+**[urun/yuksek-modern-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yuksek-modern-masa-lambasi-13-cm)** · 2 kare · hikaye 09:40
 
 ```
 Yüksek Modern Masa Lambası (13 cm)
@@ -24338,15 +24290,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-11-23 · Salı
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yumusak-hatli-modern-led-mumluk-9-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/yumusak-hatli-modern-led-mumluk-9-cm/1.jpg" width="240"></a>
 
-**[urun/yumusak-hatli-modern-led-mumluk-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yumusak-hatli-modern-led-mumluk-9-cm)** · 2 kare · hikaye 09:40
+**[urun/yumusak-hatli-modern-led-mumluk-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yumusak-hatli-modern-led-mumluk-9-cm)** · 2 kare · hikaye 13:40
 
 ```
 Yumuşak Hatlı Modern LED Mumluk (9 cm)
@@ -24364,11 +24312,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yumusak-hatli-modern-masa-lambasi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/yumusak-hatli-modern-masa-lambasi-13-cm/1.jpg" width="240"></a>
 
-**[urun/yumusak-hatli-modern-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yumusak-hatli-modern-masa-lambasi-13-cm)** · 2 kare · hikaye 13:40
+**[urun/yumusak-hatli-modern-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yumusak-hatli-modern-masa-lambasi-13-cm)** · 2 kare · hikaye 20:40
 
 ```
 Yumuşak Hatlı Modern Masa Lambası (13 cm)
@@ -24386,11 +24334,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-11-23 · Salı
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yumusak-hatli-modern-masa-lambasi-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/yumusak-hatli-modern-masa-lambasi-14-cm/1.jpg" width="240"></a>
 
-**[urun/yumusak-hatli-modern-masa-lambasi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yumusak-hatli-modern-masa-lambasi-14-cm)** · 2 kare · hikaye 20:40
+**[urun/yumusak-hatli-modern-masa-lambasi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yumusak-hatli-modern-masa-lambasi-14-cm)** · 2 kare · hikaye 09:40
 
 ```
 Yumuşak Hatlı Modern Masa Lambası (14 cm)
@@ -24408,15 +24360,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-11-24 · Çarşamba
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yumusak-hatli-modern-masa-lambasi-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/yumusak-hatli-modern-masa-lambasi-15-cm/1.jpg" width="240"></a>
 
-**[urun/yumusak-hatli-modern-masa-lambasi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yumusak-hatli-modern-masa-lambasi-15-cm)** · 2 kare · hikaye 09:40
+**[urun/yumusak-hatli-modern-masa-lambasi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yumusak-hatli-modern-masa-lambasi-15-cm)** · 2 kare · hikaye 13:40
 
 ```
 Yumuşak Hatlı Modern Masa Lambası (15 cm)
@@ -24434,11 +24382,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-cicek-led-mumluk-8-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-cicek-led-mumluk-8-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-cicek-led-mumluk-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-cicek-led-mumluk-8-cm)** · 2 kare · hikaye 13:40
+**[urun/zarif-cicek-led-mumluk-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-cicek-led-mumluk-8-cm)** · 2 kare · hikaye 20:40
 
 ```
 Zarif Çiçek LED Mumluk (8 cm)
@@ -24456,11 +24404,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-11-24 · Çarşamba
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-dalgali-masa-lambasi-16-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-dalgali-masa-lambasi-16-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-dalgali-masa-lambasi-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-dalgali-masa-lambasi-16-cm)** · 2 kare · hikaye 20:40
+**[urun/zarif-dalgali-masa-lambasi-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-dalgali-masa-lambasi-16-cm)** · 2 kare · hikaye 09:40
 
 ```
 Zarif Dalgalı Masa Lambası (16 cm)
@@ -24478,15 +24430,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-11-25 · Perşembe
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-dalgali-organik-masa-lambasi-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-dalgali-organik-masa-lambasi-15-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-dalgali-organik-masa-lambasi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-dalgali-organik-masa-lambasi-15-cm)** · 2 kare · hikaye 09:40
+**[urun/zarif-dalgali-organik-masa-lambasi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-dalgali-organik-masa-lambasi-15-cm)** · 2 kare · hikaye 13:40
 
 ```
 Zarif Dalgalı Organik Masa Lambası (15 cm)
@@ -24504,11 +24452,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-kure-sicak-masa-lambasi-18-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-kure-sicak-masa-lambasi-18-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-kure-sicak-masa-lambasi-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-kure-sicak-masa-lambasi-18-cm)** · 2 kare · hikaye 13:40
+**[urun/zarif-kure-sicak-masa-lambasi-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-kure-sicak-masa-lambasi-18-cm)** · 2 kare · hikaye 20:40
 
 ```
 Zarif Küre Sıcak Masa Lambası (18 cm)
@@ -24526,11 +24474,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-11-25 · Perşembe
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-led-mumluk-10-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-led-mumluk-10-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-led-mumluk-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-led-mumluk-10-cm)** · 2 kare · hikaye 20:40
+**[urun/zarif-led-mumluk-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-led-mumluk-10-cm)** · 2 kare · hikaye 09:40
 
 ```
 Zarif LED Mumluk (10 cm)
@@ -24548,15 +24500,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-11-26 · Cuma
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-led-mumluk-6-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-led-mumluk-6-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-led-mumluk-6-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-led-mumluk-6-cm)** · 2 kare · hikaye 09:40
+**[urun/zarif-led-mumluk-6-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-led-mumluk-6-cm)** · 2 kare · hikaye 13:40
 
 ```
 Zarif LED Mumluk (6 cm)
@@ -24574,11 +24522,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-led-mumluk-7-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-led-mumluk-7-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-led-mumluk-7-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-led-mumluk-7-cm)** · 2 kare · hikaye 13:40
+**[urun/zarif-led-mumluk-7-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-led-mumluk-7-cm)** · 2 kare · hikaye 20:40
 
 ```
 Zarif LED Mumluk (7 cm)
@@ -24596,11 +24544,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-11-26 · Cuma
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-led-mumluk-9-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-led-mumluk-9-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-led-mumluk-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-led-mumluk-9-cm)** · 2 kare · hikaye 20:40
+**[urun/zarif-led-mumluk-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-led-mumluk-9-cm)** · 2 kare · hikaye 09:40
 
 ```
 Zarif LED Mumluk (9 cm)
@@ -24618,15 +24570,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-11-27 · Cumartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-lotus-cicek-led-mumluk-9-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-lotus-cicek-led-mumluk-9-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-lotus-cicek-led-mumluk-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-lotus-cicek-led-mumluk-9-cm)** · 2 kare · hikaye 09:40
+**[urun/zarif-lotus-cicek-led-mumluk-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-lotus-cicek-led-mumluk-9-cm)** · 2 kare · hikaye 13:40
 
 ```
 Zarif Lotus Çiçek LED Mumluk (9 cm)
@@ -24644,11 +24592,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-masa-lambasi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-masa-lambasi-12-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-masa-lambasi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-masa-lambasi-12-cm)** · 2 kare · hikaye 13:40
+**[urun/zarif-masa-lambasi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-masa-lambasi-12-cm)** · 2 kare · hikaye 20:40
 
 ```
 Zarif Masa Lambası (12 cm)
@@ -24666,11 +24614,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-11-27 · Cumartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-masa-lambasi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-masa-lambasi-13-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-masa-lambasi-13-cm)** · 2 kare · hikaye 20:40
+**[urun/zarif-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-masa-lambasi-13-cm)** · 2 kare · hikaye 09:40
 
 ```
 Zarif Masa Lambası (13 cm)
@@ -24688,15 +24640,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-11-28 · Pazar
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-mini-masa-saati-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-mini-masa-saati-13-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-mini-masa-saati-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-mini-masa-saati-13-cm)** · 2 kare · hikaye 09:40
+**[urun/zarif-mini-masa-saati-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-mini-masa-saati-13-cm)** · 2 kare · hikaye 13:40
 
 ```
 Zarif Mini Masa Saati (13 cm)
@@ -24714,11 +24662,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-minimal-masa-saati-11-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-minimal-masa-saati-11-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-minimal-masa-saati-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-minimal-masa-saati-11-cm)** · 2 kare · hikaye 13:40
+**[urun/zarif-minimal-masa-saati-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-minimal-masa-saati-11-cm)** · 2 kare · hikaye 20:40
 
 ```
 Zarif Minimal Masa Saati (11 cm)
@@ -24736,11 +24684,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-11-28 · Pazar
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-led-mumluk-10-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-modern-led-mumluk-10-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-modern-led-mumluk-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-led-mumluk-10-cm)** · 2 kare · hikaye 20:40
+**[urun/zarif-modern-led-mumluk-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-led-mumluk-10-cm)** · 2 kare · hikaye 09:40
 
 ```
 Zarif Modern LED Mumluk (10 cm)
@@ -24758,15 +24710,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-11-29 · Pazartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-led-mumluk-6-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-modern-led-mumluk-6-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-modern-led-mumluk-6-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-led-mumluk-6-cm)** · 2 kare · hikaye 09:40
+**[urun/zarif-modern-led-mumluk-6-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-led-mumluk-6-cm)** · 2 kare · hikaye 13:40
 
 ```
 Zarif Modern LED Mumluk (6 cm)
@@ -24784,11 +24732,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-led-mumluk-7-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-modern-led-mumluk-7-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-modern-led-mumluk-7-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-led-mumluk-7-cm)** · 2 kare · hikaye 13:40
+**[urun/zarif-modern-led-mumluk-7-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-led-mumluk-7-cm)** · 2 kare · hikaye 20:40
 
 ```
 Zarif Modern LED Mumluk (7 cm)
@@ -24806,11 +24754,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-11-29 · Pazartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-led-mumluk-8-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-modern-led-mumluk-8-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-modern-led-mumluk-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-led-mumluk-8-cm)** · 2 kare · hikaye 20:40
+**[urun/zarif-modern-led-mumluk-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-led-mumluk-8-cm)** · 2 kare · hikaye 09:40
 
 ```
 Zarif Modern LED Mumluk (8 cm)
@@ -24828,15 +24780,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-11-30 · Salı
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-led-mumluk-9-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-modern-led-mumluk-9-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-modern-led-mumluk-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-led-mumluk-9-cm)** · 2 kare · hikaye 09:40
+**[urun/zarif-modern-led-mumluk-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-led-mumluk-9-cm)** · 2 kare · hikaye 13:40
 
 ```
 Zarif Modern LED Mumluk (9 cm)
@@ -24854,11 +24802,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-masa-lambasi-11-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-modern-masa-lambasi-11-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-modern-masa-lambasi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-masa-lambasi-11-cm)** · 2 kare · hikaye 13:40
+**[urun/zarif-modern-masa-lambasi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-masa-lambasi-11-cm)** · 2 kare · hikaye 20:40
 
 ```
 Zarif Modern Masa Lambası (11 cm)
@@ -24876,11 +24824,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-11-30 · Salı
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-masa-lambasi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-modern-masa-lambasi-12-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-modern-masa-lambasi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-masa-lambasi-12-cm)** · 2 kare · hikaye 20:40
+**[urun/zarif-modern-masa-lambasi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-masa-lambasi-12-cm)** · 2 kare · hikaye 09:40
 
 ```
 Zarif Modern Masa Lambası (12 cm)
@@ -24898,15 +24850,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-12-01 · Çarşamba
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-masa-lambasi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-modern-masa-lambasi-13-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-modern-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-masa-lambasi-13-cm)** · 2 kare · hikaye 09:40
+**[urun/zarif-modern-masa-lambasi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-masa-lambasi-13-cm)** · 2 kare · hikaye 13:40
 
 ```
 Zarif Modern Masa Lambası (23 cm)
@@ -24924,11 +24872,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-masa-lambasi-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-modern-masa-lambasi-14-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-modern-masa-lambasi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-masa-lambasi-14-cm)** · 2 kare · hikaye 13:40
+**[urun/zarif-modern-masa-lambasi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-masa-lambasi-14-cm)** · 2 kare · hikaye 20:40
 
 ```
 Zarif Modern Masa Lambası (14 cm)
@@ -24946,11 +24894,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-01 · Çarşamba
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-masa-lambasi-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-modern-masa-lambasi-15-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-modern-masa-lambasi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-masa-lambasi-15-cm)** · 2 kare · hikaye 20:40
+**[urun/zarif-modern-masa-lambasi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-masa-lambasi-15-cm)** · 2 kare · hikaye 09:40
 
 ```
 Zarif Modern Masa Lambası (15 cm)
@@ -24968,15 +24920,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-12-02 · Perşembe
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-masa-lambasi-17-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-modern-masa-lambasi-17-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-modern-masa-lambasi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-masa-lambasi-17-cm)** · 2 kare · hikaye 09:40
+**[urun/zarif-modern-masa-lambasi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-masa-lambasi-17-cm)** · 2 kare · hikaye 13:40
 
 ```
 Zarif Modern Masa Lambası (17 cm)
@@ -24994,11 +24942,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-masa-lambasi-18-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-modern-masa-lambasi-18-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-modern-masa-lambasi-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-masa-lambasi-18-cm)** · 2 kare · hikaye 13:40
+**[urun/zarif-modern-masa-lambasi-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-masa-lambasi-18-cm)** · 2 kare · hikaye 20:40
 
 ```
 Zarif Modern Masa Lambası (18 cm)
@@ -25016,11 +24964,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-02 · Perşembe
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-masa-lambasi-19-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-modern-masa-lambasi-19-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-modern-masa-lambasi-19-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-masa-lambasi-19-cm)** · 2 kare · hikaye 20:40
+**[urun/zarif-modern-masa-lambasi-19-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-masa-lambasi-19-cm)** · 2 kare · hikaye 09:40
 
 ```
 Zarif Modern Masa Lambası (19 cm)
@@ -25038,15 +24990,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-12-03 · Cuma
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-masa-lambasi-20-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-modern-masa-lambasi-20-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-modern-masa-lambasi-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-masa-lambasi-20-cm)** · 2 kare · hikaye 09:40
+**[urun/zarif-modern-masa-lambasi-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-masa-lambasi-20-cm)** · 2 kare · hikaye 13:40
 
 ```
 Zarif Modern Masa Lambası (20 cm)
@@ -25064,11 +25012,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-sarkit-abajur-17-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-modern-sarkit-abajur-17-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-modern-sarkit-abajur-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-sarkit-abajur-17-cm)** · 2 kare · hikaye 13:40
+**[urun/zarif-modern-sarkit-abajur-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-sarkit-abajur-17-cm)** · 2 kare · hikaye 20:40
 
 ```
 Zarif Modern Sarkıt Abajur (17 cm)
@@ -25086,11 +25034,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-03 · Cuma
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-moduler-masa-saati-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-moduler-masa-saati-14-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-moduler-masa-saati-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-moduler-masa-saati-14-cm)** · 2 kare · hikaye 20:40
+**[urun/zarif-moduler-masa-saati-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-moduler-masa-saati-14-cm)** · 2 kare · hikaye 09:40
 
 ```
 Zarif Modüler Masa Saati (14 cm)
@@ -25108,15 +25060,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-12-04 · Cumartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-moduler-minimal-masa-saati-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-moduler-minimal-masa-saati-12-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-moduler-minimal-masa-saati-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-moduler-minimal-masa-saati-12-cm)** · 2 kare · hikaye 09:40
+**[urun/zarif-moduler-minimal-masa-saati-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-moduler-minimal-masa-saati-12-cm)** · 2 kare · hikaye 13:40
 
 ```
 Zarif Modüler Minimal Masa Saati (12 cm)
@@ -25134,11 +25082,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-sarkit-abajur-16-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-sarkit-abajur-16-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-sarkit-abajur-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-sarkit-abajur-16-cm)** · 2 kare · hikaye 13:40
+**[urun/zarif-sarkit-abajur-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-sarkit-abajur-16-cm)** · 2 kare · hikaye 20:40
 
 ```
 Zarif Sarkıt Abajur (16 cm)
@@ -25156,11 +25104,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-04 · Cumartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-sarkit-abajur-17-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-sarkit-abajur-17-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-sarkit-abajur-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-sarkit-abajur-17-cm)** · 2 kare · hikaye 20:40
+**[urun/zarif-sarkit-abajur-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-sarkit-abajur-17-cm)** · 2 kare · hikaye 09:40
 
 ```
 Zarif Sarkıt Abajur (17 cm)
@@ -25178,15 +25130,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
----
-
-# 2027-12-05 · Pazar
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-tapinak-masa-lambasi-16-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-tapinak-masa-lambasi-16-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-tapinak-masa-lambasi-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-tapinak-masa-lambasi-16-cm)** · 2 kare · hikaye 09:40
+**[urun/zarif-tapinak-masa-lambasi-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-tapinak-masa-lambasi-16-cm)** · 2 kare · hikaye 13:40
 
 ```
 Zarif Tapınak Masa Lambası (16 cm)
@@ -25204,11 +25152,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-zarif-sarkit-abajur-17-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-zarif-sarkit-abajur-17-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-zarif-sarkit-abajur-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-zarif-sarkit-abajur-17-cm)** · 2 kare · hikaye 13:40
+**[urun/zarif-zarif-sarkit-abajur-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-zarif-sarkit-abajur-17-cm)** · 2 kare · hikaye 20:40
 
 ```
 Zarif Zarif Sarkıt Abajur (17 cm)
@@ -25226,11 +25174,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #evdekorasyonu #dekoratifobje
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-05 · Pazar
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-saklama-kutusu-21-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-saklama-kutusu-21-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-saklama-kutusu-21-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-saklama-kutusu-21-cm)** · 2 kare · hikaye 20:40
+**[urun/dalgali-saklama-kutusu-21-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-saklama-kutusu-21-cm)** · 2 kare · hikaye 09:40
 
 ```
 Dalgalı Saklama Kutusu (21 cm)
@@ -25248,15 +25200,11 @@ Evini toplamayı seven bir arkadaşına yolla.
 #sermenkreatif #3dbaski #evduzeni #saklamakutusu
 ```
 
----
-
-# 2027-12-06 · Pazartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/agac-tablet-standi-7-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/agac-tablet-standi-7-cm/1.jpg" width="240"></a>
 
-**[urun/agac-tablet-standi-7-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/agac-tablet-standi-7-cm)** · 2 kare · hikaye 09:40
+**[urun/agac-tablet-standi-7-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/agac-tablet-standi-7-cm)** · 2 kare · hikaye 13:40
 
 ```
 Ağaç Tablet Standı (7 cm)
@@ -25274,11 +25222,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/baykus-telefon-standi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/baykus-telefon-standi-12-cm/1.jpg" width="240"></a>
 
-**[urun/baykus-telefon-standi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/baykus-telefon-standi-12-cm)** · 2 kare · hikaye 13:40
+**[urun/baykus-telefon-standi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/baykus-telefon-standi-12-cm)** · 2 kare · hikaye 20:40
 
 ```
 Baykuş Telefon Standı (12 cm)
@@ -25296,11 +25244,15 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-06 · Pazartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-akilli-saat-standi-5-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-akilli-saat-standi-5-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-akilli-saat-standi-5-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-akilli-saat-standi-5-cm)** · 2 kare · hikaye 20:40
+**[urun/dalgali-akilli-saat-standi-5-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-akilli-saat-standi-5-cm)** · 2 kare · hikaye 09:40
 
 ```
 Dalgalı Akıllı Saat Standı (5 cm)
@@ -25318,15 +25270,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
----
-
-# 2027-12-07 · Salı
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-akilli-saat-standi-8-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-akilli-saat-standi-8-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-akilli-saat-standi-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-akilli-saat-standi-8-cm)** · 2 kare · hikaye 09:40
+**[urun/dalgali-akilli-saat-standi-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-akilli-saat-standi-8-cm)** · 2 kare · hikaye 13:40
 
 ```
 Dalgalı Akıllı Saat Standı (8 cm)
@@ -25344,11 +25292,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dizustu-standi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-dizustu-standi-13-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-dizustu-standi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dizustu-standi-13-cm)** · 2 kare · hikaye 13:40
+**[urun/dalgali-dizustu-standi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dizustu-standi-13-cm)** · 2 kare · hikaye 20:40
 
 ```
 Dalgalı Dizüstü Standı (13 cm)
@@ -25366,11 +25314,15 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-07 · Salı
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dizustu-standi-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-dizustu-standi-14-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-dizustu-standi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dizustu-standi-14-cm)** · 2 kare · hikaye 20:40
+**[urun/dalgali-dizustu-standi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dizustu-standi-14-cm)** · 2 kare · hikaye 09:40
 
 ```
 Dalgalı Dizüstü Standı (14 cm)
@@ -25388,15 +25340,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
----
-
-# 2027-12-08 · Çarşamba
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dizustu-standi-23-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-dizustu-standi-23-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-dizustu-standi-23-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dizustu-standi-23-cm)** · 2 kare · hikaye 09:40
+**[urun/dalgali-dizustu-standi-23-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dizustu-standi-23-cm)** · 2 kare · hikaye 13:40
 
 ```
 Dalgalı Dizüstü Standı (23 cm)
@@ -25414,11 +25362,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-duzenleyici-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-duzenleyici-15-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-duzenleyici-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-duzenleyici-15-cm)** · 2 kare · hikaye 13:40
+**[urun/dalgali-duzenleyici-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-duzenleyici-15-cm)** · 2 kare · hikaye 20:40
 
 ```
 Dalgalı Düzenleyici (15 cm)
@@ -25436,11 +25384,15 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-08 · Çarşamba
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-fotograf-standi-11-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-fotograf-standi-11-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-fotograf-standi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-fotograf-standi-11-cm)** · 2 kare · hikaye 20:40
+**[urun/dalgali-fotograf-standi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-fotograf-standi-11-cm)** · 2 kare · hikaye 09:40
 
 ```
 Dalgalı Fotoğraf Standı (11 cm)
@@ -25458,15 +25410,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
----
-
-# 2027-12-09 · Perşembe
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-oyun-konsolu-standi-11-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-oyun-konsolu-standi-11-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-oyun-konsolu-standi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-oyun-konsolu-standi-11-cm)** · 2 kare · hikaye 09:40
+**[urun/dalgali-oyun-konsolu-standi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-oyun-konsolu-standi-11-cm)** · 2 kare · hikaye 13:40
 
 ```
 Dalgalı Oyun Konsolu Standı (11 cm)
@@ -25484,11 +25432,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-tablet-standi-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-tablet-standi-15-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-tablet-standi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-tablet-standi-15-cm)** · 2 kare · hikaye 13:40
+**[urun/dalgali-tablet-standi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-tablet-standi-15-cm)** · 2 kare · hikaye 20:40
 
 ```
 Dalgalı Tablet Standı (15 cm)
@@ -25506,11 +25454,15 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-09 · Perşembe
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-telefon-standi-10-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-telefon-standi-10-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-telefon-standi-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-telefon-standi-10-cm)** · 2 kare · hikaye 20:40
+**[urun/dalgali-telefon-standi-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-telefon-standi-10-cm)** · 2 kare · hikaye 09:40
 
 ```
 Dalgalı Telefon Standı (10 cm)
@@ -25528,15 +25480,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
----
-
-# 2027-12-10 · Cuma
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/genis-modern-telefon-standi-9-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/genis-modern-telefon-standi-9-cm/1.jpg" width="240"></a>
 
-**[urun/genis-modern-telefon-standi-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/genis-modern-telefon-standi-9-cm)** · 2 kare · hikaye 09:40
+**[urun/genis-modern-telefon-standi-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/genis-modern-telefon-standi-9-cm)** · 2 kare · hikaye 13:40
 
 ```
 Geniş Modern Telefon Standı (9 cm)
@@ -25554,11 +25502,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-dizustu-standi-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ikili-dizustu-standi-14-cm/1.jpg" width="240"></a>
 
-**[urun/ikili-dizustu-standi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-dizustu-standi-14-cm)** · 2 kare · hikaye 13:40
+**[urun/ikili-dizustu-standi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-dizustu-standi-14-cm)** · 2 kare · hikaye 20:40
 
 ```
 İkili Dizüstü Standı (14 cm)
@@ -25576,11 +25524,15 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-10 · Cuma
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-telefon-ve-saat-standi-10-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ikili-telefon-ve-saat-standi-10-cm/1.jpg" width="240"></a>
 
-**[urun/ikili-telefon-ve-saat-standi-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-telefon-ve-saat-standi-10-cm)** · 2 kare · hikaye 20:40
+**[urun/ikili-telefon-ve-saat-standi-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-telefon-ve-saat-standi-10-cm)** · 2 kare · hikaye 09:40
 
 ```
 İkili Telefon ve Saat Standı (10 cm)
@@ -25598,15 +25550,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
----
-
-# 2027-12-11 · Cumartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-modern-telefon-standi-11-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ince-modern-telefon-standi-11-cm/1.jpg" width="240"></a>
 
-**[urun/ince-modern-telefon-standi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-modern-telefon-standi-11-cm)** · 2 kare · hikaye 09:40
+**[urun/ince-modern-telefon-standi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-modern-telefon-standi-11-cm)** · 2 kare · hikaye 13:40
 
 ```
 İnce Modern Telefon Standı (11 cm)
@@ -25624,11 +25572,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-modern-telefon-standi-9-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ince-modern-telefon-standi-9-cm/1.jpg" width="240"></a>
 
-**[urun/ince-modern-telefon-standi-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-modern-telefon-standi-9-cm)** · 2 kare · hikaye 13:40
+**[urun/ince-modern-telefon-standi-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-modern-telefon-standi-9-cm)** · 2 kare · hikaye 20:40
 
 ```
 İnce Modern Telefon Standı (9 cm)
@@ -25646,11 +25594,15 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-11 · Cumartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-fotograf-standi-11-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kalpli-fotograf-standi-11-cm/1.jpg" width="240"></a>
 
-**[urun/kalpli-fotograf-standi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-fotograf-standi-11-cm)** · 2 kare · hikaye 20:40
+**[urun/kalpli-fotograf-standi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-fotograf-standi-11-cm)** · 2 kare · hikaye 09:40
 
 ```
 Kalpli Fotoğraf Standı (11 cm)
@@ -25668,15 +25620,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
----
-
-# 2027-12-12 · Pazar
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/klasik-modern-telefon-standi-9-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/klasik-modern-telefon-standi-9-cm/1.jpg" width="240"></a>
 
-**[urun/klasik-modern-telefon-standi-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/klasik-modern-telefon-standi-9-cm)** · 2 kare · hikaye 09:40
+**[urun/klasik-modern-telefon-standi-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/klasik-modern-telefon-standi-9-cm)** · 2 kare · hikaye 13:40
 
 ```
 Klasik Modern Telefon Standı (9 cm)
@@ -25694,11 +25642,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kompakt-modern-telefon-standi-9-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kompakt-modern-telefon-standi-9-cm/1.jpg" width="240"></a>
 
-**[urun/kompakt-modern-telefon-standi-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kompakt-modern-telefon-standi-9-cm)** · 2 kare · hikaye 13:40
+**[urun/kompakt-modern-telefon-standi-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kompakt-modern-telefon-standi-9-cm)** · 2 kare · hikaye 20:40
 
 ```
 Kompakt Modern Telefon Standı (9 cm)
@@ -25716,11 +25664,15 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-12 · Pazar
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-duzenleyici-20-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-duzenleyici-20-cm/1.jpg" width="240"></a>
 
-**[urun/minimal-duzenleyici-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-duzenleyici-20-cm)** · 2 kare · hikaye 20:40
+**[urun/minimal-duzenleyici-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-duzenleyici-20-cm)** · 2 kare · hikaye 09:40
 
 ```
 Minimal Düzenleyici (20 cm)
@@ -25738,15 +25690,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
----
-
-# 2027-12-13 · Pazartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-kalemlik-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-kalemlik-13-cm/1.jpg" width="240"></a>
 
-**[urun/minimal-kalemlik-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-kalemlik-13-cm)** · 2 kare · hikaye 09:40
+**[urun/minimal-kalemlik-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-kalemlik-13-cm)** · 2 kare · hikaye 13:40
 
 ```
 Minimal Kalemlik (13 cm)
@@ -25764,11 +25712,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-kulaklik-standi-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-kulaklik-standi-14-cm/1.jpg" width="240"></a>
 
-**[urun/minimal-kulaklik-standi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-kulaklik-standi-14-cm)** · 2 kare · hikaye 13:40
+**[urun/minimal-kulaklik-standi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-kulaklik-standi-14-cm)** · 2 kare · hikaye 20:40
 
 ```
 Minimal Kulaklık Standı (14 cm)
@@ -25786,11 +25734,15 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-13 · Pazartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-telefon-standi-10-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-telefon-standi-10-cm/1.jpg" width="240"></a>
 
-**[urun/minimal-telefon-standi-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-telefon-standi-10-cm)** · 2 kare · hikaye 20:40
+**[urun/minimal-telefon-standi-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-telefon-standi-10-cm)** · 2 kare · hikaye 09:40
 
 ```
 Minimal Telefon Standı (10 cm)
@@ -25808,15 +25760,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
----
-
-# 2027-12-14 · Salı
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-telefon-standi-6-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-telefon-standi-6-cm/1.jpg" width="240"></a>
 
-**[urun/minimal-telefon-standi-6-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-telefon-standi-6-cm)** · 2 kare · hikaye 09:40
+**[urun/minimal-telefon-standi-6-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-telefon-standi-6-cm)** · 2 kare · hikaye 13:40
 
 ```
 Minimal Telefon Standı (6 cm)
@@ -25834,11 +25782,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-telefon-standi-7-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-telefon-standi-7-cm/1.jpg" width="240"></a>
 
-**[urun/minimal-telefon-standi-7-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-telefon-standi-7-cm)** · 2 kare · hikaye 13:40
+**[urun/minimal-telefon-standi-7-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-telefon-standi-7-cm)** · 2 kare · hikaye 20:40
 
 ```
 Minimal Telefon Standı (7 cm)
@@ -25856,11 +25804,15 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-14 · Salı
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-telefon-standi-8-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-telefon-standi-8-cm/1.jpg" width="240"></a>
 
-**[urun/minimal-telefon-standi-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-telefon-standi-8-cm)** · 2 kare · hikaye 20:40
+**[urun/minimal-telefon-standi-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-telefon-standi-8-cm)** · 2 kare · hikaye 09:40
 
 ```
 Minimal Telefon Standı (8 cm)
@@ -25878,15 +25830,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
----
-
-# 2027-12-15 · Çarşamba
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-telefon-standi-9-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-telefon-standi-9-cm/1.jpg" width="240"></a>
 
-**[urun/minimal-telefon-standi-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-telefon-standi-9-cm)** · 2 kare · hikaye 09:40
+**[urun/minimal-telefon-standi-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-telefon-standi-9-cm)** · 2 kare · hikaye 13:40
 
 ```
 Minimal Telefon Standı (9 cm)
@@ -25904,11 +25852,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-akilli-saat-standi-11-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-akilli-saat-standi-11-cm/1.jpg" width="240"></a>
 
-**[urun/modern-akilli-saat-standi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-akilli-saat-standi-11-cm)** · 2 kare · hikaye 13:40
+**[urun/modern-akilli-saat-standi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-akilli-saat-standi-11-cm)** · 2 kare · hikaye 20:40
 
 ```
 Modern Akıllı Saat Standı (11 cm)
@@ -25926,11 +25874,15 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-15 · Çarşamba
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-akilli-saat-standi-6-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-akilli-saat-standi-6-cm/1.jpg" width="240"></a>
 
-**[urun/modern-akilli-saat-standi-6-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-akilli-saat-standi-6-cm)** · 2 kare · hikaye 20:40
+**[urun/modern-akilli-saat-standi-6-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-akilli-saat-standi-6-cm)** · 2 kare · hikaye 09:40
 
 ```
 Modern Akıllı Saat Standı (6 cm)
@@ -25948,15 +25900,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
----
-
-# 2027-12-16 · Perşembe
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-akilli-saat-standi-7-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-akilli-saat-standi-7-cm/1.jpg" width="240"></a>
 
-**[urun/modern-akilli-saat-standi-7-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-akilli-saat-standi-7-cm)** · 2 kare · hikaye 09:40
+**[urun/modern-akilli-saat-standi-7-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-akilli-saat-standi-7-cm)** · 2 kare · hikaye 13:40
 
 ```
 Modern Akıllı Saat Standı (7 cm)
@@ -25974,11 +25922,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-akilli-saat-standi-9-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-akilli-saat-standi-9-cm/1.jpg" width="240"></a>
 
-**[urun/modern-akilli-saat-standi-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-akilli-saat-standi-9-cm)** · 2 kare · hikaye 13:40
+**[urun/modern-akilli-saat-standi-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-akilli-saat-standi-9-cm)** · 2 kare · hikaye 20:40
 
 ```
 Modern Akıllı Saat Standı (9 cm)
@@ -25996,11 +25944,15 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-16 · Perşembe
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-dizustu-standi-11-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-dizustu-standi-11-cm/1.jpg" width="240"></a>
 
-**[urun/modern-dizustu-standi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-dizustu-standi-11-cm)** · 2 kare · hikaye 20:40
+**[urun/modern-dizustu-standi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-dizustu-standi-11-cm)** · 2 kare · hikaye 09:40
 
 ```
 Modern Dizüstü Standı (11 cm)
@@ -26018,15 +25970,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
----
-
-# 2027-12-17 · Cuma
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-duzenleyici-22-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-duzenleyici-22-cm/1.jpg" width="240"></a>
 
-**[urun/modern-duzenleyici-22-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-duzenleyici-22-cm)** · 2 kare · hikaye 09:40
+**[urun/modern-duzenleyici-22-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-duzenleyici-22-cm)** · 2 kare · hikaye 13:40
 
 ```
 Modern Düzenleyici (22 cm)
@@ -26044,11 +25992,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-duzenleyici-26-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-duzenleyici-26-cm/1.jpg" width="240"></a>
 
-**[urun/modern-duzenleyici-26-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-duzenleyici-26-cm)** · 2 kare · hikaye 13:40
+**[urun/modern-duzenleyici-26-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-duzenleyici-26-cm)** · 2 kare · hikaye 20:40
 
 ```
 Modern Düzenleyici (26 cm)
@@ -26066,11 +26014,15 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-17 · Cuma
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-fotograf-standi-10-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-fotograf-standi-10-cm/1.jpg" width="240"></a>
 
-**[urun/modern-fotograf-standi-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-fotograf-standi-10-cm)** · 2 kare · hikaye 20:40
+**[urun/modern-fotograf-standi-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-fotograf-standi-10-cm)** · 2 kare · hikaye 09:40
 
 ```
 Modern Fotoğraf Standı (10 cm)
@@ -26088,15 +26040,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
----
-
-# 2027-12-18 · Cumartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-fotograf-standi-19-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-fotograf-standi-19-cm/1.jpg" width="240"></a>
 
-**[urun/modern-fotograf-standi-19-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-fotograf-standi-19-cm)** · 2 kare · hikaye 09:40
+**[urun/modern-fotograf-standi-19-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-fotograf-standi-19-cm)** · 2 kare · hikaye 13:40
 
 ```
 Modern Fotoğraf Standı (19 cm)
@@ -26114,11 +26062,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-fotograf-standi-8-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-fotograf-standi-8-cm/1.jpg" width="240"></a>
 
-**[urun/modern-fotograf-standi-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-fotograf-standi-8-cm)** · 2 kare · hikaye 13:40
+**[urun/modern-fotograf-standi-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-fotograf-standi-8-cm)** · 2 kare · hikaye 20:40
 
 ```
 Modern Fotoğraf Standı (8 cm)
@@ -26136,11 +26084,15 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-18 · Cumartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-telefon-standi-10-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-telefon-standi-10-cm/1.jpg" width="240"></a>
 
-**[urun/modern-telefon-standi-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-telefon-standi-10-cm)** · 2 kare · hikaye 20:40
+**[urun/modern-telefon-standi-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-telefon-standi-10-cm)** · 2 kare · hikaye 09:40
 
 ```
 Modern Telefon Standı (10 cm)
@@ -26158,15 +26110,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
----
-
-# 2027-12-19 · Pazar
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-telefon-standi-11-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-telefon-standi-11-cm/1.jpg" width="240"></a>
 
-**[urun/modern-telefon-standi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-telefon-standi-11-cm)** · 2 kare · hikaye 09:40
+**[urun/modern-telefon-standi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-telefon-standi-11-cm)** · 2 kare · hikaye 13:40
 
 ```
 Modern Telefon Standı (11 cm)
@@ -26184,11 +26132,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-telefon-standi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-telefon-standi-12-cm/1.jpg" width="240"></a>
 
-**[urun/modern-telefon-standi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-telefon-standi-12-cm)** · 2 kare · hikaye 13:40
+**[urun/modern-telefon-standi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-telefon-standi-12-cm)** · 2 kare · hikaye 20:40
 
 ```
 Modern Telefon Standı (12 cm)
@@ -26206,11 +26154,15 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-19 · Pazar
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-telefon-standi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-telefon-standi-13-cm/1.jpg" width="240"></a>
 
-**[urun/modern-telefon-standi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-telefon-standi-13-cm)** · 2 kare · hikaye 20:40
+**[urun/modern-telefon-standi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-telefon-standi-13-cm)** · 2 kare · hikaye 09:40
 
 ```
 Modern Telefon Standı (13 cm)
@@ -26228,15 +26180,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
----
-
-# 2027-12-20 · Pazartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-telefon-standi-9-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-telefon-standi-9-cm/1.jpg" width="240"></a>
 
-**[urun/modern-telefon-standi-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-telefon-standi-9-cm)** · 2 kare · hikaye 09:40
+**[urun/modern-telefon-standi-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-telefon-standi-9-cm)** · 2 kare · hikaye 13:40
 
 ```
 Modern Telefon Standı (9 cm)
@@ -26254,11 +26202,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-telefon-ve-saat-standi-10-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-telefon-ve-saat-standi-10-cm/1.jpg" width="240"></a>
 
-**[urun/modern-telefon-ve-saat-standi-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-telefon-ve-saat-standi-10-cm)** · 2 kare · hikaye 13:40
+**[urun/modern-telefon-ve-saat-standi-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-telefon-ve-saat-standi-10-cm)** · 2 kare · hikaye 20:40
 
 ```
 Modern Telefon ve Saat Standı (10 cm)
@@ -26276,11 +26224,15 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-20 · Pazartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-telefon-ve-saat-standi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-telefon-ve-saat-standi-13-cm/1.jpg" width="240"></a>
 
-**[urun/modern-telefon-ve-saat-standi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-telefon-ve-saat-standi-13-cm)** · 2 kare · hikaye 20:40
+**[urun/modern-telefon-ve-saat-standi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-telefon-ve-saat-standi-13-cm)** · 2 kare · hikaye 09:40
 
 ```
 Modern Telefon ve Saat Standı (13 cm)
@@ -26298,15 +26250,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
----
-
-# 2027-12-21 · Salı
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/retro-oyun-konsolu-standi-8-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/retro-oyun-konsolu-standi-8-cm/1.jpg" width="240"></a>
 
-**[urun/retro-oyun-konsolu-standi-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/retro-oyun-konsolu-standi-8-cm)** · 2 kare · hikaye 09:40
+**[urun/retro-oyun-konsolu-standi-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/retro-oyun-konsolu-standi-8-cm)** · 2 kare · hikaye 13:40
 
 ```
 Retro Oyun Konsolu Standı (8 cm)
@@ -26324,11 +26272,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-telefon-standi-10-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/sade-modern-telefon-standi-10-cm/1.jpg" width="240"></a>
 
-**[urun/sade-modern-telefon-standi-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-telefon-standi-10-cm)** · 2 kare · hikaye 13:40
+**[urun/sade-modern-telefon-standi-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-telefon-standi-10-cm)** · 2 kare · hikaye 20:40
 
 ```
 Sade Modern Telefon Standı (10 cm)
@@ -26346,11 +26294,15 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-21 · Salı
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-telefon-standi-11-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/sade-modern-telefon-standi-11-cm/1.jpg" width="240"></a>
 
-**[urun/sade-modern-telefon-standi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-telefon-standi-11-cm)** · 2 kare · hikaye 20:40
+**[urun/sade-modern-telefon-standi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-telefon-standi-11-cm)** · 2 kare · hikaye 09:40
 
 ```
 Sade Modern Telefon Standı (11 cm)
@@ -26368,15 +26320,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
----
-
-# 2027-12-22 · Çarşamba
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-telefon-standi-9-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/sade-modern-telefon-standi-9-cm/1.jpg" width="240"></a>
 
-**[urun/sade-modern-telefon-standi-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-telefon-standi-9-cm)** · 2 kare · hikaye 09:40
+**[urun/sade-modern-telefon-standi-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-modern-telefon-standi-9-cm)** · 2 kare · hikaye 13:40
 
 ```
 Sade Modern Telefon Standı (9 cm)
@@ -26394,11 +26342,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yumusak-hatli-modern-telefon-standi-11-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/yumusak-hatli-modern-telefon-standi-11-cm/1.jpg" width="240"></a>
 
-**[urun/yumusak-hatli-modern-telefon-standi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yumusak-hatli-modern-telefon-standi-11-cm)** · 2 kare · hikaye 13:40
+**[urun/yumusak-hatli-modern-telefon-standi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yumusak-hatli-modern-telefon-standi-11-cm)** · 2 kare · hikaye 20:40
 
 ```
 Yumuşak Hatlı Modern Telefon Standı (11 cm)
@@ -26416,11 +26364,15 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-22 · Çarşamba
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yumusak-hatli-modern-telefon-standi-9-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/yumusak-hatli-modern-telefon-standi-9-cm/1.jpg" width="240"></a>
 
-**[urun/yumusak-hatli-modern-telefon-standi-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yumusak-hatli-modern-telefon-standi-9-cm)** · 2 kare · hikaye 20:40
+**[urun/yumusak-hatli-modern-telefon-standi-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yumusak-hatli-modern-telefon-standi-9-cm)** · 2 kare · hikaye 09:40
 
 ```
 Yumuşak Hatlı Modern Telefon Standı (9 cm)
@@ -26438,15 +26390,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
----
-
-# 2027-12-23 · Perşembe
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-akilli-saat-standi-7-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-modern-akilli-saat-standi-7-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-modern-akilli-saat-standi-7-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-akilli-saat-standi-7-cm)** · 2 kare · hikaye 09:40
+**[urun/zarif-modern-akilli-saat-standi-7-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-akilli-saat-standi-7-cm)** · 2 kare · hikaye 13:40
 
 ```
 Zarif Modern Akıllı Saat Standı (7 cm)
@@ -26464,11 +26412,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-akilli-saat-standi-9-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-modern-akilli-saat-standi-9-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-modern-akilli-saat-standi-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-akilli-saat-standi-9-cm)** · 2 kare · hikaye 13:40
+**[urun/zarif-modern-akilli-saat-standi-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-akilli-saat-standi-9-cm)** · 2 kare · hikaye 20:40
 
 ```
 Zarif Modern Akıllı Saat Standı (9 cm)
@@ -26486,11 +26434,15 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-23 · Perşembe
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-fotograf-standi-8-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-modern-fotograf-standi-8-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-modern-fotograf-standi-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-fotograf-standi-8-cm)** · 2 kare · hikaye 20:40
+**[urun/zarif-modern-fotograf-standi-8-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-fotograf-standi-8-cm)** · 2 kare · hikaye 09:40
 
 ```
 Zarif Modern Fotoğraf Standı (8 cm)
@@ -26508,15 +26460,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
----
-
-# 2027-12-24 · Cuma
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-telefon-standi-10-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-modern-telefon-standi-10-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-modern-telefon-standi-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-telefon-standi-10-cm)** · 2 kare · hikaye 09:40
+**[urun/zarif-modern-telefon-standi-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-telefon-standi-10-cm)** · 2 kare · hikaye 13:40
 
 ```
 Zarif Modern Telefon Standı (10 cm)
@@ -26534,11 +26482,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-telefon-standi-11-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-modern-telefon-standi-11-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-modern-telefon-standi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-telefon-standi-11-cm)** · 2 kare · hikaye 13:40
+**[urun/zarif-modern-telefon-standi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-telefon-standi-11-cm)** · 2 kare · hikaye 20:40
 
 ```
 Zarif Modern Telefon Standı (11 cm)
@@ -26556,11 +26504,15 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-24 · Cuma
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-telefon-standi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-modern-telefon-standi-12-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-modern-telefon-standi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-telefon-standi-12-cm)** · 2 kare · hikaye 20:40
+**[urun/zarif-modern-telefon-standi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-telefon-standi-12-cm)** · 2 kare · hikaye 09:40
 
 ```
 Zarif Modern Telefon Standı (12 cm)
@@ -26578,15 +26530,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
----
-
-# 2027-12-25 · Cumartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-telefon-standi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-modern-telefon-standi-13-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-modern-telefon-standi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-telefon-standi-13-cm)** · 2 kare · hikaye 09:40
+**[urun/zarif-modern-telefon-standi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-telefon-standi-13-cm)** · 2 kare · hikaye 13:40
 
 ```
 Zarif Modern Telefon Standı (13 cm)
@@ -26604,11 +26552,11 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-telefon-standi-9-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-modern-telefon-standi-9-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-modern-telefon-standi-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-telefon-standi-9-cm)** · 2 kare · hikaye 13:40
+**[urun/zarif-modern-telefon-standi-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-telefon-standi-9-cm)** · 2 kare · hikaye 20:40
 
 ```
 Zarif Modern Telefon Standı (9 cm)
@@ -26626,11 +26574,15 @@ Masası dağınık olan arkadaşına yolla.
 #sermenkreatif #3dbaski #masaduzeni #masaustuduzenleyici
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-25 · Cumartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/baykus-dalgali-dekoratif-tabak-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/baykus-dalgali-dekoratif-tabak-15-cm/1.jpg" width="240"></a>
 
-**[urun/baykus-dalgali-dekoratif-tabak-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/baykus-dalgali-dekoratif-tabak-15-cm)** · 2 kare · hikaye 20:40
+**[urun/baykus-dalgali-dekoratif-tabak-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/baykus-dalgali-dekoratif-tabak-15-cm)** · 2 kare · hikaye 09:40
 
 ```
 Baykuş Dalgalı Dekoratif Tabak (15 cm)
@@ -26648,15 +26600,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
----
-
-# 2027-12-26 · Pazar
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/baykus-dekoratif-tabak-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/baykus-dekoratif-tabak-14-cm/1.jpg" width="240"></a>
 
-**[urun/baykus-dekoratif-tabak-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/baykus-dekoratif-tabak-14-cm)** · 2 kare · hikaye 09:40
+**[urun/baykus-dekoratif-tabak-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/baykus-dekoratif-tabak-14-cm)** · 2 kare · hikaye 13:40
 
 ```
 Baykuş Dekoratif Tabak (14 cm)
@@ -26674,11 +26622,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/baykus-dekoratif-tabak-16-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/baykus-dekoratif-tabak-16-cm/1.jpg" width="240"></a>
 
-**[urun/baykus-dekoratif-tabak-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/baykus-dekoratif-tabak-16-cm)** · 2 kare · hikaye 13:40
+**[urun/baykus-dekoratif-tabak-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/baykus-dekoratif-tabak-16-cm)** · 2 kare · hikaye 20:40
 
 ```
 Baykuş Dekoratif Tabak (16 cm)
@@ -26696,11 +26644,15 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-26 · Pazar
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/baykus-dekoratif-tabak-21-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/baykus-dekoratif-tabak-21-cm/1.jpg" width="240"></a>
 
-**[urun/baykus-dekoratif-tabak-21-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/baykus-dekoratif-tabak-21-cm)** · 2 kare · hikaye 20:40
+**[urun/baykus-dekoratif-tabak-21-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/baykus-dekoratif-tabak-21-cm)** · 2 kare · hikaye 09:40
 
 ```
 Baykuş Dekoratif Tabak (21 cm)
@@ -26718,15 +26670,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
----
-
-# 2027-12-27 · Pazartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/baykus-kapsul-standi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/baykus-kapsul-standi-12-cm/1.jpg" width="240"></a>
 
-**[urun/baykus-kapsul-standi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/baykus-kapsul-standi-12-cm)** · 2 kare · hikaye 09:40
+**[urun/baykus-kapsul-standi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/baykus-kapsul-standi-12-cm)** · 2 kare · hikaye 13:40
 
 ```
 Baykuş Kapsül Standı (12 cm)
@@ -26744,11 +26692,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-dekoratif-tabak-19-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cizgili-dekoratif-tabak-19-cm/1.jpg" width="240"></a>
 
-**[urun/cizgili-dekoratif-tabak-19-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-dekoratif-tabak-19-cm)** · 2 kare · hikaye 13:40
+**[urun/cizgili-dekoratif-tabak-19-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-dekoratif-tabak-19-cm)** · 2 kare · hikaye 20:40
 
 ```
 Çizgili Dekoratif Tabak (19 cm)
@@ -26766,11 +26714,15 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-27 · Pazartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-bardak-altligi-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-bardak-altligi-15-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-bardak-altligi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-bardak-altligi-15-cm)** · 2 kare · hikaye 20:40
+**[urun/dalgali-bardak-altligi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-bardak-altligi-15-cm)** · 2 kare · hikaye 09:40
 
 ```
 Dalgalı Bardak Altlığı (15 cm)
@@ -26788,15 +26740,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
----
-
-# 2027-12-28 · Salı
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dekoratif-tabak-11-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-dekoratif-tabak-11-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-dekoratif-tabak-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dekoratif-tabak-11-cm)** · 2 kare · hikaye 09:40
+**[urun/dalgali-dekoratif-tabak-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dekoratif-tabak-11-cm)** · 2 kare · hikaye 13:40
 
 ```
 Dalgalı Dekoratif Tabak (11 cm)
@@ -26814,11 +26762,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dekoratif-tabak-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-dekoratif-tabak-12-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-dekoratif-tabak-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dekoratif-tabak-12-cm)** · 2 kare · hikaye 13:40
+**[urun/dalgali-dekoratif-tabak-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dekoratif-tabak-12-cm)** · 2 kare · hikaye 20:40
 
 ```
 Dalgalı Dekoratif Tabak (12 cm)
@@ -26836,11 +26784,15 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-28 · Salı
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dekoratif-tabak-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-dekoratif-tabak-15-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-dekoratif-tabak-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dekoratif-tabak-15-cm)** · 2 kare · hikaye 20:40
+**[urun/dalgali-dekoratif-tabak-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dekoratif-tabak-15-cm)** · 2 kare · hikaye 09:40
 
 ```
 Dalgalı Dekoratif Tabak (15 cm)
@@ -26858,15 +26810,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
----
-
-# 2027-12-29 · Çarşamba
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dekoratif-tabak-16-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-dekoratif-tabak-16-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-dekoratif-tabak-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dekoratif-tabak-16-cm)** · 2 kare · hikaye 09:40
+**[urun/dalgali-dekoratif-tabak-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dekoratif-tabak-16-cm)** · 2 kare · hikaye 13:40
 
 ```
 Dalgalı Dekoratif Tabak (16 cm)
@@ -26884,11 +26832,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dekoratif-tabak-18-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-dekoratif-tabak-18-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-dekoratif-tabak-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dekoratif-tabak-18-cm)** · 2 kare · hikaye 13:40
+**[urun/dalgali-dekoratif-tabak-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-dekoratif-tabak-18-cm)** · 2 kare · hikaye 20:40
 
 ```
 Dalgalı Dekoratif Tabak (18 cm)
@@ -26906,11 +26854,15 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-29 · Çarşamba
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-dekoratif-tabak-19-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ikili-dekoratif-tabak-19-cm/1.jpg" width="240"></a>
 
-**[urun/ikili-dekoratif-tabak-19-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-dekoratif-tabak-19-cm)** · 2 kare · hikaye 20:40
+**[urun/ikili-dekoratif-tabak-19-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-dekoratif-tabak-19-cm)** · 2 kare · hikaye 09:40
 
 ```
 İkili Dekoratif Tabak (19 cm)
@@ -26928,15 +26880,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
----
-
-# 2027-12-30 · Perşembe
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kedi-bardak-altligi-10-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kedi-bardak-altligi-10-cm/1.jpg" width="240"></a>
 
-**[urun/kedi-bardak-altligi-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kedi-bardak-altligi-10-cm)** · 2 kare · hikaye 09:40
+**[urun/kedi-bardak-altligi-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kedi-bardak-altligi-10-cm)** · 2 kare · hikaye 13:40
 
 ```
 Kedi Bardak Altlığı (10 cm)
@@ -26954,11 +26902,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mercan-bardak-altligi-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/mercan-bardak-altligi-14-cm/1.jpg" width="240"></a>
 
-**[urun/mercan-bardak-altligi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mercan-bardak-altligi-14-cm)** · 2 kare · hikaye 13:40
+**[urun/mercan-bardak-altligi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mercan-bardak-altligi-14-cm)** · 2 kare · hikaye 20:40
 
 ```
 Mercan Bardak Altlığı (14 cm)
@@ -26976,11 +26924,15 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-30 · Perşembe
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-kapsul-standi-18-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-kapsul-standi-18-cm/1.jpg" width="240"></a>
 
-**[urun/minimal-kapsul-standi-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-kapsul-standi-18-cm)** · 2 kare · hikaye 20:40
+**[urun/minimal-kapsul-standi-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-kapsul-standi-18-cm)** · 2 kare · hikaye 09:40
 
 ```
 Minimal Kapsül Standı (18 cm)
@@ -26998,15 +26950,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
----
-
-# 2027-12-31 · Cuma
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-bardak-altligi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-bardak-altligi-13-cm/1.jpg" width="240"></a>
 
-**[urun/modern-bardak-altligi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-bardak-altligi-13-cm)** · 2 kare · hikaye 09:40
+**[urun/modern-bardak-altligi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-bardak-altligi-13-cm)** · 2 kare · hikaye 13:40
 
 ```
 Modern Bardak Altlığı (13 cm)
@@ -27024,11 +26972,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-bardak-altligi-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-bardak-altligi-14-cm/1.jpg" width="240"></a>
 
-**[urun/modern-bardak-altligi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-bardak-altligi-14-cm)** · 2 kare · hikaye 13:40
+**[urun/modern-bardak-altligi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-bardak-altligi-14-cm)** · 2 kare · hikaye 20:40
 
 ```
 Modern Bardak Altlığı (14 cm)
@@ -27046,11 +26994,15 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2027-12-31 · Cuma
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-bardak-altligi-21-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-bardak-altligi-21-cm/1.jpg" width="240"></a>
 
-**[urun/modern-bardak-altligi-21-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-bardak-altligi-21-cm)** · 2 kare · hikaye 20:40
+**[urun/modern-bardak-altligi-21-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-bardak-altligi-21-cm)** · 2 kare · hikaye 09:40
 
 ```
 Modern Bardak Altlığı (21 cm)
@@ -27068,15 +27020,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
----
-
-# 2028-01-01 · Cumartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-dekoratif-tabak-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-dekoratif-tabak-14-cm/1.jpg" width="240"></a>
 
-**[urun/modern-dekoratif-tabak-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-dekoratif-tabak-14-cm)** · 2 kare · hikaye 09:40
+**[urun/modern-dekoratif-tabak-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-dekoratif-tabak-14-cm)** · 2 kare · hikaye 13:40
 
 ```
 Modern Dekoratif Tabak (14 cm)
@@ -27094,11 +27042,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-dekoratif-tabak-17-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-dekoratif-tabak-17-cm/1.jpg" width="240"></a>
 
-**[urun/modern-dekoratif-tabak-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-dekoratif-tabak-17-cm)** · 2 kare · hikaye 13:40
+**[urun/modern-dekoratif-tabak-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-dekoratif-tabak-17-cm)** · 2 kare · hikaye 20:40
 
 ```
 Modern Dekoratif Tabak (17 cm)
@@ -27116,11 +27064,15 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-01 · Cumartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-dekoratif-tabak-23-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-dekoratif-tabak-23-cm/1.jpg" width="240"></a>
 
-**[urun/modern-dekoratif-tabak-23-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-dekoratif-tabak-23-cm)** · 2 kare · hikaye 20:40
+**[urun/modern-dekoratif-tabak-23-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-dekoratif-tabak-23-cm)** · 2 kare · hikaye 09:40
 
 ```
 Modern Dekoratif Tabak (23 cm)
@@ -27138,15 +27090,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
----
-
-# 2028-01-02 · Pazar
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-kapsul-standi-20-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/modern-kapsul-standi-20-cm/1.jpg" width="240"></a>
 
-**[urun/modern-kapsul-standi-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-kapsul-standi-20-cm)** · 2 kare · hikaye 09:40
+**[urun/modern-kapsul-standi-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/modern-kapsul-standi-20-cm)** · 2 kare · hikaye 13:40
 
 ```
 Modern Kapsül Standı (20 cm)
@@ -27164,11 +27112,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-baykus-dalgali-dekoratif-tabak-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/sade-baykus-dalgali-dekoratif-tabak-15-cm/1.jpg" width="240"></a>
 
-**[urun/sade-baykus-dalgali-dekoratif-tabak-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-baykus-dalgali-dekoratif-tabak-15-cm)** · 2 kare · hikaye 13:40
+**[urun/sade-baykus-dalgali-dekoratif-tabak-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/sade-baykus-dalgali-dekoratif-tabak-15-cm)** · 2 kare · hikaye 20:40
 
 ```
 Sade Baykuş Dalgalı Dekoratif Tabak (15 cm)
@@ -27186,11 +27134,15 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-02 · Pazar
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yaprak-bardak-altligi-16-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/yaprak-bardak-altligi-16-cm/1.jpg" width="240"></a>
 
-**[urun/yaprak-bardak-altligi-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yaprak-bardak-altligi-16-cm)** · 2 kare · hikaye 20:40
+**[urun/yaprak-bardak-altligi-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/yaprak-bardak-altligi-16-cm)** · 2 kare · hikaye 09:40
 
 ```
 Yaprak Bardak Altlığı (16 cm)
@@ -27208,15 +27160,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
----
-
-# 2028-01-03 · Pazartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-baykus-dalgali-dekoratif-tabak-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-baykus-dalgali-dekoratif-tabak-15-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-baykus-dalgali-dekoratif-tabak-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-baykus-dalgali-dekoratif-tabak-15-cm)** · 2 kare · hikaye 09:40
+**[urun/zarif-baykus-dalgali-dekoratif-tabak-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-baykus-dalgali-dekoratif-tabak-15-cm)** · 2 kare · hikaye 13:40
 
 ```
 Zarif Baykuş Dalgalı Dekoratif Tabak (15 cm)
@@ -27234,11 +27182,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-bardak-altligi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-modern-bardak-altligi-13-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-modern-bardak-altligi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-bardak-altligi-13-cm)** · 2 kare · hikaye 13:40
+**[urun/zarif-modern-bardak-altligi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-bardak-altligi-13-cm)** · 2 kare · hikaye 20:40
 
 ```
 Zarif Modern Bardak Altlığı (13 cm)
@@ -27256,11 +27204,15 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-03 · Pazartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-bardak-altligi-21-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/zarif-modern-bardak-altligi-21-cm/1.jpg" width="240"></a>
 
-**[urun/zarif-modern-bardak-altligi-21-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-bardak-altligi-21-cm)** · 2 kare · hikaye 20:40
+**[urun/zarif-modern-bardak-altligi-21-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/zarif-modern-bardak-altligi-21-cm)** · 2 kare · hikaye 09:40
 
 ```
 Zarif Modern Bardak Altlığı (21 cm)
@@ -27278,15 +27230,11 @@ Mutfağını toplamayı seven birine yolla.
 #sermenkreatif #3dbaski #mutfakduzeni #sofradekoru
 ```
 
----
-
-# 2028-01-04 · Salı
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/agac-saksi-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/agac-saksi-15-cm/1.jpg" width="240"></a>
 
-**[urun/agac-saksi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/agac-saksi-15-cm)** · 2 kare · hikaye 09:40
+**[urun/agac-saksi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/agac-saksi-15-cm)** · 2 kare · hikaye 13:40
 
 ```
 Ağaç Saksı (15 cm)
@@ -27304,11 +27252,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ahtapot-saksi-10-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ahtapot-saksi-10-cm/1.jpg" width="240"></a>
 
-**[urun/ahtapot-saksi-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ahtapot-saksi-10-cm)** · 2 kare · hikaye 13:40
+**[urun/ahtapot-saksi-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ahtapot-saksi-10-cm)** · 2 kare · hikaye 20:40
 
 ```
 Ahtapot Saksı (10 cm)
@@ -27326,11 +27274,15 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-04 · Salı
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/balina-saksi-10-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/balina-saksi-10-cm/1.jpg" width="240"></a>
 
-**[urun/balina-saksi-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/balina-saksi-10-cm)** · 2 kare · hikaye 20:40
+**[urun/balina-saksi-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/balina-saksi-10-cm)** · 2 kare · hikaye 09:40
 
 ```
 Balina Saksı (10 cm)
@@ -27348,15 +27300,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
----
-
-# 2028-01-05 · Çarşamba
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/basik-modern-saksi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/basik-modern-saksi-12-cm/1.jpg" width="240"></a>
 
-**[urun/basik-modern-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/basik-modern-saksi-12-cm)** · 2 kare · hikaye 09:40
+**[urun/basik-modern-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/basik-modern-saksi-12-cm)** · 2 kare · hikaye 13:40
 
 ```
 Basık Modern Saksı (Ø9,2 cm)
@@ -27374,11 +27322,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-geometrik-vazo-29-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-geometrik-vazo-29-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-geometrik-vazo-29-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-geometrik-vazo-29-cm)** · 2 kare · hikaye 13:40
+**[urun/burgulu-geometrik-vazo-29-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-geometrik-vazo-29-cm)** · 2 kare · hikaye 20:40
 
 ```
 Burgulu Geometrik Vazo (20/25/30 cm)
@@ -27396,11 +27344,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-05 · Çarşamba
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-ikili-saksi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-ikili-saksi-13-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-ikili-saksi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-ikili-saksi-13-cm)** · 2 kare · hikaye 20:40
+**[urun/burgulu-ikili-saksi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-ikili-saksi-13-cm)** · 2 kare · hikaye 09:40
 
 ```
 Burgulu İkili Saksı (13 cm)
@@ -27418,15 +27370,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
----
-
-# 2028-01-06 · Perşembe
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-ikili-vazo-29-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-ikili-vazo-29-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-ikili-vazo-29-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-ikili-vazo-29-cm)** · 2 kare · hikaye 09:40
+**[urun/burgulu-ikili-vazo-29-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-ikili-vazo-29-cm)** · 2 kare · hikaye 13:40
 
 ```
 Burgulu İkili Vazo (20/25/30 cm)
@@ -27444,11 +27392,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-minimal-vazo-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-minimal-vazo-14-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-minimal-vazo-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-minimal-vazo-14-cm)** · 2 kare · hikaye 13:40
+**[urun/burgulu-minimal-vazo-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-minimal-vazo-14-cm)** · 2 kare · hikaye 20:40
 
 ```
 Burgulu Minimal Vazo (20/25/30 cm)
@@ -27466,11 +27414,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-06 · Perşembe
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-minimal-vazo-17-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-minimal-vazo-17-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-minimal-vazo-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-minimal-vazo-17-cm)** · 2 kare · hikaye 20:40
+**[urun/burgulu-minimal-vazo-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-minimal-vazo-17-cm)** · 2 kare · hikaye 09:40
 
 ```
 Burgulu Minimal Vazo (20/25/30 cm)
@@ -27488,15 +27440,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
----
-
-# 2028-01-07 · Cuma
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-organik-vazo-17-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-organik-vazo-17-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-organik-vazo-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-organik-vazo-17-cm)** · 2 kare · hikaye 09:40
+**[urun/burgulu-organik-vazo-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-organik-vazo-17-cm)** · 2 kare · hikaye 13:40
 
 ```
 Burgulu Organik Vazo (20/25/30 cm)
@@ -27514,11 +27462,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-organik-vazo-24-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-organik-vazo-24-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-organik-vazo-24-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-organik-vazo-24-cm)** · 2 kare · hikaye 13:40
+**[urun/burgulu-organik-vazo-24-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-organik-vazo-24-cm)** · 2 kare · hikaye 20:40
 
 ```
 Burgulu Organik Vazo (20/25/30 cm)
@@ -27536,11 +27484,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-07 · Cuma
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-saksi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-saksi-13-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-saksi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-saksi-13-cm)** · 2 kare · hikaye 20:40
+**[urun/burgulu-saksi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-saksi-13-cm)** · 2 kare · hikaye 09:40
 
 ```
 Burgulu Saksı (13 cm)
@@ -27558,15 +27510,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
----
-
-# 2028-01-08 · Cumartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-saksi-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-saksi-14-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-saksi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-saksi-14-cm)** · 2 kare · hikaye 09:40
+**[urun/burgulu-saksi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-saksi-14-cm)** · 2 kare · hikaye 13:40
 
 ```
 Burgulu Saksı (14 cm)
@@ -27584,11 +27532,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-saksi-17-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-saksi-17-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-saksi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-saksi-17-cm)** · 2 kare · hikaye 13:40
+**[urun/burgulu-saksi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-saksi-17-cm)** · 2 kare · hikaye 20:40
 
 ```
 Burgulu Saksı (17 cm)
@@ -27606,11 +27554,15 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-08 · Cumartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-16-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-vazo-16-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-vazo-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-16-cm)** · 2 kare · hikaye 20:40
+**[urun/burgulu-vazo-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-16-cm)** · 2 kare · hikaye 09:40
 
 ```
 Burgulu Vazo (20/25/30 cm)
@@ -27628,15 +27580,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
----
-
-# 2028-01-09 · Pazar
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-19-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-vazo-19-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-vazo-19-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-19-cm)** · 2 kare · hikaye 09:40
+**[urun/burgulu-vazo-19-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-19-cm)** · 2 kare · hikaye 13:40
 
 ```
 Burgulu Vazo (20/25/30 cm)
@@ -27654,11 +27602,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-21-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-vazo-21-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-vazo-21-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-21-cm)** · 2 kare · hikaye 13:40
+**[urun/burgulu-vazo-21-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-21-cm)** · 2 kare · hikaye 20:40
 
 ```
 Burgulu Vazo (20/25/30 cm)
@@ -27676,11 +27624,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-09 · Pazar
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-22-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-vazo-22-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-vazo-22-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-22-cm)** · 2 kare · hikaye 20:40
+**[urun/burgulu-vazo-22-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-22-cm)** · 2 kare · hikaye 09:40
 
 ```
 Burgulu Vazo (20/25/30 cm)
@@ -27698,15 +27650,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
----
-
-# 2028-01-10 · Pazartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-23-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-vazo-23-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-vazo-23-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-23-cm)** · 2 kare · hikaye 09:40
+**[urun/burgulu-vazo-23-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-23-cm)** · 2 kare · hikaye 13:40
 
 ```
 Burgulu Vazo (20/25/30 cm)
@@ -27724,11 +27672,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-24-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-vazo-24-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-vazo-24-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-24-cm)** · 2 kare · hikaye 13:40
+**[urun/burgulu-vazo-24-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-24-cm)** · 2 kare · hikaye 20:40
 
 ```
 Burgulu Vazo (20/25/30 cm)
@@ -27746,11 +27694,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-10 · Pazartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-27-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-vazo-27-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-vazo-27-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-27-cm)** · 2 kare · hikaye 20:40
+**[urun/burgulu-vazo-27-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-27-cm)** · 2 kare · hikaye 09:40
 
 ```
 Burgulu Vazo (20/25/30 cm)
@@ -27768,15 +27720,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
----
-
-# 2028-01-11 · Salı
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-28-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-vazo-28-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-vazo-28-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-28-cm)** · 2 kare · hikaye 09:40
+**[urun/burgulu-vazo-28-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-28-cm)** · 2 kare · hikaye 13:40
 
 ```
 Burgulu Vazo (20/25/30 cm)
@@ -27794,11 +27742,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-30-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-vazo-30-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-vazo-30-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-30-cm)** · 2 kare · hikaye 13:40
+**[urun/burgulu-vazo-30-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-30-cm)** · 2 kare · hikaye 20:40
 
 ```
 Burgulu Vazo (20/25/30 cm)
@@ -27816,11 +27764,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-11 · Salı
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-31-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-vazo-31-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-vazo-31-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-31-cm)** · 2 kare · hikaye 20:40
+**[urun/burgulu-vazo-31-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-31-cm)** · 2 kare · hikaye 09:40
 
 ```
 Burgulu Vazo (20/25/30 cm)
@@ -27838,15 +27790,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
----
-
-# 2028-01-12 · Çarşamba
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-37-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-vazo-37-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-vazo-37-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-37-cm)** · 2 kare · hikaye 09:40
+**[urun/burgulu-vazo-37-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-37-cm)** · 2 kare · hikaye 13:40
 
 ```
 Burgulu Vazo (20/25/30 cm)
@@ -27864,11 +27812,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-40-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-vazo-40-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-vazo-40-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-40-cm)** · 2 kare · hikaye 13:40
+**[urun/burgulu-vazo-40-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-vazo-40-cm)** · 2 kare · hikaye 20:40
 
 ```
 Burgulu Vazo (20/25/30 cm)
@@ -27886,11 +27834,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-12 · Çarşamba
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-zarif-vazo-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-zarif-vazo-14-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-zarif-vazo-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-zarif-vazo-14-cm)** · 2 kare · hikaye 20:40
+**[urun/burgulu-zarif-vazo-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-zarif-vazo-14-cm)** · 2 kare · hikaye 09:40
 
 ```
 Burgulu Zarif Vazo (20/25/30 cm)
@@ -27908,15 +27860,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
----
-
-# 2028-01-13 · Perşembe
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-zarif-vazo-21-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-zarif-vazo-21-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-zarif-vazo-21-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-zarif-vazo-21-cm)** · 2 kare · hikaye 09:40
+**[urun/burgulu-zarif-vazo-21-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-zarif-vazo-21-cm)** · 2 kare · hikaye 13:40
 
 ```
 Burgulu Zarif Vazo (20/25/30 cm)
@@ -27934,11 +27882,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-zarif-vazo-26-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/burgulu-zarif-vazo-26-cm/1.jpg" width="240"></a>
 
-**[urun/burgulu-zarif-vazo-26-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-zarif-vazo-26-cm)** · 2 kare · hikaye 13:40
+**[urun/burgulu-zarif-vazo-26-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/burgulu-zarif-vazo-26-cm)** · 2 kare · hikaye 20:40
 
 ```
 Burgulu Zarif Vazo (20/25/30 cm)
@@ -27956,11 +27904,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-13 · Perşembe
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-20-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cicek-vazo-20-cm/1.jpg" width="240"></a>
 
-**[urun/cicek-vazo-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-20-cm)** · 2 kare · hikaye 20:40
+**[urun/cicek-vazo-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-20-cm)** · 2 kare · hikaye 09:40
 
 ```
 Çiçek Vazo (20/25/30 cm)
@@ -27978,15 +27930,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
----
-
-# 2028-01-14 · Cuma
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-24-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cicek-vazo-24-cm/1.jpg" width="240"></a>
 
-**[urun/cicek-vazo-24-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-24-cm)** · 2 kare · hikaye 09:40
+**[urun/cicek-vazo-24-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-24-cm)** · 2 kare · hikaye 13:40
 
 ```
 Çiçek Vazo (20/25/30 cm)
@@ -28004,11 +27952,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-25-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cicek-vazo-25-cm/1.jpg" width="240"></a>
 
-**[urun/cicek-vazo-25-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-25-cm)** · 1 kare · hikaye 13:40
+**[urun/cicek-vazo-25-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-25-cm)** · 1 kare · hikaye 20:40
 
 ```
 Çiçek Vazo (20/25/30 cm)
@@ -28026,11 +27974,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-14 · Cuma
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-27-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cicek-vazo-27-cm/1.jpg" width="240"></a>
 
-**[urun/cicek-vazo-27-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-27-cm)** · 2 kare · hikaye 20:40
+**[urun/cicek-vazo-27-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-27-cm)** · 2 kare · hikaye 09:40
 
 ```
 Çiçek Vazo (20/25/30 cm)
@@ -28048,15 +28000,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
----
-
-# 2028-01-15 · Cumartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-33-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cicek-vazo-33-cm/1.jpg" width="240"></a>
 
-**[urun/cicek-vazo-33-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-33-cm)** · 2 kare · hikaye 09:40
+**[urun/cicek-vazo-33-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cicek-vazo-33-cm)** · 2 kare · hikaye 13:40
 
 ```
 Çiçek Vazo (20/25/30 cm)
@@ -28074,11 +28022,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-saksi-10-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cizgili-saksi-10-cm/1.jpg" width="240"></a>
 
-**[urun/cizgili-saksi-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-saksi-10-cm)** · 2 kare · hikaye 13:40
+**[urun/cizgili-saksi-10-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-saksi-10-cm)** · 2 kare · hikaye 20:40
 
 ```
 Çizgili Saksı (Ø7,5 cm)
@@ -28096,11 +28044,15 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-15 · Cumartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-saksi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cizgili-saksi-12-cm/1.jpg" width="240"></a>
 
-**[urun/cizgili-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-saksi-12-cm)** · 2 kare · hikaye 20:40
+**[urun/cizgili-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-saksi-12-cm)** · 2 kare · hikaye 09:40
 
 ```
 Çizgili Saksı (12 cm)
@@ -28118,15 +28070,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
----
-
-# 2028-01-16 · Pazar
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-saksi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cizgili-saksi-13-cm/1.jpg" width="240"></a>
 
-**[urun/cizgili-saksi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-saksi-13-cm)** · 2 kare · hikaye 09:40
+**[urun/cizgili-saksi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-saksi-13-cm)** · 2 kare · hikaye 13:40
 
 ```
 Çizgili Saksı (13 cm)
@@ -28144,11 +28092,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-saksi-20-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cizgili-saksi-20-cm/1.jpg" width="240"></a>
 
-**[urun/cizgili-saksi-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-saksi-20-cm)** · 2 kare · hikaye 13:40
+**[urun/cizgili-saksi-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-saksi-20-cm)** · 2 kare · hikaye 20:40
 
 ```
 Çizgili Saksı (16 cm)
@@ -28166,11 +28114,15 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-16 · Pazar
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-vazo-27-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cizgili-vazo-27-cm/1.jpg" width="240"></a>
 
-**[urun/cizgili-vazo-27-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-vazo-27-cm)** · 2 kare · hikaye 20:40
+**[urun/cizgili-vazo-27-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-vazo-27-cm)** · 2 kare · hikaye 09:40
 
 ```
 Çizgili Vazo (20/25/30 cm)
@@ -28188,15 +28140,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
----
-
-# 2028-01-17 · Pazartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-vazo-33-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/cizgili-vazo-33-cm/1.jpg" width="240"></a>
 
-**[urun/cizgili-vazo-33-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-vazo-33-cm)** · 2 kare · hikaye 09:40
+**[urun/cizgili-vazo-33-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/cizgili-vazo-33-cm)** · 2 kare · hikaye 13:40
 
 ```
 Çizgili Vazo (20/25/30 cm)
@@ -28214,11 +28162,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-organik-vazo-26-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-organik-vazo-26-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-organik-vazo-26-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-organik-vazo-26-cm)** · 2 kare · hikaye 13:40
+**[urun/dalgali-organik-vazo-26-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-organik-vazo-26-cm)** · 2 kare · hikaye 20:40
 
 ```
 Dalgalı Organik Vazo (20/25/30 cm)
@@ -28236,11 +28184,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-17 · Pazartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-retro-saksi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-retro-saksi-12-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-retro-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-retro-saksi-12-cm)** · 2 kare · hikaye 20:40
+**[urun/dalgali-retro-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-retro-saksi-12-cm)** · 2 kare · hikaye 09:40
 
 ```
 Dalgalı Retro Saksı (12 cm)
@@ -28258,15 +28210,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
----
-
-# 2028-01-18 · Salı
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-saksi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-saksi-13-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-saksi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-saksi-13-cm)** · 2 kare · hikaye 09:40
+**[urun/dalgali-saksi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-saksi-13-cm)** · 2 kare · hikaye 13:40
 
 ```
 Dalgalı Saksı (13 cm)
@@ -28284,11 +28232,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-16-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-vazo-16-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-vazo-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-16-cm)** · 2 kare · hikaye 13:40
+**[urun/dalgali-vazo-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-16-cm)** · 2 kare · hikaye 20:40
 
 ```
 Dalgalı Vazo (20/25/30 cm)
@@ -28306,11 +28254,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-18 · Salı
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-26-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-vazo-26-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-vazo-26-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-26-cm)** · 2 kare · hikaye 20:40
+**[urun/dalgali-vazo-26-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-26-cm)** · 2 kare · hikaye 09:40
 
 ```
 Dalgalı Vazo (20/25/30 cm)
@@ -28328,15 +28280,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
----
-
-# 2028-01-19 · Çarşamba
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-28-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-vazo-28-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-vazo-28-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-28-cm)** · 2 kare · hikaye 09:40
+**[urun/dalgali-vazo-28-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-28-cm)** · 2 kare · hikaye 13:40
 
 ```
 Dalgalı Vazo (20/25/30 cm)
@@ -28354,11 +28302,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-29-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-vazo-29-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-vazo-29-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-29-cm)** · 2 kare · hikaye 13:40
+**[urun/dalgali-vazo-29-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-29-cm)** · 2 kare · hikaye 20:40
 
 ```
 Dalgalı Vazo (20/25/30 cm)
@@ -28376,11 +28324,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-19 · Çarşamba
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-31-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-vazo-31-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-vazo-31-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-31-cm)** · 2 kare · hikaye 20:40
+**[urun/dalgali-vazo-31-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-31-cm)** · 2 kare · hikaye 09:40
 
 ```
 Dalgalı Vazo (20/25/30 cm)
@@ -28398,15 +28350,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
----
-
-# 2028-01-20 · Perşembe
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-35-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-vazo-35-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-vazo-35-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-35-cm)** · 2 kare · hikaye 09:40
+**[urun/dalgali-vazo-35-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-35-cm)** · 2 kare · hikaye 13:40
 
 ```
 Dalgalı Vazo (20/25/30 cm)
@@ -28424,11 +28372,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-36-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-vazo-36-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-vazo-36-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-36-cm)** · 2 kare · hikaye 13:40
+**[urun/dalgali-vazo-36-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-36-cm)** · 2 kare · hikaye 20:40
 
 ```
 Dalgalı Vazo (20/25/30 cm)
@@ -28446,11 +28394,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-20 · Perşembe
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-37-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-vazo-37-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-vazo-37-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-37-cm)** · 2 kare · hikaye 20:40
+**[urun/dalgali-vazo-37-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-37-cm)** · 2 kare · hikaye 09:40
 
 ```
 Dalgalı Vazo (20/25/30 cm)
@@ -28468,15 +28420,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
----
-
-# 2028-01-21 · Cuma
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-38-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-vazo-38-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-vazo-38-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-38-cm)** · 2 kare · hikaye 09:40
+**[urun/dalgali-vazo-38-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-vazo-38-cm)** · 2 kare · hikaye 13:40
 
 ```
 Dalgalı Vazo (20/25/30 cm)
@@ -28494,11 +28442,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-zarif-saksi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-zarif-saksi-12-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-zarif-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-zarif-saksi-12-cm)** · 2 kare · hikaye 13:40
+**[urun/dalgali-zarif-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-zarif-saksi-12-cm)** · 2 kare · hikaye 20:40
 
 ```
 Dalgalı Zarif Saksı (12 cm)
@@ -28516,11 +28464,15 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-21 · Cuma
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-zarif-vazo-22-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-zarif-vazo-22-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-zarif-vazo-22-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-zarif-vazo-22-cm)** · 2 kare · hikaye 20:40
+**[urun/dalgali-zarif-vazo-22-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-zarif-vazo-22-cm)** · 2 kare · hikaye 09:40
 
 ```
 Dalgalı Zarif Vazo (20/25/30 cm)
@@ -28538,15 +28490,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
----
-
-# 2028-01-22 · Cumartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-zarif-vazo-26-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/dalgali-zarif-vazo-26-cm/1.jpg" width="240"></a>
 
-**[urun/dalgali-zarif-vazo-26-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-zarif-vazo-26-cm)** · 2 kare · hikaye 09:40
+**[urun/dalgali-zarif-vazo-26-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/dalgali-zarif-vazo-26-cm)** · 2 kare · hikaye 13:40
 
 ```
 Dalgalı Zarif Vazo (20/25/30 cm)
@@ -28564,11 +28512,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-saksi-11-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ev-formlu-saksi-11-cm/1.jpg" width="240"></a>
 
-**[urun/ev-formlu-saksi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-saksi-11-cm)** · 2 kare · hikaye 13:40
+**[urun/ev-formlu-saksi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-saksi-11-cm)** · 2 kare · hikaye 20:40
 
 ```
 Ev Formlu Saksı (11 cm)
@@ -28586,11 +28534,15 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-22 · Cumartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-saksi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ev-formlu-saksi-12-cm/1.jpg" width="240"></a>
 
-**[urun/ev-formlu-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-saksi-12-cm)** · 2 kare · hikaye 20:40
+**[urun/ev-formlu-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-saksi-12-cm)** · 2 kare · hikaye 09:40
 
 ```
 Ev Formlu Saksı (Ø12,6 cm)
@@ -28608,15 +28560,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
----
-
-# 2028-01-23 · Pazar
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-saksi-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ev-formlu-saksi-14-cm/1.jpg" width="240"></a>
 
-**[urun/ev-formlu-saksi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-saksi-14-cm)** · 2 kare · hikaye 09:40
+**[urun/ev-formlu-saksi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-saksi-14-cm)** · 2 kare · hikaye 13:40
 
 ```
 Ev Formlu Saksı (14 cm)
@@ -28634,11 +28582,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-vazo-20-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ev-formlu-vazo-20-cm/1.jpg" width="240"></a>
 
-**[urun/ev-formlu-vazo-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-vazo-20-cm)** · 2 kare · hikaye 13:40
+**[urun/ev-formlu-vazo-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-vazo-20-cm)** · 2 kare · hikaye 20:40
 
 ```
 Ev Formlu Vazo (20/25/30 cm)
@@ -28656,11 +28604,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-23 · Pazar
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-vazo-22-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ev-formlu-vazo-22-cm/1.jpg" width="240"></a>
 
-**[urun/ev-formlu-vazo-22-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-vazo-22-cm)** · 2 kare · hikaye 20:40
+**[urun/ev-formlu-vazo-22-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-vazo-22-cm)** · 2 kare · hikaye 09:40
 
 ```
 Ev Formlu Vazo (20/25/30 cm)
@@ -28678,15 +28630,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
----
-
-# 2028-01-24 · Pazartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-vazo-25-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ev-formlu-vazo-25-cm/1.jpg" width="240"></a>
 
-**[urun/ev-formlu-vazo-25-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-vazo-25-cm)** · 2 kare · hikaye 09:40
+**[urun/ev-formlu-vazo-25-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ev-formlu-vazo-25-cm)** · 2 kare · hikaye 13:40
 
 ```
 Ev Formlu Vazo (20/25/30 cm)
@@ -28704,11 +28652,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/genis-modern-saksi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/genis-modern-saksi-12-cm/1.jpg" width="240"></a>
 
-**[urun/genis-modern-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/genis-modern-saksi-12-cm)** · 2 kare · hikaye 13:40
+**[urun/genis-modern-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/genis-modern-saksi-12-cm)** · 2 kare · hikaye 20:40
 
 ```
 Geniş Modern Saksı (12 cm)
@@ -28726,11 +28674,15 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-24 · Pazartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-saksi-11-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/geometrik-saksi-11-cm/1.jpg" width="240"></a>
 
-**[urun/geometrik-saksi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-saksi-11-cm)** · 2 kare · hikaye 20:40
+**[urun/geometrik-saksi-11-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-saksi-11-cm)** · 2 kare · hikaye 09:40
 
 ```
 Geometrik Saksı (11 cm)
@@ -28748,15 +28700,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
----
-
-# 2028-01-25 · Salı
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-18-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/geometrik-vazo-18-cm/1.jpg" width="240"></a>
 
-**[urun/geometrik-vazo-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-18-cm)** · 2 kare · hikaye 09:40
+**[urun/geometrik-vazo-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-18-cm)** · 2 kare · hikaye 13:40
 
 ```
 Geometrik Vazo (20/25/30 cm)
@@ -28774,11 +28722,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-23-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/geometrik-vazo-23-cm/1.jpg" width="240"></a>
 
-**[urun/geometrik-vazo-23-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-23-cm)** · 2 kare · hikaye 13:40
+**[urun/geometrik-vazo-23-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-23-cm)** · 2 kare · hikaye 20:40
 
 ```
 Geometrik Vazo (20/25/30 cm)
@@ -28796,11 +28744,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-25 · Salı
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-27-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/geometrik-vazo-27-cm/1.jpg" width="240"></a>
 
-**[urun/geometrik-vazo-27-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-27-cm)** · 2 kare · hikaye 20:40
+**[urun/geometrik-vazo-27-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-27-cm)** · 2 kare · hikaye 09:40
 
 ```
 Geometrik Vazo (20/25/30 cm)
@@ -28818,15 +28770,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
----
-
-# 2028-01-26 · Çarşamba
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-29-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/geometrik-vazo-29-cm/1.jpg" width="240"></a>
 
-**[urun/geometrik-vazo-29-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-29-cm)** · 2 kare · hikaye 09:40
+**[urun/geometrik-vazo-29-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-29-cm)** · 2 kare · hikaye 13:40
 
 ```
 Geometrik Vazo (20/25/30 cm)
@@ -28844,11 +28792,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-33-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/geometrik-vazo-33-cm/1.jpg" width="240"></a>
 
-**[urun/geometrik-vazo-33-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-33-cm)** · 2 kare · hikaye 13:40
+**[urun/geometrik-vazo-33-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/geometrik-vazo-33-cm)** · 2 kare · hikaye 20:40
 
 ```
 Geometrik Vazo (20/25/30 cm)
@@ -28866,11 +28814,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-26 · Çarşamba
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-saksi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ikili-saksi-13-cm/1.jpg" width="240"></a>
 
-**[urun/ikili-saksi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-saksi-13-cm)** · 2 kare · hikaye 20:40
+**[urun/ikili-saksi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-saksi-13-cm)** · 2 kare · hikaye 09:40
 
 ```
 İkili Saksı (13 cm)
@@ -28888,15 +28840,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
----
-
-# 2028-01-27 · Perşembe
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-saksi-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ikili-saksi-14-cm/1.jpg" width="240"></a>
 
-**[urun/ikili-saksi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-saksi-14-cm)** · 2 kare · hikaye 09:40
+**[urun/ikili-saksi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-saksi-14-cm)** · 2 kare · hikaye 13:40
 
 ```
 İkili Saksı (14 cm)
@@ -28914,11 +28862,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-saksi-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ikili-saksi-15-cm/1.jpg" width="240"></a>
 
-**[urun/ikili-saksi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-saksi-15-cm)** · 2 kare · hikaye 13:40
+**[urun/ikili-saksi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-saksi-15-cm)** · 2 kare · hikaye 20:40
 
 ```
 İkili Saksı (15 cm)
@@ -28936,11 +28884,15 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-27 · Perşembe
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-saksi-18-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ikili-saksi-18-cm/1.jpg" width="240"></a>
 
-**[urun/ikili-saksi-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-saksi-18-cm)** · 2 kare · hikaye 20:40
+**[urun/ikili-saksi-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-saksi-18-cm)** · 2 kare · hikaye 09:40
 
 ```
 İkili Saksı (Ø15 cm)
@@ -28958,15 +28910,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
----
-
-# 2028-01-28 · Cuma
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-vazo-20-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ikili-vazo-20-cm/1.jpg" width="240"></a>
 
-**[urun/ikili-vazo-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-vazo-20-cm)** · 2 kare · hikaye 09:40
+**[urun/ikili-vazo-20-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-vazo-20-cm)** · 2 kare · hikaye 13:40
 
 ```
 İkili Vazo (20/25/30 cm)
@@ -28984,11 +28932,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-vazo-25-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ikili-vazo-25-cm/1.jpg" width="240"></a>
 
-**[urun/ikili-vazo-25-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-vazo-25-cm)** · 2 kare · hikaye 13:40
+**[urun/ikili-vazo-25-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-vazo-25-cm)** · 2 kare · hikaye 20:40
 
 ```
 İkili Vazo (20/25/30 cm)
@@ -29006,11 +28954,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-28 · Cuma
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-vazo-29-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ikili-vazo-29-cm/1.jpg" width="240"></a>
 
-**[urun/ikili-vazo-29-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-vazo-29-cm)** · 2 kare · hikaye 20:40
+**[urun/ikili-vazo-29-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-vazo-29-cm)** · 2 kare · hikaye 09:40
 
 ```
 İkili Vazo (20/25/30 cm)
@@ -29028,15 +28980,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
----
-
-# 2028-01-29 · Cumartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-vazo-31-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ikili-vazo-31-cm/1.jpg" width="240"></a>
 
-**[urun/ikili-vazo-31-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-vazo-31-cm)** · 2 kare · hikaye 09:40
+**[urun/ikili-vazo-31-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ikili-vazo-31-cm)** · 2 kare · hikaye 13:40
 
 ```
 İkili Vazo (20/25/30 cm)
@@ -29054,11 +29002,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-modern-saksi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ince-modern-saksi-12-cm/1.jpg" width="240"></a>
 
-**[urun/ince-modern-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-modern-saksi-12-cm)** · 2 kare · hikaye 13:40
+**[urun/ince-modern-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-modern-saksi-12-cm)** · 2 kare · hikaye 20:40
 
 ```
 İnce Modern Saksı (12 cm)
@@ -29076,11 +29024,15 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-29 · Cumartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-modern-saksi-15-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/ince-modern-saksi-15-cm/1.jpg" width="240"></a>
 
-**[urun/ince-modern-saksi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-modern-saksi-15-cm)** · 2 kare · hikaye 20:40
+**[urun/ince-modern-saksi-15-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/ince-modern-saksi-15-cm)** · 2 kare · hikaye 09:40
 
 ```
 İnce Modern Saksı (15 cm)
@@ -29098,15 +29050,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
----
-
-# 2028-01-30 · Pazar
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-saksi-17-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kalpli-saksi-17-cm/1.jpg" width="240"></a>
 
-**[urun/kalpli-saksi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-saksi-17-cm)** · 2 kare · hikaye 09:40
+**[urun/kalpli-saksi-17-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-saksi-17-cm)** · 2 kare · hikaye 13:40
 
 ```
 Kalpli Saksı (17 cm)
@@ -29124,11 +29072,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-vazo-23-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kalpli-vazo-23-cm/1.jpg" width="240"></a>
 
-**[urun/kalpli-vazo-23-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-vazo-23-cm)** · 2 kare · hikaye 13:40
+**[urun/kalpli-vazo-23-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-vazo-23-cm)** · 2 kare · hikaye 20:40
 
 ```
 Kalpli Vazo (20/25/30 cm)
@@ -29146,11 +29094,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-30 · Pazar
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-vazo-27-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kalpli-vazo-27-cm/1.jpg" width="240"></a>
 
-**[urun/kalpli-vazo-27-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-vazo-27-cm)** · 2 kare · hikaye 20:40
+**[urun/kalpli-vazo-27-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kalpli-vazo-27-cm)** · 2 kare · hikaye 09:40
 
 ```
 Kalpli Vazo (20/25/30 cm)
@@ -29168,15 +29120,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
----
-
-# 2028-01-31 · Pazartesi
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/katedral-saksi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/katedral-saksi-12-cm/1.jpg" width="240"></a>
 
-**[urun/katedral-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/katedral-saksi-12-cm)** · 2 kare · hikaye 09:40
+**[urun/katedral-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/katedral-saksi-12-cm)** · 2 kare · hikaye 13:40
 
 ```
 Katedral Saksı (Ø9 cm)
@@ -29194,11 +29142,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/katedral-saksi-16-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/katedral-saksi-16-cm/1.jpg" width="240"></a>
 
-**[urun/katedral-saksi-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/katedral-saksi-16-cm)** · 2 kare · hikaye 13:40
+**[urun/katedral-saksi-16-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/katedral-saksi-16-cm)** · 2 kare · hikaye 20:40
 
 ```
 Katedral Saksı (16 cm)
@@ -29216,11 +29164,15 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-01-31 · Pazartesi
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kedi-saksi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kedi-saksi-12-cm/1.jpg" width="240"></a>
 
-**[urun/kedi-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kedi-saksi-12-cm)** · 2 kare · hikaye 20:40
+**[urun/kedi-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kedi-saksi-12-cm)** · 2 kare · hikaye 09:40
 
 ```
 Kedi Saksı (12 cm)
@@ -29238,15 +29190,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
----
-
-# 2028-02-01 · Salı
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kedi-saksi-9-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kedi-saksi-9-cm/1.jpg" width="240"></a>
 
-**[urun/kedi-saksi-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kedi-saksi-9-cm)** · 2 kare · hikaye 09:40
+**[urun/kedi-saksi-9-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kedi-saksi-9-cm)** · 2 kare · hikaye 13:40
 
 ```
 Kedi Saksı (9 cm)
@@ -29264,11 +29212,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kemer-vazo-33-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kemer-vazo-33-cm/1.jpg" width="240"></a>
 
-**[urun/kemer-vazo-33-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kemer-vazo-33-cm)** · 2 kare · hikaye 13:40
+**[urun/kemer-vazo-33-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kemer-vazo-33-cm)** · 2 kare · hikaye 20:40
 
 ```
 Kemer Vazo (20/25/30 cm)
@@ -29286,11 +29234,15 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-02-01 · Salı
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/klasik-modern-saksi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/klasik-modern-saksi-12-cm/1.jpg" width="240"></a>
 
-**[urun/klasik-modern-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/klasik-modern-saksi-12-cm)** · 2 kare · hikaye 20:40
+**[urun/klasik-modern-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/klasik-modern-saksi-12-cm)** · 2 kare · hikaye 09:40
 
 ```
 Klasik Modern Saksı (Ø9 cm)
@@ -29308,15 +29260,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
----
-
-# 2028-02-02 · Çarşamba
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kompakt-modern-saksi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kompakt-modern-saksi-12-cm/1.jpg" width="240"></a>
 
-**[urun/kompakt-modern-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kompakt-modern-saksi-12-cm)** · 2 kare · hikaye 09:40
+**[urun/kompakt-modern-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kompakt-modern-saksi-12-cm)** · 2 kare · hikaye 13:40
 
 ```
 Kompakt Modern Saksı (Ø9,2 cm)
@@ -29334,11 +29282,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kure-saksi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/kure-saksi-13-cm/1.jpg" width="240"></a>
 
-**[urun/kure-saksi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kure-saksi-13-cm)** · 2 kare · hikaye 13:40
+**[urun/kure-saksi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/kure-saksi-13-cm)** · 2 kare · hikaye 20:40
 
 ```
 Küre Saksı (13 cm)
@@ -29356,11 +29304,15 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-02-02 · Çarşamba
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/lale-saksi-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/lale-saksi-14-cm/1.jpg" width="240"></a>
 
-**[urun/lale-saksi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/lale-saksi-14-cm)** · 2 kare · hikaye 20:40
+**[urun/lale-saksi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/lale-saksi-14-cm)** · 2 kare · hikaye 09:40
 
 ```
 Lale Saksı (14 cm)
@@ -29378,15 +29330,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
----
-
-# 2028-02-03 · Perşembe
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/lale-vazo-23-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/lale-vazo-23-cm/1.jpg" width="240"></a>
 
-**[urun/lale-vazo-23-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/lale-vazo-23-cm)** · 2 kare · hikaye 09:40
+**[urun/lale-vazo-23-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/lale-vazo-23-cm)** · 2 kare · hikaye 13:40
 
 ```
 Lale Vazo (20/25/30 cm)
@@ -29404,11 +29352,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mercan-saksi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/mercan-saksi-13-cm/1.jpg" width="240"></a>
 
-**[urun/mercan-saksi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mercan-saksi-13-cm)** · 2 kare · hikaye 13:40
+**[urun/mercan-saksi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mercan-saksi-13-cm)** · 2 kare · hikaye 20:40
 
 ```
 Mercan Saksı (13 cm)
@@ -29426,11 +29374,15 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-02-03 · Perşembe
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mini-vazo-34-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/mini-vazo-34-cm/1.jpg" width="240"></a>
 
-**[urun/mini-vazo-34-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mini-vazo-34-cm)** · 2 kare · hikaye 20:40
+**[urun/mini-vazo-34-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/mini-vazo-34-cm)** · 2 kare · hikaye 09:40
 
 ```
 Mini Vazo (20/25/30 cm)
@@ -29448,15 +29400,11 @@ Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
 #sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 
----
-
-# 2028-02-04 · Cuma
-
-## 09:00 · BASKI ÜRÜNLERİ
+## 13:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-saksi-12-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-saksi-12-cm/1.jpg" width="240"></a>
 
-**[urun/minimal-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-saksi-12-cm)** · 2 kare · hikaye 09:40
+**[urun/minimal-saksi-12-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-saksi-12-cm)** · 2 kare · hikaye 13:40
 
 ```
 Minimal Saksı (Ø10 cm)
@@ -29474,11 +29422,11 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 13:00 · BASKI ÜRÜNLERİ
+## 20:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-saksi-13-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-saksi-13-cm/1.jpg" width="240"></a>
 
-**[urun/minimal-saksi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-saksi-13-cm)** · 2 kare · hikaye 13:40
+**[urun/minimal-saksi-13-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-saksi-13-cm)** · 2 kare · hikaye 20:40
 
 ```
 Minimal Saksı (13 cm)
@@ -29496,11 +29444,15 @@ Evi bitki dolu olan arkadaşına yolla.
 #sermenkreatif #3dbaski #saksi #bitkisever
 ```
 
-## 20:00 · BASKI ÜRÜNLERİ
+---
+
+# 2028-02-04 · Cuma
+
+## 09:00 · BASKI ÜRÜNLERİ
 
 <a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-saksi-14-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-saksi-14-cm/1.jpg" width="240"></a>
 
-**[urun/minimal-saksi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-saksi-14-cm)** · 2 kare · hikaye 20:40
+**[urun/minimal-saksi-14-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-saksi-14-cm)** · 2 kare · hikaye 09:40
 
 ```
 Minimal Saksı (14 cm)
@@ -29516,5 +29468,49 @@ Faturalı satış, Samsun'dan kargo.
 Evi bitki dolu olan arkadaşına yolla.
 
 #sermenkreatif #3dbaski #saksi #bitkisever
+```
+
+## 13:00 · BASKI ÜRÜNLERİ
+
+<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-vazo-18-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-vazo-18-cm/1.jpg" width="240"></a>
+
+**[urun/minimal-vazo-18-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-vazo-18-cm)** · 2 kare · hikaye 13:40
+
+```
+Minimal Vazo (20/25/30 cm)
+
+Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
+
+Stok kodu: SK-PCT-1438
+
+Faturalı satış, Samsun'dan kargo.
+
+Ürün sayfası: sermenkreatif.com/urun/minimal-vazo-18-cm
+
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
+
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
+```
+
+## 20:00 · BASKI ÜRÜNLERİ
+
+<a href="https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-vazo-26-cm"><img src="https://raw.githubusercontent.com/sedatisc/instagram-gorseller/main/urun/minimal-vazo-26-cm/1.jpg" width="240"></a>
+
+**[urun/minimal-vazo-26-cm](https://github.com/sedatisc/instagram-gorseller/tree/main/urun/minimal-vazo-26-cm)** · 2 kare · hikaye 20:40
+
+```
+Minimal Vazo (20/25/30 cm)
+
+Atölyemizde PLA filament ile basılıyor. Katman dokusu 3D baskının kendi dokusu; renk seçenekleri için yazabilirsin.
+
+Stok kodu: SK-PCT-1368
+
+Faturalı satış, Samsun'dan kargo.
+
+Ürün sayfası: sermenkreatif.com/urun/minimal-vazo-26-cm
+
+Evini toplamayı seven bir arkadaşına bu gönderiyi yolla.
+
+#sermenkreatif #3dbaski #dekoratifvazo #evdekorasyonu
 ```
 

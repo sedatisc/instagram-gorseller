@@ -7592,15 +7592,17 @@
    "klasor": "urun/kuzu-yun-yumagi-tutucu-buyuk",
    "kategori": "baski",
    "konu": "kuzu-yun-yumagi-tutucu-buyuk",
-   "durum": "hazir",
-   "kare": 3
+   "durum": "katalogdan-dustu",
+   "kare": 3,
+   "neden": "Üründen kaldırıldı ya da stokta yok"
   },
   {
    "klasor": "urun/kuzu-yun-yumagi-tutucu-kucuk",
    "kategori": "baski",
    "konu": "kuzu-yun-yumagi-tutucu-kucuk",
-   "durum": "hazir",
-   "kare": 3
+   "durum": "katalogdan-dustu",
+   "kare": 3,
+   "neden": "Üründen kaldırıldı ya da stokta yok"
   },
   {
    "klasor": "urun/oyun-kolu-standi-akiskan-model",
@@ -11167,6 +11169,13 @@
    "konu": "salyangoz-yumak-tutucu",
    "durum": "hazir",
    "kare": 2
+  },
+  {
+   "klasor": "urun/kuzu-yun-yumagi-tutucu",
+   "kategori": "baski",
+   "konu": "kuzu-yun-yumagi-tutucu",
+   "durum": "hazir",
+   "kare": 3
   }
  ],
  "kampanya": [

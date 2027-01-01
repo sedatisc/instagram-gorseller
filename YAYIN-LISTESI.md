@@ -2367,1232 +2367,1232 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
 | 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kademeli-parca-kutusu-3-lu-etiketli` | 3 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kuzu-yun-yumagi-tutucu-buyuk` | 3 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kuzu-yun-yumagi-tutucu-kucuk` | 3 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/oyun-kolu-standi-akiskan-model` | 3 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/oyun-kolu-standi-genis-sakiz-model` | 3 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-09-22 · Çarşamba
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/oyun-kolu-standi-akiskan-model` | 3 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/oyun-kolu-standi-genis-sakiz-model` | 3 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/oyun-kolu-standi-sakiz-model` | 3 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/oyun-kolu-standi-sakiz-model` | 3 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dekoratif-tepsi-seti-3-lu` | 3 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kedi-siluetli-poset-cay-tutucu` | 3 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-09-23 · Perşembe
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dekoratif-tepsi-seti-3-lu` | 3 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kedi-siluetli-poset-cay-tutucu` | 3 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kepce-ve-tencere-kapagi-altligi` | 3 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kepce-ve-tencere-kapagi-altligi` | 3 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/miknatisli-suzgecli-lavabo-duzenleyici-20-cm` | 3 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ocak-yani-kasiklik-2-bolmeli` | 3 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-09-24 · Cuma
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/miknatisli-suzgecli-lavabo-duzenleyici-20-cm` | 3 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ocak-yani-kasiklik-2-bolmeli` | 3 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ajur-desenli-kurdele-vazo-22-cm` | 3 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ajur-desenli-kurdele-vazo-22-cm` | 3 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/2027-yilbasi-tac-yildizli` | 3 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/isimli-yilbasi-agac-susu-6-li-set-7-6-cm` | 3 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-09-25 · Cumartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/2027-yilbasi-tac-yildizli` | 3 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/isimli-yilbasi-agac-susu-6-li-set-7-6-cm` | 3 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/oynar-gozlu-yilbasi-yildizi-figuru` | 3 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/oynar-gozlu-yilbasi-yildizi-figuru` | 3 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-sabunluk-12-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-saklama-kutusu-19-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-09-26 · Pazar
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-sabunluk-12-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-saklama-kutusu-19-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-sabunluk-12-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-sabunluk-12-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-saklama-kutusu-14-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-oyuncak-10-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-09-27 · Pazartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-saklama-kutusu-14-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-oyuncak-10-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-duvar-rafi-14-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-duvar-rafi-14-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/agac-led-mumluk-7-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/agac-mumluk-9-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-09-28 · Salı
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/agac-led-mumluk-7-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/agac-mumluk-9-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/basik-modern-masa-lambasi-13-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/basik-modern-masa-lambasi-13-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/bulut-led-mumluk-11-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-led-mumluk-8-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-09-29 · Çarşamba
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/bulut-led-mumluk-11-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-led-mumluk-8-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-led-mumluk-9-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-led-mumluk-9-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-masa-lambasi-12-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-masa-lambasi-14-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-09-30 · Perşembe
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-masa-lambasi-12-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-masa-lambasi-14-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-masa-lambasi-17-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-masa-lambasi-17-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-masa-lambasi-9-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-mini-led-mumluk-8-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-01 · Cuma
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-masa-lambasi-9-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-mini-led-mumluk-8-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-mumluk-8-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-mumluk-8-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-sarkit-abajur-17-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cicek-led-mumluk-11-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-02 · Cumartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-sarkit-abajur-17-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cicek-led-mumluk-11-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cicek-led-mumluk-8-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cicek-led-mumluk-8-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cicek-mumluk-12-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cizgili-led-mumluk-6-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-03 · Pazar
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cicek-mumluk-12-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cizgili-led-mumluk-6-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cizgili-led-mumluk-8-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cizgili-led-mumluk-8-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cizgili-masa-lambasi-14-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cizgili-masa-lambasi-16-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-04 · Pazartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cizgili-masa-lambasi-14-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cizgili-masa-lambasi-16-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cizgili-masa-lambasi-17-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cizgili-masa-lambasi-17-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cizgili-masa-lambasi-21-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cizgili-mumluk-7-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-05 · Salı
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cizgili-masa-lambasi-21-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cizgili-mumluk-7-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-cizgili-masa-lambasi-20-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-cizgili-masa-lambasi-20-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-dekor-objesi-12-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-dekor-objesi-8-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-06 · Çarşamba
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-dekor-objesi-12-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-dekor-objesi-8-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-dolap-kulpu-8-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-dolap-kulpu-8-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-fotograf-cercevesi-14-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-masa-lambasi-12-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-07 · Perşembe
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-fotograf-cercevesi-14-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-masa-lambasi-12-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-masa-lambasi-13-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-masa-lambasi-13-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-masa-lambasi-16-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-masa-lambasi-17-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-08 · Cuma
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-masa-lambasi-16-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-masa-lambasi-17-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-masa-lambasi-19-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-masa-lambasi-19-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-masa-lambasi-20-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-organik-masa-lambasi-15-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-09 · Cumartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-masa-lambasi-20-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-organik-masa-lambasi-15-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-sarkit-abajur-15-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-sarkit-abajur-15-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-sarkit-abajur-16-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/damla-led-mumluk-11-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-10 · Pazar
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-sarkit-abajur-16-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/damla-led-mumluk-11-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/damla-masa-lambasi-13-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/damla-masa-lambasi-13-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/damla-masa-lambasi-14-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ev-formlu-dekor-objesi-12-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-11 · Pazartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/damla-masa-lambasi-14-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ev-formlu-dekor-objesi-12-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ev-formlu-kus-evi-20-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ev-formlu-kus-evi-20-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ev-formlu-masa-lambasi-11-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ev-formlu-masa-lambasi-18-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-12 · Salı
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ev-formlu-masa-lambasi-11-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ev-formlu-masa-lambasi-18-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/fener-masa-lambasi-15-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/fener-masa-lambasi-15-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/fener-masa-lambasi-17-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/genis-modern-masa-lambasi-13-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-13 · Çarşamba
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/fener-masa-lambasi-17-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/genis-modern-masa-lambasi-13-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/genis-modern-masa-lambasi-15-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/genis-modern-masa-lambasi-15-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/geometrik-masa-lambasi-17-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/geometrik-masa-lambasi-7-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-14 · Perşembe
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/geometrik-masa-lambasi-17-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/geometrik-masa-lambasi-7-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/gul-led-mumluk-10-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/gul-led-mumluk-10-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-led-mumluk-11-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-masa-lambasi-15-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-15 · Cuma
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-led-mumluk-11-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-masa-lambasi-15-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-masa-lambasi-19-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-masa-lambasi-19-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-mumluk-9-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ince-modern-masa-lambasi-13-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-16 · Cumartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-mumluk-9-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ince-modern-masa-lambasi-13-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ince-modern-masa-lambasi-14-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ince-modern-masa-lambasi-14-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ince-modern-masa-lambasi-15-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kabarcik-masa-lambasi-13-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-17 · Pazar
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ince-modern-masa-lambasi-15-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kabarcik-masa-lambasi-13-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kabarcik-masa-lambasi-20-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kabarcik-masa-lambasi-20-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kaktus-masa-lambasi-17-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kale-dekor-objesi-20-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-18 · Pazartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kaktus-masa-lambasi-17-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kale-dekor-objesi-20-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kale-masa-lambasi-14-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kale-masa-lambasi-14-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kalpli-led-mumluk-6-cm` | 1 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kare-masa-lambasi-15-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-19 · Salı
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kalpli-led-mumluk-6-cm` | 1 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kare-masa-lambasi-15-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kare-masa-saati-16-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kare-masa-saati-16-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/katedral-led-mumluk-15-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/katedral-masa-lambasi-17-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-20 · Çarşamba
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/katedral-led-mumluk-15-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/katedral-masa-lambasi-17-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/katedral-masa-lambasi-18-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/katedral-masa-lambasi-18-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/katedral-minimal-masa-lambasi-17-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/klasik-modern-masa-lambasi-13-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-21 · Perşembe
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/katedral-minimal-masa-lambasi-17-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/klasik-modern-masa-lambasi-13-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/klasik-modern-masa-lambasi-15-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/klasik-modern-masa-lambasi-15-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kompakt-modern-masa-lambasi-13-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kompakt-modern-masa-lambasi-15-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-22 · Cuma
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kompakt-modern-masa-lambasi-13-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kompakt-modern-masa-lambasi-15-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kristal-led-mumluk-11-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kristal-led-mumluk-11-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kristal-masa-lambasi-12-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kum-saati-formlu-masa-lambasi-16-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-23 · Cumartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kristal-masa-lambasi-12-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kum-saati-formlu-masa-lambasi-16-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kure-led-mumluk-14-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kure-led-mumluk-14-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kure-masa-lambasi-14-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kure-minimal-masa-lambasi-18-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-24 · Pazar
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kure-masa-lambasi-14-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kure-minimal-masa-lambasi-18-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kure-sicak-masa-lambasi-18-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kure-sicak-masa-lambasi-18-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/lale-led-mumluk-7-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/lotus-cicek-led-mumluk-9-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-25 · Pazartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/lale-led-mumluk-7-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/lotus-cicek-led-mumluk-9-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/lotus-led-mumluk-13-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/lotus-led-mumluk-13-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/lotus-masa-lambasi-17-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/mercan-dolap-kulpu-9-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-26 · Salı
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/lotus-masa-lambasi-17-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/mercan-dolap-kulpu-9-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/mini-kus-evi-13-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/mini-kus-evi-13-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/mini-masa-lambasi-12-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/mini-masa-lambasi-13-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-27 · Çarşamba
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/mini-masa-lambasi-12-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/mini-masa-lambasi-13-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/mini-masa-saati-13-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/mini-masa-saati-13-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-dolap-kulpu-8-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-duvar-saati-17-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-28 · Perşembe
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-dolap-kulpu-8-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-duvar-saati-17-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-duvar-saati-18-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-duvar-saati-18-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-led-mumluk-7-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-masa-lambasi-14-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-29 · Cuma
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-led-mumluk-7-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-masa-lambasi-14-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-masa-lambasi-15-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-masa-lambasi-15-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-masa-lambasi-18-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-masa-lambasi-25-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-30 · Cumartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-masa-lambasi-18-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-masa-lambasi-25-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-masa-lambasi-26-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-masa-lambasi-26-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-masa-saati-11-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-masa-saati-14-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-10-31 · Pazar
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-masa-saati-11-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-masa-saati-14-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-masa-saati-19-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-masa-saati-19-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-mumluk-10-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-zarif-masa-lambasi-14-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-11-01 · Pazartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-mumluk-10-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-zarif-masa-lambasi-14-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-biblo-16-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-biblo-16-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-dekor-objesi-10-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-dekor-objesi-16-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-11-02 · Salı
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-dekor-objesi-10-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-dekor-objesi-16-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-dekor-objesi-7-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-dekor-objesi-7-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-led-mumluk-10-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-led-mumluk-11-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-11-03 · Çarşamba
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-led-mumluk-10-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-led-mumluk-11-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-led-mumluk-6-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-led-mumluk-6-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-led-mumluk-7-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-led-mumluk-8-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-11-04 · Perşembe
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-led-mumluk-7-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-led-mumluk-8-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-led-mumluk-9-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-led-mumluk-9-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-lambasi-10-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-lambasi-11-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-11-05 · Cuma
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-lambasi-10-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-lambasi-11-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-lambasi-12-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-lambasi-12-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-lambasi-13-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-lambasi-14-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-11-06 · Cumartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-lambasi-13-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-lambasi-14-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-lambasi-15-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-lambasi-15-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-lambasi-16-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-lambasi-17-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-11-07 · Pazar
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-lambasi-16-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-lambasi-17-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-lambasi-18-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-lambasi-18-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-lambasi-19-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-lambasi-20-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-11-08 · Pazartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-lambasi-19-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-lambasi-20-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-lambasi-7-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-lambasi-7-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-lambasi-8-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-saati-12-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-11-09 · Salı
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-lambasi-8-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-saati-12-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-saati-15-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-saati-15-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-saati-17-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-sarkit-abajur-10-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-11-10 · Çarşamba
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-masa-saati-17-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-sarkit-abajur-10-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-sarkit-abajur-14-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-sarkit-abajur-14-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-sarkit-abajur-16-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-sarkit-abajur-17-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-11-11 · Perşembe
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-sarkit-abajur-16-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-sarkit-abajur-17-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-sarkit-abajur-20-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-sarkit-abajur-20-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/moduler-masa-lambasi-16-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/moduler-masa-lambasi-17-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-11-12 · Cuma
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/moduler-masa-lambasi-16-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/moduler-masa-lambasi-17-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/moduler-masa-saati-11-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/moduler-masa-saati-11-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/moduler-masa-saati-13-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/moduler-masa-saati-14-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-11-13 · Cumartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/moduler-masa-saati-13-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/moduler-masa-saati-14-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/moduler-masa-saati-15-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/moduler-masa-saati-15-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/moduler-masa-saati-16-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/moduler-mini-masa-saati-13-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-11-14 · Pazar
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/moduler-masa-saati-16-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/moduler-mini-masa-saati-13-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/moduler-mini-masa-saati-16-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/moduler-mini-masa-saati-16-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/moduler-minimal-masa-saati-12-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/organik-masa-lambasi-12-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-11-15 · Pazartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/moduler-minimal-masa-saati-12-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/organik-masa-lambasi-12-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/organik-masa-lambasi-14-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/organik-masa-lambasi-14-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/organik-minimal-masa-lambasi-14-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/orgu-led-mumluk-6-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-11-16 · Salı
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/organik-minimal-masa-lambasi-14-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/orgu-led-mumluk-6-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/orgu-led-mumluk-8-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/orgu-led-mumluk-8-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/oval-modern-masa-lambasi-13-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-dalgali-organik-masa-lambasi-15-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-11-17 · Çarşamba
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/oval-modern-masa-lambasi-13-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-dalgali-organik-masa-lambasi-15-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-mini-masa-saati-13-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-mini-masa-saati-13-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-modern-led-mumluk-10-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-modern-led-mumluk-6-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-11-18 · Perşembe
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-modern-led-mumluk-10-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-modern-led-mumluk-6-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-modern-led-mumluk-8-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-modern-led-mumluk-8-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-modern-led-mumluk-9-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-modern-masa-lambasi-12-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-11-19 · Cuma
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-modern-led-mumluk-9-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-modern-masa-lambasi-12-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-modern-masa-lambasi-13-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-modern-masa-lambasi-13-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-modern-masa-lambasi-14-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-modern-masa-lambasi-15-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-11-20 · Cumartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-modern-masa-lambasi-14-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-modern-masa-lambasi-15-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-modern-masa-lambasi-19-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-modern-masa-lambasi-19-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-modern-masa-lambasi-20-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-modern-sarkit-abajur-17-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-11-21 · Pazar
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-modern-masa-lambasi-20-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-modern-sarkit-abajur-17-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sik-modern-masa-lambasi-13-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sik-modern-masa-lambasi-13-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/tapinak-masa-lambasi-16-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/yaprak-led-mumluk-8-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-11-22 · Pazartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/tapinak-masa-lambasi-16-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/yaprak-led-mumluk-8-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/yuksek-modern-masa-lambasi-13-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/yuksek-modern-masa-lambasi-13-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/yumusak-hatli-modern-led-mumluk-9-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/yumusak-hatli-modern-masa-lambasi-13-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-11-23 · Salı
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/yumusak-hatli-modern-led-mumluk-9-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/yumusak-hatli-modern-masa-lambasi-13-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/yumusak-hatli-modern-masa-lambasi-14-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/yumusak-hatli-modern-masa-lambasi-14-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/yumusak-hatli-modern-masa-lambasi-15-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-cicek-led-mumluk-8-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-11-24 · Çarşamba
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/yumusak-hatli-modern-masa-lambasi-15-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-cicek-led-mumluk-8-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-dalgali-masa-lambasi-16-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-dalgali-masa-lambasi-16-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-dalgali-organik-masa-lambasi-15-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-kure-sicak-masa-lambasi-18-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-11-25 · Perşembe
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-dalgali-organik-masa-lambasi-15-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-kure-sicak-masa-lambasi-18-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-led-mumluk-10-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-led-mumluk-10-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-led-mumluk-6-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-led-mumluk-7-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-11-26 · Cuma
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-led-mumluk-6-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-led-mumluk-7-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-led-mumluk-9-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-led-mumluk-9-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-lotus-cicek-led-mumluk-9-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-masa-lambasi-12-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-11-27 · Cumartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-lotus-cicek-led-mumluk-9-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-masa-lambasi-12-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-masa-lambasi-13-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-masa-lambasi-13-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-mini-masa-saati-13-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-minimal-masa-saati-11-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-11-28 · Pazar
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-mini-masa-saati-13-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-minimal-masa-saati-11-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-led-mumluk-10-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-led-mumluk-10-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-led-mumluk-6-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-led-mumluk-7-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-11-29 · Pazartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-led-mumluk-6-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-led-mumluk-7-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-led-mumluk-8-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-led-mumluk-8-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-led-mumluk-9-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-masa-lambasi-11-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-11-30 · Salı
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-led-mumluk-9-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-masa-lambasi-11-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-masa-lambasi-12-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-masa-lambasi-12-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-masa-lambasi-13-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-masa-lambasi-14-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-01 · Çarşamba
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-masa-lambasi-13-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-masa-lambasi-14-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-masa-lambasi-15-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-masa-lambasi-15-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-masa-lambasi-17-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-masa-lambasi-18-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-02 · Perşembe
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-masa-lambasi-17-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-masa-lambasi-18-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-masa-lambasi-19-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-masa-lambasi-19-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-masa-lambasi-20-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-sarkit-abajur-17-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-03 · Cuma
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-masa-lambasi-20-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-sarkit-abajur-17-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-moduler-masa-saati-14-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-moduler-masa-saati-14-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-moduler-minimal-masa-saati-12-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-sarkit-abajur-16-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-04 · Cumartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-moduler-minimal-masa-saati-12-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-sarkit-abajur-16-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-sarkit-abajur-17-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-sarkit-abajur-17-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-tapinak-masa-lambasi-16-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-zarif-sarkit-abajur-17-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-05 · Pazar
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-tapinak-masa-lambasi-16-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-zarif-sarkit-abajur-17-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-saklama-kutusu-21-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-saklama-kutusu-21-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/agac-tablet-standi-7-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/baykus-telefon-standi-12-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-06 · Pazartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/agac-tablet-standi-7-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/baykus-telefon-standi-12-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-akilli-saat-standi-5-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-akilli-saat-standi-5-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-akilli-saat-standi-8-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-dizustu-standi-13-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-07 · Salı
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-akilli-saat-standi-8-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-dizustu-standi-13-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-dizustu-standi-14-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-dizustu-standi-14-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-dizustu-standi-23-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-duzenleyici-15-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-08 · Çarşamba
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-dizustu-standi-23-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-duzenleyici-15-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-fotograf-standi-11-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-fotograf-standi-11-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-oyun-konsolu-standi-11-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-tablet-standi-15-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-09 · Perşembe
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-oyun-konsolu-standi-11-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-tablet-standi-15-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-telefon-standi-10-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-telefon-standi-10-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/genis-modern-telefon-standi-9-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-dizustu-standi-14-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-10 · Cuma
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/genis-modern-telefon-standi-9-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-dizustu-standi-14-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-telefon-ve-saat-standi-10-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-telefon-ve-saat-standi-10-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ince-modern-telefon-standi-11-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ince-modern-telefon-standi-9-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-11 · Cumartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ince-modern-telefon-standi-11-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ince-modern-telefon-standi-9-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kalpli-fotograf-standi-11-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kalpli-fotograf-standi-11-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/klasik-modern-telefon-standi-9-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kompakt-modern-telefon-standi-9-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-12 · Pazar
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/klasik-modern-telefon-standi-9-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kompakt-modern-telefon-standi-9-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-duzenleyici-20-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-duzenleyici-20-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-kalemlik-13-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-kulaklik-standi-14-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-13 · Pazartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-kalemlik-13-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-kulaklik-standi-14-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-telefon-standi-10-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-telefon-standi-10-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-telefon-standi-6-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-telefon-standi-7-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-14 · Salı
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-telefon-standi-6-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-telefon-standi-7-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-telefon-standi-8-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-telefon-standi-8-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-telefon-standi-9-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-akilli-saat-standi-11-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-15 · Çarşamba
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-telefon-standi-9-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-akilli-saat-standi-11-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-akilli-saat-standi-6-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-akilli-saat-standi-6-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-akilli-saat-standi-7-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-akilli-saat-standi-9-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-16 · Perşembe
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-akilli-saat-standi-7-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-akilli-saat-standi-9-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-dizustu-standi-11-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-dizustu-standi-11-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-duzenleyici-22-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-duzenleyici-26-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-17 · Cuma
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-duzenleyici-22-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-duzenleyici-26-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-fotograf-standi-10-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-fotograf-standi-10-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-fotograf-standi-19-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-fotograf-standi-8-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-18 · Cumartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-fotograf-standi-19-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-fotograf-standi-8-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-telefon-standi-10-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-telefon-standi-10-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-telefon-standi-11-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-telefon-standi-12-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-19 · Pazar
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-telefon-standi-11-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-telefon-standi-12-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-telefon-standi-13-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-telefon-standi-13-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-telefon-standi-9-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-telefon-ve-saat-standi-10-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-20 · Pazartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-telefon-standi-9-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-telefon-ve-saat-standi-10-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-telefon-ve-saat-standi-13-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-telefon-ve-saat-standi-13-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/retro-oyun-konsolu-standi-8-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-modern-telefon-standi-10-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-21 · Salı
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/retro-oyun-konsolu-standi-8-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-modern-telefon-standi-10-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-modern-telefon-standi-11-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-modern-telefon-standi-11-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-modern-telefon-standi-9-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/yumusak-hatli-modern-telefon-standi-11-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-22 · Çarşamba
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-modern-telefon-standi-9-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/yumusak-hatli-modern-telefon-standi-11-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/yumusak-hatli-modern-telefon-standi-9-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/yumusak-hatli-modern-telefon-standi-9-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-akilli-saat-standi-7-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-akilli-saat-standi-9-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-23 · Perşembe
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-akilli-saat-standi-7-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-akilli-saat-standi-9-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-fotograf-standi-8-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-fotograf-standi-8-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-telefon-standi-10-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-telefon-standi-11-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-24 · Cuma
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-telefon-standi-10-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-telefon-standi-11-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-telefon-standi-12-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-telefon-standi-12-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-telefon-standi-13-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-telefon-standi-9-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-25 · Cumartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-telefon-standi-13-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-telefon-standi-9-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/baykus-dalgali-dekoratif-tabak-15-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/baykus-dalgali-dekoratif-tabak-15-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/baykus-dekoratif-tabak-14-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/baykus-dekoratif-tabak-16-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-26 · Pazar
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/baykus-dekoratif-tabak-14-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/baykus-dekoratif-tabak-16-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/baykus-dekoratif-tabak-21-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/baykus-dekoratif-tabak-21-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/baykus-kapsul-standi-12-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cizgili-dekoratif-tabak-19-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-27 · Pazartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/baykus-kapsul-standi-12-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cizgili-dekoratif-tabak-19-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-bardak-altligi-15-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-bardak-altligi-15-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-dekoratif-tabak-11-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-dekoratif-tabak-12-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-28 · Salı
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-dekoratif-tabak-11-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-dekoratif-tabak-12-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-dekoratif-tabak-15-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-dekoratif-tabak-15-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-dekoratif-tabak-16-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-dekoratif-tabak-18-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-29 · Çarşamba
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-dekoratif-tabak-16-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-dekoratif-tabak-18-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-dekoratif-tabak-19-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-dekoratif-tabak-19-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kedi-bardak-altligi-10-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/mercan-bardak-altligi-14-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-30 · Perşembe
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kedi-bardak-altligi-10-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/mercan-bardak-altligi-14-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-kapsul-standi-18-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-kapsul-standi-18-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-bardak-altligi-13-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-bardak-altligi-14-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2027-12-31 · Cuma
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-bardak-altligi-13-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-bardak-altligi-14-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-bardak-altligi-21-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-bardak-altligi-21-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-dekoratif-tabak-14-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-dekoratif-tabak-17-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-01 · Cumartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-dekoratif-tabak-14-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-dekoratif-tabak-17-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-dekoratif-tabak-23-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-dekoratif-tabak-23-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-kapsul-standi-20-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-baykus-dalgali-dekoratif-tabak-15-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-02 · Pazar
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/modern-kapsul-standi-20-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/sade-baykus-dalgali-dekoratif-tabak-15-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/yaprak-bardak-altligi-16-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/yaprak-bardak-altligi-16-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-baykus-dalgali-dekoratif-tabak-15-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-bardak-altligi-13-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-03 · Pazartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-baykus-dalgali-dekoratif-tabak-15-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-bardak-altligi-13-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-bardak-altligi-21-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/zarif-modern-bardak-altligi-21-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/agac-saksi-15-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ahtapot-saksi-10-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-04 · Salı
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/agac-saksi-15-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ahtapot-saksi-10-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/balina-saksi-10-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/balina-saksi-10-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/basik-modern-saksi-12-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-geometrik-vazo-29-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-05 · Çarşamba
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/basik-modern-saksi-12-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-geometrik-vazo-29-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-ikili-saksi-13-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-ikili-saksi-13-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-ikili-vazo-29-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-minimal-vazo-14-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-06 · Perşembe
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-ikili-vazo-29-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-minimal-vazo-14-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-minimal-vazo-17-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-minimal-vazo-17-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-organik-vazo-17-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-organik-vazo-24-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-07 · Cuma
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-organik-vazo-17-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-organik-vazo-24-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-saksi-13-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-saksi-13-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-saksi-14-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-saksi-17-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-08 · Cumartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-saksi-14-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-saksi-17-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-vazo-16-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-vazo-16-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-vazo-19-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-vazo-21-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-09 · Pazar
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-vazo-19-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-vazo-21-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-vazo-22-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-vazo-22-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-vazo-23-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-vazo-24-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-10 · Pazartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-vazo-23-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-vazo-24-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-vazo-27-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-vazo-27-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-vazo-28-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-vazo-30-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-11 · Salı
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-vazo-28-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-vazo-30-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-vazo-31-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-vazo-31-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-vazo-37-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-vazo-40-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-12 · Çarşamba
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-vazo-37-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-vazo-40-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-zarif-vazo-14-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-zarif-vazo-14-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-zarif-vazo-21-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-zarif-vazo-26-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-13 · Perşembe
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-zarif-vazo-21-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/burgulu-zarif-vazo-26-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cicek-vazo-20-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cicek-vazo-20-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cicek-vazo-24-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cicek-vazo-25-cm` | 1 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-14 · Cuma
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cicek-vazo-24-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cicek-vazo-25-cm` | 1 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cicek-vazo-27-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cicek-vazo-27-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cicek-vazo-33-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cizgili-saksi-10-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-15 · Cumartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cicek-vazo-33-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cizgili-saksi-10-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cizgili-saksi-12-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cizgili-saksi-12-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cizgili-saksi-13-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cizgili-saksi-20-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-16 · Pazar
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cizgili-saksi-13-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cizgili-saksi-20-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cizgili-vazo-27-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cizgili-vazo-27-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cizgili-vazo-33-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-organik-vazo-26-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-17 · Pazartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/cizgili-vazo-33-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-organik-vazo-26-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-retro-saksi-12-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-retro-saksi-12-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-saksi-13-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-vazo-16-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-18 · Salı
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-saksi-13-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-vazo-16-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-vazo-26-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-vazo-26-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-vazo-28-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-vazo-29-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-19 · Çarşamba
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-vazo-28-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-vazo-29-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-vazo-31-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-vazo-31-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-vazo-35-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-vazo-36-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-20 · Perşembe
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-vazo-35-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-vazo-36-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-vazo-37-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-vazo-37-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-vazo-38-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-zarif-saksi-12-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-21 · Cuma
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-vazo-38-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-zarif-saksi-12-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-zarif-vazo-22-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-zarif-vazo-22-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-zarif-vazo-26-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ev-formlu-saksi-11-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-22 · Cumartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/dalgali-zarif-vazo-26-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ev-formlu-saksi-11-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ev-formlu-saksi-12-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ev-formlu-saksi-12-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ev-formlu-saksi-14-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ev-formlu-vazo-20-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-23 · Pazar
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ev-formlu-saksi-14-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ev-formlu-vazo-20-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ev-formlu-vazo-22-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ev-formlu-vazo-22-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ev-formlu-vazo-25-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/genis-modern-saksi-12-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-24 · Pazartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ev-formlu-vazo-25-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/genis-modern-saksi-12-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/geometrik-saksi-11-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/geometrik-saksi-11-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/geometrik-vazo-18-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/geometrik-vazo-23-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-25 · Salı
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/geometrik-vazo-18-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/geometrik-vazo-23-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/geometrik-vazo-27-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/geometrik-vazo-27-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/geometrik-vazo-29-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/geometrik-vazo-33-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-26 · Çarşamba
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/geometrik-vazo-29-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/geometrik-vazo-33-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-saksi-13-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-saksi-13-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-saksi-14-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-saksi-15-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-27 · Perşembe
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-saksi-14-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-saksi-15-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-saksi-18-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-saksi-18-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-vazo-20-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-vazo-25-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-28 · Cuma
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-vazo-20-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-vazo-25-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-vazo-29-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-vazo-29-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-vazo-31-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ince-modern-saksi-12-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-29 · Cumartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ikili-vazo-31-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ince-modern-saksi-12-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ince-modern-saksi-15-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/ince-modern-saksi-15-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kalpli-saksi-17-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kalpli-vazo-23-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-30 · Pazar
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kalpli-saksi-17-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kalpli-vazo-23-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kalpli-vazo-27-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kalpli-vazo-27-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/katedral-saksi-12-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/katedral-saksi-16-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-01-31 · Pazartesi
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/katedral-saksi-12-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/katedral-saksi-16-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kedi-saksi-12-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kedi-saksi-12-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kedi-saksi-9-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kemer-vazo-33-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-02-01 · Salı
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kedi-saksi-9-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kemer-vazo-33-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/klasik-modern-saksi-12-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/klasik-modern-saksi-12-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kompakt-modern-saksi-12-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kure-saksi-13-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-02-02 · Çarşamba
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kompakt-modern-saksi-12-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/kure-saksi-13-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/lale-saksi-14-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/lale-saksi-14-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/lale-vazo-23-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/mercan-saksi-13-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-02-03 · Perşembe
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/lale-vazo-23-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/mercan-saksi-13-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/mini-vazo-34-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/mini-vazo-34-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-saksi-12-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-saksi-13-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## 2028-02-04 · Cuma
 
 | Saat | Tür | Slot | Klasör | Kare |
 |---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-saksi-12-cm` | 2 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-saksi-13-cm` | 2 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-saksi-14-cm` | 2 |
+| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-saksi-14-cm` | 2 |
+| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-vazo-18-cm` | 2 |
+| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/minimal-vazo-26-cm` | 2 |
 | 21:00 | **Reels** | — | _boş — üretilecek_ | — |
 
 ## Boş slotlar
