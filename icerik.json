@@ -1635,22 +1635,25 @@
    "klasor": "urun/istiflenebilir-ayakkabilik-delikli-rafli",
    "kategori": "baski",
    "konu": "istiflenebilir-ayakkabilik-delikli-rafli",
-   "durum": "hazir",
-   "kare": 5
+   "durum": "yayinlandi",
+   "kare": 5,
+   "tarih": "2027-01-01"
   },
   {
    "klasor": "urun/katlanir-baharatlik-3-kademeli-basamakli-baharat-rafi",
    "kategori": "baski",
    "konu": "katlanir-baharatlik-3-kademeli-basamakli-baharat-rafi",
-   "durum": "hazir",
-   "kare": 6
+   "durum": "yayinlandi",
+   "kare": 6,
+   "tarih": "2027-01-01"
   },
   {
    "klasor": "urun/nervurlu-pamuk-ve-kulak-cubugu-kabi",
    "kategori": "baski",
    "konu": "nervurlu-pamuk-ve-kulak-cubugu-kabi",
-   "durum": "hazir",
-   "kare": 5
+   "durum": "yayinlandi",
+   "kare": 5,
+   "tarih": "2027-01-01"
   },
   {
    "klasor": "urun/pamuk-ve-kulak-cubugu-seti-nervurlu-banyo-duzenleyici",
