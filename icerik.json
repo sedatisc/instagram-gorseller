@@ -11179,6 +11179,22 @@
    "konu": "kuzu-yun-yumagi-tutucu",
    "durum": "hazir",
    "kare": 3
+  },
+  {
+   "klasor": "2027-01-02-anycubic-recine-indirim",
+   "kategori": "kampanya",
+   "konu": "2027-01-02-anycubic-recine-indirim",
+   "durum": "hazir",
+   "kare": 1,
+   "baslik": "Anycubic Reçine %10"
+  },
+  {
+   "klasor": "2027-01-02-polyterra-pla-indirim",
+   "kategori": "kampanya",
+   "konu": "2027-01-02-polyterra-pla-indirim",
+   "durum": "hazir",
+   "kare": 1,
+   "baslik": "PolyTerra PLA %10"
   }
  ],
  "kampanya": [
@@ -11220,6 +11236,22 @@
    "tur": "hikaye",
    "hikaye_izin": true,
    "not": "Creality K3 hikayesi"
+  },
+  {
+   "klasor": "2027-01-02-anycubic-recine-indirim",
+   "kategori": "kampanya",
+   "tarih": "2027-01-02",
+   "saat": "19:37",
+   "tur": "gonderi",
+   "not": "Anycubic Reçine %10 kampanyasi"
+  },
+  {
+   "klasor": "2027-01-02-polyterra-pla-indirim",
+   "kategori": "kampanya",
+   "tarih": "2027-01-02",
+   "saat": "19:43",
+   "tur": "gonderi",
+   "not": "PolyTerra PLA %10 kampanyasi"
   }
  ]
 }
