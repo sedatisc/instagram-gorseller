@@ -4,6 +4,5 @@
 
 | Saat | İş | Durum |
 |---|---|---|
-| 2027-01-02T09:00 | urun/pamuk-ve-kulak-cubugu-seti-nervurlu-banyo-duzenleyici|gonderi | planlandı |
-| 2027-01-02T13:00 | urun/retro-disket-bardak-altligi-seti-8-li-suruculu|gonderi | planlandı |
-| 2027-01-02T20:00 | urun/aktivite-tahtasi-6-bolmeli-mesgul-tahtasi-disli-saat-vida-somun-egitici-oyuncak|gonderi | planlandı |
+| 2027-01-02T19:37 | 2027-01-02-anycubic-recine-indirim|kampanya-0-gonderi | planlandı |
+| 2027-01-02T19:43 | 2027-01-02-polyterra-pla-indirim|kampanya-0-gonderi | planlandı |

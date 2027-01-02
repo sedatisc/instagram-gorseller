@@ -11184,17 +11184,19 @@
    "klasor": "2027-01-02-anycubic-recine-indirim",
    "kategori": "kampanya",
    "konu": "2027-01-02-anycubic-recine-indirim",
-   "durum": "hazir",
+   "durum": "yayinlandi",
    "kare": 1,
-   "baslik": "Anycubic Reçine %10"
+   "baslik": "Anycubic Reçine %10",
+   "tarih": "2027-01-02"
   },
   {
    "klasor": "2027-01-02-polyterra-pla-indirim",
    "kategori": "kampanya",
    "konu": "2027-01-02-polyterra-pla-indirim",
-   "durum": "hazir",
+   "durum": "yayinlandi",
    "kare": 1,
-   "baslik": "PolyTerra PLA %10"
+   "baslik": "PolyTerra PLA %10",
+   "tarih": "2027-01-02"
   }
  ],
  "kampanya": [
