@@ -11197,6 +11197,14 @@
    "kare": 1,
    "baslik": "PolyTerra PLA %10",
    "tarih": "2027-01-02"
+  },
+  {
+   "klasor": "2027-01-02-creality-soleyin-indirim",
+   "kategori": "kampanya",
+   "konu": "2027-01-02-creality-soleyin-indirim",
+   "durum": "hazir",
+   "kare": 1,
+   "baslik": "Creality Soleyin %10"
   }
  ],
  "kampanya": [
@@ -11254,6 +11262,14 @@
    "saat": "19:43",
    "tur": "gonderi",
    "not": "PolyTerra PLA %10 kampanyasi"
+  },
+  {
+   "klasor": "2027-01-02-creality-soleyin-indirim",
+   "kategori": "kampanya",
+   "tarih": "2027-01-02",
+   "saat": "19:55",
+   "tur": "gonderi",
+   "not": "Creality Soleyin kampanyasi"
   }
  ]
 }
