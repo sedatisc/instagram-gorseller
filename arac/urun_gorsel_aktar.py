@@ -91,7 +91,11 @@ def cevir(ham):
 def slugler():
     """İşlenecek ürün slugları."""
     if "--urun" in sys.argv:
-        return [sys.argv[sys.argv.index("--urun") + 1]]
+        # Virgulle birden cok slug verilebiliyor: is akisinin eszamanlilik
+        # grubu ayni anda tek kosu birakiyor, tek tek tetiklenen kosular
+        # iptal oluyordu.
+        ham = sys.argv[sys.argv.index("--urun") + 1]
+        return [x.strip() for x in ham.split(",") if x.strip()]
     gunler = None
     if "--gun" in sys.argv:
         gunler = {sys.argv[sys.argv.index("--gun") + 1]}
