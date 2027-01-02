@@ -4,15 +4,6 @@ Günde **3 gönderi**. Hikaye yayını kapalı.
 
 Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.json` içinde.
 
-## 2027-01-02 · Cumartesi
-
-| Saat | Tür | Slot | Klasör | Kare |
-|---|---|---|---|---|
-| 09:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/pamuk-ve-kulak-cubugu-seti-nervurlu-banyo-duzenleyici` | 6 |
-| 13:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/retro-disket-bardak-altligi-seti-8-li-suruculu` | 4 |
-| 20:00 | Gönderi | BASKI ÜRÜNLERİ | `urun/aktivite-tahtasi-6-bolmeli-mesgul-tahtasi-disli-saat-vida-somun-egitici-oyuncak` | 6 |
-| 21:00 | **Reels** | — | _boş — üretilecek_ | — |
-
 ## 2027-01-03 · Pazar
 
 | Saat | Tür | Slot | Klasör | Kare |
@@ -3608,7 +3599,6 @@ Bu dosya `sira.py` tarafından üretiliyor, elle düzenleme — içerik `icerik.
 
 Bu slotlar için içerik henüz üretilmedi:
 
-- 2027-01-02 · REELS
 - 2027-01-03 · REELS
 - 2027-01-04 · S3
 - 2027-01-04 · REELS
